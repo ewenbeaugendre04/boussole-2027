@@ -387,14 +387,18 @@ function flowParticles(el, fx, dx, dy, k, dl){
 function buildWaves(R){
   /* petites vagues : chaque crête se dessine, avance un peu vers la côte puis s'efface, chacune à son rythme */
   var a = [], n = 0, tries = 0;
-  while(n < 190 && tries < 6000){
+  var pos = [], ILES = [[-3.5, 47.08], [6.25, 42.6], [-5.45, 47.98], [-5.2, 48.55], [-3.9, 47.35], [-5.05, 48.15], [6.65, 42.72], [-5.55, 48.45]].map(function(q){ return P(q[0], q[1]); });
+  while(n < 75 && tries < 8000){
     tries++;
     var x = -25 + R() * 155, y = -15 + R() * 135; /* autour du pays : là où le joueur regarde */
     if(insideLand(x, y) || insideLand(x + 2.5, y) || insideLand(x, y + 2)) continue;
     if(typeof terrainU === "function" && [[0, 0], [2.5, 0], [0, 2], [-2, 0]].some(function(o){ return terrainU(x + o[0], y + o[1]) !== 0; })) continue; /* pas de vagues sur les pays voisins */
-    var w = 1.4 + R() * 1.4, dbl = R() < .45;
+    if(ILES.some(function(c){ return Math.hypot(x - c[0], y - c[1]) < 5; })) continue; /* pas de vagues sur les îlots et les objets en mer */
+    if(pos.some(function(c){ return Math.hypot(x - c[0], y - c[1]) < 8; })) continue; /* vagues espacées, pas partout */
+    pos.push([x, y]);
+    var w = 1.5 + R() * .6, dbl = R() < .2;
     var d = 'M' + F(x) + ',' + F(y) + 'q' + F(w / 4) + ',-.55 ' + F(w / 2) + ',0' + (dbl ? 'q' + F(w / 4) + ',-.55 ' + F(w / 2) + ',0' : '');
-    a.push('<path class="wv" pathLength="10" d="' + d + '" style="animation-delay:-' + F(R() * 7) + 's;animation-duration:' + F(5.5 + R() * 3) + 's"/>');
+    a.push('<path class="wv" pathLength="10" d="' + d + '" style="animation-delay:-' + F(R() * 7) + 's;animation-duration:' + F(7 + R()) + 's"/>');
     n++;
   }
   $('wavesA').innerHTML = a.join(''); $('wavesB').innerHTML = '';
