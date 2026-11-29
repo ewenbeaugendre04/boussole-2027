@@ -122,7 +122,7 @@ var wx = $('wx'), wctx = wx.getContext('2d'), parts = [], wxKind = 'soleil';
 function sizeWx(){ var r = board.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1); wx.width = r.width * dpr; wx.height = r.height * dpr; wctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
 function setWeather(w){
   wxKind = w || 'soleil'; board.setAttribute('data-weather', wxKind); parts = []; if($('frTop')) bakeDecor();
-  var r = board.getBoundingClientRect(), W = r.width, H = r.height;
+  var W = $('world').offsetWidth || board.getBoundingClientRect().width, H = $('world').offsetHeight || board.getBoundingClientRect().height; /* particules dans le repère de la carte : elles suivent la caméra */
   var n = { pluie:90, neige:70, vent:16, canicule:8, soleil:0 }[wxKind] || 0;
   if(reduceMotion) n = Math.round(n / 3);
   for(var i = 0; i < n; i++) parts.push({ x:Math.random() * W, y:Math.random() * H, v:.6 + Math.random() * .8, s:Math.random() });
@@ -130,9 +130,13 @@ function setWeather(w){
   if(reduceMotion) drawWeather(0);
 }
 function drawWeather(dt){
-  var W = wx.width / Math.min(2, window.devicePixelRatio || 1), H = wx.height / Math.min(2, window.devicePixelRatio || 1);
-  wctx.clearRect(0, 0, W, H);
+  var dpr = Math.min(2, window.devicePixelRatio || 1), SW = wx.width / dpr, SH = wx.height / dpr;
+  wctx.setTransform(dpr, 0, 0, dpr, 0, 0); wctx.clearRect(0, 0, SW, SH);
   if(!parts.length) return;
+  var wl = $('world'), W = wl.offsetWidth || SW, H = wl.offsetHeight || SH, br = board.getBoundingClientRect(), wr = wl.getBoundingClientRect(), m;
+  try{ m = new DOMMatrix(getComputedStyle(wl).transform); }catch(e){ m = new DOMMatrix(); }
+  var o = new DOMMatrix().translate(wr.left - br.left, wr.top - br.top).multiply(new DOMMatrix([m.a, m.b, m.c, m.d, 0, 0]));
+  wctx.setTransform(dpr * o.a, dpr * o.b, dpr * o.c, dpr * o.d, dpr * o.e, dpr * o.f); /* repère de la carte (suit la caméra) */
   var dark = document.documentElement.getAttribute('data-theme') === 'dark';
   parts.forEach(function(p){
     if(wxKind === 'pluie'){
@@ -152,6 +156,8 @@ function drawWeather(dt){
       wctx.beginPath(); for(var k = 0; k <= 50; k += 5){ var yy = p.y + Math.sin((k + p.y) / 6) * 2.2; if(k === 0) wctx.moveTo(p.x + k, yy); else wctx.lineTo(p.x + k, yy); } wctx.stroke();
     }
   });
+  wctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  var ins = document.querySelector('#map .inset'); if(ins){ var ir = ins.getBoundingClientRect(); wctx.clearRect(ir.left - br.left - 4, ir.top - br.top - 4, ir.width + 8, ir.height + 8); } /* rien sur le cadre Outre-mer */
 }
 
 /* ---------- Décor statique mis en cache : rendu une fois en image ---------- */
