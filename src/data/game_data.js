@@ -8232,12 +8232,12 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Une tempête géante prive la Bretagne d'électricité », « L'armée française a quitté l'Afrique de l'Ouest » et « Des bitcoins dans les réserves de l'État ».",
    "offer": [
-    "alleger_succession",
     "regle_or",
     "pub_polluants",
     "tva_energie_5_5",
     "allocation_sociale_unique",
-    "tranche_60"
+    "tranche_60",
+    "electricite_prix_coutant"
    ],
    "events": [
     {
@@ -10494,12 +10494,12 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « L'IA va-t-elle prendre nos emplois », « Mayotte : faut-il aller plus loin sur le droit du sol » et « La maternité de la petite ville ferme ».",
    "offer": [
-    "immigration_selon_chomage",
     "smic_hausse",
     "jour_ferie_travaille",
     "capitalisation_complement",
     "tva_sociale",
-    "bombardiers_eau"
+    "bombardiers_eau",
+    "avantages_nature_cotisations"
    ],
    "events": [
     {
@@ -13309,12 +13309,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "revalorisation_enseignants",
     "taxe_kerosene_train",
     "service_militaire",
     "renationaliser_autoroutes",
     "reseaux_sociaux_15",
-    "gel_prestations"
+    "gel_prestations",
+    "proportionnelle_legislatives"
    ]
   },
   {
@@ -15357,12 +15357,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "ir_14_tranches",
     "interets_emprunt_deductibles",
     "recrutement_justice",
     "requisition_logements_vacants",
     "rsa_suspendu_condamnes",
-    "suspension_droit_sol_mayotte"
+    "suspension_droit_sol_mayotte",
+    "vote_obligatoire"
    ]
   },
   {
@@ -15824,6 +15824,142 @@ const GAME = {
         }
        ],
        "budget_note": "Coût d'environ 0.05 Md€ par an : le déficit augmente."
+      }
+     ]
+    },
+    {
+     "id": "v43_epr2_bruxelles",
+     "kind": "banal",
+     "region": "bruxelles",
+     "sector": "energie",
+     "title": "Bruxelles et les six nouveaux réacteurs",
+     "simple": "La Commission européenne enquête sur l'argent public prévu pour construire six réacteurs nucléaires. Elle craint qu'EDF, déjà dominant, en profite trop. Elle demande des contreparties.",
+     "expert": "Enquête approfondie de la Commission sur les aides d'État au programme EPR2 (prêt bonifié jusqu'à 60 % du coût, contrat pour différence de 40 ans). Bruxelles conditionne son feu vert à des contreparties concurrentielles.",
+     "context": "Accepter accélère le chantier mais ouvre l'électricité d'EDF aux concurrents ; refuser défend le modèle français mais risque un blocage.",
+     "real": {
+      "date": "Enquête ouverte le 31 mars 2026",
+      "place": "Bruxelles",
+      "fact": "La Commission vérifie que l'aide ne renforce pas la position dominante d'EDF, qui produit plus de 75 % de l'électricité en France.",
+      "figures": "6 réacteurs, coût maximal 72,8 Md€, prix garanti plafonné à 100 €/MWh sur 40 ans.",
+      "sources": [
+       {
+        "label": "Connaissance des énergies (AFP) : enquête approfondie de l'UE",
+        "url": "https://www.connaissancedesenergies.org/afp/nouveaux-reacteurs-dedf-lue-ouvre-une-enquete-approfondie-sur-les-aides-de-letat-francais-260331"
+       },
+       {
+        "label": "JeChange : Bruxelles et l'électricité des six EPR2",
+        "url": "https://www.jechange.fr/energie/electricite/news/epr2-bruxelles-exige-concurrents-edf-acheter-electricite-6-reacteurs"
+       },
+       {
+        "label": "Opéra Énergie : les divergences entre la France et l'UE sur les EPR2",
+        "url": "https://opera-energie.com/media/epr2-divergences-entre-france-et-ue/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "bruxelles",
+      "x": 63.5,
+      "y": 6,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "parlement",
+       "x": 63.5,
+       "y": 5,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "centrale_nucleaire",
+       "x": 43,
+       "y": 13,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 55,
+       "y": 9,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "Aides d'État"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Accepter les contreparties demandées",
+       "label_expert": "Accord avec la Commission et ouverture partielle aux concurrents",
+       "plus": "Le chantier avance vite.",
+       "minus": "Une partie de l'électricité vendue aux concurrents.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "eu": -1
+       },
+       "ind": {
+        "souverainete": -1,
+        "co2": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 50,
+         "y": 12,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Refuser et financer seul, quoi qu'il en coûte",
+       "label_expert": "Passage outre l'avis européen, financement national",
+       "plus": "Le modèle français est préservé.",
+       "minus": "Risque de sanctions et de retard.",
+       "budget": -0.5,
+       "budget_note": "Dépense : le déficit augmente un peu.",
+       "axes": {
+        "eu": 2
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 44,
+         "y": 14,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Négocier un compromis, quitte à attendre",
+       "label_expert": "Renégociation des contreparties, calendrier repoussé",
+       "plus": "Moins de concessions.",
+       "minus": "Le chantier prend du retard.",
+       "budget": 0.01,
+       "budget_note": "Recette ou économie : le déficit baisse un peu.",
+       "axes": {
+        "eu": 0
+       },
+       "ind": {
+        "co2": 0
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 60,
+         "y": 7,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Négociation"
+        }
+       ]
       }
      ]
     }
@@ -16686,6 +16822,131 @@ const GAME = {
        "budget_note": "Postes publics nouveaux (estimation du jeu) : le déficit augmente."
       }
      ]
+    },
+    {
+     "id": "v43_livret_a_nucleaire",
+     "kind": "banal",
+     "region": "national",
+     "sector": "energie",
+     "title": "L'épargne du Livret A pour le nucléaire ?",
+     "simple": "Pour financer les nouveaux réacteurs, l'État veut prêter à EDF jusqu'à 60 % du coût avec l'argent du Livret A. D'autres veulent garder cette épargne pour le logement social.",
+     "expert": "Prêt de l'État à taux bonifié, adossé aux fonds d'épargne réglementée (Livret A), couvrant jusqu'à 60 % du coût du programme EPR2.",
+     "context": "Utiliser le Livret A baisse le coût du nucléaire ; le réserver au logement protège la construction de logements sociaux.",
+     "real": {
+      "date": "Conseil de politique nucléaire du 12 mars 2026",
+      "place": "Penly (Seine-Maritime)",
+      "fact": "Le financement prévoit un prêt de l'État à taux bonifié sur l'épargne du Livret A.",
+      "figures": "Jusqu'à 60 % d'un coût maximal de 72,8 Md€.",
+      "sources": [
+       {
+        "label": "JeChange : Bruxelles et l'électricité des six EPR2",
+        "url": "https://www.jechange.fr/energie/electricite/news/epr2-bruxelles-exige-concurrents-edf-acheter-electricite-6-reacteurs"
+       }
+      ]
+     },
+     "camera": {
+      "region": "normandie",
+      "x": 41.7,
+      "y": 12,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "centrale_nucleaire",
+       "x": 43,
+       "y": 13,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "euro_flux",
+       "x": 46,
+       "y": 15,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45,
+       "y": 17,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "Livret A"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Financer les réacteurs avec le Livret A",
+       "label_expert": "Prêt bonifié adossé aux fonds d'épargne réglementée",
+       "plus": "Nucléaire moins cher à construire.",
+       "minus": "Moins de prêts pour le logement social.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "env": 1
+       },
+       "ind": {
+        "co2": -1,
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 44,
+         "y": 15,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Garder le Livret A pour le logement",
+       "label_expert": "Fonds d'épargne réservés au logement social",
+       "plus": "Logement social protégé.",
+       "minus": "Nucléaire plus cher à financer.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "env": 0
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 48,
+         "y": 20,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Partager : moitié nucléaire, moitié logement",
+       "label_expert": "Répartition des fonds entre énergie et logement",
+       "plus": "Équilibre entre les deux.",
+       "minus": "Aucun des deux pleinement servi.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 46,
+         "y": 17,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      }
+     ]
     }
    ],
    "offer": [
@@ -17459,12 +17720,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "semaine_4_jours",
     "quotas_etudiants",
     "regularisation_metiers_tension",
     "fin_35_heures",
     "interdire_licenciements_boursiers",
-    "big_bang_fiscal"
+    "big_bang_fiscal",
+    "cannabis_legal"
    ]
   },
   {
@@ -19305,12 +19566,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "supprimer_ame",
     "retraite_points",
     "pass_rail",
     "immigration_selon_chomage",
     "privatiser_france_travail",
-    "point_indice_inflation"
+    "point_indice_inflation",
+    "majorite_penale_16"
    ]
   },
   {
@@ -21132,15 +21393,147 @@ const GAME = {
        ]
       }
      ]
+    },
+    {
+     "id": "v43_voitures_fonction",
+     "kind": "banal",
+     "region": "ile_de_france",
+     "sector": "salaires",
+     "title": "Les voitures de fonction coûtent plus cher",
+     "simple": "Les règles changent : une voiture de fonction utilisée aussi pour le privé compte davantage dans le salaire, donc paie plus de cotisations. Les entreprises protestent, d'autres trouvent ça juste.",
+     "expert": "Réforme de l'évaluation des avantages en nature véhicule : assiette des cotisations relevée pour les voitures de fonction thermiques, régime plus favorable pour l'électrique.",
+     "context": "Revenir en arrière soulage entreprises et salariés équipés ; maintenir rapporte des cotisations et pousse vers l'électrique.",
+     "real": {
+      "date": "Réforme publiée au Journal officiel le 27 février 2025",
+      "place": "France",
+      "fact": "La réforme des avantages en nature a suscité de vives critiques des gestionnaires de flottes.",
+      "figures": "92 % des voitures de fonction sont thermiques ou hybrides (exposé d'un amendement à l'Assemblée).",
+      "sources": [
+       {
+        "label": "Auto Infos : la réforme des avantages en nature divise",
+        "url": "https://www.auto-infos.fr/voiture-de-fonction/2/"
+       },
+       {
+        "label": "Assemblée nationale : amendement sur les voitures de fonction",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/852.pdf"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 50,
+      "y": 22,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "voiture",
+       "x": 49,
+       "y": 22,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "voiture",
+       "x": 51,
+       "y": 23,
+       "anim": "appear",
+       "delay": 0.2
+      },
+      {
+       "obj": "etiquette",
+       "x": 47,
+       "y": 20,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "Avantage en nature"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Maintenir la réforme",
+       "label_expert": "Maintien du nouveau barème des avantages en nature",
+       "plus": "Plus de cotisations, plus d'électrique.",
+       "minus": "Hausse de coût pour entreprises et salariés.",
+       "budget": 0.3,
+       "budget_note": "Recette ou économie : le déficit baisse un peu.",
+       "axes": {
+        "eco": -1,
+        "env": -1
+       },
+       "ind": {
+        "co2": -1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 50,
+         "y": 21,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Revenir à l'ancien calcul",
+       "label_expert": "Retour au barème antérieur des avantages en nature",
+       "plus": "Soulagement des entreprises.",
+       "minus": "Moins de recettes pour la Sécu.",
+       "budget": -0.3,
+       "budget_note": "Dépense : le déficit augmente un peu.",
+       "axes": {
+        "eco": 1,
+        "env": 1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "voiture",
+         "x": 52,
+         "y": 24,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Appliquer la hausse progressivement",
+       "label_expert": "Entrée en vigueur étalée sur trois ans",
+       "plus": "Temps d'adaptation.",
+       "minus": "Gain plus lent.",
+       "budget": 0.1,
+       "budget_note": "Recette ou économie : le déficit baisse un peu.",
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 48,
+         "y": 23,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Sur trois ans"
+        }
+       ]
+      }
+     ]
     }
    ],
    "offer": [
-    "sortie_nucleaire",
     "sortie_marche_electricite",
     "retraite_60",
     "report_age_65",
     "relance_nucleaire",
-    "reseaux_sociaux_15"
+    "reseaux_sociaux_15",
+    "referendum_initiative_citoyenne"
    ]
   },
   {
@@ -21680,6 +22073,138 @@ const GAME = {
         }
        ],
        "budget_note": "Droits d'inscription plus élevés (estimation du jeu, non vérifiée) : recette, le déficit baisse."
+      }
+     ]
+    },
+    {
+     "id": "v43_centres_retour",
+     "kind": "banal",
+     "region": "national",
+     "sector": "immigration",
+     "title": "Rejoindre les centres de retour hors d'Europe ?",
+     "simple": "Cinq pays européens vont envoyer au Rwanda des étrangers qui doivent quitter l'Europe. La France est invitée à participer. Que décider ?",
+     "expert": "Projet pilote de centres de retour dans un pays tiers, permis par le règlement européen « retour » ; la France doit décider de s'y associer ou non.",
+     "context": "Participer peut augmenter les éloignements effectifs ; refuser évite les critiques sur les droits et les coûts par personne.",
+     "real": {
+      "date": "Annonce du 16 novembre 2026",
+      "place": "Vienne, puis Rwanda",
+      "fact": "L'Allemagne, l'Autriche, le Danemark, la Grèce et les Pays-Bas ont annoncé des centres de retour au Rwanda.",
+      "figures": "Projet pilote prévu pour une centaine de personnes au départ.",
+      "sources": [
+       {
+        "label": "Vie publique : cinq pays de l'UE vont établir des centres de retour",
+        "url": "https://www.vie-publique.fr/en-bref/305358-cinq-pays-de-lue-vont-etablir-des-centres-pour-migrants-au-rwanda"
+       },
+       {
+        "label": "Outremers 360 : rejoindre le projet européen de centre de retour",
+        "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-bruno-retailleau-promet-que-la-france-rejoindra-le-projet-de-centre-de-migrants-au-rwanda-porte-par-cinq-pays-de-lue-pour-lutter-contre-immigration-irreguliere-vers-mayotte"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 50,
+      "y": 40,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "avion",
+       "x": 48,
+       "y": 40,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "etiquette",
+       "x": 52,
+       "y": 38,
+       "anim": "appear",
+       "delay": 0.5,
+       "label": "Centre de retour"
+      },
+      {
+       "obj": "bulle",
+       "x": 46,
+       "y": 37,
+       "anim": "appear",
+       "delay": 0.8,
+       "label": "Débat"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Rejoindre le projet",
+       "label_expert": "Participation française au centre de retour pilote",
+       "plus": "Plus d'éloignements réalisés.",
+       "minus": "Critiques sur les droits et le coût.",
+       "budget": -0.1,
+       "budget_note": "Dépense : le déficit augmente un peu.",
+       "axes": {
+        "soc": 2
+       },
+       "ind": {
+        "souverainete": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "avion",
+         "x": 50,
+         "y": 38,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Refuser d'y participer",
+       "label_expert": "Refus de s'associer au projet européen",
+       "plus": "Pas de risque juridique.",
+       "minus": "Les éloignements restent difficiles.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 49,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Refus"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Attendre le bilan du projet pilote",
+       "label_expert": "Décision reportée après évaluation du pilote",
+       "plus": "Décision mieux informée.",
+       "minus": "Rien ne change pour l'instant.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "soc": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 51,
+         "y": 39,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Bilan attendu"
+        }
+       ]
       }
      ]
     }
@@ -22275,12 +22800,12 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Un allié menace d'annexer le Groenland », « L'électricité et le gaz flambent » et « Les vieilles voitures bientôt interdites en ville ».",
    "offer": [
-    "baisse_cotisations_net",
     "defense_europeenne_emprunt",
     "taxe_kerosene_train",
     "tva_energie_5_5",
     "plan_chomage_jeunes",
-    "leasing_electrique"
+    "leasing_electrique",
+    "travail_dimanche"
    ],
    "events": [
     {
@@ -24110,12 +24635,12 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Un pesticide interdit a contaminé les Antilles », « Des barrages contre le prix des courses » et « Relancer les barrages hydroélectriques ».",
    "offer": [
-    "controle_prestations",
     "secu_100",
     "fin_35_heures",
     "conge_aidants",
     "pub_polluants",
-    "interdire_licenciements_boursiers"
+    "interdire_licenciements_boursiers",
+    "assouplir_sru"
    ],
    "events": [
     {
@@ -26208,12 +26733,12 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « Faire payer ceux qui partent pour moins d'impôts », « Plus de cigarette sur la plage » et « Le timbre vert dépasse 1,50 € ».",
    "offer": [
-    "regle_or",
     "taxe_superprofits",
     "part_fiscale_2e_enfant",
     "recrutements_publics",
     "alleger_succession",
-    "allocation_sociale_unique"
+    "allocation_sociale_unique",
+    "autoroute_110"
    ],
    "events": [
     {
@@ -35270,6 +35795,767 @@ const GAME = {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
      "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "electricite_prix_coutant",
+   "label": "Vendre l'électricité nucléaire à prix coûtant",
+   "term": "Tarif de l'électricité nucléaire fixé sur son coût de production",
+   "sector": "energie",
+   "simple": "EDF vend l'électricité de ses centrales à son prix de revient, et non au prix du marché européen.",
+   "expert": "Fixation du prix de l'électricité nucléaire sur ses coûts complets de production, en dehors du prix de marché européen.",
+   "budget": -1,
+   "budget_note": "Coût d'environ 1 Md€ par an : le déficit augmente.",
+   "axes": {
+    "eu": 2,
+    "env": 1
+   },
+   "ind": {
+    "pouvoir_achat": 2,
+    "souverainete": 1
+   },
+   "why_cost": "Moins de recettes pour EDF et l'État.",
+   "why_gain": "Factures plus basses et plus stables.",
+   "benefits": [
+    "Factures plus basses.",
+    "Industrie plus compétitive."
+   ],
+   "problems": [
+    "Conflit avec les règles européennes.",
+    "Moins d'argent pour investir dans les centrales."
+   ],
+   "sources": [
+    {
+     "label": "JeChange : Bruxelles et l'électricité des six EPR2",
+     "url": "https://www.jechange.fr/energie/electricite/news/epr2-bruxelles-exige-concurrents-edf-acheter-electricite-6-reacteurs"
+    },
+    {
+     "label": "Opéra Énergie : les divergences entre la France et l'UE sur les EPR2",
+     "url": "https://opera-energie.com/media/epr2-divergences-entre-france-et-ue/"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : prix réservé aux ménages et à l'industrie",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "avantages_nature_cotisations",
+   "label": "Faire cotiser pleinement les avantages en nature",
+   "term": "Soumission accrue des avantages en nature (voitures de fonction, etc.) aux cotisations",
+   "sector": "salaires",
+   "simple": "Les voitures de fonction et autres avantages donnés par l'employeur paient plus de cotisations, comme un salaire.",
+   "expert": "Relèvement de l'évaluation des avantages en nature dans l'assiette des cotisations sociales, notamment pour les voitures de fonction.",
+   "budget": 1,
+   "budget_note": "Économie ou recette d'environ 1 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": -1,
+    "env": -1
+   },
+   "ind": {
+    "cohesion": 1,
+    "pouvoir_achat": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Recettes pour la Sécu, égalité avec les salaires.",
+   "benefits": [
+    "Plus juste entre salariés.",
+    "Recettes nouvelles."
+   ],
+   "problems": [
+    "Hausse de coût pour les entreprises.",
+    "Salariés concernés perdants."
+   ],
+   "sources": [
+    {
+     "label": "Assemblée nationale : amendement sur les voitures de fonction",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/852.pdf"
+    },
+    {
+     "label": "Auto Infos : la réforme des avantages en nature divise",
+     "url": "https://www.auto-infos.fr/voiture-de-fonction/2/"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "proportionnelle_legislatives",
+   "label": "Élire les députés à la proportionnelle",
+   "term": "Scrutin proportionnel pour les élections législatives",
+   "sector": "securite",
+   "simple": "Chaque parti a des députés selon son score national, au lieu de gagner circonscription par circonscription.",
+   "expert": "Remplacement du scrutin majoritaire uninominal à deux tours par un scrutin proportionnel aux législatives.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "soc": -1
+   },
+   "ind": {
+    "cohesion": 1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Assemblée plus représentative.",
+   "benefits": [
+    "Tous les courants représentés.",
+    "Plus de compromis."
+   ],
+   "problems": [
+    "Majorités plus difficiles.",
+    "Lien plus faible avec un territoire."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : proportionnelle partielle",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "vote_obligatoire",
+   "label": "Rendre le vote obligatoire",
+   "term": "Obligation de vote, avec reconnaissance du vote blanc",
+   "sector": "securite",
+   "simple": "Tout le monde doit voter, sous peine d'amende, et le vote blanc est compté.",
+   "expert": "Instauration d'une obligation de vote assortie d'une amende et comptabilisation du vote blanc.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "soc": 1
+   },
+   "ind": {
+    "cohesion": 1
+   },
+   "why_cost": "Contrôles à organiser.",
+   "why_gain": "Moins d'abstention.",
+   "benefits": [
+    "Participation élevée.",
+    "Vote blanc reconnu."
+   ],
+   "problems": [
+    "Atteinte à la liberté de ne pas voter.",
+    "Amendes impopulaires."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "cannabis_legal",
+   "label": "Légaliser le cannabis sous contrôle de l'État",
+   "term": "Légalisation encadrée du cannabis avec vente régulée",
+   "sector": "sante",
+   "simple": "Le cannabis devient légal pour les adultes, vendu dans des magasins contrôlés et taxé.",
+   "expert": "Légalisation de la production et de la vente de cannabis aux majeurs dans un cadre public régulé et taxé.",
+   "budget": 1,
+   "budget_note": "Économie ou recette d'environ 1 Md€ par an : le déficit baisse.",
+   "axes": {
+    "soc": -2
+   },
+   "ind": {
+    "services": 0,
+    "cohesion": 0
+   },
+   "why_cost": "Contrôle et prévention à financer.",
+   "why_gain": "Recettes fiscales, moins de trafic.",
+   "benefits": [
+    "Recettes fiscales.",
+    "Coup porté aux trafics."
+   ],
+   "problems": [
+    "Risques pour la santé.",
+    "Banalisation chez les jeunes."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : expérimentation dans quelques villes",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "majorite_penale_16",
+   "label": "Juger les mineurs de 16 ans comme des majeurs",
+   "term": "Abaissement de la majorité pénale à 16 ans",
+   "sector": "securite",
+   "simple": "Un jeune de 16 ans qui commet un délit est jugé comme un adulte.",
+   "expert": "Abaissement de la majorité pénale à 16 ans, fin de l'excuse de minorité pour les 16-18 ans.",
+   "budget": -0.3,
+   "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente.",
+   "axes": {
+    "soc": 2
+   },
+   "ind": {
+    "cohesion": -1
+   },
+   "why_cost": "Places de prison à prévoir.",
+   "why_gain": "Réponse pénale plus ferme.",
+   "benefits": [
+    "Fermeté face à la délinquance.",
+    "Peines plus lisibles."
+   ],
+   "problems": [
+    "Contraire aux engagements internationaux.",
+    "Moins d'éducation, plus de récidive possible."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : seulement pour les crimes",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "referendum_initiative_citoyenne",
+   "label": "Permettre aux citoyens de déclencher un vote national par pétition (RIC)",
+   "term": "RIC : référendum déclenché par une pétition citoyenne",
+   "sector": "securite",
+   "simple": "Si assez de citoyens signent une pétition, une loi est soumise à un vote de tous les Français.",
+   "expert": "Référendum d'initiative citoyenne législatif et abrogatoire, déclenché par un nombre fixé de signatures.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "soc": 0,
+    "eu": 1
+   },
+   "ind": {
+    "cohesion": 1
+   },
+   "why_cost": "Organisation de votes.",
+   "why_gain": "Les citoyens décident directement.",
+   "benefits": [
+    "Démocratie directe.",
+    "Reprise de confiance."
+   ],
+   "problems": [
+    "Risque de décisions sous le coup de l'émotion.",
+    "Révision de la Constitution nécessaire."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : seuil de signatures relevé",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "travail_dimanche",
+   "label": "Permettre aux commerces d'ouvrir tous les dimanches",
+   "term": "Liberté d'ouverture dominicale des commerces",
+   "sector": "salaires",
+   "simple": "Les magasins peuvent ouvrir le dimanche partout, s'ils le veulent.",
+   "expert": "Généralisation de l'ouverture dominicale des commerces, avec majoration de salaire fixée par accord.",
+   "budget": 0.3,
+   "budget_note": "Économie ou recette d'environ 0.3 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 2
+   },
+   "ind": {
+    "emploi": 1,
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Plus d'activité et d'emplois.",
+   "benefits": [
+    "Plus de ventes et d'emplois.",
+    "Liberté de choix."
+   ],
+   "problems": [
+    "Moins de repos commun.",
+    "Petits commerces fragilisés."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : volontariat et salaire doublé obligatoires",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "assouplir_sru",
+   "label": "Assouplir l'obligation de logements sociaux des communes",
+   "term": "Révision de la loi SRU (quota de 25 % de logements sociaux)",
+   "sector": "logement",
+   "simple": "Les communes ne sont plus obligées d'avoir 25 % de logements sociaux, ou ont plus de souplesse pour y arriver.",
+   "expert": "Assouplissement de l'article 55 de la loi SRU : quotas adaptés, logements intermédiaires comptés, sanctions allégées.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "eco": 1,
+    "soc": 1
+   },
+   "ind": {
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Plus de liberté pour les maires.",
+   "benefits": [
+    "Liberté des communes.",
+    "Projets mieux adaptés."
+   ],
+   "problems": [
+    "Moins de logements pour les ménages modestes.",
+    "Mixité sociale réduite."
+   ],
+   "sources": [
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : quotas maintenus en zone tendue",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition débattue dans la campagne présidentielle",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "autoroute_110",
+   "label": "Limiter la vitesse à 110 km/h sur l'autoroute",
+   "term": "Abaissement de la vitesse maximale autorisée sur autoroute",
+   "sector": "transports",
+   "simple": "La vitesse maximale sur autoroute passe de 130 à 110 km/h.",
+   "expert": "Abaissement de la limite de vitesse sur autoroute de 130 à 110 km/h pour réduire consommation et émissions.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "env": -2
+   },
+   "ind": {
+    "co2": -1,
+    "pouvoir_achat": 1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Moins de carburant consommé.",
+   "benefits": [
+    "Moins de CO2 et d'accidents.",
+    "Économies de carburant."
+   ],
+   "problems": [
+    "Trajets plus longs.",
+    "Mesure impopulaire chez les automobilistes."
+   ],
+   "sources": [
     {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"

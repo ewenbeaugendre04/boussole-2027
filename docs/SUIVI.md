@@ -148,3 +148,4 @@
 - La V2 est devenue la carte normale (MT_V2 = true en dur) ; le code de l'ancienne carte a été supprimé. Retour possible : commit 7cc618e (dernier état avec les deux versions).
 - Générateur des massifs et des arbres du pied : scripts/montagnes_v2.py. Vérification de la carte : skill « verif-carte-boussole ».
 - 29/11 : 20 propositions issues des programmes publiés en novembre 2026 (scripts/propositions_nov.js), familles dans tests/familles_30.json, offertes une par semaine à partir de la semaine 8. Total : 98 propositions.
+- 29/11 : 10 propositions qui font débat + 4 situations (EPR2 et Bruxelles, voitures de fonction, centres de retour, Livret A et nucléaire) semaines 21, 22, 29, 30 — scripts/debats_nov.js (objets des situations corrigés ensuite à la main dans les données ; ne pas relancer tel quel). Total 108 propositions.
