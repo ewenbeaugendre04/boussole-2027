@@ -28672,7 +28672,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -28743,7 +28743,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -28955,7 +28955,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29152,7 +29152,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29223,7 +29223,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29287,7 +29287,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29791,7 +29791,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29862,7 +29862,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -29997,7 +29997,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30057,7 +30057,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30536,7 +30536,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30597,7 +30597,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30717,7 +30717,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30779,7 +30779,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -30898,7 +30898,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -31013,7 +31013,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -31180,7 +31180,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -31245,7 +31245,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -31319,7 +31319,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -32857,7 +32857,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -32907,7 +32907,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "République 2027 : programmes par thème",
@@ -33207,7 +33207,7 @@ const GAME = {
     },
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ],
    "block": {
@@ -33295,7 +33295,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -33390,7 +33390,7 @@ const GAME = {
     },
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -33486,7 +33486,7 @@ const GAME = {
     },
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -33625,7 +33625,7 @@ const GAME = {
     },
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -33759,7 +33759,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -33854,7 +33854,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     },
     {
      "label": "Programmes 2027 : mesures sourcées par candidat",
@@ -34196,7 +34196,7 @@ const GAME = {
     },
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -34288,7 +34288,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -34334,7 +34334,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -34380,7 +34380,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -34425,7 +34425,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -34471,7 +34471,7 @@ const GAME = {
    "sources": [
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
     }
    ]
   },
@@ -35844,12 +35844,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "JeChange : Bruxelles et l'électricité des six EPR2",
-     "url": "https://www.jechange.fr/energie/electricite/news/epr2-bruxelles-exige-concurrents-edf-acheter-electricite-6-reacteurs"
+     "label": "Selectra : ce que proposent les candidats sur la facture d'électricité",
+     "url": "https://selectra.info/energie/actualites/marche/presidentielle-2027-facture-electricite-candidats"
     },
     {
-     "label": "Opéra Énergie : les divergences entre la France et l'UE sur les EPR2",
-     "url": "https://opera-energie.com/media/epr2-divergences-entre-france-et-ue/"
+     "label": "CRE : coût complet du nucléaire historique (60,3 €/MWh pour 2026-2028)",
+     "url": "https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2025/250930_CP_CRE_Couts_complets_nucleaire.pdf"
     }
    ],
    "block": {
@@ -35986,8 +35986,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "Maire-info : des personnalités de gauche et du bloc central demandent la proportionnelle",
+     "url": "https://www.maire-info.com/a-lections/proportionnelle-des-personnalita-s-de-la-gauche-et-du-bloc-central-demandent-que-le-da-bat-soit-rouvert-art26-30461"
+    },
+    {
+     "label": "Sénat : proposition de loi pour la proportionnelle aux législatives (février 2026)",
+     "url": "https://www.senat.fr/leg/ppl25-375.pdf"
     }
    ],
    "block": {
@@ -36033,7 +36037,7 @@ const GAME = {
    }
   },
   {
-   "origin": "Proposition débattue dans la campagne présidentielle",
+   "origin": "Proposition débattue au Parlement",
    "once": 0,
    "later": [],
    "steps": [
@@ -36072,8 +36076,8 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "Assemblée nationale : rapport sur une proposition de loi (vote blanc, vote obligatoire)",
+     "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b1291_rapport-fond.pdf"
     }
    ]
   },
@@ -36119,8 +36123,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "ÉlyséeScope : position d'une candidate écologiste sur le cannabis",
+     "url": "https://www.elyseescope.com/candidat/marine-tondelier/sante-q30-"
+    },
+    {
+     "label": "Sénat : proposition de loi de légalisation du cannabis récréatif",
+     "url": "https://www.senat.fr/leg/ppl25-146.pdf"
     }
    ],
    "block": {
@@ -36181,11 +36189,11 @@ const GAME = {
     }
    ],
    "id": "majorite_penale_16",
-   "label": "Juger les mineurs de 16 ans comme des majeurs",
-   "term": "Abaissement de la majorité pénale à 16 ans",
+   "label": "Abaisser la majorité pénale à 15 ou 16 ans",
+   "term": "Abaissement de la majorité pénale",
    "sector": "securite",
-   "simple": "Un jeune de 16 ans qui commet un délit est jugé comme un adulte.",
-   "expert": "Abaissement de la majorité pénale à 16 ans, fin de l'excuse de minorité pour les 16-18 ans.",
+   "simple": "Un jeune de 15 ou 16 ans qui commet un délit est jugé comme un adulte.",
+   "expert": "Abaissement de la majorité pénale sous 18 ans (15 ou 16 ans selon les projets), fin de l'excuse de minorité pour ces âges.",
    "budget": -0.3,
    "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente.",
    "axes": {
@@ -36206,8 +36214,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "ÉlyséeScope : un candidat propose une majorité pénale à 15 ans",
+     "url": "https://www.elyseescope.com/le-radar/bruno-retailleau-majorite-penale"
+    },
+    {
+     "label": "Assemblée nationale : proposition de loi pour une majorité pénale à 16 ans",
+     "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0364_proposition-loi.pdf"
     }
    ],
    "block": {
@@ -36294,8 +36306,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "L'Avenir en commun : instaurer le RIC",
+     "url": "https://melenchon2027.fr/?p=26659"
+    },
+    {
+     "label": "Votons 2027 : un RIC sur tous les sujets (programme institutions)",
+     "url": "https://votons-2027.fr/candidats/dupont-aignan/programme/institutions"
     }
    ],
    "block": {
@@ -36382,8 +36398,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "Assemblée nationale : proposition de loi pour ouvrir les boulangeries tous les jours",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2503_proposition-loi.pdf"
+    },
+    {
+     "label": "CCI Paris Île-de-France : les règles actuelles d'ouverture le dimanche",
+     "url": "https://www.entreprises.cci-paris-idf.fr/ouvrir-le-dimanche"
     }
    ],
    "block": {
@@ -36470,8 +36490,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "Assemblée nationale : proposition de loi sur l'objectif de 25 % (octobre 2026)",
+     "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B3246.html"
+    },
+    {
+     "label": "Maire-info : le Sénat assouplit la loi SRU",
+     "url": "https://maire-info.com/crise-du-logement-le-senat-assouplit-la-loi-sru-et-renforce-le-pouvoir-des-maires-article2-30402"
     }
    ],
    "block": {
@@ -36557,8 +36581,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "République 2027 : programmes par thème",
-     "url": "https://republique2027.fr/programmes"
+     "label": "Caradisiac : la Convention citoyenne propose les 110 km/h",
+     "url": "https://www.caradisiac.com/autoroutes-a-110-km-h-et-maintenant-183948.htm"
+    },
+    {
+     "label": "Public Sénat : un amendement écologiste pour les 110 km/h",
+     "url": "https://www.publicsenat.fr/article/societe/110-kmh-sur-l-autoroute-elisabeth-borne-dit-non-les-ecolos-deposent-un-amendement-au"
     }
    ]
   }

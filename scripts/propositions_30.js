@@ -1,6 +1,6 @@
 // 30 propositions 2027 de plus (6 par famille), sans nom de candidat ni de parti. Usage : node scripts/propositions_30.js
 const fs=require('fs'),F=__dirname+'/../src/data/game_data.js',S=fs.readFileSync(F,'utf8'),A=S.indexOf('{'),B=S.lastIndexOf('}')+1,G=JSON.parse(S.slice(A,B));
-const SRC={ifrap:{label:'Fondation iFRAP : comparateur des programmes 2027',url:'https://www.ifrap.org/comparateurs/presidentielle-2027'},
+const SRC={ifrap:{label:'Fondation iFRAP : comparateur des programmes 2027',url:'https://www.ifrap.org/comparateurs/presidentielles-2027'},
 rep:{label:'République 2027 : programmes par thème',url:'https://republique2027.fr/programmes'},
 qpq:{label:'Qui propose quoi 2027 : chaque programme en trois lignes',url:'https://quiproposequoi2027.fr/'},
 p27:{label:'Programmes 2027 : mesures sourcées par candidat',url:'https://programmes-2027.fr/'},
