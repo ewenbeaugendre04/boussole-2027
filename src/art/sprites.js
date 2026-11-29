@@ -285,11 +285,11 @@ function buildBirds(){
 function buildAvion(){ /* un avion de ligne traverse la France de temps en temps, haut dans le ciel */
   var ml = $('movers'); if(!ml || typeof U2P !== 'function') return;
   [[[-5, 50.6], [9.5, 43.2], 8]].forEach(function(v){
-    var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), s = VBK * 6, ang = Math.atan2(qb[1] - qa[1], qb[0] - qa[0]) * 180 / Math.PI;
+    var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), s = VBK * 3.6, ang = Math.atan2(qb[1] - qa[1], qb[0] - qa[0]) * 180 / Math.PI;
     var el = document.createElement('div'); el.className = 'avion-vol';
     el.style.setProperty('--x0', F(qa[0]) + 'px'); el.style.setProperty('--y0', F(qa[1]) + 'px'); el.style.setProperty('--x1', F(qb[0]) + 'px'); el.style.setProperty('--y1', F(qb[1]) + 'px');
     el.style.animationDelay = v[2] + 's'; el.style.width = F(s) + 'px';
-    el.innerHTML = '<svg viewBox="-12 -12 24 24" style="transform:rotate(' + F(ang) + 'deg)"><path d="M-9,0 L8,0 Q10,0 10,-.4 Q10,-.9 8,-1 L-9,-1 Z M-1,-.6 L-5,-7 L-3,-7 L3,-.6 Z M-1,-.4 L-5,6 L-3,6 L3,-.4 Z M-8,-.6 L-10,-3.5 L-8.6,-3.5 L-6,-.6 Z" fill="#F4F6F8" stroke="#9AA6B2" stroke-width=".3"/><path d="M-9,-.5 L10,-.5" stroke="#5B8DB8" stroke-width=".25"/></svg><i class="avion-trainee" style="transform:rotate(' + F(ang) + 'deg)"></i>';
+    el.innerHTML = '<svg viewBox="-12 -12 24 24" style="transform:rotate(' + F(ang) + 'deg)"><path d="M1.5,-.6 L-3.5,-9.5 L-5,-9.5 L-2.5,-.6 Z M1.5,.6 L-3.5,9.5 L-5,9.5 L-2.5,.6 Z M-7.6,-.4 L-10,-3.6 L-10.8,-3.6 L-9.6,-.4 Z M-7.6,.4 L-10,3.6 L-10.8,3.6 L-9.6,.4 Z" fill="#E6EAEE" stroke="#A9B3BD" stroke-width=".25"/><rect x="-2.2" y="-5.6" width="2.2" height=".9" rx=".45" fill="#8C98A4"/><rect x="-2.2" y="4.7" width="2.2" height=".9" rx=".45" fill="#8C98A4"/><path d="M-10.5,0 Q-10.5,-.85 -8,-.85 L8.5,-.85 Q11,-.85 11,0 Q11,.85 8.5,.85 L-8,.85 Q-10.5,.85 -10.5,0 Z" fill="#F7F9FB" stroke="#A9B3BD" stroke-width=".25"/><path d="M9.2,-.45 Q10.3,-.3 10.3,0 Q10.3,.3 9.2,.45 Z" fill="#3E5568"/><path d="M-10.4,0 L-8.3,0" stroke="#4E83B5" stroke-width=".5"/></svg><i class="avion-trainee" style="transform:rotate(' + F(ang) + 'deg)"></i>';
     ml.appendChild(el);
   });
 }
