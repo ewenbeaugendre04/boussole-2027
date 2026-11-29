@@ -5858,12 +5858,12 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Deux immeubles s'effondrent au cœur de la ville », « La Grèce au bord de la sortie de l'euro » et « Le pays passe en alerte maximale ».",
    "offer": [
-    "defense_europeenne_emprunt",
     "requisition_logements_vacants",
     "contribution_ue",
     "retraite_60",
     "report_age_65",
-    "recrutement_justice"
+    "recrutement_justice",
+    "plafond_heritage"
    ],
    "events": [
     {
@@ -6708,12 +6708,12 @@ const GAME = {
    "weather": "pluie",
    "intro": "Au programme : « Du lait pour bébé contaminé à la salmonelle », « La pêche fermée un mois pour sauver les dauphins » et « Cours le matin, sport et ateliers l'après-midi ».",
    "offer": [
-    "leasing_electrique",
     "controle_prestations",
     "renationaliser_autoroutes",
     "assurance_chomage",
     "conge_aidants",
-    "secu_100"
+    "secu_100",
+    "annulation_dette_bce"
    ],
    "events": [
     {
@@ -7466,12 +7466,12 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « Des familles fuient la guerre en Ukraine », « Les hauts-fourneaux de Florange s'éteignent » et « Plus de moutarde dans les rayons ».",
    "offer": [
-    "quotas_etudiants",
     "regularisation_metiers_tension",
     "fin_35_heures",
     "reduction_impot_familles",
     "semaine_4_jours",
-    "interdire_licenciements_boursiers"
+    "interdire_licenciements_boursiers",
+    "csg_progressive"
    ],
    "events": [
     {
@@ -8232,12 +8232,12 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Une tempête géante prive la Bretagne d'électricité », « L'armée française a quitté l'Afrique de l'Ouest » et « Des bitcoins dans les réserves de l'État ».",
    "offer": [
-    "rsa_jeunes",
     "alleger_succession",
     "regle_or",
     "pub_polluants",
     "tva_energie_5_5",
-    "allocation_sociale_unique"
+    "allocation_sociale_unique",
+    "tranche_60"
    ],
    "events": [
     {
@@ -9049,12 +9049,12 @@ const GAME = {
    "weather": "pluie",
    "intro": "Au programme : « Bruxelles interdit la fusion de deux géants du train », « Une tempête submerge la côte vendéenne » et « Des feux de forêt allumés volontairement ».",
    "offer": [
-    "supprimer_ame",
     "retraite_points",
     "taxe_billets_premium",
     "sortie_otan",
     "encadrement_loyers",
-    "privatiser_france_travail"
+    "privatiser_france_travail",
+    "investissements_verts_hors_deficit"
    ],
    "events": [
     {
@@ -9756,12 +9756,12 @@ const GAME = {
    "weather": "pluie",
    "intro": "Au programme : « Des groupes de niveau au collège », « 151 territoires en manque de médecins » et « Un drone de loisir bloque un aéroport régional ».",
    "offer": [
-    "tenue_unique",
     "pass_rail",
     "aah_seuil_pauvrete",
     "recrutements_publics",
     "plan_economies_200",
-    "interdire_jets_prives"
+    "interdire_jets_prives",
+    "cotisation_revenus_financiers"
    ],
    "events": [
     {
@@ -10494,12 +10494,12 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « L'IA va-t-elle prendre nos emplois », « Mayotte : faut-il aller plus loin sur le droit du sol » et « La maternité de la petite ville ferme ».",
    "offer": [
-    "cantine_bio_locale",
     "immigration_selon_chomage",
     "smic_hausse",
     "jour_ferie_travaille",
     "capitalisation_complement",
-    "tva_sociale"
+    "tva_sociale",
+    "bombardiers_eau"
    ],
    "events": [
     {
@@ -11023,12 +11023,12 @@ const GAME = {
    "weather": "neige",
    "intro": "Au programme : « Le Nord sous l'eau pendant des semaines », « Grève record dans les trains et le métro » et « Des algues vertes toxiques envahissent une plage ».",
    "offer": [
-    "part_fiscale_2e_enfant",
     "retraite_60",
     "report_age_65",
     "relance_nucleaire",
     "vols_courts_train",
-    "demi_part_veufs"
+    "demi_part_veufs",
+    "privatiser_audiovisuel"
    ],
    "events": [
     {
@@ -11914,12 +11914,12 @@ const GAME = {
    "weather": "pluie",
    "intro": "Au programme : « La Nouvelle-Calédonie s'embrase », « Un cyclone ravage Mayotte » et « 150 citoyens tirés au sort pour réduire le déficit ».",
    "offer": [
-    "taxe_hauts_patrimoines",
     "baisse_impots_production",
     "lutte_fraude",
     "renovation_massive",
     "impot_fortune_financiere",
-    "surtaxe_grandes_entreprises"
+    "surtaxe_grandes_entreprises",
+    "temps_travail_fonction_publique"
    ],
    "events": [
     {
@@ -13309,12 +13309,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "peines_planchers",
     "revalorisation_enseignants",
     "taxe_kerosene_train",
     "service_militaire",
     "renationaliser_autoroutes",
-    "reseaux_sociaux_15"
+    "reseaux_sociaux_15",
+    "gel_prestations"
    ]
   },
   {
@@ -13982,12 +13982,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "regulation_installation_medecins",
     "sortie_nucleaire",
     "sortie_marche_electricite",
     "plafonner_allegements",
     "baisse_cotisations_net",
-    "abroger_reformes_chomage"
+    "abroger_reformes_chomage",
+    "fin_subventions_presse_syndicats"
    ]
   },
   {
@@ -14695,12 +14695,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "sortie_pesticides",
     "referendum_immigration",
     "plan_chomage_jeunes",
     "assurance_chomage",
     "defense_europeenne_emprunt",
-    "prix_planchers_agricoles"
+    "prix_planchers_agricoles",
+    "centre_retour_afrique"
    ]
   },
   {
@@ -15357,12 +15357,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "tva_premiere_necessite",
     "ir_14_tranches",
     "interets_emprunt_deductibles",
     "recrutement_justice",
     "requisition_logements_vacants",
-    "rsa_suspendu_condamnes"
+    "rsa_suspendu_condamnes",
+    "suspension_droit_sol_mayotte"
    ]
   },
   {
@@ -15829,12 +15829,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "secu_100",
     "non_remplacement_fonctionnaires",
     "conge_aidants",
     "niches_brunes",
     "controle_prestations",
-    "sortie_otan"
+    "sortie_otan",
+    "aucun_nouvel_impot"
    ]
   },
   {
@@ -16689,12 +16689,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "cessions_actifs",
     "fusion_agences",
     "taxe_superprofits",
     "tva_energie_5_5",
     "blocage_prix_essentiels",
-    "reduction_impot_familles"
+    "reduction_impot_familles",
+    "redeploiement_terrain"
    ]
   },
   {
@@ -17459,12 +17459,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "simplification_normes",
     "semaine_4_jours",
     "quotas_etudiants",
     "regularisation_metiers_tension",
     "fin_35_heures",
-    "interdire_licenciements_boursiers"
+    "interdire_licenciements_boursiers",
+    "big_bang_fiscal"
    ]
   },
   {
@@ -17963,12 +17963,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "leasing_electrique",
     "contribution_ue",
     "rsa_jeunes",
     "alleger_succession",
     "regle_or",
-    "taxe_billets_premium"
+    "taxe_billets_premium",
+    "motion_defiance_constructive"
    ]
   },
   {
@@ -18693,12 +18693,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "aah_seuil_pauvrete",
     "recrutements_publics",
     "allocation_sociale_unique",
     "tenue_unique",
     "cantine_bio_locale",
-    "pub_polluants"
+    "pub_polluants",
+    "fonds_souverain"
    ]
   },
   {
@@ -19305,12 +19305,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "encadrement_loyers",
     "supprimer_ame",
     "retraite_points",
     "pass_rail",
     "immigration_selon_chomage",
-    "privatiser_france_travail"
+    "privatiser_france_travail",
+    "point_indice_inflation"
    ]
   },
   {
@@ -19992,12 +19992,12 @@ const GAME = {
     }
    ],
    "offer": [
-    "plan_economies_200",
     "capitalisation_complement",
     "interdire_jets_prives",
     "part_fiscale_2e_enfant",
     "smic_hausse",
-    "jour_ferie_travaille"
+    "jour_ferie_travaille",
+    "succession_1m_exoneree"
    ]
   },
   {
@@ -33947,6 +33947,1332 @@ const GAME = {
     {
      "label": "Fondation iFRAP : comparateur des programmes 2027",
      "url": "https://www.ifrap.org/comparateurs/presidentielle-2027"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "plafond_heritage",
+   "label": "Plafonner l'héritage à 12 millions d'euros",
+   "term": "Plafond de transmission sur la vie entière (dons et successions)",
+   "sector": "fiscalite",
+   "simple": "Personne ne peut recevoir plus de 12 millions d'euros d'héritage et de dons dans sa vie : au-delà, tout revient à l'État.",
+   "expert": "Plafonnement à 12 M€ du cumul des donations et successions reçues sur la vie entière, l'excédent étant imposé à 100 %.",
+   "budget": 1,
+   "budget_note": "Économie ou recette d'environ 1 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": -2
+   },
+   "ind": {
+    "cohesion": 1,
+    "emploi": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Recettes sur les très grands patrimoines.",
+   "benefits": [
+    "Moins d'inégalités entre héritiers.",
+    "Recettes nouvelles."
+   ],
+   "problems": [
+    "Risque de départs à l'étranger.",
+    "Difficile pour transmettre une entreprise familiale."
+   ],
+   "sources": [
+    {
+     "label": "L'Avenir en commun 2027 : une économie au service des besoins",
+     "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : plafond relevé à 50 millions",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "annulation_dette_bce",
+   "label": "Annuler la dette publique détenue par la Banque centrale européenne",
+   "term": "Annulation ou conversion en dette perpétuelle à taux zéro des titres publics détenus par la BCE",
+   "sector": "europe",
+   "simple": "On demande à la Banque centrale européenne d'effacer la part de la dette de l'État qu'elle possède.",
+   "expert": "Demande à la BCE (Banque centrale européenne) d'annuler les titres de dette publique qu'elle détient ou de les convertir en dette perpétuelle (jamais remboursée) à taux zéro.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "eco": -2,
+    "eu": 1
+   },
+   "ind": {
+    "souverainete": 1
+   },
+   "why_cost": "Aucun coût direct.",
+   "why_gain": "Moins de dette à rembourser si l'Europe accepte.",
+   "benefits": [
+    "Allège la dette.",
+    "Plus de marges pour investir."
+   ],
+   "problems": [
+    "Contraire aux traités européens actuels.",
+    "Peut inquiéter les prêteurs."
+   ],
+   "sources": [
+    {
+     "label": "L'Avenir en commun 2027 : une économie au service des besoins",
+     "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "csg_progressive",
+   "label": "Rendre la CSG progressive",
+   "term": "CSG (contribution sociale généralisée) à taux croissant selon le revenu",
+   "sector": "fiscalite",
+   "simple": "La CSG, prélevée sur les salaires et les revenus, augmente avec le revenu au lieu d'être au même taux pour tous.",
+   "expert": "Barème progressif de la CSG, plus bas sur les petits revenus et plus élevé sur les hauts revenus.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "pouvoir_achat": 1,
+    "cohesion": 1
+   },
+   "why_cost": "Recettes à équilibrer.",
+   "why_gain": "Plus de pouvoir d'achat pour les bas revenus.",
+   "benefits": [
+    "Plus juste selon les moyens.",
+    "Gain pour les bas salaires."
+   ],
+   "problems": [
+    "Réforme technique lourde.",
+    "Hausse pour les revenus élevés."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "tranche_60",
+   "label": "Une tranche d'impôt à 60 % au-delà de 250 000 € par an",
+   "term": "Nouvelle tranche marginale d'impôt sur le revenu à 60 %",
+   "sector": "fiscalite",
+   "simple": "Les revenus au-dessus de 250 000 € par an sont taxés à 60 %, et l'impôt baisse sur les petites tranches.",
+   "expert": "Création d'une tranche marginale à 60 % au-delà de 250 000 € de revenu annuel, avec baisse des taux sur les tranches basses.",
+   "budget": 1,
+   "budget_note": "Économie ou recette d'environ 1 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": -2
+   },
+   "ind": {
+    "cohesion": 1,
+    "pouvoir_achat": 1
+   },
+   "why_cost": "Baisse sur les petites tranches.",
+   "why_gain": "Hausse sur les très hauts revenus.",
+   "benefits": [
+    "Impôt plus progressif.",
+    "Petits contribuables allégés."
+   ],
+   "problems": [
+    "Risque d'exil fiscal.",
+    "Recette incertaine."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "investissements_verts_hors_deficit",
+   "label": "Ne plus compter l'investissement écologique dans le déficit",
+   "term": "Exclusion des investissements de transition écologique du calcul du déficit autorisé",
+   "sector": "europe",
+   "simple": "Les dépenses pour le climat (rénovation, transports, énergie) ne comptent plus dans les règles européennes de déficit.",
+   "expert": "Demande de modification des règles budgétaires européennes pour exclure l'investissement vert du déficit autorisé.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "env": -2,
+    "eu": -1
+   },
+   "ind": {
+    "co2": -1
+   },
+   "why_cost": "Règles européennes à changer.",
+   "why_gain": "Plus d'investissement pour le climat.",
+   "benefits": [
+    "Accélère la transition.",
+    "Investissements protégés."
+   ],
+   "problems": [
+    "Dette en hausse.",
+    "Nécessite l'accord des autres pays."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "cotisation_revenus_financiers",
+   "label": "Faire cotiser les dividendes pour la Sécurité sociale",
+   "term": "Cotisation sociale sur les revenus financiers et les dividendes",
+   "sector": "retraites",
+   "simple": "Les dividendes et revenus financiers paient des cotisations, comme les salaires, pour financer la Sécu et les retraites.",
+   "expert": "Contribution sociale sur les revenus financiers affectée à la Sécurité sociale et aux retraites par répartition.",
+   "budget": 6,
+   "budget_note": "Économie ou recette d'environ 6 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": -2
+   },
+   "ind": {
+    "cohesion": 1,
+    "emploi": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Recettes pour la Sécu.",
+   "benefits": [
+    "Retraites mieux financées.",
+    "Égalité salaire-capital."
+   ],
+   "problems": [
+    "Moins d'investissement.",
+    "Épargnants touchés."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : taux réduit",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "bombardiers_eau",
+   "label": "Une filière française de bombardiers d'eau et de drones anti-incendie",
+   "term": "Développement d'une filière nationale de lutte aérienne contre les feux de forêt",
+   "sector": "defense",
+   "simple": "La France fabrique ses propres avions et drones pour éteindre les feux de forêt.",
+   "expert": "Soutien public à une filière industrielle de bombardiers d'eau et de drones de surveillance des incendies.",
+   "budget": -0.5,
+   "budget_note": "Coût d'environ 0.5 Md€ par an : le déficit augmente.",
+   "axes": {
+    "eu": 1,
+    "env": -1
+   },
+   "ind": {
+    "souverainete": 1,
+    "emploi": 1
+   },
+   "why_cost": "Investissement industriel.",
+   "why_gain": "Moins de dépendance pour la lutte contre les feux.",
+   "benefits": [
+    "Meilleure lutte contre les incendies.",
+    "Emplois industriels."
+   ],
+   "problems": [
+    "Coûteux à lancer.",
+    "Résultats lents."
+   ],
+   "sources": [
+    {
+     "label": "LCP : ce qui change dans le nouveau programme (6 novembre 2026)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "privatiser_audiovisuel",
+   "label": "Privatiser une partie de l'audiovisuel public",
+   "term": "Réduction du financement puis privatisation partielle de l'audiovisuel public",
+   "sector": "numerique",
+   "simple": "L'État vend des chaînes de télé et de radio publiques et garde seulement quelques-unes.",
+   "expert": "Baisse du financement public puis cession de chaînes, en conservant quelques antennes (info en continu, chaîne culturelle).",
+   "budget": 2,
+   "budget_note": "Économie ou recette d'environ 2 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 2
+   },
+   "ind": {
+    "services": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Économie sur le budget de l'audiovisuel.",
+   "benefits": [
+    "Économies durables.",
+    "Recettes de vente."
+   ],
+   "problems": [
+    "Moins de pluralisme.",
+    "Inquiétude des salariés."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : privatisation limitée à deux chaînes",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "temps_travail_fonction_publique",
+   "label": "Aligner le temps de travail de toute la fonction publique",
+   "term": "Temps de travail effectif fixé à 1 623 heures par an dans toutes les administrations",
+   "sector": "salaires",
+   "simple": "Tous les agents publics font le même nombre d'heures, sans régimes plus courts.",
+   "expert": "Application effective de 1 623 heures annuelles dans toutes les administrations, fin des régimes dérogatoires.",
+   "budget": 2,
+   "budget_note": "Économie ou recette d'environ 2 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 1
+   },
+   "ind": {
+    "services": 1,
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Plus d'heures sans embaucher.",
+   "benefits": [
+    "Égalité entre agents.",
+    "Économies."
+   ],
+   "problems": [
+    "Mécontentement des agents.",
+    "Conflits sociaux."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : application étalée sur trois ans",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "gel_prestations",
+   "label": "Geler les prestations sociales pendant un an",
+   "term": "Année blanche sur les prestations sociales, sauf petites retraites",
+   "sector": "fiscalite",
+   "simple": "Les aides sociales n'augmentent pas pendant un an, sauf les petites retraites.",
+   "expert": "Non-revalorisation de l'ensemble des prestations sociales pendant une année, à l'exception des petites pensions.",
+   "budget": 6,
+   "budget_note": "Économie ou recette d'environ 6 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 1
+   },
+   "ind": {
+    "pouvoir_achat": -1,
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Économie importante et rapide.",
+   "benefits": [
+    "Économies rapides.",
+    "Petites retraites protégées."
+   ],
+   "problems": [
+    "Perte de pouvoir d'achat.",
+    "Touche les plus modestes."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : gel limité à six mois",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "fin_subventions_presse_syndicats",
+   "label": "Supprimer les subventions publiques à la presse et aux syndicats",
+   "term": "Fin des aides publiques à la presse, aux syndicats et aux associations jugées politiques",
+   "sector": "fiscalite",
+   "simple": "L'État arrête de financer les journaux, les syndicats et certaines associations.",
+   "expert": "Suppression des aides à la presse et des subventions aux syndicats et aux associations considérées comme politiques.",
+   "budget": 1,
+   "budget_note": "Économie ou recette d'environ 1 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 2,
+    "soc": 1
+   },
+   "ind": {
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Économies.",
+   "benefits": [
+    "Économies.",
+    "Moins de dépendance à l'État."
+   ],
+   "problems": [
+    "Fragilise la presse locale.",
+    "Moins de dialogue social."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "centre_retour_afrique",
+   "label": "Un centre de retour pour migrants en Afrique de l'Est",
+   "term": "Centre d'éloignement hors de l'Union européenne pour les étrangers en situation irrégulière",
+   "sector": "immigration",
+   "simple": "Les étrangers qui doivent quitter la France sont envoyés dans un centre en Afrique de l'Est en attendant leur retour.",
+   "expert": "Participation à un centre de retour dans un pays tiers, rendu possible par le règlement européen « retour ».",
+   "budget": -0.3,
+   "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente.",
+   "axes": {
+    "soc": 2,
+    "eu": 0
+   },
+   "ind": {
+    "souverainete": 1,
+    "cohesion": -1
+   },
+   "why_cost": "Coût du centre et des transferts.",
+   "why_gain": "Plus d'éloignements effectifs.",
+   "benefits": [
+    "Plus d'expulsions réalisées.",
+    "Cadre européen."
+   ],
+   "problems": [
+    "Critiques des ONG et risques juridiques.",
+    "Coût par personne élevé."
+   ],
+   "sources": [
+    {
+     "label": "Outremers 360 : rejoindre le projet européen de centre de retour",
+     "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-bruno-retailleau-promet-que-la-france-rejoindra-le-projet-de-centre-de-migrants-au-rwanda-porte-par-cinq-pays-de-lue-pour-lutter-contre-immigration-irreguliere-vers-mayotte"
+    },
+    {
+     "label": "Sud Radio : à Mayotte, promesse de mettre fin à « l'appel d'air »",
+     "url": "https://www.sudradio.fr/societe/a-mayotte-edouard-philippe-promet-de-mettre-fin-a-lappel-dair-de-limmigration"
+    },
+    {
+     "label": "Vie publique : cinq pays de l'UE vont établir des centres de retour",
+     "url": "https://www.vie-publique.fr/en-bref/305358-cinq-pays-de-lue-vont-etablir-des-centres-pour-migrants-au-rwanda"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : projet pilote limité",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "suspension_droit_sol_mayotte",
+   "label": "Suspendre le droit du sol et le regroupement familial à Mayotte",
+   "term": "Suspension du droit du sol, des demandes d'asile et du regroupement familial à Mayotte",
+   "sector": "immigration",
+   "simple": "À Mayotte, naître sur place ne donne plus droit à la nationalité et le regroupement familial est suspendu.",
+   "expert": "Suspension temporaire à Mayotte du droit du sol, des demandes d'asile et du regroupement familial, avec renfort de la présence maritime.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "soc": 2
+   },
+   "ind": {
+    "souverainete": 1,
+    "cohesion": -1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Moins d'arrivées irrégulières.",
+   "benefits": [
+    "Réponse à la pression migratoire.",
+    "Mesure ciblée."
+   ],
+   "problems": [
+    "Révision de la Constitution nécessaire.",
+    "Contestée au nom des droits."
+   ],
+   "sources": [
+    {
+     "label": "Sud Radio : à Mayotte, promesse de mettre fin à « l'appel d'air »",
+     "url": "https://www.sudradio.fr/societe/a-mayotte-edouard-philippe-promet-de-mettre-fin-a-lappel-dair-de-limmigration"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : suspension limitée au droit du sol",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "aucun_nouvel_impot",
+   "label": "Aucun nouvel impôt pendant tout le mandat",
+   "term": "Engagement de ne créer aucune taxe nouvelle pendant le quinquennat",
+   "sector": "fiscalite",
+   "simple": "L'État s'engage à ne créer aucune nouvelle taxe pendant cinq ans.",
+   "expert": "Engagement politique de stabilité fiscale : aucune création d'impôt ou de taxe pendant le mandat.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "eco": 2
+   },
+   "ind": {
+    "pouvoir_achat": 1,
+    "emploi": 1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Confiance des entreprises et des ménages.",
+   "benefits": [
+    "Stabilité pour les entreprises.",
+    "Rassure les ménages."
+   ],
+   "problems": [
+    "Moins de marges pour réduire le déficit.",
+    "Contraint face aux crises."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "redeploiement_terrain",
+   "label": "Redéployer 300 000 postes administratifs vers le terrain",
+   "term": "Réaffectation d'agents administratifs vers les services de terrain",
+   "sector": "salaires",
+   "simple": "Des agents qui font de l'administratif vont renforcer les écoles, hôpitaux, commissariats.",
+   "expert": "Réaffectation de 300 000 postes de gestion vers les services au contact du public, en parallèle de suppressions de postes.",
+   "budget": 3,
+   "budget_note": "Économie ou recette d'environ 3 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 1
+   },
+   "ind": {
+    "services": 1,
+    "cohesion": -1
+   },
+   "why_cost": "Formations à financer.",
+   "why_gain": "Plus d'agents sur le terrain sans embaucher.",
+   "benefits": [
+    "Services publics renforcés.",
+    "Moins de bureaucratie."
+   ],
+   "problems": [
+    "Difficile à organiser.",
+    "Agents réticents."
+   ],
+   "sources": [
+    {
+     "label": "Polradar : réaffecter 300 000 postes administratifs vers le terrain",
+     "url": "https://polradar.fr/"
+    },
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "id": "big_bang_fiscal",
+   "label": "Remplacer plus de 400 impôts par neuf impôts",
+   "term": "Refonte fiscale : suppression des niches et regroupement en neuf impôts",
+   "sector": "fiscalite",
+   "simple": "Les centaines d'impôts et de taxes sont remplacés par neuf impôts simples, sans niches.",
+   "expert": "Suppression de toutes les niches fiscales et sociales et regroupement en neuf impôts, dont un impôt unique sur la fortune et une CSG sur l'usage de l'intelligence artificielle.",
+   "budget": 2,
+   "budget_note": "Économie ou recette d'environ 2 Md€ par an : le déficit baisse.",
+   "axes": {
+    "eco": 0
+   },
+   "ind": {
+    "cohesion": 1,
+    "emploi": 0
+   },
+   "why_cost": "Coût de la transition.",
+   "why_gain": "Impôt plus simple et plus lisible.",
+   "benefits": [
+    "Système plus simple.",
+    "Fin des niches."
+   ],
+   "problems": [
+    "Perdants nombreux à court terme.",
+    "Réforme très lourde."
+   ],
+   "sources": [
+    {
+     "label": "LCP : une « nouvelle abolition des privilèges » et un « big bang » fiscal",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
+    },
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse le texte : il ne passe pas.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retrait du texte par le gouvernement",
+      "outcome": "abandon",
+      "plus": "Pas de conflit.",
+      "minus": "Rien ne change.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Adoption sans vote par l'article 49.3",
+      "outcome": "pass",
+      "plus": "La réforme s'applique entièrement.",
+      "minus": "Censure possible, colère de l'opposition.",
+      "ind": {
+       "cohesion": -2
+      },
+      "axes": {
+       "soc": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : réforme en deux temps",
+      "label_expert": "Adoption d'une version amendée du texte",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Le texte passe.",
+      "minus": "Effets réduits de moitié.",
+      "ind": {},
+      "axes": {}
+     }
+    ]
+   }
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "motion_defiance_constructive",
+   "label": "Censurer un gouvernement seulement si on en propose un autre",
+   "term": "Motion de censure « constructive » : obligation de présenter un gouvernement alternatif",
+   "sector": "securite",
+   "simple": "Les députés ne peuvent renverser le gouvernement que s'ils proposent en même temps une autre équipe.",
+   "expert": "Révision constitutionnelle : une motion de censure n'est recevable que si elle présente un gouvernement de remplacement (modèle allemand).",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "soc": 1
+   },
+   "ind": {
+    "cohesion": 1
+   },
+   "why_cost": "Pas de dépense.",
+   "why_gain": "Gouvernements plus stables.",
+   "benefits": [
+    "Plus de stabilité.",
+    "Moins de blocages."
+   ],
+   "problems": [
+    "Moins de pouvoir pour l'Assemblée.",
+    "Révision de la Constitution nécessaire."
+   ],
+   "sources": [
+    {
+     "label": "Votons 2027 : programme complet, mesures sourcées",
+     "url": "https://votons-2027.fr/candidats/villepin/programme"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "fonds_souverain",
+   "label": "Un fonds souverain de 100 milliards pour l'industrie et le climat",
+   "term": "Fonds souverain public pour la décarbonation et la réindustrialisation",
+   "sector": "energie",
+   "simple": "L'État crée un grand fonds d'investissement pour financer des usines et la transition écologique.",
+   "expert": "Fonds souverain doté de 100 Md€ supplémentaires d'ici la fin du quinquennat pour financer la décarbonation et la réindustrialisation.",
+   "budget": -2,
+   "budget_note": "Coût d'environ 2 Md€ par an : le déficit augmente.",
+   "axes": {
+    "eco": -1,
+    "env": -1
+   },
+   "ind": {
+    "emploi": 1,
+    "souverainete": 1,
+    "co2": -1
+   },
+   "why_cost": "Apports publics au fonds.",
+   "why_gain": "Industrie et emplois relancés.",
+   "benefits": [
+    "Réindustrialisation.",
+    "Investissements de long terme."
+   ],
+   "problems": [
+    "Risque de mauvais choix d'investissement.",
+    "Coût élevé."
+   ],
+   "sources": [
+    {
+     "label": "Votons 2027 : programme économie",
+     "url": "https://votons-2027.fr/candidats/villepin/programme/economie"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "point_indice_inflation",
+   "label": "Indexer le salaire des fonctionnaires sur les prix",
+   "term": "Indexation du point d'indice de la fonction publique sur l'inflation, à effectifs stables",
+   "sector": "salaires",
+   "simple": "Le salaire des fonctionnaires augmente chaque année comme les prix, sans embauches supplémentaires.",
+   "expert": "Indexation automatique du point d'indice sur l'inflation, avec stabilisation du nombre d'agents.",
+   "budget": -3,
+   "budget_note": "Coût d'environ 3 Md€ par an : le déficit augmente.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "pouvoir_achat": 1,
+    "services": 1
+   },
+   "why_cost": "Hausse de la masse salariale.",
+   "why_gain": "Attractivité des métiers publics.",
+   "benefits": [
+    "Pouvoir d'achat des agents.",
+    "Métiers plus attractifs."
+   ],
+   "problems": [
+    "Coût durable.",
+    "Moins de souplesse budgétaire."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
+    }
+   ]
+  },
+  {
+   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "once": 0,
+   "later": [],
+   "steps": [
+    {
+     "label": "Dépôt du texte",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote au Parlement",
+     "weeks": 1
+    }
+   ],
+   "id": "succession_1m_exoneree",
+   "label": "Pas de droits de succession jusqu'à 1 million, plus au-delà de 5 millions",
+   "term": "Exonération des successions en ligne directe jusqu'à 1 M€, taux de 50 à 60 % au-delà de 5 M€",
+   "sector": "fiscalite",
+   "simple": "Les enfants n'ont rien à payer en héritant jusqu'à 1 million d'euros, mais les très gros héritages sont plus taxés.",
+   "expert": "Abattement en ligne directe porté à 1 M€ et barème relevé (50 à 60 %) au-delà de 5 M€.",
+   "budget": 0,
+   "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
+   "axes": {
+    "eco": 0
+   },
+   "ind": {
+    "cohesion": 1,
+    "pouvoir_achat": 1
+   },
+   "why_cost": "Moins de recettes sur les héritages moyens.",
+   "why_gain": "Plus de recettes sur les très gros.",
+   "benefits": [
+    "Classes moyennes épargnées.",
+    "Plus juste en haut."
+   ],
+   "problems": [
+    "Recettes incertaines.",
+    "Optimisation fiscale."
+   ],
+   "sources": [
+    {
+     "label": "Fondation iFRAP : comparateur des programmes 2027",
+     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    },
+    {
+     "label": "République 2027 : programmes par thème",
+     "url": "https://republique2027.fr/programmes"
     }
    ]
   }
