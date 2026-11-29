@@ -260,8 +260,9 @@ function buildSprites(){
 }
 /* Animation sur la terre : de petits vols d'oiseaux traversent la carte de temps en temps (trajectoire droite, battement d'ailes). */
 function buildBirds(){
+  setTimeout(buildAvion, 0);
   var ml = $('movers'); if(!ml || typeof U2P !== 'function') return;
-  ml.querySelectorAll('.birds,.nuage').forEach(function(e){ e.remove(); });
+  ml.querySelectorAll('.birds,.nuage,.avion-vol').forEach(function(e){ e.remove(); });
   /* petits nuages qui passent lentement, d'ouest en est */
   [[[-6, 49.2], [10, 48.4], 0, 1.2], [[-6, 46.2], [10, 45.6], 22, .9], [[-6, 43.8], [10, 44.6], 45, 1]].forEach(function(v){
     var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), w = VBK * 14 * v[3];
@@ -278,6 +279,17 @@ function buildBirds(){
     el.style.animationDelay = v[2] + 's'; el.style.width = F(s * 5) + 'px';
     var flip = qb[0] < qa[0] ? ' style="transform:scaleX(-1)"' : '';
     el.innerHTML = '<svg viewBox="0 0 50 24"' + flip + '>' + [[4, 12], [16, 6], [16, 18], [28, 0], [28, 22]].map(function(p, i){ return '<path class="wing" style="animation-delay:-' + (i * .13) + 's" d="M' + p[0] + ',' + (p[1] + 1) + 'q3,-3 6,0q3,-3 6,0" fill="none" stroke="#2F4A52" stroke-width="1.6" stroke-linecap="round"/>'; }).join('') + '</svg>';
+    ml.appendChild(el);
+  });
+}
+function buildAvion(){ /* un avion de ligne traverse la France de temps en temps, haut dans le ciel */
+  var ml = $('movers'); if(!ml || typeof U2P !== 'function') return;
+  [[[-5, 50.6], [9.5, 43.2], 8]].forEach(function(v){
+    var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), s = VBK * 6, ang = Math.atan2(qb[1] - qa[1], qb[0] - qa[0]) * 180 / Math.PI;
+    var el = document.createElement('div'); el.className = 'avion-vol';
+    el.style.setProperty('--x0', F(qa[0]) + 'px'); el.style.setProperty('--y0', F(qa[1]) + 'px'); el.style.setProperty('--x1', F(qb[0]) + 'px'); el.style.setProperty('--y1', F(qb[1]) + 'px');
+    el.style.animationDelay = v[2] + 's'; el.style.width = F(s) + 'px';
+    el.innerHTML = '<svg viewBox="-12 -12 24 24" style="transform:rotate(' + F(ang) + 'deg)"><path d="M-9,0 L8,0 Q10,0 10,-.4 Q10,-.9 8,-1 L-9,-1 Z M-1,-.6 L-5,-7 L-3,-7 L3,-.6 Z M-1,-.4 L-5,6 L-3,6 L3,-.4 Z M-8,-.6 L-10,-3.5 L-8.6,-3.5 L-6,-.6 Z" fill="#F4F6F8" stroke="#9AA6B2" stroke-width=".3"/><path d="M-9,-.5 L10,-.5" stroke="#5B8DB8" stroke-width=".25"/></svg><i class="avion-trainee" style="transform:rotate(' + F(ang) + 'deg)"></i>';
     ml.appendChild(el);
   });
 }

@@ -124,3 +124,9 @@ body.cinema .nuage{opacity:0!important}
 [data-theme=dark] #sprl .relief-pied{background:radial-gradient(closest-side,#3E4A6A 62%,rgba(62,74,106,.55) 82%,transparent)}
 
 [data-theme="dark"] .rp-why p.fc,.is-night .rp-why p.fc{background:#2F4A55;color:#E8F1F3}
+.avion-vol{position:absolute;left:0;top:0;pointer-events:none;opacity:0;z-index:6;animation:avionVol 90s linear infinite}
+.avion-vol svg{width:100%;display:block;filter:drop-shadow(0 6px 3px rgba(0,0,0,.18))}
+.avion-trainee{position:absolute;right:50%;top:50%;width:300%;height:2px;margin-top:-1px;transform-origin:right center;background:linear-gradient(to left,rgba(255,255,255,.7),transparent)}
+@keyframes avionVol{0%{transform:translate(var(--x0),var(--y0));opacity:0}2%{opacity:.95}22%{opacity:.95}24%{transform:translate(var(--x1),var(--y1));opacity:0}100%{transform:translate(var(--x1),var(--y1));opacity:0}}
+@media (prefers-reduced-motion:reduce){.avion-vol{display:none}}
+body.cinema .avion-vol{opacity:0!important}
