@@ -155,3 +155,4 @@
 - Page séparée `noel.html` (même jeu, rien d'autre ne change) générée par `scripts/build.py` : `window.SEASON_BUILD="noel"` → drapeau `XMAS` (sprites.js, layers.js) + `<html data-season="noel">`. `index.html` reste intacte.
 - Seconde bibliothèque `assets/noel/` : sprites enneigés générés sans crédit par `scripts/neige_sprites.py` (massifs, arbres, maisons) + 5 dessins Recraft (sapin_noel, bonhomme_neige, traineau, patinoire, marche_noel ; ratios dans `SPR_AR_NOEL`). `sprUrl(id)` choisit le dossier. Traîneau = remplace l'avion. Neige légère continue par beau temps. Styles : `src/styles/noel.css` (sol blanc, mer froide, guirlande).
 - Les sauvegardes locales sont partagées avec la version normale (même origine).
+- PRÉFÉRENCE (30/11) : pas de bleu partout. Les dessins Recraft ont tendance à tout faire en cyan/bleu : écrire dans les prompts « warm natural colors, no blue, no cyan » et recolorer si besoin. Version Noël : sol blanc neutre (pas bleuté), mer grisée.

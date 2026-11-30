@@ -30,7 +30,7 @@ def snow(name, kind):
         t = H * .15 * (1 + .12*noise); w = np.clip((top[None,:] + t - yy) / 5, 0, 1) * .96
     w = gaussian_filter(w, .8) * (a[...,3] > 0)
     lum = (r*.3 + g*.59 + b*.11); facet = (lum - 120) * (.55 if kind == 'mont' else .15)
-    tone = np.array([232,241,252.]); shade = 1 - .10*np.clip((yy / H), 0, 1)
+    tone = np.array([244,244,242.]); shade = 1 - .10*np.clip((yy / H), 0, 1)
     for c in range(3): a[...,c] = a[...,c]*(1-w) + np.clip(tone[c]*shade + facet, 150, 255)*w
     Image.fromarray(a.astype('uint8'), 'RGBA').save(out/(name+'.webp'), quality=88, method=6)
 for n in MONT: snow(n, 'mont')
