@@ -13,7 +13,7 @@ function ptAt(s, t){
 var BOAT_SVG = '<svg viewBox="-2.6 -3.2 5.2 4.6"><path d="M-2.2,1.1q1,-.4 2,0t2,0" fill="none" stroke="var(--foam)" stroke-width=".25" opacity=".8"/><path d="M-1.6,0h3.2l-.6,.8h-2z" fill="var(--boat)" stroke="var(--roof-d)" stroke-width=".18"/><path d="M0,-.1V-2.8L1.3,-.4Z" fill="var(--sail)" stroke="var(--roof-d)" stroke-width=".15"/><path d="M-.15,-.1V-2.2L-1.1,-.4Z" fill="var(--sail)" stroke="var(--roof-d)" stroke-width=".15"/></svg>';
 function buildMovers(){
   var ml = $('movers'); ml.innerHTML = '';
-  var routes = [[[-5.4,49.3],[-3.5,49.6],[-1.5,50.1],[0.6,50.3]], [[-5.0,46.4],[-4.2,45.5]], [[3.9,42.1],[5.4,41.8]], [[5.3,42.75],[6.6,42.2],[7.9,42.0],[8.4,41.75]]], tailles = [.85, 1, .7, .65], sens = [-1, 1, 1, -1];
+  var routes = [[[-5.4,49.3],[-3.5,49.6],[-1.5,50.1],[0.6,50.3]], [[-5.0,46.4],[-4.2,45.5]], [[3.9,42.1],[5.4,41.8]], [[5.3,42.75],[6.6,42.2],[7.9,42.0],[8.4,41.75]], [[7.5,43.05],[8.3,42.88],[8.75,42.85]]], tailles = [.85, 1, .7, .65, .8], sens = [-1, 1, 1, -1, 1];
   var kinds = routes.map(function(){ return 'voilier'; });
   /* les bateaux du décor deviennent des bateaux qui bougent (petit aller-retour) */
   if(typeof sprItems === 'function' && SPR_READY) sprItems().filter(function(it){ return /^bateau_peche$/.test(it.id); }).forEach(function(it){ routes.push([[it.x0 - .35, it.y0 + .05], [it.x0 + .35, it.y0 - .05]]); kinds.push(it.id); tailles.push(.55); sens.push(1); });
