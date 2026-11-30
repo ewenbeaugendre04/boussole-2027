@@ -2,9 +2,11 @@
 const fs = require('fs'), R = __dirname + '/..';
 const ss = fs.readFileSync(R + '/src/art/sprites.js', 'utf8');
 const AR = JSON.parse(ss.match(/var SPR_AR = (\{.*?\});/)[1]);
+Object.assign(AR, eval('(' + ss.match(/var SPR_AR_NOEL = (\{.*?\});/)[1] + ')'));
 const OBJ = eval('(' + ss.match(/var OBJ_SPR = (\{[\s\S]*?\});/)[1] + ')');
 const W = eval('(' + ss.match(/var SPR_W = (\{[\s\S]*?\});/)[1] + ')');
 const files = new Set(fs.readdirSync(R + '/assets/sprites').filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)));
+fs.readdirSync(R + '/assets/noel').filter(f => f.endsWith('.webp')).forEach(f => { const k = f.slice(0, -5); if (!files.has(k)) files.add(k); else files.add(k); });
 const objs = fs.readFileSync(R + '/src/art/objects.js', 'utf8');
 let errs = 0; const err = m => { errs++; console.log('ERREUR : ' + m); };
 Object.keys(AR).forEach(k => { if (!files.has(k)) err('ratio sans fichier : ' + k); });

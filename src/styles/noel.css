@@ -1,0 +1,12 @@
+/* V2 « Noël » : ambiance neige. Actif seulement quand <html data-season="noel"> (page noel.html). */
+html[data-season=noel][data-theme=light]{--sea:#6FB3D6;--sea-deep:#559FCB;--sea-hi:#A9D8EE;--wave:#F2FAFF;--land:#F3F7FB;--land-2:#E4ECF4;--field-a:#E9EFF6;--field-b:#DCE8F2;--field-c:#EEF1F6;--sand:#EDEFF4;--sand-wide:#EDEFF4}
+html[data-season=noel] .snowx{opacity:1}
+html[data-season=noel] #board #tint{background:linear-gradient(rgba(200,225,255,.10),rgba(255,255,255,.12))}
+html[data-season=noel] .land-top{stroke:#D3E1EE;stroke-width:.2}
+html[data-season=noel][data-theme=light] .plage,html[data-season=noel][data-theme=light] .sable-bord{stroke:#EDEFF4;fill:#EDEFF4}
+/* guirlande lumineuse en haut de l'écran */
+html[data-season=noel] body::after{content:"";position:fixed;left:0;right:0;top:0;height:11px;z-index:60;pointer-events:none;
+  background:radial-gradient(circle at 9px 5px,#FF5A5F 0 3px,transparent 3.6px) 0 0/54px 11px,radial-gradient(circle at 27px 6px,#FFD54A 0 3px,transparent 3.6px) 0 0/54px 11px,radial-gradient(circle at 45px 5px,#52D9A0 0 3px,transparent 3.6px) 0 0/54px 11px;
+  filter:drop-shadow(0 0 3px rgba(255,230,150,.8));animation:noelLum 2.4s ease-in-out infinite}
+@keyframes noelLum{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){html[data-season=noel] body::after{animation:none}}

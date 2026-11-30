@@ -15,5 +15,8 @@ import shutil
 for d in ('sprites', 'fonts', 'icons'):
     shutil.rmtree(out / 'assets' / d, ignore_errors=True)
     shutil.copytree(root / 'assets' / d, out / 'assets' / d)
+noel = html.replace('data-theme="light"', 'data-theme="light" data-season="noel"', 1).replace('<script>', '<script>window.SEASON_BUILD = "noel";</script>\n<script>', 1)
+(out / 'noel.html').write_text(noel, encoding='utf-8')
+shutil.rmtree(out / 'assets' / 'noel', ignore_errors=True); shutil.copytree(root / 'assets' / 'noel', out / 'assets' / 'noel')
 print('dist/index.html', len(html) // 1024, 'Ko')
 shutil.copy(src / 'manifest.webmanifest', out / 'manifest.webmanifest')

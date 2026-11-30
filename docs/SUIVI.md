@@ -150,3 +150,8 @@
 - 29/11 : 20 propositions issues des programmes publiés en novembre 2026 (scripts/propositions_nov.js), familles dans tests/familles_30.json, offertes une par semaine à partir de la semaine 8. Total : 98 propositions.
 - 29/11 : 10 propositions qui font débat + 4 situations (EPR2 et Bruxelles, voitures de fonction, centres de retour, Livret A et nucléaire) semaines 21, 22, 29, 30 — scripts/debats_nov.js (objets des situations corrigés ensuite à la main dans les données ; ne pas relancer tel quel). Total 108 propositions.
 - 29/11 : sources des 10 propositions « débat » remplacées par des sources vérifiées (textes parlementaires, CRE, programmes). Lien iFRAP corrigé (/presidentielles-2027). Majorité pénale reformulée (15 ou 16 ans).
+
+## V2 « Noël » (session du 30/11)
+- Page séparée `noel.html` (même jeu, rien d'autre ne change) générée par `scripts/build.py` : `window.SEASON_BUILD="noel"` → drapeau `XMAS` (sprites.js, layers.js) + `<html data-season="noel">`. `index.html` reste intacte.
+- Seconde bibliothèque `assets/noel/` : sprites enneigés générés sans crédit par `scripts/neige_sprites.py` (massifs, arbres, maisons) + 5 dessins Recraft (sapin_noel, bonhomme_neige, traineau, patinoire, marche_noel ; ratios dans `SPR_AR_NOEL`). `sprUrl(id)` choisit le dossier. Traîneau = remplace l'avion. Neige légère continue par beau temps. Styles : `src/styles/noel.css` (sol blanc, mer froide, guirlande).
+- Les sauvegardes locales sont partagées avec la version normale (même origine).

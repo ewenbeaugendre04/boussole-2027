@@ -123,7 +123,7 @@ function sizeWx(){ var r = board.getBoundingClientRect(), dpr = Math.min(2, wind
 function setWeather(w){
   wxKind = w || 'soleil'; board.setAttribute('data-weather', wxKind); parts = []; if($('frTop')) bakeDecor();
   var W = $('world').offsetWidth || board.getBoundingClientRect().width, H = $('world').offsetHeight || board.getBoundingClientRect().height; /* particules dans le repère de la carte : elles suivent la caméra */
-  var n = { pluie:90, neige:70, vent:16, canicule:8, soleil:0 }[wxKind] || 0;
+  var n = { pluie:90, neige:70, vent:16, canicule:8, soleil:0 }[wxKind] || 0; if(XMAS && (wxKind === 'soleil' || wxKind === 'canicule')) n = 38; /* Noël : il neige doucement par beau temps */
   if(reduceMotion) n = Math.round(n / 3);
   for(var i = 0; i < n; i++) parts.push({ x:Math.random() * W, y:Math.random() * H, v:.6 + Math.random() * .8, s:Math.random() });
   wctx.clearRect(0, 0, W, H);
@@ -143,7 +143,7 @@ function drawWeather(dt){
       p.y += 520 * p.v * dt; p.x -= 90 * p.v * dt; if(p.y > H){ p.y = -10; p.x = Math.random() * W * 1.2; }
       wctx.strokeStyle = dark ? 'rgba(200,196,230,.35)' : 'rgba(70,80,100,.32)'; wctx.lineWidth = 1.2;
       wctx.beginPath(); wctx.moveTo(p.x, p.y); wctx.lineTo(p.x + 3.4, p.y - 13 * p.v); wctx.stroke();
-    } else if(wxKind === 'neige'){
+    } else if(wxKind === 'neige' || (XMAS && (wxKind === 'soleil' || wxKind === 'canicule'))){
       p.y += 34 * p.v * dt; p.x += Math.sin((p.y + p.s * 100) / 30) * 12 * dt; if(p.y > H){ p.y = -6; p.x = Math.random() * W; }
       wctx.fillStyle = 'rgba(255,255,255,.9)'; wctx.beginPath(); wctx.arc(p.x, p.y, 1.4 + p.s * 1.8, 0, 6.3); wctx.fill();
     } else if(wxKind === 'vent'){
