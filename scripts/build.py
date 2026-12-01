@@ -20,5 +20,3 @@ noel = html.replace('data-theme="light"', 'data-theme="light" data-season="noel"
 shutil.rmtree(out / 'assets' / 'noel', ignore_errors=True); shutil.copytree(root / 'assets' / 'noel', out / 'assets' / 'noel')
 print('dist/index.html', len(html) // 1024, 'Ko')
 shutil.copy(src / 'manifest.webmanifest', out / 'manifest.webmanifest')
-# Copie non répertoriée : même jeu, adresse difficile à deviner, interdite aux moteurs de recherche (les images sont partagées avec la version principale)
-(out / 'p-1edd39276e083b57448a.html').write_text(html.replace('<head>', '<head>\n<meta name="robots" content="noindex,nofollow">', 1), encoding='utf-8')

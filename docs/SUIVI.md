@@ -161,4 +161,4 @@
 - Ewen veut que l'appli rapporte : publicités dans le jeu, « pas trop, de temps en temps », PAS de bannières (gâchent le visuel). À faire : pubs plein écran espacées, uniquement aux pauses naturelles (fin de semaine), jamais pendant un choix ; option « pub récompensée » facultative.
 - Conséquences à traiter AVANT d'intégrer : micro-entreprise (revenus) ; compte régie ; bannière de consentement RGPD ; autorisation de suivi iOS ; fiches de confidentialité des stores ; retirer la promesse « 100 % local, aucune donnée » (README, page de présentation, texte du jeu) ; bloquer la catégorie politique chez la régie (neutralité) ; la version web reste sans pub.
 - Rien n'est codé : en attente des comptes.
-- Copie non répertoriée du jeu : https://ewenbeaugendre04.github.io/boussole-2027/p-1edd39276e083b57448a.html (même contenu que la version principale, mise à jour avec elle, noindex ; le dépôt étant public, l'adresse n'est pas un vrai secret).
+- Copie non répertoriée du jeu : SUPPRIMÉE le 01/12 à la demande d'Ewen (peut être recréée).
