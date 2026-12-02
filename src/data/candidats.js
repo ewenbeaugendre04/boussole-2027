@@ -1,9 +1,11 @@
 'use strict';
 /* Candidats 2027 : données indicatives, générées par un script, neutres. Clés de matrice absentes = non documenté (null). */
 const CANDIDATS = {
- "maj": "2026-11-21",
+ "maj": "2026-12-02",
  "avertissement": "Indicatif : ne remplace pas la lecture des programmes. Positions estimées à partir des fiches sources, sur les axes du jeu.",
  "sources": {
+  "lcp": "LCP, « Que retenir des 258 propositions du programme de Dominique de Villepin ? » (20/11/2026)",
+  "presse": "Programmes publiés par les candidats, suivi de presidentielle-ia.org au 16/11/2026 (Retailleau : 13 mesures publiées les 12 et 13/11/2026)",
   "dossier": "Dossier présidentielle 2027 au 20/11/2026 (fiches par candidat, compilées d'après Poligraph, Fondation IFRAP, LCP, Public Sénat, vie-publique.fr)",
   "ifop": "Baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, publié le 18/11/2026 (fourchettes selon les scénarios ; relayé par La Libre Belgique)"
  },
@@ -797,6 +799,11 @@ const CANDIDATS = {
      "texte": "Recentrage sur les savoirs fondamentaux, notes chiffrées, redoublement",
      "source": "dossier",
      "secteur_dossier": "École"
+    },
+    {
+     "texte": "Réduire les aides sociales accessibles aux étrangers (13 mesures publiées en novembre)",
+     "source": "presse",
+     "secteur_dossier": "Immigration"
     }
    ],
    "axes": {
@@ -1764,8 +1771,8 @@ const CANDIDATS = {
   {
    "id": "ruffin",
    "nom": "François Ruffin",
-   "parti": "Debout !",
-   "statut": "declare",
+   "parti": "Debout ! (retrait de la course annoncé le 21/11/2026)",
+   "statut": "retire",
    "famille": "gauche_sociale",
    "sondage": null,
    "programme_origine": "candidat",
@@ -2337,6 +2344,84 @@ const CANDIDATS = {
    }
   },
   {
+   "id": "de_villepin",
+   "nom": "Dominique de Villepin",
+   "parti": "Candidat sans étiquette (candidature déclarée le 20/11/2026)",
+   "statut": "declare",
+   "famille": "centre",
+   "sondage": null,
+   "programme_origine": "candidat",
+   "idees": [
+    {
+     "texte": "Loi organique pour repasser sous 3 % de déficit en 2031",
+     "source": "lcp",
+     "secteur_dossier": "Fiscalité"
+    },
+    {
+     "texte": "Retraites : aucune réforme sans consultation, puis référendum prévu en avril 2028",
+     "source": "lcp",
+     "secteur_dossier": "Retraites"
+    },
+    {
+     "texte": "Livre blanc de l'immigration avec convention citoyenne, puis loi de programmation",
+     "source": "lcp",
+     "secteur_dossier": "Immigration"
+    },
+    {
+     "texte": "Droit de vote à 16 ans et vote obligatoire sans sanction",
+     "source": "lcp",
+     "secteur_dossier": "Institutions"
+    },
+    {
+     "texte": "Plan de soutien aux 11 millions d'aidants et loi-cadre contre la pauvreté",
+     "source": "lcp",
+     "secteur_dossier": "Santé"
+    }
+   ],
+   "axes": {
+    "eco": {
+     "v": 1,
+     "source": "dossier",
+     "note": "Trajectoire pour repasser sous 3 % de déficit en 2031"
+    },
+    "soc": {
+     "v": 0,
+     "source": "dossier",
+     "note": "Consultation citoyenne avant les réformes sensibles"
+    },
+    "eu": null,
+    "env": null
+   },
+   "secteurs": {
+    "fiscalite": {
+     "v": 1,
+     "source": "dossier",
+     "note": "Retour sous 3 % de déficit en 2031"
+    },
+    "retraites": {
+     "v": 0,
+     "source": "dossier",
+     "note": "Consultation puis référendum"
+    },
+    "immigration": {
+     "v": 0,
+     "source": "dossier",
+     "note": "Livre blanc puis loi de programmation"
+    },
+    "energie": null,
+    "europe": null,
+    "salaires": null,
+    "logement": null,
+    "sante": null,
+    "securite": null,
+    "ecole": null,
+    "agriculture": null,
+    "defense": null,
+    "numerique": null,
+    "transports": null
+   }
+  },
+  {
    "id": "bertrand",
    "nom": "Xavier Bertrand",
    "parti": "Nous France / Les Républicains",
@@ -2845,6 +2930,26 @@ const CANDIDATS = {
   }
  ],
  "matrice": {
+  "prog:vote_obligatoire": [
+   "de_villepin"
+  ],
+  "prog:referendum_initiative_citoyenne": [
+   "melenchon",
+   "dupont_aignan",
+   "de_villepin"
+  ],
+  "prog:cannabis_legal": [
+   "tondelier"
+  ],
+  "prog:majorite_penale_16": [
+   "retailleau"
+  ],
+  "prog:assouplir_sru": [
+   "lisnard"
+  ],
+  "prog:aucun_nouvel_impot": [
+   "philippe"
+  ],
   "prog:smic_hausse": [
    "melenchon",
    "roussel",

@@ -162,3 +162,10 @@
 - Conséquences à traiter AVANT d'intégrer : micro-entreprise (revenus) ; compte régie ; bannière de consentement RGPD ; autorisation de suivi iOS ; fiches de confidentialité des stores ; retirer la promesse « 100 % local, aucune donnée » (README, page de présentation, texte du jeu) ; bloquer la catégorie politique chez la régie (neutralité) ; la version web reste sans pub.
 - Rien n'est codé : en attente des comptes.
 - Copie non répertoriée du jeu : SUPPRIMÉE le 01/12 à la demande d'Ewen (peut être recréée).
+
+## Lot du 02/12 : nouveaux sujets, début de partie, candidats
+- `scripts/sujets_dec.js` (ne pas relancer tel quel) : 4 situations (budget sans vote S2, contribution des détenus S3, fauteuils roulants S4, 6+8 EPR2 S6) et 3 propositions (participation_detenus_frais, fauteuils_libre_choix, huit_epr2, offertes aux semaines 9/15/24/28/33/36). Échanges pour mettre des sujets connus tôt (Notre-Dame S3, Louvre S2, EPR2/Bruxelles S4) + 10 échanges aléatoires de situations banales de même saison (semaines 7 à 40). Intros « Au programme » régénérées. 111 propositions.
+- Contrainte découverte : un événement cité par un rappel (recall) ne peut pas passer après le rappel ; les semaines 2 à 6 n'ont que des majeurs à rappel, donc les grands sujets sans rappel (gilets jaunes, retraites, Ukraine) n'ont pas pu être avancés sans ajouter des semaines. Voir « à faire ».
+- Candidats : Villepin ajouté (programme du 20/11), Ruffin « retiré » (21/11), Retailleau +13 mesures, matrice : 6 propositions rattachées à des candidats documentés. `node scripts/gen_candidats.js src/data/candidats.js` puis `node scripts/matrice.js`.
+- Bug corrigé : un bâtiment restant sur la carte après une situation apparaissait d'un coup derrière la carte de réponse ; il apparaît maintenant en douceur après 0,7 s (camera.js, restoreStays). Non vérifié à l'écran.
+- À faire : ajouter 1 ou 2 semaines (41-42) avec un rappel chacune pour avancer les grands sujets ; vérifier le bug ci-dessus sur iPhone ; relire les sources des 20 propositions de novembre.

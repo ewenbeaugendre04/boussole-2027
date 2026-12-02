@@ -41,7 +41,7 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | Services publics en hausse sans dépense | regulation_installation_medecins | services 3, budget 0 |
 | Effet isolé très fort | sortie_nucleaire | Souveraineté -8 ≈ -8 (1 Md€ de dépendance aux importations en moins par point) |
 
-## Réformes (78)
+## Réformes (111)
 
 | Réforme | Budget Md€/an | Ponctuel Md€ | Pouvoir d'achat | Emploi | Émissions de CO₂ | Cohésion sociale | Souveraineté | Services publics |
 |---|---|---|---|---|---|---|---|---|
@@ -123,22 +123,55 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | Une part fiscale pleine dès le deuxième enfant (`part_fiscale_2e_enfant`) | -3 | 0 | 1 (+1,6) |  |  |  |  |  |
 | Une demi-part fiscale pour les veufs et veuves (`demi_part_veufs`) | -1.5 | 0 | 1 (+1,6) |  |  |  |  |  |
 | Allocation adulte handicapé au-dessus du seuil de pauvreté (`aah_seuil_pauvrete`) | -2 | 0 | 1 (+1,6) |  |  | 1 (+20 000) |  |  |
+| Plafonner l'héritage à 12 millions d'euros (`plafond_heritage`) | 1 | 0 |  | -1 (-50 000) |  | 1 (+20 000) |  |  |
+| Annuler la dette publique détenue par la Banque centrale européenne (`annulation_dette_bce`) | 0 | 0 |  |  |  |  | 1 (+1) |  |
+| Rendre la CSG progressive (`csg_progressive`) | 0 | 0 | 1 (+1,6) |  |  | 1 (+20 000) |  |  |
+| Une tranche d'impôt à 60 % au-delà de 250 000 € par an (`tranche_60`) | 1 | 0 | 1 (+1,6) |  |  | 1 (+20 000) |  |  |
+| Ne plus compter l'investissement écologique dans le déficit (`investissements_verts_hors_deficit`) | 0 | 0 |  |  | -1 (-1) |  |  |  |
+| Faire cotiser les dividendes pour la Sécurité sociale (`cotisation_revenus_financiers`) | 6 | 0 |  | -1 (-50 000) |  | 1 (+20 000) |  |  |
+| Une filière française de bombardiers d'eau et de drones anti-incendie (`bombardiers_eau`) | -0.5 | 0 |  | 1 (+50 000) |  |  | 1 (+1) |  |
+| Privatiser une partie de l'audiovisuel public (`privatiser_audiovisuel`) | 2 | 0 |  |  |  |  |  | -1 (-1) |
+| Aligner le temps de travail de toute la fonction publique (`temps_travail_fonction_publique`) | 2 | 0 |  |  |  | -1 (-20 000) |  | 1 (+1) |
+| Geler les prestations sociales pendant un an (`gel_prestations`) | 6 | 0 | -1 (-1,6) |  |  | -1 (-20 000) |  |  |
+| Supprimer les subventions publiques à la presse et aux syndicats (`fin_subventions_presse_syndicats`) | 1 | 0 |  |  |  | -1 (-20 000) |  |  |
+| Un centre de retour pour migrants en Afrique de l'Est (`centre_retour_afrique`) | -0.3 | 0 |  |  |  | -1 (-20 000) | 1 (+1) |  |
+| Suspendre le droit du sol et le regroupement familial à Mayotte (`suspension_droit_sol_mayotte`) | 0 | 0 |  |  |  | -1 (-20 000) | 1 (+1) |  |
+| Aucun nouvel impôt pendant tout le mandat (`aucun_nouvel_impot`) | 0 | 0 | 1 (+1,6) | 1 (+50 000) |  |  |  |  |
+| Redéployer 300 000 postes administratifs vers le terrain (`redeploiement_terrain`) | 3 | 0 |  |  |  | -1 (-20 000) |  | 1 (+1) |
+| Remplacer plus de 400 impôts par neuf impôts (`big_bang_fiscal`) | 2 | 0 |  |  |  | 1 (+20 000) |  |  |
+| Censurer un gouvernement seulement si on en propose un autre (`motion_defiance_constructive`) | 0 | 0 |  |  |  | 1 (+20 000) |  |  |
+| Un fonds souverain de 100 milliards pour l'industrie et le climat (`fonds_souverain`) | -2 | 0 |  | 1 (+50 000) | -1 (-1) |  | 1 (+1) |  |
+| Indexer le salaire des fonctionnaires sur les prix (`point_indice_inflation`) | -3 | 0 | 1 (+1,6) |  |  |  |  | 1 (+1) |
+| Pas de droits de succession jusqu'à 1 million, plus au-delà de 5 millions (`succession_1m_exoneree`) | 0 | 0 | 1 (+1,6) |  |  | 1 (+20 000) |  |  |
+| Vendre l'électricité nucléaire à prix coûtant (`electricite_prix_coutant`) | -1 | 0 | 2 (+3,2) |  |  |  | 1 (+1) |  |
+| Faire cotiser pleinement les avantages en nature (`avantages_nature_cotisations`) | 1 | 0 | -1 (-1,6) |  |  | 1 (+20 000) |  |  |
+| Élire les députés à la proportionnelle (`proportionnelle_legislatives`) | 0 | 0 |  |  |  | 1 (+20 000) |  |  |
+| Rendre le vote obligatoire (`vote_obligatoire`) | 0 | 0 |  |  |  | 1 (+20 000) |  |  |
+| Légaliser le cannabis sous contrôle de l'État (`cannabis_legal`) | 1 | 0 |  |  |  |  |  |  |
+| Abaisser la majorité pénale à 15 ou 16 ans (`majorite_penale_16`) | -0.3 | 0 |  |  |  | -1 (-20 000) |  |  |
+| Permettre aux citoyens de déclencher un vote national par pétition (RIC) (`referendum_initiative_citoyenne`) | 0 | 0 |  |  |  | 1 (+20 000) |  |  |
+| Permettre aux commerces d'ouvrir tous les dimanches (`travail_dimanche`) | 0.3 | 0 |  | 1 (+50 000) |  | -1 (-20 000) |  |  |
+| Assouplir l'obligation de logements sociaux des communes (`assouplir_sru`) | 0 | 0 |  |  |  | -1 (-20 000) |  |  |
+| Limiter la vitesse à 110 km/h sur l'autoroute (`autoroute_110`) | 0 | 0 | 1 (+1,6) |  | -1 (-1) |  |  |  |
+| Faire participer les détenus aux frais de leur détention (`participation_detenus_frais`) | 0.1 | 0 |  |  |  | -1 (-20 000) |  |  |
+| Rembourser le fauteuil roulant choisi, sans reste à charge (`fauteuils_libre_choix`) | -0.4 | 0 |  |  |  | 2 (+40 000) |  | 1 (+1) |
+| Lancer huit réacteurs EPR2 supplémentaires (`huit_epr2`) | -3 | 0 |  | 2 (+100 000) | -1 (-1) |  | 3 (+3) |  |
 
 ## Classements par indicateur (réformes)
 
-**Pouvoir d'achat** : tva_energie_5_5 +6, baisse_cotisations_net +5, sortie_marche_electricite +5, tva_premiere_necessite +5, smic_hausse +4, encadrement_loyers +3, reduction_impot_familles +3, retraite_60 +2, renovation_massive +2, leasing_electrique +2, blocage_prix_essentiels +2, secu_100 +2, rsa_jeunes +1, ir_14_tranches +1, interets_emprunt_deductibles +1, abroger_reformes_chomage +1, renationaliser_autoroutes +1, fin_35_heures +1, alleger_succession +1, conge_aidants +1, pass_rail +1, part_fiscale_2e_enfant +1, demi_part_veufs +1, aah_seuil_pauvrete +1, report_age_65 -1, assurance_chomage -1, taxe_kerosene_train -1, jour_ferie_travaille -1, allocation_sociale_unique -1, niches_brunes -2, prix_planchers_agricoles -3, tva_sociale -3, sortie_nucleaire -5.
+**Pouvoir d'achat** : tva_energie_5_5 +6, baisse_cotisations_net +5, sortie_marche_electricite +5, tva_premiere_necessite +5, smic_hausse +4, encadrement_loyers +3, reduction_impot_familles +3, retraite_60 +2, renovation_massive +2, leasing_electrique +2, blocage_prix_essentiels +2, secu_100 +2, electricite_prix_coutant +2, rsa_jeunes +1, ir_14_tranches +1, interets_emprunt_deductibles +1, abroger_reformes_chomage +1, renationaliser_autoroutes +1, fin_35_heures +1, alleger_succession +1, conge_aidants +1, pass_rail +1, part_fiscale_2e_enfant +1, demi_part_veufs +1, aah_seuil_pauvrete +1, csg_progressive +1, tranche_60 +1, aucun_nouvel_impot +1, point_indice_inflation +1, succession_1m_exoneree +1, autoroute_110 +1, report_age_65 -1, assurance_chomage -1, taxe_kerosene_train -1, jour_ferie_travaille -1, allocation_sociale_unique -1, gel_prestations -1, avantages_nature_cotisations -1, niches_brunes -2, prix_planchers_agricoles -3, tva_sociale -3, sortie_nucleaire -5.
 
-**Emploi** : relance_nucleaire +4, regularisation_metiers_tension +3, baisse_impots_production +3, report_age_65 +3, assurance_chomage +3, defense_europeenne_emprunt +3, renovation_massive +3, tva_sociale +3, prix_planchers_agricoles +2, recrutements_publics +2, peines_planchers +1, baisse_cotisations_net +1, tva_energie_5_5 +1, jour_ferie_travaille +1, reduction_impot_familles +1, plan_chomage_jeunes +1, interdire_licenciements_boursiers +1, fin_35_heures +1, privatiser_france_travail +1, simplification_normes +1, cantine_bio_locale +1, taxe_hauts_patrimoines -1, cessions_actifs -1, sortie_nucleaire -1, taxe_kerosene_train -1, niches_brunes -1, service_militaire -1, contribution_ue -1, vols_courts_train -1, abroger_reformes_chomage -1, blocage_prix_essentiels -1, plan_economies_200 -1, taxe_superprofits -1, pub_polluants -1, smic_hausse -2, surtaxe_grandes_entreprises -2, sortie_pesticides -2, retraite_60 -3, plafonner_allegements -3.
+**Emploi** : relance_nucleaire +4, regularisation_metiers_tension +3, baisse_impots_production +3, report_age_65 +3, assurance_chomage +3, defense_europeenne_emprunt +3, renovation_massive +3, tva_sociale +3, prix_planchers_agricoles +2, recrutements_publics +2, huit_epr2 +2, peines_planchers +1, baisse_cotisations_net +1, tva_energie_5_5 +1, jour_ferie_travaille +1, reduction_impot_familles +1, plan_chomage_jeunes +1, interdire_licenciements_boursiers +1, fin_35_heures +1, privatiser_france_travail +1, simplification_normes +1, cantine_bio_locale +1, bombardiers_eau +1, aucun_nouvel_impot +1, fonds_souverain +1, travail_dimanche +1, taxe_hauts_patrimoines -1, cessions_actifs -1, sortie_nucleaire -1, taxe_kerosene_train -1, niches_brunes -1, service_militaire -1, contribution_ue -1, vols_courts_train -1, abroger_reformes_chomage -1, blocage_prix_essentiels -1, plan_economies_200 -1, taxe_superprofits -1, pub_polluants -1, plafond_heritage -1, cotisation_revenus_financiers -1, smic_hausse -2, surtaxe_grandes_entreprises -2, sortie_pesticides -2, retraite_60 -3, plafonner_allegements -3.
 
-**Émissions de CO₂** : tva_energie_5_5 +4, sortie_nucleaire +2, relance_nucleaire -1, sortie_pesticides -1, taxe_billets_premium -1, pass_rail -1, interdire_jets_prives -1, pub_polluants -1, semaine_4_jours -1, cantine_bio_locale -1, taxe_kerosene_train -2, leasing_electrique -2, vols_courts_train -2, niches_brunes -3, renovation_massive -4.
+**Émissions de CO₂** : tva_energie_5_5 +4, sortie_nucleaire +2, relance_nucleaire -1, sortie_pesticides -1, taxe_billets_premium -1, pass_rail -1, interdire_jets_prives -1, pub_polluants -1, semaine_4_jours -1, cantine_bio_locale -1, investissements_verts_hors_deficit -1, fonds_souverain -1, autoroute_110 -1, huit_epr2 -1, taxe_kerosene_train -2, leasing_electrique -2, vols_courts_train -2, niches_brunes -3, renovation_massive -4.
 
-**Cohésion sociale** : rsa_jeunes +4, retraite_60 +3, service_militaire +3, smic_hausse +2, taxe_hauts_patrimoines +2, reseaux_sociaux_15 +2, ir_14_tranches +2, requisition_logements_vacants +2, peines_planchers +1, lutte_fraude +1, taxe_billets_premium +1, recrutements_publics +1, tva_premiere_necessite +1, recrutement_justice +1, abroger_reformes_chomage +1, plan_chomage_jeunes +1, interdire_licenciements_boursiers +1, secu_100 +1, conge_aidants +1, tenue_unique +1, taxe_superprofits +1, interdire_jets_prives +1, semaine_4_jours +1, impot_fortune_financiere +1, aah_seuil_pauvrete +1, encadrement_loyers -1, renovation_massive -1, sortie_pesticides -1, leasing_electrique -1, niches_brunes -1, controle_prestations -1, interets_emprunt_deductibles -1, rsa_suspendu_condamnes -1, sortie_otan -1, fin_35_heures -1, supprimer_ame -1, alleger_succession -1, plan_economies_200 -1, retraite_points -1, regularisation_metiers_tension -3, assurance_chomage -3, referendum_immigration -3, jour_ferie_travaille -4, report_age_65 -7.
+**Cohésion sociale** : rsa_jeunes +4, retraite_60 +3, service_militaire +3, smic_hausse +2, taxe_hauts_patrimoines +2, reseaux_sociaux_15 +2, ir_14_tranches +2, requisition_logements_vacants +2, fauteuils_libre_choix +2, peines_planchers +1, lutte_fraude +1, taxe_billets_premium +1, recrutements_publics +1, tva_premiere_necessite +1, recrutement_justice +1, abroger_reformes_chomage +1, plan_chomage_jeunes +1, interdire_licenciements_boursiers +1, secu_100 +1, conge_aidants +1, tenue_unique +1, taxe_superprofits +1, interdire_jets_prives +1, semaine_4_jours +1, impot_fortune_financiere +1, aah_seuil_pauvrete +1, plafond_heritage +1, csg_progressive +1, tranche_60 +1, cotisation_revenus_financiers +1, big_bang_fiscal +1, motion_defiance_constructive +1, succession_1m_exoneree +1, avantages_nature_cotisations +1, proportionnelle_legislatives +1, vote_obligatoire +1, referendum_initiative_citoyenne +1, encadrement_loyers -1, renovation_massive -1, sortie_pesticides -1, leasing_electrique -1, niches_brunes -1, controle_prestations -1, interets_emprunt_deductibles -1, rsa_suspendu_condamnes -1, sortie_otan -1, fin_35_heures -1, supprimer_ame -1, alleger_succession -1, plan_economies_200 -1, retraite_points -1, temps_travail_fonction_publique -1, gel_prestations -1, fin_subventions_presse_syndicats -1, centre_retour_afrique -1, suspension_droit_sol_mayotte -1, redeploiement_terrain -1, majorite_penale_16 -1, travail_dimanche -1, assouplir_sru -1, participation_detenus_frais -1, regularisation_metiers_tension -3, assurance_chomage -3, referendum_immigration -3, jour_ferie_travaille -4, report_age_65 -7.
 
-**Souveraineté** : relance_nucleaire +4, baisse_impots_production +2, defense_europeenne_emprunt +2, sortie_marche_electricite +2, service_militaire +2, prix_planchers_agricoles +2, contribution_ue +2, controle_prestations +1, tva_sociale +1, sortie_otan +1, renationaliser_autoroutes +1, regle_or +1, capitalisation_complement +1, quotas_etudiants +1, immigration_selon_chomage +1, surtaxe_grandes_entreprises -1, leasing_electrique -1, cessions_actifs -2, sortie_pesticides -2, sortie_nucleaire -8.
+**Souveraineté** : relance_nucleaire +4, huit_epr2 +3, baisse_impots_production +2, defense_europeenne_emprunt +2, sortie_marche_electricite +2, service_militaire +2, prix_planchers_agricoles +2, contribution_ue +2, controle_prestations +1, tva_sociale +1, sortie_otan +1, renationaliser_autoroutes +1, regle_or +1, capitalisation_complement +1, quotas_etudiants +1, immigration_selon_chomage +1, annulation_dette_bce +1, bombardiers_eau +1, centre_retour_afrique +1, suspension_droit_sol_mayotte +1, fonds_souverain +1, electricite_prix_coutant +1, surtaxe_grandes_entreprises -1, leasing_electrique -1, cessions_actifs -2, sortie_pesticides -2, sortie_nucleaire -8.
 
-**Services publics** : recrutements_publics +6, revalorisation_enseignants +4, regulation_installation_medecins +3, rsa_jeunes +1, recrutement_justice +1, requisition_logements_vacants +1, secu_100 +1, allocation_sociale_unique +1, peines_planchers -1, vols_courts_train -1, privatiser_france_travail -1, fusion_agences -2, plan_economies_200 -2, non_remplacement_fonctionnaires -6.
+**Services publics** : recrutements_publics +6, revalorisation_enseignants +4, regulation_installation_medecins +3, rsa_jeunes +1, recrutement_justice +1, requisition_logements_vacants +1, secu_100 +1, allocation_sociale_unique +1, temps_travail_fonction_publique +1, redeploiement_terrain +1, point_indice_inflation +1, fauteuils_libre_choix +1, peines_planchers -1, vols_courts_train -1, privatiser_france_travail -1, privatiser_audiovisuel -1, fusion_agences -2, plan_economies_200 -2, non_remplacement_fonctionnaires -6.
 
-## Choix des événements (555)
+## Choix des événements (582)
 
 | Semaine | Choix | Budget | Ponctuel | Pouvoir d'achat | Emploi | Émissions de CO₂ | Cohésion sociale | Souveraineté | Services publics |
 |---|---|---|---|---|---|---|---|---|---|
@@ -167,11 +200,14 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 2 | Record absolu de chaleur, le brevet est reporté → Installer la climatisation dans les écoles | -0.2 | 0 |  |  |  |  |  | 1 |
 | 2 | Record absolu de chaleur, le brevet est reporté → Financer l'adaptation par une taxe sur les climatiseurs | 0.05 | 0 | -1 |  |  |  |  |  |
 | 2 | Record absolu de chaleur, le brevet est reporté → Reporter les travaux dans les écoles pour tenir le budget | 0.2 | 0 |  |  |  |  |  | -1 |
-| 2 | Plus de boulangerie, un distributeur de baguettes → La commune fait construire une boulangerie | 0 | -0.001 |  |  |  | 1 |  |  |
-| 2 | Plus de boulangerie, un distributeur de baguettes → Garder le distributeur automatique | 0 | 0 |  |  |  | -1 |  |  |
-| 2 | Plus de boulangerie, un distributeur de baguettes → Baisser les impôts des commerces de village | -0.05 | 0 |  | 1 |  |  |  |  |
-| 2 | Plus de boulangerie, un distributeur de baguettes → Un camion-boulangerie pour dix villages | -0.01 | 0 |  |  |  | 1 |  |  |
-| 2 | Plus de boulangerie, un distributeur de baguettes → Reprendre la boulangerie en coopérative avec les habitants | 0 | 0 |  | 1 |  | 2 |  |  |
+| 2 | Les bijoux de la Couronne volés au Louvre → Plan d'urgence pour la sécurité des musées | 0 | -0.1 |  |  |  |  |  | 1 |
+| 2 | Les bijoux de la Couronne volés au Louvre → Billet plus cher pour les visiteurs hors d'Europe | 0.03 | 0 |  |  |  | -1 |  |  |
+| 2 | Les bijoux de la Couronne volés au Louvre → Laisser chaque musée gérer sa sécurité | 0 | 0 |  |  |  |  |  | -1 |
+| 2 | Les bijoux de la Couronne volés au Louvre → Confier la surveillance à des sociétés privées | 0.01 | 0 |  | 1 |  |  |  | -1 |
+| 2 | Les bijoux de la Couronne volés au Louvre → Recruter des gardiens dans tous les musées publics | -0.05 | 0 |  | 1 |  |  |  | 1 |
+| 2 | Le budget sera-t-il adopté sans vote ? → Faire adopter le budget sans vote | 0.3 | 0 |  |  |  | -1 |  | 1 |
+| 2 | Le budget sera-t-il adopté sans vote ? → Négocier un accord avec les oppositions | -0.3 | 0 |  |  |  | 1 |  |  |
+| 2 | Le budget sera-t-il adopté sans vote ? → Reconduire le budget de l'an dernier | 0 | 0 |  |  |  |  |  |  |
 | 3 | Les piscines ferment, faute de maîtres-nageurs → Payer la formation des maîtres-nageurs | -0.02 | 0 |  | 1 |  |  |  |  |
 | 3 | Les piscines ferment, faute de maîtres-nageurs → Mieux payer les maîtres-nageurs municipaux | -0.02 | 0 | 1 |  |  |  |  |  |
 | 3 | Les piscines ferment, faute de maîtres-nageurs → Confier les piscines à des entreprises privées | 0.02 | 0 | -1 |  |  |  |  |  |
@@ -185,10 +221,14 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 3 | L'arme atomique française pour protéger l'Europe ? → Garder une dissuasion strictement nationale | 0 | 0 |  |  |  |  | 1 |  |
 | 3 | L'arme atomique française pour protéger l'Europe ? → Faire payer les partenaires | 0.5 | 0 |  |  |  |  |  |  |
 | 3 | L'arme atomique française pour protéger l'Europe ? → Réduire l'arsenal et relancer le désarmement | 1 | 0 |  |  |  | 1 | -2 |  |
-| 3 | Les stations-service à sec → Réquisitionner les grévistes | 0 | 0 |  |  |  | -1 |  |  |
-| 3 | Les stations-service à sec → Taxer les superprofits pour financer les hausses de salaires | 0.5 | 0 | 1 | -1 |  |  |  |  |
-| 3 | Les stations-service à sec → Puiser dans les stocks stratégiques | 0 | 0 |  |  |  |  | -1 |  |
-| 3 | Les stations-service à sec → Baisser les taxes sur le carburant pendant la crise | -0.8 | 0 | 2 |  |  |  |  |  |
+| 3 | Notre-Dame rouvre : faut-il payer pour entrer ? → Garder l'entrée gratuite pour tous | 0 | 0 |  |  |  | 1 |  |  |
+| 3 | Notre-Dame rouvre : faut-il payer pour entrer ? → Faire payer 5 € aux touristes pour le patrimoine | 0.05 | 0 |  |  |  | -1 |  | 1 |
+| 3 | Notre-Dame rouvre : faut-il payer pour entrer ? → Réduire l'avantage fiscal des très gros dons | 0.05 | 0 |  |  |  | -1 |  |  |
+| 3 | Notre-Dame rouvre : faut-il payer pour entrer ? → Utiliser les dons restants pour les abords et l'accueil | 0 | 0 |  |  |  | 1 |  |  |
+| 3 | Notre-Dame rouvre : faut-il payer pour entrer ? → Lancer un grand plan pour les églises de village | -0.1 | 0 |  | 1 |  | 1 |  |  |
+| 3 | Faire payer une partie de leur détention aux détenus ? → Instaurer une contribution forfaitaire par jour | 0.1 | 0 |  |  |  | -1 |  |  |
+| 3 | Faire payer une partie de leur détention aux détenus ? → Prélever seulement sur le travail en prison | 0.03 | 0 |  | 1 |  |  |  |  |
+| 3 | Faire payer une partie de leur détention aux détenus ? → Ne rien faire payer, investir dans la réinsertion | -0.2 | 0 |  |  |  | 1 |  |  |
 | 4 | Les données de millions de demandeurs d'emploi volées → Créer une agence de cybersécurité pour les services publics | -0.2 | 0 |  |  |  |  | 1 | 1 |
 | 4 | Les données de millions de demandeurs d'emploi volées → Obliger la double authentification et limiter les accès | 0 | 0 |  |  |  |  |  | -1 |
 | 4 | Les données de millions de demandeurs d'emploi volées → Garder moins de données et effacer les anciennes | 0.01 | 0 |  |  |  |  |  | -1 |
@@ -197,9 +237,12 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 4 | Faut-il faire payer plus cher l'université ? → Hausse modérée et progressive | 0.5 | 0 |  |  |  | -1 |  | 1 |
 | 4 | Faut-il faire payer plus cher l'université ? → Garder des frais bas, l'État paie | -1.5 | 0 |  |  |  | 1 |  | 2 |
 | 4 | Faut-il faire payer plus cher l'université ? → Faire payer surtout les étudiants étrangers | 0.4 | 0 |  |  |  | -1 |  | 1 |
-| 4 | Transformer les bureaux vides en logements → Taxer les bureaux vides | 0.2 | 0 |  |  |  | 1 |  |  |
-| 4 | Transformer les bureaux vides en logements → Subventionner les transformations | -0.4 | 0 | 1 | 1 |  |  |  |  |
-| 4 | Transformer les bureaux vides en logements → Laisser faire la loi actuelle | 0 | 0 |  |  |  |  |  |  |
+| 4 | Bruxelles et les six nouveaux réacteurs → Accepter les contreparties demandées | 0 | 0 |  |  | -1 |  | -1 |  |
+| 4 | Bruxelles et les six nouveaux réacteurs → Refuser et financer seul, quoi qu'il en coûte | -0.5 | 0 |  |  |  |  | 1 |  |
+| 4 | Bruxelles et les six nouveaux réacteurs → Négocier un compromis, quitte à attendre | 0.01 | 0 |  |  |  |  |  |  |
+| 4 | Fauteuils roulants : le remboursement à 100 % peine à s'appliquer → Garantir le choix du fauteuil sans reste à charge | -0.4 | 0 |  |  |  | 2 |  | 1 |
+| 4 | Fauteuils roulants : le remboursement à 100 % peine à s'appliquer → Corriger les délais sans changer les plafonds | -0.1 | 0 |  |  |  |  |  | 1 |
+| 4 | Fauteuils roulants : le remboursement à 100 % peine à s'appliquer → Laisser le dispositif se rôder | 0 | 0 |  |  |  |  |  |  |
 | 5 | Pas d'antibiotique pour les enfants → Aider à relocaliser la production en France | 0 | -0.1 |  | 1 |  |  | 1 |  |
 | 5 | Pas d'antibiotique pour les enfants → Imposer des stocks de quatre mois aux laboratoires | 0 | 0 |  |  |  |  |  | 1 |
 | 5 | Pas d'antibiotique pour les enfants → Vendre les antibiotiques à l'unité | 0.01 | 0 |  |  |  |  |  | 1 |
@@ -232,6 +275,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 6 | Les pêcheurs de Boulogne privés d'eaux britanniques → Bloquer les arrivages britanniques dans nos ports | -0.005 | 0 |  |  |  |  | 1 | -1 |
 | 6 | Les pêcheurs de Boulogne privés d'eaux britanniques → Laisser l'Union européenne négocier les licences | 0 | 0 |  |  |  |  | -1 |  |
 | 6 | Les pêcheurs de Boulogne privés d'eaux britanniques → Saisir le tribunal prévu par l'accord avec Londres | 0 | 0 |  |  |  |  | 1 |  |
+| 6 | Six réacteurs commandés, huit en option : on continue ? → Lancer les six et décider des huit plus tard | -2 | 0 |  | 1 | -1 |  | 2 |  |
+| 6 | Six réacteurs commandés, huit en option : on continue ? → Commander les quatorze maintenant | -4 | 0 |  | 2 | -2 |  | 4 |  |
+| 6 | Six réacteurs commandés, huit en option : on continue ? → Geler les EPR2 et miser sur les renouvelables | 1 | 0 |  |  | 1 |  | -1 |  |
 | 7 | Nuits d'émeutes après la mort d'un adolescent → Renforts massifs de police et couvre-feux locaux | -0.1 | 0 |  |  |  | -1 |  | 1 |
 | 7 | Nuits d'émeutes après la mort d'un adolescent → Plan pour les quartiers : écoles, emploi, transports | -0.5 | 0 |  | 1 |  | 2 |  |  |
 | 7 | Nuits d'émeutes après la mort d'un adolescent → Enquête indépendante et dialogue police-population | -0.01 | 0 |  |  |  | 1 |  |  |
@@ -243,11 +289,10 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 7 | Fin de l'avion de combat commun avec l'Allemagne → Construire seuls le successeur | -0.6 | 0 |  | 1 |  |  | 2 |  |
 | 7 | Fin de l'avion de combat commun avec l'Allemagne → Chercher d'autres partenaires | -0.2 | 0 |  |  |  |  | 1 |  |
 | 7 | Fin de l'avion de combat commun avec l'Allemagne → Moderniser le Rafale | 0 | 0 |  | 1 |  |  |  |  |
-| 7 | Notre-Dame rouvre : faut-il payer pour entrer ? → Garder l'entrée gratuite pour tous | 0 | 0 |  |  |  | 1 |  |  |
-| 7 | Notre-Dame rouvre : faut-il payer pour entrer ? → Faire payer 5 € aux touristes pour le patrimoine | 0.05 | 0 |  |  |  | -1 |  | 1 |
-| 7 | Notre-Dame rouvre : faut-il payer pour entrer ? → Réduire l'avantage fiscal des très gros dons | 0.05 | 0 |  |  |  | -1 |  |  |
-| 7 | Notre-Dame rouvre : faut-il payer pour entrer ? → Utiliser les dons restants pour les abords et l'accueil | 0 | 0 |  |  |  | 1 |  |  |
-| 7 | Notre-Dame rouvre : faut-il payer pour entrer ? → Lancer un grand plan pour les églises de village | -0.1 | 0 |  | 1 |  | 1 |  |  |
+| 7 | Les stations-service à sec → Réquisitionner les grévistes | 0 | 0 |  |  |  | -1 |  |  |
+| 7 | Les stations-service à sec → Taxer les superprofits pour financer les hausses de salaires | 0.5 | 0 | 1 | -1 |  |  |  |  |
+| 7 | Les stations-service à sec → Puiser dans les stocks stratégiques | 0 | 0 |  |  |  |  | -1 |  |
+| 7 | Les stations-service à sec → Baisser les taxes sur le carburant pendant la crise | -0.8 | 0 | 2 |  |  |  |  |  |
 | 8 | Deux immeubles s'effondrent au cœur de la ville → Lancer un grand plan de rénovation des quartiers anciens | -0.2 | 0 |  |  |  | 1 |  | 1 |
 | 8 | Deux immeubles s'effondrent au cœur de la ville → Sanctionner durement les marchands de sommeil | 0.02 | 0 |  |  |  | 1 |  |  |
 | 8 | Deux immeubles s'effondrent au cœur de la ville → Obliger un diagnostic de solidité avant chaque location | 0 | 0 | -1 |  |  |  |  | 1 |
@@ -263,6 +308,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 8 | Le pays passe en alerte maximale → Former les habitants aux gestes qui sauvent | -0.01 | 0 |  |  |  | 1 |  | 1 |
 | 8 | Le pays passe en alerte maximale → Garder le niveau d'alerte habituel | 0 | 0 |  |  |  | 1 |  |  |
 | 8 | Le pays passe en alerte maximale → Expulser les étrangers fichés pour radicalisation | 0 | 0 |  |  |  | -1 | 1 |  |
+| 8 | Démanteler pour de bon la centrale de Fessenheim ? → Démanteler et créer une zone d'activités | -0.1 | 0 |  | 1 |  |  |  |  |
+| 8 | Démanteler pour de bon la centrale de Fessenheim ? → Garder le site pour de nouveaux réacteurs | -0.3 | 0 |  |  | -1 |  | 1 |  |
+| 8 | Démanteler pour de bon la centrale de Fessenheim ? → Y installer un grand parc solaire | -0.05 | 0 |  |  | -1 |  |  |  |
 | 9 | Du lait pour bébé contaminé à la salmonelle → Recruter des inspecteurs de l'alimentation | -0.06 | 0 |  |  |  |  |  | 1 |
 | 9 | Du lait pour bébé contaminé à la salmonelle → Faire payer les contrôles aux industriels | 0.05 | 0 | -1 |  |  |  |  | 1 |
 | 9 | Du lait pour bébé contaminé à la salmonelle → Sanctionner lourdement l'entreprise | 0.02 | 0 |  | -1 |  | 1 |  |  |
@@ -333,12 +381,13 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 13 | 151 territoires en manque de médecins → Confier plus de soins aux pharmaciens et infirmiers | 0.1 | 0 |  |  |  |  |  | 2 |
 | 13 | 151 territoires en manque de médecins → Former beaucoup plus de médecins dans les facultés | -0.4 | 0 |  | 1 |  |  |  | 1 |
 | 13 | 151 territoires en manque de médecins → Ouvrir des centres de santé avec des médecins salariés | -0.15 | 0 |  | 1 |  |  |  | 2 |
-| 13 | Un drone de loisir bloque un aéroport régional → Amendes lourdes et immatriculation des drones | 0.02 | 0 |  |  |  |  |  | 1 |
-| 13 | Un drone de loisir bloque un aéroport régional → Brouilleurs autour des aéroports | -0.05 | 0 |  |  |  |  | 1 | 1 |
-| 13 | Un drone de loisir bloque un aéroport régional → Former les pilotes plutôt que punir | 0 | 0 |  |  |  | 1 |  |  |
-| 13 | Encore une enseigne piratée → Amendes beaucoup plus lourdes | 0.05 | 0 |  |  |  | 1 |  |  |
-| 13 | Encore une enseigne piratée → Aider les PME à se protéger | -0.2 | 0 |  | 1 |  |  | 1 |  |
-| 13 | Encore une enseigne piratée → Indemniser automatiquement les clients | 0 | 0 | 1 |  |  |  |  |  |
+| 13 | Les vélos en libre-service ne marchent plus → Reprendre le service en régie publique | -0.01 | 0 |  |  |  |  |  | 1 |
+| 13 | Les vélos en libre-service ne marchent plus → Infliger des pénalités et laisser l'opérateur réparer | 0.01 | 0 |  |  |  |  |  | -1 |
+| 13 | Les vélos en libre-service ne marchent plus → Ouvrir la ville aux vélos privés sans station | 0.01 | 0 |  |  |  | -1 |  | 1 |
+| 13 | Les vélos en libre-service ne marchent plus → Rembourser les abonnés aux frais de l'opérateur | 0 | 0 |  |  |  | 1 |  |  |
+| 13 | Transformer les bureaux vides en logements → Taxer les bureaux vides | 0.2 | 0 |  |  |  | 1 |  |  |
+| 13 | Transformer les bureaux vides en logements → Subventionner les transformations | -0.4 | 0 | 1 | 1 |  |  |  |  |
+| 13 | Transformer les bureaux vides en logements → Laisser faire la loi actuelle | 0 | 0 |  |  |  |  |  |  |
 | 14 | L'IA va-t-elle prendre nos emplois ? → Grand plan de formation aux métiers de l'IA | -1 | 0 |  | 1 |  |  |  | 1 |
 | 14 | L'IA va-t-elle prendre nos emplois ? → Taxer les entreprises qui remplacent des salariés par l'IA | 1 | 0 |  |  |  | 1 | -1 |  |
 | 14 | L'IA va-t-elle prendre nos emplois ? → Laisser le marché s'adapter | 0 | 0 |  | -1 |  |  | 1 |  |
@@ -365,10 +414,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 15 | Des algues vertes toxiques envahissent une plage → Taxer les engrais azotés | 0.05 | 0 |  | -1 |  |  |  |  |
 | 15 | Des algues vertes toxiques envahissent une plage → Payer les agriculteurs qui changent de pratiques | -0.02 | 0 |  |  |  | 1 |  |  |
 | 15 | Des algues vertes toxiques envahissent une plage → Faire financer le ramassage par les élevages intensifs | 0.01 | 0 |  | -1 |  |  |  |  |
-| 15 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Envoyer des soldats dans la force internationale | -0.3 | 0 |  |  |  | -1 | 1 |  |
-| 15 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Former la police et financer la reconstruction | -0.5 | 0 |  |  |  | 1 |  |  |
-| 15 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Seulement de l'aide humanitaire | -0.1 | 0 |  |  |  | 1 |  |  |
-| 15 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Conditionner l'aide au désarmement du Hamas | 0 | 0 |  |  |  | -1 |  |  |
+| 15 | Un drone de loisir bloque un aéroport régional → Amendes lourdes et immatriculation des drones | 0.02 | 0 |  |  |  |  |  | 1 |
+| 15 | Un drone de loisir bloque un aéroport régional → Brouilleurs autour des aéroports | -0.05 | 0 |  |  |  |  | 1 | 1 |
+| 15 | Un drone de loisir bloque un aéroport régional → Former les pilotes plutôt que punir | 0 | 0 |  |  |  | 1 |  |  |
 | 16 | La Nouvelle-Calédonie s'embrase → État d'urgence et renforts de gendarmes | 0 | -0.2 |  |  |  | -1 |  | 1 |
 | 16 | La Nouvelle-Calédonie s'embrase → Suspendre la réforme et rouvrir le dialogue | 0 | 0 |  |  |  | 2 | -1 |  |
 | 16 | La Nouvelle-Calédonie s'embrase → Grand plan de reconstruction de l'économie | 0 | -1 |  | 2 |  | 1 |  |  |
@@ -406,9 +454,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 18 | L'aciérie du Nord annonce des centaines de suppressions de postes → Aider à investir dans un acier moins polluant | -0.4 | 0 |  | 1 | -2 |  |  |  |
 | 18 | L'aciérie du Nord annonce des centaines de suppressions de postes → Laisser l'entreprise décider et financer la reconversion | 0.2 | 0 |  | -2 |  | -1 |  |  |
 | 18 | L'aciérie du Nord annonce des centaines de suppressions de postes → Exiger le remboursement des aides publiques reçues | 0.05 | 0 |  | -1 |  |  |  |  |
-| 18 | Ouvrir une mine de lithium en France ? → Accélérer la mine | -0.05 | 0 |  | 1 | -1 |  | 2 |  |
-| 18 | Ouvrir une mine de lithium en France ? → Conditionner à des garanties sur l'eau | -0.05 | 0 |  |  |  | 1 | 1 |  |
-| 18 | Ouvrir une mine de lithium en France ? → Renoncer et importer | 0 | 0 |  |  |  |  | -2 |  |
+| 18 | Nos chercheurs et ingénieurs partent à l'étranger → Augmenter les salaires des chercheurs | -0.8 | 0 |  | 1 |  |  | 1 |  |
+| 18 | Nos chercheurs et ingénieurs partent à l'étranger → Attirer les chercheurs étrangers | -0.3 | 0 |  |  |  |  | 1 |  |
+| 18 | Nos chercheurs et ingénieurs partent à l'étranger → Avantage fiscal pour ceux qui reviennent | -0.1 | 0 |  |  |  | -1 | 1 |  |
 | 19 | Les États-Unis capturent le président du Venezuela → Condamner l'intervention au nom du droit | 0 | 0 |  | -1 |  |  | 1 |  |
 | 19 | Les États-Unis capturent le président du Venezuela → Saluer la fin d'un régime autoritaire | 0 | 0 |  |  |  |  | -1 |  |
 | 19 | Les États-Unis capturent le président du Venezuela → Appeler à des élections sous contrôle de l'ONU | 0.02 | 0 |  |  |  | 1 |  |  |
@@ -435,10 +483,10 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 20 | La Guyane bloquée par un grand mouvement social → Refuser de céder sous la pression des barrages | 0 | 0 |  | -1 |  | -2 |  |  |
 | 20 | La Guyane bloquée par un grand mouvement social → Donner plus d'autonomie à la collectivité de Guyane | 0.05 | 0 |  |  |  | 1 |  |  |
 | 20 | La Guyane bloquée par un grand mouvement social → Conditionner l'aide à une meilleure gestion locale | 0.05 | 0 |  |  |  | -1 |  |  |
-| 20 | Les vélos en libre-service ne marchent plus → Reprendre le service en régie publique | -0.01 | 0 |  |  |  |  |  | 1 |
-| 20 | Les vélos en libre-service ne marchent plus → Infliger des pénalités et laisser l'opérateur réparer | 0.01 | 0 |  |  |  |  |  | -1 |
-| 20 | Les vélos en libre-service ne marchent plus → Ouvrir la ville aux vélos privés sans station | 0.01 | 0 |  |  |  | -1 |  | 1 |
-| 20 | Les vélos en libre-service ne marchent plus → Rembourser les abonnés aux frais de l'opérateur | 0 | 0 |  |  |  | 1 |  |  |
+| 20 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Envoyer des soldats dans la force internationale | -0.3 | 0 |  |  |  | -1 | 1 |  |
+| 20 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Former la police et financer la reconstruction | -0.5 | 0 |  |  |  | 1 |  |  |
+| 20 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Seulement de l'aide humanitaire | -0.1 | 0 |  |  |  | 1 |  |  |
+| 20 | Gaza : envoyer des soldats, de l'aide ou de l'argent ? → Conditionner l'aide au désarmement du Hamas | 0 | 0 |  |  |  | -1 |  |  |
 | 21 | Des soldats français pour garantir la paix en Ukraine ? → Engager des soldats français dans la force | -1 | 0 |  |  |  | -1 | 2 |  |
 | 21 | Des soldats français pour garantir la paix en Ukraine ? → Aider seulement en armes et en formation | -0.6 | 0 |  |  |  |  | 1 |  |
 | 21 | Des soldats français pour garantir la paix en Ukraine ? → Surveillance du cessez-le-feu uniquement | -0.2 | 0 |  |  |  |  | 1 |  |
@@ -449,6 +497,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 21 | Le gaz hilarant au volant → Créer un délit de conduite sous gaz | 0.01 | 0 |  |  |  |  |  | 1 |
 | 21 | Le gaz hilarant au volant → Interdire toute vente aux particuliers | 0 | 0 |  |  |  | 1 |  |  |
 | 21 | Le gaz hilarant au volant → Prévention dans les lycées | -0.05 | 0 |  |  |  |  |  | 1 |
+| 21 | Encore une enseigne piratée → Amendes beaucoup plus lourdes | 0.05 | 0 |  |  |  | 1 |  |  |
+| 21 | Encore une enseigne piratée → Aider les PME à se protéger | -0.2 | 0 |  | 1 |  |  | 1 |  |
+| 21 | Encore une enseigne piratée → Indemniser automatiquement les clients | 0 | 0 | 1 |  |  |  |  |  |
 | 22 | Une catastrophe nucléaire au Japon relance le débat → Renforcer la sûreté de tous les réacteurs | 0 | -0.5 |  |  |  | 1 | 1 |  |
 | 22 | Une catastrophe nucléaire au Japon relance le débat → Fermer tout de suite les plus vieux réacteurs | -0.1 | -0.4 |  | -1 |  |  | -2 |  |
 | 22 | Une catastrophe nucléaire au Japon relance le débat → Réduire à la moitié la part du nucléaire | -1 | 0 |  | 1 | 1 |  | -2 |  |
@@ -459,11 +510,14 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 22 | Les gilets jaunes occupent les ronds-points → Garder la taxe et la reverser en chèque aux ménages modestes | 0 | 0 | 1 |  | -2 | -1 |  |  |
 | 22 | Les gilets jaunes occupent les ronds-points → Maintenir la hausse sans compensation | 4 | 0 | -2 |  | -2 | -4 |  |  |
 | 22 | Les gilets jaunes occupent les ronds-points → Organiser un grand débat national | -0.01 | 0 |  |  |  | 1 |  |  |
-| 22 | Les bijoux de la Couronne volés au Louvre → Plan d'urgence pour la sécurité des musées | 0 | -0.1 |  |  |  |  |  | 1 |
-| 22 | Les bijoux de la Couronne volés au Louvre → Billet plus cher pour les visiteurs hors d'Europe | 0.03 | 0 |  |  |  | -1 |  |  |
-| 22 | Les bijoux de la Couronne volés au Louvre → Laisser chaque musée gérer sa sécurité | 0 | 0 |  |  |  |  |  | -1 |
-| 22 | Les bijoux de la Couronne volés au Louvre → Confier la surveillance à des sociétés privées | 0.01 | 0 |  | 1 |  |  |  | -1 |
-| 22 | Les bijoux de la Couronne volés au Louvre → Recruter des gardiens dans tous les musées publics | -0.05 | 0 |  | 1 |  |  |  | 1 |
+| 22 | Plus de boulangerie, un distributeur de baguettes → La commune fait construire une boulangerie | 0 | -0.001 |  |  |  | 1 |  |  |
+| 22 | Plus de boulangerie, un distributeur de baguettes → Garder le distributeur automatique | 0 | 0 |  |  |  | -1 |  |  |
+| 22 | Plus de boulangerie, un distributeur de baguettes → Baisser les impôts des commerces de village | -0.05 | 0 |  | 1 |  |  |  |  |
+| 22 | Plus de boulangerie, un distributeur de baguettes → Un camion-boulangerie pour dix villages | -0.01 | 0 |  |  |  | 1 |  |  |
+| 22 | Plus de boulangerie, un distributeur de baguettes → Reprendre la boulangerie en coopérative avec les habitants | 0 | 0 |  | 1 |  | 2 |  |  |
+| 22 | L'épargne du Livret A pour le nucléaire ? → Financer les réacteurs avec le Livret A | 0 | 0 |  |  | -1 |  | 1 |  |
+| 22 | L'épargne du Livret A pour le nucléaire ? → Garder le Livret A pour le logement | 0 | 0 |  |  |  | 1 |  |  |
+| 22 | L'épargne du Livret A pour le nucléaire ? → Partager : moitié nucléaire, moitié logement | 0 | 0 |  |  |  |  |  |  |
 | 23 | Affrontements autour d'une réserve d'eau agricole → Continuer les réserves, avec des règles de partage | -0.03 | 0 |  | 1 |  | -1 |  |  |
 | 23 | Affrontements autour d'une réserve d'eau agricole → Suspendre les chantiers et lancer un débat public | 0.02 | 0 |  | -1 |  | 1 |  |  |
 | 23 | Affrontements autour d'une réserve d'eau agricole → Aider les fermes à passer à des cultures moins gourmandes en eau | -0.05 | 0 |  | -1 |  | 1 |  |  |
@@ -500,9 +554,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 25 | Une boulangère refuse la carte sous 5 € → Plafonner les frais bancaires des petits paiements | 0.05 | 0 | 1 |  |  |  |  |  |
 | 25 | Une boulangère refuse la carte sous 5 € → Laisser chaque commerçant fixer son minimum | 0 | 0 |  |  |  | -1 |  |  |
 | 25 | Une boulangère refuse la carte sous 5 € → Aider les commerces à passer au paiement européen | -0.05 | 0 |  |  |  |  | 1 |  |
-| 25 | Nos chercheurs et ingénieurs partent à l'étranger → Augmenter les salaires des chercheurs | -0.8 | 0 |  | 1 |  |  | 1 |  |
-| 25 | Nos chercheurs et ingénieurs partent à l'étranger → Attirer les chercheurs étrangers | -0.3 | 0 |  |  |  |  | 1 |  |
-| 25 | Nos chercheurs et ingénieurs partent à l'étranger → Avantage fiscal pour ceux qui reviennent | -0.1 | 0 |  |  |  | -1 | 1 |  |
+| 25 | Ouvrir une mine de lithium en France ? → Accélérer la mine | -0.05 | 0 |  | 1 | -1 |  | 2 |  |
+| 25 | Ouvrir une mine de lithium en France ? → Conditionner à des garanties sur l'eau | -0.05 | 0 |  |  |  | 1 | 1 |  |
+| 25 | Ouvrir une mine de lithium en France ? → Renoncer et importer | 0 | 0 |  |  |  |  | -2 |  |
 | 25 | Des villages ravitaillés en eau par camion → Relier les villages aux réseaux des villes | -0.05 | 0 |  |  |  |  |  | 1 |
 | 25 | Des villages ravitaillés en eau par camion → Interdire tous les usages non essentiels | 0.01 | 0 |  | -1 |  |  |  |  |
 | 25 | Des villages ravitaillés en eau par camion → Aider les éleveurs à acheter du fourrage | 0 | -0.03 |  | 1 |  |  |  |  |
@@ -516,9 +570,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 26 | Le nouveau réacteur normand est enfin raccordé → Miser sur l'éolien en mer et le solaire | -0.6 | 0 |  | 1 | -2 |  |  |  |
 | 26 | Le nouveau réacteur normand est enfin raccordé → Vendre l'électricité plus cher aux gros consommateurs | 0.4 | 0 |  | -1 |  |  |  |  |
 | 26 | Le nouveau réacteur normand est enfin raccordé → Faire une pause et auditer le chantier avant tout | 0.3 | 0 |  | -1 |  |  | -1 |  |
-| 26 | Les téléphones rangés dans des casiers au collège → Généraliser avec des casiers payés par l'État | -0.05 | 0 |  |  |  | 1 |  | 1 |
-| 26 | Les téléphones rangés dans des casiers au collège → Laisser chaque collège décider | 0 | 0 |  |  |  | -1 |  |  |
-| 26 | Les téléphones rangés dans des casiers au collège → Interdire aussi le portable au lycée | -0.05 | 0 |  |  |  | -1 |  | 1 |
+| 26 | Refus d'obtempérer et rodéos filmés pour les réseaux → Confisquer et détruire les véhicules | 0.02 | 0 |  |  |  |  |  |  |
+| 26 | Refus d'obtempérer et rodéos filmés pour les réseaux → Surveiller et retirer les vidéos | -0.05 | 0 |  |  |  | 1 |  |  |
+| 26 | Refus d'obtempérer et rodéos filmés pour les réseaux → Prévention et terrains de moto encadrés | -0.05 | 0 |  |  |  | 1 |  |  |
 | 27 | Des canots surchargés quittent les plages du Nord → Plus de policiers et de drones sur les plages | -0.25 | 0 |  |  |  | 1 |  |  |
 | 27 | Des canots surchargés quittent les plages du Nord → Faire payer davantage Londres | 0.1 | 0 |  |  |  |  | 1 |  |
 | 27 | Des canots surchargés quittent les plages du Nord → Ouvrir des voies légales et des centres d'accueil | -0.15 | 0 |  |  |  | 1 |  |  |
@@ -527,9 +581,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 27 | Des drones inconnus survolent une base militaire → Équiper d'abord nos propres sites sensibles | -0.4 | 0 |  | 1 |  |  | 2 |  |
 | 27 | Des drones inconnus survolent une base militaire → Autoriser à abattre tout drone suspect | -0.1 | 0 |  |  |  | -1 | 1 |  |
 | 27 | Des drones inconnus survolent une base militaire → Enquêter avant d'accuser et de dépenser | 0.05 | 0 |  |  |  |  | -1 |  |
-| 27 | Payer ses pâtes avec un titre-restaurant → Garder les courses au supermarché pour de bon | 0 | 0 | 1 |  |  |  |  |  |
-| 27 | Payer ses pâtes avec un titre-restaurant → Revenir aux seuls repas au restaurant | 0 | 0 | -1 | 1 |  |  |  |  |
-| 27 | Payer ses pâtes avec un titre-restaurant → Deux plafonds : un pour les courses, un pour le resto | 0 | 0 |  |  |  | 1 |  |  |
+| 27 | La canicule a tué des centaines de milliers de poules → Aider à climatiser et ventiler les poulaillers | -0.05 | 0 |  | 1 | 1 |  |  |  |
+| 27 | La canicule a tué des centaines de milliers de poules → Importer des œufs pour faire baisser les prix | 0 | 0 | 1 |  |  |  | -1 |  |
+| 27 | La canicule a tué des centaines de milliers de poules → Laisser le marché s'ajuster | 0 | 0 | -1 |  |  |  |  |  |
 | 27 | Sans affectation, une lycéenne attend une place → Garder le pouvoir du recteur | 0 | 0 |  |  |  | 1 |  |  |
 | 27 | Sans affectation, une lycéenne attend une place → Laisser les universités choisir | 0 | 0 |  |  |  | -1 |  | 1 |
 | 27 | Sans affectation, une lycéenne attend une place → Créer des places en plus dans les filières demandées | -0.15 | 0 |  |  |  | 1 |  | 1 |
@@ -549,15 +603,16 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 29 | Une loi contre la mode à tout petit prix → Malus progressif jusqu'à la fin de la décennie | 0.2 | 0 |  |  | -1 |  |  |  |
 | 29 | Une loi contre la mode à tout petit prix → Aider le textile français à produire moins cher | -0.2 | 0 |  | 1 |  |  | 1 |  |
 | 29 | Une loi contre la mode à tout petit prix → Ne pas pénaliser, informer les acheteurs | 0 | 0 | 1 |  |  |  |  |  |
-| 29 | L'Espagne et le Portugal plongés dans le noir → Envoyer à chaque foyer un guide pour tenir trois jours | -0.02 | 0 |  |  |  | 1 |  |  |
-| 29 | L'Espagne et le Portugal plongés dans le noir → Renforcer les lignes électriques avec l'Espagne | 0 | -0.1 |  |  |  |  | -1 | 1 |
-| 29 | L'Espagne et le Portugal plongés dans le noir → Équiper hôpitaux et mairies de groupes électrogènes | -0.05 | 0 |  |  |  |  |  | 1 |
-| 29 | L'Espagne et le Portugal plongés dans le noir → Ne rien changer, notre réseau est plus solide | 0 | 0 |  |  |  |  |  | -1 |
-| 29 | L'Espagne et le Portugal plongés dans le noir → Obliger les opérateurs à garder leurs antennes allumées | 0 | 0 | -1 |  |  |  |  | 1 |
+| 29 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Autoriser, volontariat et paiement double | 0.03 | 0 | 1 |  |  | -1 |  |  |
+| 29 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Laisser chaque branche négocier | 0 | 0 |  |  |  | 1 |  |  |
+| 29 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Garder le repos commun | 0 | 0 | -1 |  |  | 1 |  |  |
 | 29 | Librairies et cinémas indépendants ferment → Encadrer les loyers commerciaux | 0 | 0 |  | 1 |  | 1 |  |  |
 | 29 | Librairies et cinémas indépendants ferment → Aide d'urgence aux lieux culturels | -0.1 | 0 |  |  |  | 1 |  | 1 |
 | 29 | Librairies et cinémas indépendants ferment → Laisser le marché décider | 0 | 0 |  |  |  | -1 |  |  |
 | 29 | Librairies et cinémas indépendants ferment → Taxer les géants de la vente de livres en ligne | 0.05 | 0 | -1 |  |  | 1 |  |  |
+| 29 | Des caméras qui repèrent seules les situations à risque → Rendre le dispositif définitif | -0.05 | 0 |  |  |  |  |  | 1 |
+| 29 | Des caméras qui repèrent seules les situations à risque → Prolonger l'essai avec une évaluation indépendante | -0.03 | 0 |  |  |  | 1 |  |  |
+| 29 | Des caméras qui repèrent seules les situations à risque → Arrêter l'expérimentation | 0 | 0 |  |  |  |  |  |  |
 | 30 | Présumer légal l'usage de l'arme par les policiers ? → Adopter la présomption | 0 | 0 |  |  |  | -1 |  | 1 |
 | 30 | Présumer légal l'usage de l'arme par les policiers ? → Mieux former et équiper plutôt | -0.2 | 0 |  |  |  | 1 |  | 1 |
 | 30 | Présumer légal l'usage de l'arme par les policiers ? → Garder le droit actuel | 0 | 0 |  |  |  |  |  |  |
@@ -565,11 +620,12 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 30 | Taxer les yachts et bijoux rangés dans des holdings → Élargir la taxe aux placements financiers | 1.2 | 0 |  |  |  | 1 | -1 |  |
 | 30 | Taxer les yachts et bijoux rangés dans des holdings → Garder la taxe telle qu'elle est | 0.1 | 0 |  |  |  |  |  |  |
 | 30 | Taxer les yachts et bijoux rangés dans des holdings → Supprimer la taxe | -0.1 | 0 |  |  |  | -1 |  |  |
-| 30 | Des étudiants font la queue pour manger → Repas à 1 € pour tous les étudiants | -0.05 | 0 |  |  |  | 1 |  | 1 |
-| 30 | Des étudiants font la queue pour manger → Repas à 1 € seulement pour les boursiers et précaires | -0.015 | 0 |  |  |  | 1 |  |  |
-| 30 | Des étudiants font la queue pour manger → Augmenter les bourses plutôt que subventionner les repas | -0.08 | 0 |  |  |  | 1 |  |  |
-| 30 | Des étudiants font la queue pour manger → Laisser les associations distribuer l'aide alimentaire | -0.005 | 0 |  |  |  | -1 |  |  |
-| 30 | Des étudiants font la queue pour manger → Faire payer plus cher les étudiants venus hors d'Europe | 0.05 | 0 |  |  |  | -1 |  | 1 |
+| 30 | Relancer les barrages hydroélectriques → Grand plan de stations de pompage | -0.5 | 0 |  | 1 | -1 |  | 2 |  |
+| 30 | Relancer les barrages hydroélectriques → Moderniser sans nouveaux ouvrages | -0.1 | 0 |  |  | -1 |  |  |  |
+| 30 | Relancer les barrages hydroélectriques → Laisser investir les exploitants | 0 | 0 |  |  |  |  |  |  |
+| 30 | Rejoindre les centres de retour hors d'Europe ? → Rejoindre le projet | -0.1 | 0 |  |  |  | -1 | 1 |  |
+| 30 | Rejoindre les centres de retour hors d'Europe ? → Refuser d'y participer | 0 | 0 |  |  |  | 1 |  |  |
+| 30 | Rejoindre les centres de retour hors d'Europe ? → Attendre le bilan du projet pilote | 0 | 0 |  |  |  |  |  |  |
 | 31 | Pas assez d'avions de chasse pour nos armées ? → Commander 30 Rafale de plus | -0.8 | 0 |  | 1 |  |  | 2 |  |
 | 31 | Pas assez d'avions de chasse pour nos armées ? → Donner la priorité à l'export | 0.3 | 0 |  | 1 |  |  | -1 |  |
 | 31 | Pas assez d'avions de chasse pour nos armées ? → Lancer seul l'avion du futur | -1 | 0 |  |  |  |  | 2 |  |
@@ -579,9 +635,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 31 | Rupture de stock à la pharmacie du village → Relocaliser la production en France | -0.15 | 0 |  | 1 |  |  | 2 |  |
 | 31 | Rupture de stock à la pharmacie du village → Obliger les labos à garder des stocks | 0 | 0 | -1 |  |  |  |  | 1 |
 | 31 | Rupture de stock à la pharmacie du village → Laisser les pharmaciens préparer des substituts | 0 | 0 |  |  |  |  |  | 1 |
-| 31 | Refus d'obtempérer et rodéos filmés pour les réseaux → Confisquer et détruire les véhicules | 0.02 | 0 |  |  |  |  |  |  |
-| 31 | Refus d'obtempérer et rodéos filmés pour les réseaux → Surveiller et retirer les vidéos | -0.05 | 0 |  |  |  | 1 |  |  |
-| 31 | Refus d'obtempérer et rodéos filmés pour les réseaux → Prévention et terrains de moto encadrés | -0.05 | 0 |  |  |  | 1 |  |  |
+| 31 | Payer ses pâtes avec un titre-restaurant → Garder les courses au supermarché pour de bon | 0 | 0 | 1 |  |  |  |  |  |
+| 31 | Payer ses pâtes avec un titre-restaurant → Revenir aux seuls repas au restaurant | 0 | 0 | -1 | 1 |  |  |  |  |
+| 31 | Payer ses pâtes avec un titre-restaurant → Deux plafonds : un pour les courses, un pour le resto | 0 | 0 |  |  |  | 1 |  |  |
 | 32 | Un allié menace d'annexer le Groenland → Front européen uni et ripostes prêtes | 0 | 0 |  | -1 |  |  | 2 |  |
 | 32 | Un allié menace d'annexer le Groenland → Envoyer des moyens militaires symboliques | -0.2 | 0 |  |  |  |  | 2 |  |
 | 32 | Un allié menace d'annexer le Groenland → Négocier discrètement pour éviter les taxes | 0.1 | 0 |  | 1 |  |  | -1 |  |
@@ -607,18 +663,20 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 33 | Des mois d'attente pour passer le permis → Recruter beaucoup plus d'inspecteurs | -0.06 | 0 |  | 1 |  |  |  | 1 |
 | 33 | Des mois d'attente pour passer le permis → Laisser des examinateurs privés agréés | 0 | 0 |  |  |  | -1 |  | 1 |
 | 33 | Des mois d'attente pour passer le permis → Rappeler des inspecteurs retraités | -0.02 | 0 |  |  |  |  |  | 1 |
-| 33 | Des caméras qui repèrent seules les situations à risque → Rendre le dispositif définitif | -0.05 | 0 |  |  |  |  |  | 1 |
-| 33 | Des caméras qui repèrent seules les situations à risque → Prolonger l'essai avec une évaluation indépendante | -0.03 | 0 |  |  |  | 1 |  |  |
-| 33 | Des caméras qui repèrent seules les situations à risque → Arrêter l'expérimentation | 0 | 0 |  |  |  |  |  |  |
+| 33 | Les voitures de fonction coûtent plus cher → Maintenir la réforme | 0.3 | 0 | -1 |  | -1 |  |  |  |
+| 33 | Les voitures de fonction coûtent plus cher → Revenir à l'ancien calcul | -0.3 | 0 | 1 |  |  |  |  |  |
+| 33 | Les voitures de fonction coûtent plus cher → Appliquer la hausse progressivement | 0.1 | 0 |  |  |  |  |  |  |
 | 34 | Une famille expulsée pour loyers impayés → Fonds pour payer les impayés avant l'expulsion | -0.1 | 0 |  |  |  | 2 |  |  |
 | 34 | Une famille expulsée pour loyers impayés → Garder les règles actuelles | 0.02 | 0 |  |  |  | -1 |  |  |
 | 34 | Une famille expulsée pour loyers impayés → Relogement obligatoire avant toute expulsion | -0.15 | 0 |  |  |  | 1 |  | 1 |
 | 34 | Fraudes aux aides à la rénovation et à la formation → Contrôles renforcés avant paiement | 0.3 | 0 |  |  |  | 1 |  | -1 |
 | 34 | Fraudes aux aides à la rénovation et à la formation → Interdire le démarchage pour ces aides | 0.1 | 0 |  |  |  | 1 |  |  |
 | 34 | Fraudes aux aides à la rénovation et à la formation → Supprimer les aides les plus fraudées | 1 | 0 |  | -1 | 1 |  |  |  |
-| 34 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Autoriser, volontariat et paiement double | 0.03 | 0 | 1 |  |  | -1 |  |  |
-| 34 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Laisser chaque branche négocier | 0 | 0 |  |  |  | 1 |  |  |
-| 34 | Ouvrir les boulangeries les jours fériés et le dimanche ? → Garder le repos commun | 0 | 0 | -1 |  |  | 1 |  |  |
+| 34 | L'Espagne et le Portugal plongés dans le noir → Envoyer à chaque foyer un guide pour tenir trois jours | -0.02 | 0 |  |  |  | 1 |  |  |
+| 34 | L'Espagne et le Portugal plongés dans le noir → Renforcer les lignes électriques avec l'Espagne | 0 | -0.1 |  |  |  |  | -1 | 1 |
+| 34 | L'Espagne et le Portugal plongés dans le noir → Équiper hôpitaux et mairies de groupes électrogènes | -0.05 | 0 |  |  |  |  |  | 1 |
+| 34 | L'Espagne et le Portugal plongés dans le noir → Ne rien changer, notre réseau est plus solide | 0 | 0 |  |  |  |  |  | -1 |
+| 34 | L'Espagne et le Portugal plongés dans le noir → Obliger les opérateurs à garder leurs antennes allumées | 0 | 0 | -1 |  |  |  |  | 1 |
 | 35 | Un pesticide interdit a contaminé les Antilles → Indemniser toutes les personnes malades | -0.15 | 0 |  |  |  | 2 |  |  |
 | 35 | Un pesticide interdit a contaminé les Antilles → Tester gratuitement les habitants et chercher à dépolluer | -0.05 | 0 |  |  |  |  |  | 1 |
 | 35 | Un pesticide interdit a contaminé les Antilles → Faire payer les fabricants et vendeurs du pesticide | 0.03 | 0 |  |  |  | 1 |  |  |
@@ -629,9 +687,11 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 35 | Des barrages contre le prix des courses → Ouvrir le marché à de nouveaux distributeurs | 0.05 | 0 | 1 | -1 |  |  |  |  |
 | 35 | Des barrages contre le prix des courses → Aider la production agricole locale | -0.08 | 0 |  | 1 |  |  | 1 |  |
 | 35 | Des barrages contre le prix des courses → Rétablir l'ordre et lever les barrages | 0.02 | 0 |  |  |  | -2 |  |  |
-| 35 | Relancer les barrages hydroélectriques → Grand plan de stations de pompage | -0.5 | 0 |  | 1 | -1 |  | 2 |  |
-| 35 | Relancer les barrages hydroélectriques → Moderniser sans nouveaux ouvrages | -0.1 | 0 |  |  | -1 |  |  |  |
-| 35 | Relancer les barrages hydroélectriques → Laisser investir les exploitants | 0 | 0 |  |  |  |  |  |  |
+| 35 | Des étudiants font la queue pour manger → Repas à 1 € pour tous les étudiants | -0.05 | 0 |  |  |  | 1 |  | 1 |
+| 35 | Des étudiants font la queue pour manger → Repas à 1 € seulement pour les boursiers et précaires | -0.015 | 0 |  |  |  | 1 |  |  |
+| 35 | Des étudiants font la queue pour manger → Augmenter les bourses plutôt que subventionner les repas | -0.08 | 0 |  |  |  | 1 |  |  |
+| 35 | Des étudiants font la queue pour manger → Laisser les associations distribuer l'aide alimentaire | -0.005 | 0 |  |  |  | -1 |  |  |
+| 35 | Des étudiants font la queue pour manger → Faire payer plus cher les étudiants venus hors d'Europe | 0.05 | 0 |  |  |  | -1 |  | 1 |
 | 35 | Deux ans d'attente pour être jugé aux prud'hommes → Recruter greffiers et juges | -0.3 | 0 |  |  |  |  |  | 2 |
 | 35 | Deux ans d'attente pour être jugé aux prud'hommes → Médiation obligatoire avant le procès | 0 | 0 |  |  |  | -1 |  | 1 |
 | 35 | Deux ans d'attente pour être jugé aux prud'hommes → Audiences et dossiers numériques | -0.1 | 0 |  |  |  |  |  | 1 |
@@ -644,9 +704,9 @@ Comparaison des réformes entre elles avec le barème ci-dessus. Les ordres de g
 | 36 | Payer sans passer par des entreprises américaines → Payer impôts et aides via la solution européenne | -0.05 | 0 |  |  |  |  | 2 |  |
 | 36 | Payer sans passer par des entreprises américaines → Soutenir l'euro numérique de la BCE | 0 | 0 |  |  |  | -1 | 2 |  |
 | 36 | Payer sans passer par des entreprises américaines → Laisser le marché choisir | 0 | 0 |  |  |  |  | -1 |  |
-| 36 | La canicule a tué des centaines de milliers de poules → Aider à climatiser et ventiler les poulaillers | -0.05 | 0 |  | 1 | 1 |  |  |  |
-| 36 | La canicule a tué des centaines de milliers de poules → Importer des œufs pour faire baisser les prix | 0 | 0 | 1 |  |  |  | -1 |  |
-| 36 | La canicule a tué des centaines de milliers de poules → Laisser le marché s'ajuster | 0 | 0 | -1 |  |  |  |  |  |
+| 36 | Les téléphones rangés dans des casiers au collège → Généraliser avec des casiers payés par l'État | -0.05 | 0 |  |  |  | 1 |  | 1 |
+| 36 | Les téléphones rangés dans des casiers au collège → Laisser chaque collège décider | 0 | 0 |  |  |  | -1 |  |  |
+| 36 | Les téléphones rangés dans des casiers au collège → Interdire aussi le portable au lycée | -0.05 | 0 |  |  |  | -1 |  | 1 |
 | 37 | La justice arrête une autoroute à moitié construite → Finir l'autoroute après l'appel | -0.05 | 0 |  | 1 | 1 |  |  |  |
 | 37 | La justice arrête une autoroute à moitié construite → Abandonner et renaturer le tracé | -0.4 | 0 |  | -1 | -1 |  |  |  |
 | 37 | La justice arrête une autoroute à moitié construite → Transformer le tracé en route nationale sans péage | -0.1 | 0 | 1 |  |  |  |  |  |

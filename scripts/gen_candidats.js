@@ -63,7 +63,7 @@ c('labib','Selma Labib','NPA-Révolutionnaires','declare','rupture_gauche',null,
 [['Expropriation des grands groupes énergétiques','Énergie'],['SMIC à 2 000 € nets, retraite à 60 ans','Salaires'],['Retrait de l\'OTAN','Défense'],['Expropriation sans indemnité des banques','Finances'],['Gratuité des transports collectifs','Transports']],
 {eco:[-2,'Expropriations'],soc:[-2,'Désarmement de la police'],eu:[1,'Rupture avec l\'UE'],env:[-1,'Planification écologique']},
 {salaires:[-2,'SMIC 2 000 €'],retraites:[-2,'Retraite à 60 ans'],immigration:[-2,'Régularisation immédiate'],transports:[-2,'Gratuité'],defense:[2,'Retrait de l\'OTAN']}),
-c('ruffin','François Ruffin','Debout !','declare','gauche_sociale',null,'candidat',
+c('ruffin','François Ruffin','Debout ! (retrait de la course annoncé le 21/11/2026)','retire','gauche_sociale',null,'candidat',
 [['Planification écologique sans « écologie punitive »','Énergie'],['Protectionnisme écologique et social aux frontières','UE'],['SMIC à 1 700 € nets, écarts de salaires de 1 à 20','Salaires'],['Rétablissement de l\'ISF, aides aux entreprises conditionnées','Fiscalité'],['Prix planchers agricoles, blocage du libre-échange agricole','Agriculture']],
 {eco:[-2,'ISF, SMIC 1 700 €'],soc:[-1,'Régularisations ciblées et moyens de police'],eu:[1,'Protectionnisme aux frontières'],env:[0,'Écologie non punitive']},
 {energie:[0,'Pas d\'écologie punitive'],europe:[1,'Protectionnisme'],salaires:[-2,'SMIC 1 700 €'],immigration:[-1,'Régularisation métiers en tension'],agriculture:[-1,'Prix planchers'],fiscalite:[-2,'ISF'],logement:[-1,'Encadrement des loyers']}),
@@ -118,12 +118,22 @@ c('becht','Olivier Becht','Agir / Renaissance','declare','centre',null,'candidat
 c('markovic','Mira Markovic','Parti animaliste','declare','ecologie',null,'parti',
 [['Moins d\'émissions liées à l\'élevage industriel','Énergie'],['PAC sans subventions à l\'élevage intensif','UE'],['Sortie de l\'élevage intensif et des cages','Agriculture'],['Ministère de la protection animale','Institutions']],
 {eco:null,soc:null,eu:null,env:[-1,'Transition alimentaire']},
-{agriculture:[-2,'Sortie de l\'élevage intensif']})
+{agriculture:[-2,'Sortie de l\'élevage intensif']}),
+c('de_villepin','Dominique de Villepin','Candidat sans étiquette (candidature déclarée le 20/11/2026)','declare','centre',null,'candidat',
+[['Loi organique pour repasser sous 3 % de déficit en 2031','Fiscalité'],['Retraites : aucune réforme sans consultation, puis référendum prévu en avril 2028','Retraites'],['Livre blanc de l\'immigration avec convention citoyenne, puis loi de programmation','Immigration'],['Droit de vote à 16 ans et vote obligatoire sans sanction','Institutions'],['Plan de soutien aux 11 millions d\'aidants et loi-cadre contre la pauvreté','Santé']],
+{eco:[1,'Trajectoire pour repasser sous 3 % de déficit en 2031'],soc:[0,'Consultation citoyenne avant les réformes sensibles'],eu:null,env:null},
+{fiscalite:[1,'Retour sous 3 % de déficit en 2031'],retraites:[0,'Consultation puis référendum'],immigration:[0,'Livre blanc puis loi de programmation']})
 ];
 var NUC=['attal','philippe','retailleau','lisnard','bertrand','zemmour','roussel','cazeneuve','glucksmann','dupont_aignan','philippot','becht','mikolajczak'];
 var SME=['le_pen','dupont_aignan','philippot','asselineau','polony'];
 var M={
  // Propositions de réforme (GAME.programs)
+ 'prog:vote_obligatoire':['de_villepin'],
+ 'prog:referendum_initiative_citoyenne':['melenchon','dupont_aignan','de_villepin'],
+ 'prog:cannabis_legal':['tondelier'],
+ 'prog:majorite_penale_16':['retailleau'],
+ 'prog:assouplir_sru':['lisnard'],
+ 'prog:aucun_nouvel_impot':['philippe'],
  'prog:smic_hausse':['melenchon','roussel','ruffin','glucksmann','arthaud','kazib','labib','philippot'],
  'prog:retraite_60':['kazib','labib','asselineau'],
  'prog:taxe_hauts_patrimoines':['melenchon','roussel','ruffin','tondelier','glucksmann'],
@@ -158,10 +168,11 @@ var M={
  'v25_beurre.e':['melenchon','roussel'],
  'v26_vigipirate.e':['bertrand','dupont_aignan']
 };
+(function(){var v=L.filter(function(x){return x.id==='de_villepin';})[0];v.idees.forEach(function(i){i.source='lcp';});var r=L.filter(function(x){return x.id==='retailleau';})[0];r.idees.push({texte:'Réduire les aides sociales accessibles aux étrangers (13 mesures publiées en novembre)',source:'presse',secteur_dossier:'Immigration'});})();
 var out={
- maj:'2026-11-21',
+ maj:'2026-12-02',
  avertissement:'Indicatif : ne remplace pas la lecture des programmes. Positions estimées à partir des fiches sources, sur les axes du jeu.',
- sources:{dossier:'Dossier présidentielle 2027 au 20/11/2026 (fiches par candidat, compilées d\'après Poligraph, Fondation IFRAP, LCP, Public Sénat, vie-publique.fr)',ifop:'Baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, publié le 18/11/2026 (fourchettes selon les scénarios ; relayé par La Libre Belgique)'},
+ sources:{lcp:'LCP, « Que retenir des 258 propositions du programme de Dominique de Villepin ? » (20/11/2026)',presse:'Programmes publiés par les candidats, suivi de presidentielle-ia.org au 16/11/2026 (Retailleau : 13 mesures publiées les 12 et 13/11/2026)',dossier:'Dossier présidentielle 2027 au 20/11/2026 (fiches par candidat, compilées d\'après Poligraph, Fondation IFRAP, LCP, Public Sénat, vie-publique.fr)',ifop:'Baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, publié le 18/11/2026 (fourchettes selon les scénarios ; relayé par La Libre Belgique)'},
  sondage_source:'ifop',
  tri:'Candidats mesurés : par niveau dans le baromètre (milieu de fourchette). Puis non mesurés, groupés par proximité d\'idées.',
  familles:{rupture_gauche:'Rupture et gauche radicale',gauche_sociale:'Gauche sociale',ecologie:'Écologie',social_democratie:'Social-démocratie',centre:'Centre et libéraux',droite:'Droite',nationaux:'Nationaux et souverainistes',transversal:'Hors clivage'},

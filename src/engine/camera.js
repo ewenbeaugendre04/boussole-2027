@@ -147,11 +147,13 @@ function clearFx(){
   });
   SCENE = { occ:[], labs:[], live:[] };
 }
+var STAY_SEEN = new WeakSet(), STAY_INIT = false; /* STAY_INIT : au chargement, rien ne s'anime */
 function restoreStays(){
   var l = $('stayl'); l.innerHTML = ''; $('labl').innerHTML = '';
   SCENE = { occ:[], labs:[], live:[] };
   var saveCam = CAM; CAM = { z:1, tx:0, ty:0 };
-  arr(S && S.stays).forEach(function(s){ spawnFx(s.fx, l, { still:true, k:s.k || VBK * 1.2 * 1.45, labPx:12 }).els.forEach(function(el){ el._stay = s; }); });
+  arr(S && S.stays).forEach(function(s){ var neuf = STAY_INIT && !STAY_SEEN.has(s); STAY_SEEN.add(s); spawnFx(s.fx, l, { still:true, k:s.k || VBK * 1.2 * 1.45, labPx:12 }).els.forEach(function(el){ el._stay = s; var b = el.firstChild; if(neuf && b && b.classList){ b.classList.add('a-appear'); b.style.animationDelay = '.7s'; b.style.opacity = '0'; } }); }); /* un nouveau bâtiment apparaît en douceur, pas d'un coup derrière la carte */
+  STAY_INIT = true;
   CAM = saveCam;
   SCENE = { occ:[], labs:[], live:[] };
 }

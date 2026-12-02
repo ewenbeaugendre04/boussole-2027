@@ -68,7 +68,7 @@ function openCandFiche(id){
   var src = CAND.sources;
   var sects = arr(G.sectors).filter(function(s){ return c.secteurs[s.id]; });
   var html = '<h2 class="ctitle" style="margin-top:2px">' + esc(c.nom) + '</h2>' +
-    '<div class="meta">' + esc(c.parti) + ' · ' + (c.statut === 'declare' ? 'candidature déclarée' : 'candidature pressentie') + '</div>' +
+    '<div class="meta">' + esc(c.parti) + ' · ' + (c.statut === 'declare' ? 'candidature déclarée' : c.statut === 'retire' ? 'a renoncé à se présenter' : 'candidature pressentie') + '</div>' +
     '<p class="cd-orig">Contenu tiré du ' + esc(CAND.origine[c.programme_origine] || '') + '.' +
     (c.sondage ? ' Baromètre du 18/11/2026 : ' + esc(c.sondage[0] === c.sondage[1] ? c.sondage[0] + ' %' : c.sondage[0] + ' à ' + c.sondage[1] + ' %') + '.' : '') + '</p>' +
     '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
@@ -80,7 +80,7 @@ function openCandFiche(id){
 }
 function openCandidats(){
   var fam = CAND.familles, mes = CAND.liste.filter(function(c){ return c.sondage; }), autres = CAND.liste.filter(function(c){ return !c.sondage; });
-  function row(c){ return '<li><button class="cd-row pressable" data-cand="' + esc(c.id) + '"><b>' + esc(c.nom) + '</b><small>' + esc(c.parti) + (c.statut === 'declare' ? '' : ' · pressenti') + '</small></button></li>'; }
+  function row(c){ return '<li><button class="cd-row pressable" data-cand="' + esc(c.id) + '"><b>' + esc(c.nom) + '</b><small>' + esc(c.parti) + (c.statut === 'declare' ? '' : c.statut === 'retire' ? ' · retiré' : ' · pressenti') + '</small></button></li>'; }
   var groups = Object.keys(fam).map(function(f){ var l = autres.filter(function(c){ return c.famille === f; }); return l.length ? '<div class="cd-fam">' + esc(fam[f]) + '</div><ul class="cd-list">' + l.map(row).join('') + '</ul>' : ''; }).join('');
   var html = '<h2 class="ctitle" style="margin-top:2px">Candidats</h2>' +
     '<p class="muted" style="margin:0 0 6px">' + esc(CAND.tri) + '</p>' +
