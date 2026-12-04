@@ -389,14 +389,14 @@ details.ctx p{margin:0;padding:0 12px 11px;font-size:14px;color:var(--ink-2)}
 .depth input[type=range]:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
 .depth-l{display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;color:var(--ink-2)}
 .depth small{display:block;margin-top:6px;font-size:13px;color:var(--ink-2);line-height:1.3;min-height:34px}
-/* Pic */
+/* Cap (mascotte) */
 .pic-intro{display:flex;align-items:flex-end;gap:8px;margin-bottom:4px}
-.pic-intro img{width:78px;flex:none}
+.pic-intro img{width:108px;flex:none}
 .pic-intro .g-bulle{flex:1;background:var(--paper-2);border-radius:18px 18px 18px 4px;padding:10px 12px;box-shadow:0 3px 0 var(--tranche);position:relative}
 .pic-intro .g-bulle b{font-size:15.5px;font-weight:900}.pic-intro .g-bulle p{margin:4px 0 0;font-size:14px;line-height:1.4;color:var(--ink-2)}
 #pic{position:fixed;left:10px;right:10px;bottom:calc(112px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:flex-end;gap:6px;animation:picIn .35s ease-out;pointer-events:none}
 #pic>*{pointer-events:auto}
-#pic img{width:70px;flex:none}
+#pic img{width:98px;flex:none}
 #pic .g-bulle{flex:1;background:var(--paper);border:2.5px solid var(--line);border-radius:18px 18px 18px 4px;padding:10px 12px;box-shadow:0 4px 0 var(--tranche);position:relative}
 #pic .g-bulle b{font-size:15px;font-weight:900}#pic .g-bulle p{margin:3px 0 8px;font-size:13.5px;line-height:1.4;color:var(--ink-2)}
 #pic .btn{padding:6px 12px;font-size:14px}
