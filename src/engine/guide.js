@@ -17,7 +17,7 @@ function openGuide(after){
   var i = 0;
   function draw(){
     var g = GUIDE[i], last = i === GUIDE.length - 1;
-    var html = '<div class="guide"><div class="g-scene"><img class="g-cap" src="' + SPR_DIR + 'mascotte.webp" alt="Cap, le coq">' +
+    var html = '<div class="guide"><div class="g-scene"><img class="g-cap" src="' + SPR_DIR + 'mascotte.png" alt="Cap, le coq">' +
       '<div class="g-bulle"><b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p></div></div>' +
       '<p class="g-hint">Touchez la bulle ou glissez pour continuer</p><div class="g-dots">' + GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('') + '</div>' +
       '<div class="g-btns">' + (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
@@ -99,7 +99,7 @@ function picTip(){
   if(!t || S.pics.indexOf(wk) >= 0 || document.getElementById('pic')) return;
   S.pics.push(wk); save();
   var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
-  d.innerHTML = '<img src="' + SPR_DIR + 'mascotte.webp" alt=""><div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
+  d.innerHTML = '<img src="' + SPR_DIR + 'mascotte.png" alt=""><div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
   document.body.appendChild(d);
   d.querySelector('#picOk').onclick = function(){ d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); };
 }
