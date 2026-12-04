@@ -169,3 +169,10 @@
 - Candidats : Villepin ajouté (programme du 20/11), Ruffin « retiré » (21/11), Retailleau +13 mesures, matrice : 6 propositions rattachées à des candidats documentés. `node scripts/gen_candidats.js src/data/candidats.js` puis `node scripts/matrice.js`.
 - Bug corrigé : un bâtiment restant sur la carte après une situation apparaissait d'un coup derrière la carte de réponse ; il apparaît maintenant en douceur après 0,7 s (camera.js, restoreStays). Non vérifié à l'écran.
 - À faire : ajouter 1 ou 2 semaines (41-42) avec un rappel chacune pour avancer les grands sujets ; vérifier le bug ci-dessus sur iPhone ; relire les sources des 20 propositions de novembre.
+
+## Session du 04/12 — premier démarrage
+- Nouvel écran d'intro (`showIntro` dans launch.js) : contexte, neutralité, infos vérifiées/à jour, bénéfice (culture G + positionnement). Puis choix du niveau.
+- Interrupteur « Jeu rapide » sur l'écran du niveau (`S.fast`, défaut off) ; réglable aussi dans les réglages (« Rythme » Complet/Rapide).
+- Mode rapide : texte de la situation = 1re phrase (`shortText`, ≤150 car.), « La situation réelle » dans un menu déroulant replié. Sans l'interrupteur : tout reste comme avant.
+- Candidats : une seule liste alphabétique (nom de famille), mêmes rubriques pour tous, plus de tri par sondage ni par proximité.
+- À vérifier sur iPhone : interrupteur, écran d'intro. À faire : relire les textes « courts » (coupe automatique à la 1re phrase).

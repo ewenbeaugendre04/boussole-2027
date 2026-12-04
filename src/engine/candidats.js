@@ -79,14 +79,11 @@ function openCandFiche(id){
   candBindRows(openCard(html, { label:'Fiche candidat' }));
 }
 function openCandidats(){
-  var fam = CAND.familles, mes = CAND.liste.filter(function(c){ return c.sondage; }), autres = CAND.liste.filter(function(c){ return !c.sondage; });
   function row(c){ return '<li><button class="cd-row pressable" data-cand="' + esc(c.id) + '"><b>' + esc(c.nom) + '</b><small>' + esc(c.parti) + (c.statut === 'declare' ? '' : c.statut === 'retire' ? ' · retiré' : ' · pressenti') + '</small></button></li>'; }
-  var groups = Object.keys(fam).map(function(f){ var l = autres.filter(function(c){ return c.famille === f; }); return l.length ? '<div class="cd-fam">' + esc(fam[f]) + '</div><ul class="cd-list">' + l.map(row).join('') + '</ul>' : ''; }).join('');
   var html = '<h2 class="ctitle" style="margin-top:2px">Candidats</h2>' +
-    '<p class="muted" style="margin:0 0 6px">' + esc(CAND.tri) + '</p>' +
-    '<div class="sec-h">Mesurés dans le baromètre du 18/11/2026</div><ul class="cd-list">' + mes.map(row).join('') + '</ul>' +
-    '<div class="sec-h">Autres candidatures</div>' + groups +
-    '<p class="cd-src">Sondage : ' + esc(CAND.sources.ifop) + '.</p>' + candNote();
+    '<p class="muted" style="margin:0 0 8px;font-size:13.5px">Tous les candidats sont présentés de la même façon : même ordre alphabétique, mêmes rubriques, mêmes sources.</p>' +
+    '<ul class="cd-list">' + CAND.liste.slice().sort(function(a, b){ var n = function(c){ return c.nom.split(' ').pop().toLowerCase(); }; return n(a).localeCompare(n(b), 'fr'); }).map(row).join('') + '</ul>' +
+    candNote();
   candBindRows(openCard(html, { label:'Candidats' }));
 }
 /* ---------- Branchements discrets ---------- */

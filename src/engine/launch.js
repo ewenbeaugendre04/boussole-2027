@@ -29,16 +29,23 @@ function showTitle(){
   var s = screen(html, 'title');
   var c = s.querySelector('#btnContinue');
   if(c) c.addEventListener('click', function(){ snd('tap'); S = saved; hideScreen(function(){ if(!saved.finished) showNews(function(){ enterGame(false); }); else enterGame(false); }); });
-  s.querySelector('#btnNew').addEventListener('click', function(){ snd('tap'); hideScreen(showLevel); });
+  s.querySelector('#btnNew').addEventListener('click', function(){ snd('tap'); hideScreen(showIntro); });
+}
+function showIntro(){
+  var pts = [['Le contexte', 'Une élection présidentielle approche. Ici, vous gouvernez une année et vous tranchez de vraies questions.'], ['Des infos neutres', 'Aucun parti, aucun candidat dans le jeu. Tous les programmes sont traités de la même façon.'], ['Vérifiées et à jour', 'Chiffres sourcés, relus et mis à jour avec l\'actualité.'], ['Ce que vous y gagnez', 'De la culture générale, et une idée claire de vos priorités.']];
+  var html = '<h2 class="lvq">Avant de commencer</h2>' + pts.map(function(p){ return '<div class="intro-li"><i aria-hidden="true"></i><div><b>' + p[0] + '</b><span>' + p[1] + '</span></div></div>'; }).join('') + '<button class="btn brass pressable" id="btnIntro" style="margin-top:18px" data-autofocus>C\'est parti</button>';
+  var s = screen(html, 'intro');
+  s.querySelector('#btnIntro').addEventListener('click', function(){ snd('tap'); hideScreen(showLevel); });
 }
 function showLevel(){
   var opts = [[1, 'De loin', 'Je découvre, explique-moi simplement.'], [2, 'Un peu', 'Je suis l\'actu de temps en temps.'], [3, 'De près', 'Donne-moi les détails et les vrais termes.']];
   var html = '<h2 class="lvq">La politique, vous suivez ça comment ?</h2><p class="muted" style="margin:0 0 4px;font-size:14px">On adapte les textes du jeu. Vous pourrez changer dans les réglages.</p>' +
+    '<label class="fastsw"><span><b>Jeu rapide</b><small>Textes plus courts, la situation réelle dans un menu déroulant.</small></span><input type="checkbox" role="switch" id="fastSw"><i aria-hidden="true"></i></label>' +
     opts.map(function(o){ return '<button class="lvl pressable" data-lvl="' + o[0] + '"><span class="dots" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="' + (k <= o[0] ? 'f' : '') + '" style="height:' + (8 + k * 6) + 'px"></i>'; }).join('') + '</span><span><b>' + o[1] + '</b><span>' + o[2] + '</span></span></button>'; }).join('');
   var s = screen(html, 'level');
   s.querySelectorAll('.lvl').forEach(function(b){ b.addEventListener('click', function(){
     snd('tap'); vibe(8);
-    S = freshState(+b.getAttribute('data-lvl')); save();
+    S = freshState(+b.getAttribute('data-lvl')); S.fast = !!s.querySelector('#fastSw').checked; save();
     hideScreen(function(){ showNews(function(){ enterGame(true); }); });
   }); });
 }

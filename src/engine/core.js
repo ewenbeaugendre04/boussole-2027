@@ -64,6 +64,9 @@ function fetchStore(k){ try{ var s = localStorage.getItem(k); return s ? JSON.pa
 function dropStore(k){ try{ localStorage.removeItem(k); }catch(e){} }
 function sectorLabel(id){ return (SECT[id] && SECT[id].label) || id || 'Divers'; }
 function regionLabel(id){ return (REG[id] && REG[id].label) || ''; }
+function isFast(){ return !!(S && S.fast); }
+/* mode rapide : une seule phrase courte, sans perdre l'information de base */
+function shortText(t){ t = String(t || ''); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t; if(s.length > 150) s = s.slice(0, 147).replace(/\s+\S*$/, '') + '…'; return s; }
 function levelMode(){ var m = G.levels && (G.levels[S.level] || G.levels[String(S.level)]); return m || (S.level >= 3 ? 'expert' : 'simple'); }
 function evText(ev){ return levelMode() === 'expert' ? (ev.expert || ev.simple || ev.text || '') : (ev.simple || ev.expert || ev.text || ''); }
 function choiceLabel(ch){ if(ch && ch.parts) return ch.parts.map(choiceLabel).join(' + '); var m = levelMode(); return (m === 'expert' ? (ch.label_expert || ch.label) : (ch.label_simple || ch.label)) || ''; }
