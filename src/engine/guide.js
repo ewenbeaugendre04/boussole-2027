@@ -1,12 +1,12 @@
 'use strict';
 /* =========================================================
-   Guide de départ (présenté par « Cap », une chouette mascotte (pas de personnage humain))
+   Guide de départ (présenté par « Pic », un hérisson mascotte (pas de personnage humain))
    + pages légales : conditions d'utilisation, confidentialité, publicité, mentions.
    Affiché une fois au premier lancement, puis accessible depuis le menu.
    ========================================================= */
-var GUIDE_KEY = 'boussole27_guide_vu';
+var GUIDE_KEY = 'boussole27_guide_vu2';
 var GUIDE = [
-  ['Bonjour, je suis Cap !', 'Vous êtes aux commandes du pays jusqu\'aux prochaines élections. Chaque semaine, des situations inspirées de faits réels arrivent sur la carte : à vous de décider.'],
+  ['Bonjour, je suis Pic !', 'Vous êtes aux commandes du pays jusqu\'aux prochaines élections. Chaque semaine, des situations inspirées de faits réels arrivent sur la carte : à vous de décider.'],
   ['Vos décisions ont des effets', 'Budget, dette, emploi, pouvoir d\'achat, climat… Chaque choix fait bouger les jauges. Les vrais résultats arrivent parfois quelques semaines plus tard, comme dans la réalité.'],
   ['Découvrir vos orientations', 'Au fil des semaines, « Mon orientation » montre vos tendances, secteur par secteur. Le but : mieux comprendre les enjeux et vos propres priorités, pas vous dire pour qui voter.'],
   ['Une application neutre', 'Aucun parti, aucune couleur politique dans le jeu. Les propositions viennent de tout l\'éventail politique et chaque chiffre est sourcé. Le dossier des candidats est indicatif.'],
@@ -17,7 +17,7 @@ function openGuide(after){
   var i = 0;
   function draw(){
     var g = GUIDE[i], last = i === GUIDE.length - 1;
-    var html = '<div class="guide"><div class="g-scene"><img class="g-cap" src="' + SPR_DIR + 'mascotte.webp" alt="Cap, la mascotte">' +
+    var html = '<div class="guide"><div class="g-scene"><img class="g-cap" src="' + SPR_DIR + 'mascotte.webp" alt="Pic, le hérisson">' +
       '<div class="g-bulle"><b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p></div></div>' +
       '<p class="g-hint">Touchez la bulle ou glissez pour continuer</p><div class="g-dots">' + GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('') + '</div>' +
       '<div class="g-btns">' + (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
@@ -81,3 +81,25 @@ function openLegal(k, after){
     box.addEventListener('click', function(e){ var a = e.target.closest('[data-lg]'); if(a){ e.preventDefault(); closeCard(true); openLegal(a.getAttribute('data-lg')); } });
   };
 })();
+
+/* ---------- Pic repasse de temps en temps (une astuce par semaine choisie, une seule fois) ---------- */
+var PIC_TIPS = {
+  2: ['Une ancienne décision revient', 'Certaines situations rappellent un choix passé : ses effets se font sentir avec le temps, comme dans la réalité.'],
+  3: ['Touchez les repères', 'Chaque pastille sur la carte est une situation. Touchez-la pour la lire, puis choisissez une réponse.'],
+  5: ['Votre orientation', 'Le bouton « Mon orientation » résume vos tendances, secteur par secteur. C\'est un repère, pas une consigne de vote.'],
+  8: ['Les propositions', 'Le bouton « Propositions » regroupe des mesures venues de tout l\'éventail politique, toutes présentées de la même façon.'],
+  12: ['Le budget', 'Chaque décision coûte ou rapporte. Surveillez le déficit et la dette en haut de l\'écran.'],
+  17: ['Les candidats', 'Dans « Mon orientation », vous pouvez comparer vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
+  24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : l\'essentiel ou plus de détails.'],
+  32: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
+};
+function picTip(){
+  if(!S || typeof document === 'undefined') return;
+  var wk = (S.dayIdx || 0) + 1, t = PIC_TIPS[wk]; S.pics = S.pics || [];
+  if(!t || S.pics.indexOf(wk) >= 0 || document.getElementById('pic')) return;
+  S.pics.push(wk); save();
+  var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
+  d.innerHTML = '<img src="' + SPR_DIR + 'mascotte.webp" alt=""><div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Pic</button></div>';
+  document.body.appendChild(d);
+  d.querySelector('#picOk').onclick = function(){ d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); };
+}

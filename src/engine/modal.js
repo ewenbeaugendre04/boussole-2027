@@ -220,7 +220,7 @@ function openEvent(ev){
   applyRecall(ev);
   var html = '<div class="chead">' + medal(ev.sector, major ? 'major' : '') + '<div class="meta"><b>' + (major ? 'Événement majeur' : 'Au quotidien') + '</b><br>' + esc(regionLabel(ev.region) || 'Tout le pays') + ', ' + esc(sectorLabel(ev.sector)) + '</div></div>' + recallHtml(ev) +
     '<h2 class="ctitle">' + esc(ev.title) + '</h2><p class="ctext">' + esc(isFast() ? shortText(evText(ev)) : evText(ev)) + '</p>' + (isFast() && ev.real && (ev.real.fact || ev.real.date) ? '<details class="ctx realdd"><summary>La situation réelle</summary>' + realHtml(ev.real) + '</details>' : realHtml(ev.real)) +
-    (ev.context ? '<details class="ctx"><summary>Ce qu\'il faut savoir</summary><p>' + esc(ev.context) + '</p></details>' : '') +
+    (ev.context ? '<details class="ctx"' + (depthOf() === 2 ? ' open' : '') + '><summary>Ce qu\'il faut savoir</summary><p>' + esc(ev.context) + '</p></details>' : '') +
     (G ? '<div class="mhint"><span class="mh-k">Deux décisions</span>Choisissez une réponse pour le court terme, puis une pour le long terme.</div>' : '') +
     '<div class="choices" role="list">' + vis.map(function(ch, i){
       var pk = false, gh = '';

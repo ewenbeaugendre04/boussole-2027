@@ -21,7 +21,7 @@ function startDayView(intro){
   showDayTitle(fresh.ids.length, function(){ S.introShown = S.dayIdx;
     var rn = arr(S.reformNews); S.reformNews = [];
     rn.forEach(function(x, i){ setTimeout(function(){ if(typeof x === 'string') toast('<b>Réforme adoptée :</b>&nbsp;' + esc(x), 3200); else announce('Réforme adoptée', x.label, x, 4400); }, 200 + i * 4700); });
-    save(); renderDock(); renderLaunch(); maybeUnlock(); });
+    save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900); });
 }
 function revealNotes(){
   var ids = [], changed = {};

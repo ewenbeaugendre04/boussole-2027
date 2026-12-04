@@ -177,3 +177,5 @@
 - Candidats : une seule liste alphabétique (nom de famille), mêmes rubriques pour tous, plus de tri par sondage ni par proximité.
 - À vérifier sur iPhone : interrupteur, écran d'intro. À faire : relire les textes « courts » (coupe automatique à la 1re phrase).
 - Équité du calcul « candidats proches » (candProches) : couverture minimale de 60 % des axes comparables, égalités (<0,05) toutes affichées, tri alphabétique, nombre d'axes comparés visible, note explicative. Les sondages n'entrent jamais dans le calcul.
+- « Jeu rapide » remplacé par un vrai curseur « Envie d'en savoir plus ? » (S.depth : 0 L'essentiel / 1 Équilibré = comme avant / 2 Plus de culture = tout déplié), aussi dans les réglages (ligne « Culture »). `depthOf()` dans core.js (ancien S.fast toujours lu).
+- Nouvelle mascotte : Pic, hérisson à la sacoche et à la boussole (remplace la chouette Cap ; fichier assets/sprites/mascotte.webp, couleurs chaudes, sans bleu). Elle présente l'intro, le guide (clé `boussole27_guide_vu2` : tout le monde le revoit une fois) et repasse via `picTip()` aux semaines 2, 3, 5, 8, 12, 17, 24, 32 (une fois chacune, `S.pics`). Textes dans `PIC_TIPS` (guide.js).
