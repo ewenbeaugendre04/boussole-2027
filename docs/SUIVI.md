@@ -176,3 +176,4 @@
 - Mode rapide : texte de la situation = 1re phrase (`shortText`, ≤150 car.), « La situation réelle » dans un menu déroulant replié. Sans l'interrupteur : tout reste comme avant.
 - Candidats : une seule liste alphabétique (nom de famille), mêmes rubriques pour tous, plus de tri par sondage ni par proximité.
 - À vérifier sur iPhone : interrupteur, écran d'intro. À faire : relire les textes « courts » (coupe automatique à la 1re phrase).
+- Équité du calcul « candidats proches » (candProches) : couverture minimale de 60 % des axes comparables, égalités (<0,05) toutes affichées, tri alphabétique, nombre d'axes comparés visible, note explicative. Les sondages n'entrent jamais dans le calcul.

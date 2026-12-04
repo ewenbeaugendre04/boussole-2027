@@ -25,14 +25,21 @@ function candDist(c, ax, sector){
   return n ? { d:s / n, n:n } : null;
 }
 function candProches(ax, sector, max){
-  return CAND.liste.map(function(c){ var r = candDist(c, ax, sector); return r ? { c:c, d:r.d, n:r.n } : null; })
-    .filter(Boolean).sort(function(a, b){ return a.d - b.d || a.c.nom.localeCompare(b.c.nom); }).slice(0, max || 5);
+  /* Équité : (1) même base de comparaison : on écarte les candidats dont les positions connues couvrent moins de 60 % des axes comparables ;
+     (2) aucun départage arbitraire : tous les candidats à égalité (écart < 0,05) avec le dernier de la liste y figurent ; (3) ordre alphabétique en cas d'égalité. */
+  var all = CAND.liste.map(function(c){ var r = candDist(c, ax, sector); return r ? { c:c, d:r.d, n:r.n } : null; }).filter(Boolean);
+  if(!all.length) return [];
+  var top = Math.max.apply(null, all.map(function(r){ return r.n; })), min = Math.max(1, Math.ceil(top * .6));
+  var l = all.filter(function(r){ return r.n >= min; }).sort(function(a, b){ return a.d - b.d || a.c.nom.localeCompare(b.c.nom, 'fr'); });
+  max = max || 5; if(l.length <= max) return l;
+  var lim = l[max - 1].d + .05;
+  return l.filter(function(r, i){ return i < max || r.d <= lim; });
 }
 function candProxText(d){ return d < .5 ? 'très proche' : d < 1 ? 'proche' : d < 1.6 ? 'assez éloigné' : 'éloigné'; }
 function candListHtml(list){
   if(!list.length) return '<p class="muted">Pas encore assez de choix, ou pas de position connue des candidats ici.</p>';
   return '<ul class="cd-list">' + list.map(function(r){
-    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · écart ' + (Math.round(r.d * 10) / 10).toString().replace('.', ',') + ' sur 4</small></button></li>';
+    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · écart ' + (Math.round(r.d * 10) / 10).toString().replace('.', ',') + ' sur 4 · ' + r.n + ' axe' + (r.n > 1 ? 's' : '') + '</small></button></li>';
   }).join('') + '</ul>';
 }
 function candBindRows(card){
@@ -53,7 +60,7 @@ function openCandGlobal(){
   var o = orientation();
   var html = '<h2 class="ctitle" style="margin-top:2px">Candidats proches de vos choix</h2>' +
     '<p class="muted" style="margin:0 0 8px">Sur l\'ensemble des axes, d\'après toutes vos décisions.</p>' +
-    candListHtml(candProches(o.glob, null, 5)) + candNote() +
+    candListHtml(candProches(o.glob, null, 5)) + '<p class="cd-note">Calcul identique pour tous : écart moyen sur les axes où vous avez fait des choix, sans tenir compte des sondages ni de la notoriété. Les égalités sont toutes affichées, par ordre alphabétique.</p>' + candNote() +
     '<button class="btn wide pressable" data-cand-all>Voir toutes les fiches candidats</button>';
   candBindRows(openCard(html, { label:'Candidats proches' }));
 }
