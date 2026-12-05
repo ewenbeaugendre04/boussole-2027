@@ -45,7 +45,25 @@ function renderPins(popIds){
   items.sort(function(a, b){ return a.y - b.y; });
   pinsG.innerHTML = items.map(function(i){ return i.s; }).join('');
   if(popIds) popIds.forEach(function(id, k){ var el = pinsG.querySelector('[data-id="' + cssEsc(id) + '"]'); if(el){ el.classList.add('pop'); el.style.animationDelay = (k * .12) + 's'; } });
-  renderTray(); renderQuests();
+  spreadPins(); renderTray(); renderQuests();
+}
+/* écarte les drapeaux qui se chevauchent à l'écran (plusieurs situations dans la même région) */
+function spreadPins(){
+  var els = [].slice.call(pinsG.querySelectorAll('.pin')), z = (typeof CAM !== 'undefined' && CAM.z) || 1;
+  if(els.length < 2) return;
+  for(var it = 0; it < 12; it++){
+    var R = els.map(function(e){ return e.getBoundingClientRect(); }), moved = false;
+    for(var i = 0; i < els.length && !moved; i++) for(var j = i + 1; j < els.length; j++){
+      var a = R[i], b = R[j]; if(!a.width || !b.width) return;
+      var w = Math.min(a.right, b.right) - Math.max(a.left, b.left), h = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+      if(w > 5 && h > 5){
+        var horiz = w <= h, d = ((horiz ? w : h) + 3) / 2 / z, pr = horiz ? 'left' : 'top';
+        var sg = horiz ? ((a.left + a.right) <= (b.left + b.right) ? -1 : 1) : ((a.top + a.bottom) <= (b.top + b.bottom) ? -1 : 1);
+        els[i].style[pr] = (parseFloat(els[i].style[pr]) + sg * d) + 'px'; els[j].style[pr] = (parseFloat(els[j].style[pr]) - sg * d) + 'px'; moved = true; break;
+      }
+    }
+    if(!moved) break;
+  }
 }
 function renderTray(){
   var t = $('tray'), h = [];

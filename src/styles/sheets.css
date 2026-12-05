@@ -247,3 +247,7 @@ body.cinema #caption{top:calc(env(safe-area-inset-top) + 12px)}
 .card *{max-width:100%;box-sizing:border-box}
 .card img,.card svg,.card table{max-width:100%}
 .card p,.card li,.card b,.card span{overflow-wrap:anywhere}
+/* barre de validation : le message passe sur sa propre ligne, le bouton prend toute la largeur (écrans étroits, texte « Grand ») */
+.mbar{flex-wrap:wrap;gap:6px 10px}
+.mbar .mmsg{flex:1 1 100%;text-align:center;font-size:12.5px}
+.mbar .btn{flex:1 1 100%}

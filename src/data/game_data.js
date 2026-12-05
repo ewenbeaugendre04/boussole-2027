@@ -376,296 +376,9 @@ const GAME = {
    "title": "Une semaine sous le soleil et sous pression",
    "mood": "calme",
    "weather": "canicule",
-   "intro": "Au programme : « L'Europe signe l'accord avec l'Amérique du Sud, les tracteurs montent à Paris », « La canicule tue en silence » et « On se baigne de nouveau dans la Seine ».",
+   "intro": "Au programme : « La canicule tue en silence », « Les bijoux de la Couronne volés au Louvre » et « L'Europe signe l'accord avec l'Amérique du Sud, les tracteurs montent à Paris ».",
    "offer": [],
    "events": [
-    {
-     "id": "v22_mercosur",
-     "kind": "majeur",
-     "region": "bruxelles",
-     "sector": "agriculture",
-     "title": "L'Europe signe l'accord avec l'Amérique du Sud, les tracteurs montent à Paris",
-     "simple": "Après 25 ans de discussions, l'Europe valide un accord de libre-échange avec le Brésil, l'Argentine, l'Uruguay et le Paraguay. La France a voté contre, mais elle est minoritaire. Des centaines de tracteurs entrent dans Paris.",
-     "expert": "Accord UE-Mercosur approuvé à la majorité qualifiée malgré l'opposition de la France, de la Pologne, de l'Autriche, de la Hongrie et de l'Irlande. Clause de sauvegarde si les prix importés sont inférieurs d'au moins 5 % et les volumes en hausse de plus de 5 %. Ratification du Parlement européen incertaine.",
-     "context": "L'accord ouvre le marché européen à de la viande et des céréales à bas prix, et ouvre l'Amérique du Sud aux vins, fromages, voitures et machines européens.",
-     "real": {
-      "date": "9 janvier 2026 (feu vert de l'UE) ; 13 janvier 2026 (tracteurs à Paris)",
-      "place": "Bruxelles ; Paris, des Champs-Élysées à l'Assemblée nationale",
-      "fact": "Les États membres ont approuvé la signature de l'accord avec le Mercosur, la France votant contre. Environ 350 tracteurs sont entrés dans Paris ; 55 actions ont eu lieu dans 31 départements.",
-      "figures": "Clause de sauvegarde : enquête si prix inférieurs d'au moins 5 % et volumes en hausse de plus de 5 %. Environ 2 400 manifestants et 1 000 véhicules selon le ministère de l'Intérieur.",
-      "sources": [
-       {
-        "label": "Aleteia : Mercosur, l'Union européenne donne son feu vert sans la France",
-        "url": "https://fr.aleteia.org/2026/01/09/mercosur-lunion-europeenne-donne-son-feu-vert-sans-la-france/"
-       },
-       {
-        "label": "Euronews : des centaines de tracteurs dans Paris contre l'accord",
-        "url": "https://www.euronews.com/2026/01/13/hundreds-of-tractors-rumble-through-paris-in-protest-over-eu-mercosur-deal"
-       }
-      ]
-     },
-     "camera": {
-      "region": "bruxelles",
-      "x": 58,
-      "y": 14,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "batiment_ue",
-       "x": 63,
-       "y": 3,
-       "anim": "appear"
-      },
-      {
-       "obj": "drapeau_ue",
-       "x": 66,
-       "y": 2,
-       "anim": "pulse",
-       "delay": 0.3
-      },
-      {
-       "obj": "cargo",
-       "x": 2,
-       "y": 60,
-       "anim": "move",
-       "to": {
-        "x": 15,
-        "y": 52
-       },
-       "label": "Viande importée",
-       "delay": 0.6
-      },
-      {
-       "obj": "tracteur",
-       "x": 45,
-       "y": 30,
-       "anim": "move",
-       "to": {
-        "x": 52,
-        "y": 24
-       },
-       "count": 6,
-       "delay": 0.9
-      },
-      {
-       "obj": "panneau",
-       "x": 52,
-       "y": 21,
-       "anim": "appear",
-       "label": "350 tracteurs dans Paris",
-       "delay": 1.3
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Voter contre et saisir la justice européenne",
-       "label_expert": "Voter contre au Conseil et saisir la CJUE pour avis",
-       "plus": "La France défend ses éleveurs jusqu'au bout.",
-       "minus": "Isolement en Europe, recours très incertain.",
-       "budget": 0,
-       "axes": {
-        "eu": 2
-       },
-       "ind": {
-        "souverainete": 2,
-        "cohesion": 1,
-        "emploi": -1
-       },
-       "real_note": "La France a voté contre ; environ 150 eurodéputés voulaient saisir la justice européenne.",
-       "fx": [
-        {
-         "obj": "parlement",
-         "x": 63,
-         "y": 6,
-         "anim": "appear",
-         "label": "Recours"
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 66,
-         "y": 2,
-         "anim": "shake"
-        },
-        {
-         "obj": "tracteur",
-         "x": 52,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 46,
-          "y": 30
-         },
-         "count": 3
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Activer la clause de sauvegarde dès la première hausse",
-       "label_expert": "Activer la clause de sauvegarde bilatérale sur la viande bovine",
-       "plus": "Des droits de douane reviennent si les prix chutent.",
-       "minus": "Procédure lente, preuves difficiles à réunir.",
-       "budget": 0,
-       "axes": {
-        "eu": -1
-       },
-       "ind": {
-        "souverainete": 1
-       },
-       "fx": [
-        {
-         "obj": "douane",
-         "x": 30,
-         "y": 50,
-         "anim": "appear",
-         "stay": true
-        },
-        {
-         "obj": "cargo",
-         "x": 15,
-         "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
-        },
-        {
-         "obj": "loupe",
-         "x": 32,
-         "y": 48,
-         "anim": "pulse"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Aides d'urgence aux éleveurs les plus exposés",
-       "label_expert": "Aide d'État de crise aux éleveurs, notifiée à la Commission",
-       "plus": "Un bol d'air pour les fermes menacées.",
-       "minus": "Argent public, sans régler la concurrence.",
-       "budget": 0,
-       "once": -0.3,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "emploi": 1,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 52,
-         "y": 24,
-         "anim": "flow",
-         "to": {
-          "x": 40,
-          "y": 60
-         }
-        },
-        {
-         "obj": "troupeau",
-         "x": 40,
-         "y": 60,
-         "anim": "appear"
-        },
-        {
-         "obj": "ferme",
-         "x": 42,
-         "y": 62,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Aide ponctuelle versée par l'État : le déficit augmente une fois."
-      },
-      {
-       "id": "d",
-       "label": "Jouer l'accord : conquérir des marchés pour vins et fromages",
-       "label_expert": "Exploiter les contingents et indications géographiques protégées de l'accord",
-       "plus": "Nouveaux débouchés, plus d'activité taxée.",
-       "minus": "L'élevage subit une concurrence plus rude.",
-       "budget": 0.2,
-       "axes": {
-        "eu": -2,
-        "eco": 2
-       },
-       "ind": {
-        "emploi": 1,
-        "souverainete": -1
-       },
-       "fx": [
-        {
-         "obj": "conteneurs",
-         "x": 30,
-         "y": 50,
-         "anim": "appear",
-         "label": "Vins et fromages"
-        },
-        {
-         "obj": "cargo",
-         "x": 15,
-         "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
-        },
-        {
-         "obj": "pieces",
-         "x": 52,
-         "y": 24,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Plus d'exportations, donc plus d'impôts sur les bénéfices : le déficit baisse un peu."
-      },
-      {
-       "id": "e",
-       "label": "Interdire la viande produite avec des produits interdits chez nous",
-       "label_expert": "Imposer des mesures miroirs sur les importations agricoles",
-       "plus": "Mêmes règles pour tous, concurrence plus loyale.",
-       "minus": "Contrôles difficiles, prix un peu plus élevés.",
-       "budget": 0,
-       "axes": {
-        "env": -1,
-        "eu": 1
-       },
-       "ind": {
-        "souverainete": 1,
-        "pouvoir_achat": -1
-       },
-       "fx": [
-        {
-         "obj": "douane",
-         "x": 30,
-         "y": 50,
-         "anim": "appear",
-         "stay": true
-        },
-        {
-         "obj": "cargo",
-         "x": 15,
-         "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
-        },
-        {
-         "obj": "loupe",
-         "x": 32,
-         "y": 48,
-         "anim": "pulse"
-        }
-       ]
-      }
-     ]
-    },
     {
      "id": "v22_canicule_2003",
      "kind": "majeur",
@@ -978,23 +691,27 @@ const GAME = {
      }
     },
     {
-     "id": "v22_seine",
+     "id": "v22_louvre",
      "kind": "banal",
      "region": "ile_de_france",
-     "sector": "sante",
-     "title": "On se baigne de nouveau dans la Seine",
-     "simple": "Après un siècle d'interdiction, trois plages surveillées ouvrent dans Paris. Les Parisiens plongent entre les péniches. Les plus prudents regardent la couleur de l'eau.",
-     "expert": "Plan baignade lancé pour les Jeux olympiques : bassin de stockage des eaux de pluie d'Austerlitz, raccordement des péniches et des habitations au tout-à-l'égout, suivi bactériologique quotidien.",
-     "context": "Les jours de forte pluie, les égouts débordent encore dans la Seine : la baignade est alors fermée.",
+     "sector": "securite",
+     "title": "Les bijoux de la Couronne volés au Louvre",
+     "simple": "Un dimanche matin, des voleurs montent avec un monte-charge jusqu'à une fenêtre du Louvre. En moins de sept minutes, ils repartent avec des bijoux historiques. Le musée le plus visité du monde est sous le choc.",
+     "expert": "Vol dans la galerie d'Apollon : intrusion par l'extérieur, préjudice estimé à 88 M€. La Cour des comptes reproche au musée d'avoir privilégié les acquisitions et opérations visibles au détriment de la sécurité.",
+     "context": "Les musées nationaux sont financés en partie par l'État et en partie par la billetterie.",
      "real": {
-      "date": "Juillet 2025 (premiers sites publics) ; plan lancé en 2015",
-      "place": "Paris : Bras Marie, Grenelle, Bercy",
-      "fact": "Trois sites de baignade publique surveillée ont ouvert dans la Seine, une première depuis environ cent ans, grâce au plan baignade préparé pour les Jeux.",
-      "figures": "Plus de 1,4 Md€ investis par l'État, la Ville de Paris et les collectivités ; bassin d'Austerlitz de 50 000 m³.",
+      "date": "19 octobre 2025",
+      "place": "Musée du Louvre, galerie d'Apollon, Paris",
+      "fact": "Des voleurs ont dérobé huit objets des joyaux de la Couronne en moins de sept minutes. La Cour des comptes a ensuite critiqué le retard des investissements de sécurité du musée.",
+      "figures": "Préjudice estimé à 88 M€ par la conservatrice du musée ; vol en moins de 7 minutes.",
       "sources": [
        {
-        "label": "Ville de Paris : la Seine s'ouvre à la baignade",
-        "url": "https://www.paris.fr/pages/se-baigner-dans-la-seine-en-2024-et-au-dela-6935"
+        "label": "Euronews : cambriolage au Louvre, le préjudice évalué à 88 millions d'euros",
+        "url": "https://fr.euronews.com/2025/10/22/cambriolage-au-louvre-le-prejudice-evalue-par-le-musee-a-88-millions-deuros"
+       },
+       {
+        "label": "Brut : le Louvre a privilégié l'attractivité au détriment de la sécurité, selon la Cour des comptes",
+        "url": "https://www.brut.media/fr/articles/le-musee-du-louvre-a-privilegie-les-operations-visibles-et-attractives-au-detriment-de-la-securite-estime-la-cour-des-comptes"
        }
       ]
      },
@@ -1006,234 +723,508 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "personnage",
-       "x": 51,
+       "obj": "parlement",
+       "x": 52,
        "y": 24,
        "anim": "appear",
-       "count": 5
+       "label": "Louvre"
       },
       {
-       "obj": "personnage",
-       "x": 49,
-       "y": 24,
+       "obj": "camion",
+       "x": 48.2,
+       "y": 24.8,
        "anim": "move",
        "to": {
-        "x": 55,
-        "y": 24
-       }
+        "x": 53,
+        "y": 23.4
+       },
+       "delay": 0.3
       },
       {
-       "obj": "panneau",
-       "x": 53,
-       "y": 21.3,
-       "anim": "appear",
-       "label": "Baignade ouverte",
-       "delay": 0.6
-      },
-      {
-       "obj": "loupe",
-       "x": 50,
+       "obj": "cadenas",
+       "x": 52,
        "y": 22,
-       "anim": "pulse",
-       "delay": 1
+       "anim": "shake",
+       "delay": 0.7
+      },
+      {
+       "obj": "bulle",
+       "x": 55.2,
+       "y": 20.9,
+       "anim": "appear",
+       "label": "7 minutes",
+       "delay": 1.1
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Ouvrir d'autres plages gratuites et surveillées",
-       "label_expert": "Ouvrir de nouveaux sites de baignade surveillés par arrêté municipal",
-       "plus": "Un peu de fraîcheur gratuite pour tous.",
-       "minus": "Il faut payer des maîtres-nageurs en plus.",
-       "budget": -0.005,
+       "label": "Plan d'urgence pour la sécurité des musées",
+       "label_expert": "Plan pluriannuel de sûreté des musées nationaux",
+       "plus": "Caméras et alarmes modernes dans tous les musées.",
+       "minus": "Des dizaines de millions, moins pour les expositions.",
+       "budget": 0,
+       "once": -0.1,
        "axes": {
-        "eco": -1
+        "soc": 1
        },
        "ind": {
-        "cohesion": 1
+        "services": 1
        },
        "fx": [
         {
-         "obj": "personnage",
-         "x": 54,
-         "y": 25,
-         "anim": "pulse",
-         "count": 3
-        },
-        {
-         "obj": "panneau",
-         "x": 55,
-         "y": 23,
+         "obj": "cadenas",
+         "x": 52,
+         "y": 22,
          "anim": "appear",
-         "label": "Nouvelle plage"
+         "stay": true
         },
         {
-         "obj": "soignants",
-         "x": 53,
-         "y": 24,
+         "obj": "antenne",
+         "x": 54.9,
+         "y": 23.7,
+         "anim": "spin"
+        },
+        {
+         "obj": "policiers",
+         "x": 51,
+         "y": 25,
          "anim": "appear"
         }
        ],
-       "budget_note": "Salaires des maîtres-nageurs : le déficit augmente très peu."
+       "budget_note": "Caméras, alarmes et gardiens en plus : le déficit augmente une fois."
       },
       {
        "id": "b",
-       "label": "Investir encore contre les débordements d'égouts",
-       "label_expert": "Bassins de stockage des eaux pluviales contre les surverses",
-       "plus": "Baignade ouverte même après la pluie.",
-       "minus": "Des centaines de millions pour de gros bassins.",
-       "budget": -0.05,
+       "label": "Billet plus cher pour les visiteurs hors d'Europe",
+       "label_expert": "Tarification différenciée pour les visiteurs extra-européens",
+       "plus": "Les touristes financent la sécurité du musée.",
+       "minus": "Image moins accueillante, débat sur l'égalité.",
+       "budget": 0.03,
        "axes": {
-        "env": -1
-       },
-       "ind": {
-        "services": 1,
-        "co2": -1
-       },
-       "fx": [
-        {
-         "obj": "chantier_grue",
-         "x": 49.2,
-         "y": 26,
-         "anim": "grow"
-        },
-        {
-         "obj": "barrage",
-         "x": 51.8,
-         "y": 26,
-         "anim": "appear",
-         "label": "Bassin"
-        },
-        {
-         "obj": "fleche",
-         "x": 51,
-         "y": 26,
-         "anim": "move",
-         "to": {
-          "x": 53.2,
-          "y": 21.5
-         }
-        }
-       ],
-       "budget_note": "Gros travaux d'assainissement aidés par l'État : le déficit augmente un peu."
-      },
-      {
-       "id": "c",
-       "label": "Fermer dès le moindre doute sur l'eau",
-       "label_expert": "Fermeture préventive dès dépassement des seuils bactériologiques",
-       "plus": "Aucun risque pour la santé des baigneurs.",
-       "minus": "Plages souvent fermées, déception des Parisiens.",
-       "budget": 0,
-       "axes": {
-        "soc": 1
+        "eu": 1
        },
        "ind": {
         "cohesion": -1
        },
        "fx": [
         {
-         "obj": "panneau",
-         "x": 53,
-         "y": 22,
-         "anim": "blink",
-         "label": "Baignade fermée"
+         "obj": "file_attente",
+         "x": 52,
+         "y": 26,
+         "anim": "appear"
         },
         {
-         "obj": "personnage",
-         "x": 51,
+         "obj": "etiquette",
+         "x": 52,
+         "y": 21,
+         "anim": "appear",
+         "label": "Nouveau tarif"
+        },
+        {
+         "obj": "pieces",
+         "x": 52,
+         "y": 23,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Recettes de billetterie en plus : le déficit baisse un peu."
+      },
+      {
+       "id": "c",
+       "label": "Laisser chaque musée gérer sa sécurité",
+       "label_expert": "Renvoyer la sûreté à l'autonomie de chaque établissement public",
+       "plus": "Chaque direction connaît ses bâtiments.",
+       "minus": "Les petits musées n'en ont pas les moyens.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 55.1,
+         "y": 21,
+         "anim": "appear",
+         "label": "À chacun ses moyens"
+        },
+        {
+         "obj": "parlement",
+         "x": 52,
          "y": 24,
-         "anim": "fade",
-         "count": 3
+         "anim": "pulse"
         },
         {
-         "obj": "loupe",
-         "x": 50,
+         "obj": "cadenas",
+         "x": 52,
          "y": 22,
-         "anim": "pulse"
+         "anim": "fade"
         }
        ]
       },
       {
        "id": "d",
-       "label": "Arrêter de financer la baignade, garder l'argent",
-       "label_expert": "Suspendre les crédits publics du plan baignade",
-       "plus": "Économies, priorité à d'autres dépenses.",
-       "minus": "Les rivières restent sales en été.",
-       "budget": 0.05,
+       "label": "Confier la surveillance à des sociétés privées",
+       "label_expert": "Externaliser le gardiennage des musées nationaux",
+       "plus": "Moins cher, plus souple à organiser.",
+       "minus": "Moins de contrôle sur les agents.",
+       "budget": 0.01,
        "axes": {
-        "eco": 1,
-        "env": 1
+        "eco": 2
        },
        "ind": {
         "services": -1,
-        "co2": 1
+        "emploi": 1
        },
        "fx": [
         {
-         "obj": "panneau",
-         "x": 53,
-         "y": 22,
-         "anim": "blink",
-         "label": "Économies"
+         "obj": "bulle",
+         "x": 55.1,
+         "y": 20.9,
+         "anim": "appear",
+         "label": "Sécurité privée"
         },
         {
-         "obj": "personnage",
-         "x": 51,
+         "obj": "parlement",
+         "x": 52,
          "y": 24,
-         "anim": "fade",
-         "count": 3
+         "anim": "pulse"
         },
         {
-         "obj": "loupe",
-         "x": 50,
+         "obj": "cadenas",
+         "x": 52,
          "y": 22,
-         "anim": "pulse"
+         "anim": "fade"
         }
        ],
-       "budget_note": "Crédits annulés (estimation du jeu) : le déficit baisse un peu."
+       "budget_note": "Gardiennage moins coûteux (estimation du jeu) : le déficit baisse un peu."
       },
       {
        "id": "e",
-       "label": "Rendre baignables les rivières de toutes les grandes villes",
-       "label_expert": "Étendre l'objectif de baignade aux cours d'eau urbains",
-       "plus": "Eau plus propre et loisirs gratuits partout.",
-       "minus": "Gros travaux d'assainissement à financer.",
-       "budget": -0.2,
+       "label": "Recruter des gardiens dans tous les musées publics",
+       "label_expert": "Créer des postes d'agents de surveillance dans les musées nationaux",
+       "plus": "Plus de gardiens, salles mieux protégées.",
+       "minus": "Une dépense durable pour l’État chaque année.",
+       "budget": -0.05,
        "axes": {
-        "env": -2,
-        "eco": -1
+        "eco": -2
        },
        "ind": {
         "services": 1,
-        "co2": -1,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "cadenas",
+         "x": 52,
+         "y": 22,
+         "anim": "appear",
+         "stay": true
+        },
+        {
+         "obj": "antenne",
+         "x": 54.8,
+         "y": 23.6,
+         "anim": "spin"
+        },
+        {
+         "obj": "policiers",
+         "x": 51,
+         "y": 25,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Postes publics nouveaux (estimation du jeu) : le déficit augmente."
+      }
+     ]
+    },
+    {
+     "id": "v22_mercosur",
+     "kind": "majeur",
+     "region": "bruxelles",
+     "sector": "agriculture",
+     "title": "L'Europe signe l'accord avec l'Amérique du Sud, les tracteurs montent à Paris",
+     "simple": "Après 25 ans de discussions, l'Europe valide un accord de libre-échange avec le Brésil, l'Argentine, l'Uruguay et le Paraguay. La France a voté contre, mais elle est minoritaire. Des centaines de tracteurs entrent dans Paris.",
+     "expert": "Accord UE-Mercosur approuvé à la majorité qualifiée malgré l'opposition de la France, de la Pologne, de l'Autriche, de la Hongrie et de l'Irlande. Clause de sauvegarde si les prix importés sont inférieurs d'au moins 5 % et les volumes en hausse de plus de 5 %. Ratification du Parlement européen incertaine.",
+     "context": "L'accord ouvre le marché européen à de la viande et des céréales à bas prix, et ouvre l'Amérique du Sud aux vins, fromages, voitures et machines européens.",
+     "real": {
+      "date": "9 janvier 2026 (feu vert de l'UE) ; 13 janvier 2026 (tracteurs à Paris)",
+      "place": "Bruxelles ; Paris, des Champs-Élysées à l'Assemblée nationale",
+      "fact": "Les États membres ont approuvé la signature de l'accord avec le Mercosur, la France votant contre. Environ 350 tracteurs sont entrés dans Paris ; 55 actions ont eu lieu dans 31 départements.",
+      "figures": "Clause de sauvegarde : enquête si prix inférieurs d'au moins 5 % et volumes en hausse de plus de 5 %. Environ 2 400 manifestants et 1 000 véhicules selon le ministère de l'Intérieur.",
+      "sources": [
+       {
+        "label": "Aleteia : Mercosur, l'Union européenne donne son feu vert sans la France",
+        "url": "https://fr.aleteia.org/2026/01/09/mercosur-lunion-europeenne-donne-son-feu-vert-sans-la-france/"
+       },
+       {
+        "label": "Euronews : des centaines de tracteurs dans Paris contre l'accord",
+        "url": "https://www.euronews.com/2026/01/13/hundreds-of-tractors-rumble-through-paris-in-protest-over-eu-mercosur-deal"
+       }
+      ]
+     },
+     "camera": {
+      "region": "bruxelles",
+      "x": 58,
+      "y": 14,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "batiment_ue",
+       "x": 63,
+       "y": 3,
+       "anim": "appear"
+      },
+      {
+       "obj": "drapeau_ue",
+       "x": 66,
+       "y": 2,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "cargo",
+       "x": 2,
+       "y": 60,
+       "anim": "move",
+       "to": {
+        "x": 15,
+        "y": 52
+       },
+       "label": "Viande importée",
+       "delay": 0.6
+      },
+      {
+       "obj": "tracteur",
+       "x": 45,
+       "y": 30,
+       "anim": "move",
+       "to": {
+        "x": 52,
+        "y": 24
+       },
+       "count": 6,
+       "delay": 0.9
+      },
+      {
+       "obj": "panneau",
+       "x": 52,
+       "y": 21,
+       "anim": "appear",
+       "label": "350 tracteurs dans Paris",
+       "delay": 1.3
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Voter contre et saisir la justice européenne",
+       "label_expert": "Voter contre au Conseil et saisir la CJUE pour avis",
+       "plus": "La France défend ses éleveurs jusqu'au bout.",
+       "minus": "Isolement en Europe, recours très incertain.",
+       "budget": 0,
+       "axes": {
+        "eu": 2
+       },
+       "ind": {
+        "souverainete": 2,
+        "cohesion": 1,
+        "emploi": -1
+       },
+       "real_note": "La France a voté contre ; environ 150 eurodéputés voulaient saisir la justice européenne.",
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 63,
+         "y": 6,
+         "anim": "appear",
+         "label": "Recours"
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 66,
+         "y": 2,
+         "anim": "shake"
+        },
+        {
+         "obj": "tracteur",
+         "x": 52,
+         "y": 24,
+         "anim": "move",
+         "to": {
+          "x": 46,
+          "y": 30
+         },
+         "count": 3
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Activer la clause de sauvegarde dès la première hausse",
+       "label_expert": "Activer la clause de sauvegarde bilatérale sur la viande bovine",
+       "plus": "Des droits de douane reviennent si les prix chutent.",
+       "minus": "Procédure lente, preuves difficiles à réunir.",
+       "budget": 0,
+       "axes": {
+        "eu": -1
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "douane",
+         "x": 30,
+         "y": 50,
+         "anim": "appear",
+         "stay": true
+        },
+        {
+         "obj": "cargo",
+         "x": 15,
+         "y": 52,
+         "anim": "move",
+         "to": {
+          "x": 2,
+          "y": 60
+         }
+        },
+        {
+         "obj": "loupe",
+         "x": 32,
+         "y": 48,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Aides d'urgence aux éleveurs les plus exposés",
+       "label_expert": "Aide d'État de crise aux éleveurs, notifiée à la Commission",
+       "plus": "Un bol d'air pour les fermes menacées.",
+       "minus": "Argent public, sans régler la concurrence.",
+       "budget": 0,
+       "once": -0.3,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": 1,
         "cohesion": 1
        },
        "fx": [
         {
-         "obj": "chantier_grue",
-         "x": 49.2,
-         "y": 26,
-         "anim": "grow"
-        },
-        {
-         "obj": "barrage",
-         "x": 51.8,
-         "y": 26,
-         "anim": "appear",
-         "label": "Rivières propres"
-        },
-        {
-         "obj": "fleche",
-         "x": 51,
-         "y": 26,
-         "anim": "move",
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 24,
+         "anim": "flow",
          "to": {
-          "x": 53.2,
-          "y": 21.5
+          "x": 40,
+          "y": 60
          }
+        },
+        {
+         "obj": "troupeau",
+         "x": 40,
+         "y": 60,
+         "anim": "appear"
+        },
+        {
+         "obj": "ferme",
+         "x": 42,
+         "y": 62,
+         "anim": "pulse"
         }
        ],
-       "budget_note": "Travaux d'assainissement aidés par l'État (estimation du jeu) : le déficit augmente."
+       "budget_note": "Aide ponctuelle versée par l'État : le déficit augmente une fois."
+      },
+      {
+       "id": "d",
+       "label": "Jouer l'accord : conquérir des marchés pour vins et fromages",
+       "label_expert": "Exploiter les contingents et indications géographiques protégées de l'accord",
+       "plus": "Nouveaux débouchés, plus d'activité taxée.",
+       "minus": "L'élevage subit une concurrence plus rude.",
+       "budget": 0.2,
+       "axes": {
+        "eu": -2,
+        "eco": 2
+       },
+       "ind": {
+        "emploi": 1,
+        "souverainete": -1
+       },
+       "fx": [
+        {
+         "obj": "conteneurs",
+         "x": 30,
+         "y": 50,
+         "anim": "appear",
+         "label": "Vins et fromages"
+        },
+        {
+         "obj": "cargo",
+         "x": 15,
+         "y": 52,
+         "anim": "move",
+         "to": {
+          "x": 2,
+          "y": 60
+         }
+        },
+        {
+         "obj": "pieces",
+         "x": 52,
+         "y": 24,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Plus d'exportations, donc plus d'impôts sur les bénéfices : le déficit baisse un peu."
+      },
+      {
+       "id": "e",
+       "label": "Interdire la viande produite avec des produits interdits chez nous",
+       "label_expert": "Imposer des mesures miroirs sur les importations agricoles",
+       "plus": "Mêmes règles pour tous, concurrence plus loyale.",
+       "minus": "Contrôles difficiles, prix un peu plus élevés.",
+       "budget": 0,
+       "axes": {
+        "env": -1,
+        "eu": 1
+       },
+       "ind": {
+        "souverainete": 1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "douane",
+         "x": 30,
+         "y": 50,
+         "anim": "appear",
+         "stay": true
+        },
+        {
+         "obj": "cargo",
+         "x": 15,
+         "y": 52,
+         "anim": "move",
+         "to": {
+          "x": 2,
+          "y": 60
+         }
+        },
+        {
+         "obj": "loupe",
+         "x": 32,
+         "y": 48,
+         "anim": "pulse"
+        }
+       ]
       }
      ]
     }
@@ -1242,10 +1233,10 @@ const GAME = {
   {
    "day": 2,
    "season": "automne",
-   "title": "Transports, école et fiscalité & budget",
-   "mood": "calme",
+   "title": "Fiscalité & budget, transports et emploi & salaires",
+   "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Le train de nuit pour Nice peut-il revenir ? », « Record absolu de chaleur, le brevet est reporté », « Les bijoux de la Couronne volés au Louvre » et « Le budget sera-t-il adopté sans vote ? ».",
+   "intro": "Au programme : « Les gilets jaunes occupent les ronds-points », « Le train de nuit pour Nice peut-il revenir » et « Le salaire des apprentis baisse ».",
    "unlock": {
     "title": "Les réformes sont ouvertes",
     "text": "À partir de cette semaine, vous pouvez lancer jusqu'à deux réformes par semaine, parmi les cinq ou six du menu Propositions. Une réforme passe par plusieurs étapes (Conseil des ministres, Parlement…) : ses effets n'arrivent qu'à la fin, et certaines peuvent bloquer ou dépendre d'un vote."
@@ -1259,6 +1250,283 @@ const GAME = {
     "surtaxe_grandes_entreprises"
    ],
    "events": [
+    {
+     "id": "v22_gilets_jaunes",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Les gilets jaunes occupent les ronds-points",
+     "simple": "Une nouvelle hausse des taxes sur l'essence et le diesel est prévue. Des milliers de personnes enfilent un gilet jaune et bloquent les ronds-points. Beaucoup vivent loin et dépendent de leur voiture.",
+     "expert": "Mouvement social né contre la hausse de la composante carbone des taxes sur les carburants : revendications de pouvoir d'achat, de justice fiscale et de démocratie directe ; manifestations et violences à Paris.",
+     "context": "La taxe carbone est vue par beaucoup d'économistes comme un outil efficace contre le CO₂, mais elle pèse plus sur les ménages modestes et ruraux si elle n'est pas compensée.",
+     "real": {
+      "date": "17 novembre 2018 (premier samedi) ; 10 décembre 2018 (annonces)",
+      "place": "Ronds-points de toute la France, Paris",
+      "fact": "Face au mouvement, le gouvernement a annulé les hausses de taxe carbone et de taxes sur les carburants prévues, puis annoncé des mesures de pouvoir d'achat.",
+      "figures": "Annulation des hausses de taxes : environ 4 Md€ de recettes en moins ; mesures annoncées ensuite (prime d'activité, heures supplémentaires, CSG des retraités) : environ 6 Md€ ; environ 10 Md€ au total.",
+      "sources": [
+       {
+        "label": "Public Sénat : un discours à un milliard d'euros la minute",
+        "url": "https://www.publicsenat.fr/article/politique/annonces-de-macron-vu-du-senat-un-discours-a-un-milliard-d-euros-la-minute-136267"
+       },
+       {
+        "label": "Public Sénat : l'exécutif annule les hausses de taxe",
+        "url": "https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "manifestants",
+       "x": 40,
+       "y": 45,
+       "anim": "appear",
+       "count": 3,
+       "label": "Gilets jaunes"
+      },
+      {
+       "obj": "manifestants",
+       "x": 65,
+       "y": 55,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "voiture",
+       "x": 43.8,
+       "y": 47.5,
+       "anim": "shake",
+       "count": 4,
+       "delay": 0.6
+      },
+      {
+       "obj": "station_service",
+       "x": 48.2,
+       "y": 39.3,
+       "anim": "blink",
+       "delay": 0.9
+      },
+      {
+       "obj": "bulle",
+       "x": 52,
+       "y": 30,
+       "anim": "appear",
+       "label": "On ne peut plus faire le plein",
+       "delay": 1.2
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Annuler la hausse des taxes sur les carburants",
+       "label_expert": "Geler la hausse de la composante carbone de la TICPE",
+       "plus": "Le plein ne coûte pas plus cher, la colère retombe.",
+       "minus": "Environ 4 milliards de recettes en moins, plus de CO₂.",
+       "budget": -4,
+       "axes": {
+        "env": 2,
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 2,
+        "co2": 2,
+        "cohesion": 2
+       },
+       "real_note": "Choix fait : les hausses prévues ont été annulées (environ 4 Md€).",
+       "fx": [
+        {
+         "obj": "station_service",
+         "x": 50,
+         "y": 40,
+         "anim": "pulse"
+        },
+        {
+         "obj": "manifestants",
+         "x": 40,
+         "y": 45,
+         "anim": "fade"
+        },
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 24,
+         "anim": "flow",
+         "to": {
+          "x": 45,
+          "y": 48
+         }
+        }
+       ],
+       "budget_note": "Taxe sur les carburants qui ne rentre pas : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Annoncer des mesures de pouvoir d'achat",
+       "label_expert": "Loi d'urgence : prime d'activité relevée, heures supplémentaires défiscalisées",
+       "plus": "Les salariés modestes gagnent plus chaque mois.",
+       "minus": "Environ 6 milliards par an à financer.",
+       "budget": -10,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 3,
+        "cohesion": 1
+       },
+       "real_note": "Choix fait ensuite : prime d'activité, heures supplémentaires défiscalisées, CSG réduite pour une partie des retraités (environ 6 Md€).",
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 45,
+         "y": 48,
+         "anim": "rise",
+         "count": 3
+        },
+        {
+         "obj": "maison",
+         "x": 40,
+         "y": 50,
+         "anim": "pulse",
+         "count": 3
+        },
+        {
+         "obj": "manifestants",
+         "x": 65,
+         "y": 55,
+         "anim": "fade"
+        }
+       ],
+       "budget_note": "Primes et exonérations versées chaque année : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Garder la taxe et la reverser en chèque aux ménages modestes",
+       "label_expert": "Maintenir la taxe carbone avec redistribution forfaitaire ciblée",
+       "term": "Taxe carbone redistribuée",
+       "plus": "Moins de CO₂, et les modestes ne perdent pas.",
+       "minus": "Difficile à expliquer, la méfiance reste.",
+       "budget": 0,
+       "axes": {
+        "env": -2,
+        "eco": -1
+       },
+       "ind": {
+        "co2": -2,
+        "pouvoir_achat": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 50,
+         "y": 40,
+         "anim": "flow",
+         "to": {
+          "x": 40,
+          "y": 50
+         }
+        },
+        {
+         "obj": "maison",
+         "x": 40,
+         "y": 50,
+         "anim": "pulse",
+         "count": 2
+        },
+        {
+         "obj": "station_service",
+         "x": 50,
+         "y": 40,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Maintenir la hausse sans compensation",
+       "label_expert": "Maintenir la trajectoire carbone sans mesure compensatoire",
+       "plus": "Recettes gardées et moins de CO₂.",
+       "minus": "Colère accrue, blocages prolongés.",
+       "budget": 4,
+       "axes": {
+        "env": -2,
+        "eco": 1
+       },
+       "ind": {
+        "co2": -2,
+        "pouvoir_achat": -2,
+        "cohesion": -4
+       },
+       "fx": [
+        {
+         "obj": "manifestants",
+         "x": 52,
+         "y": 25,
+         "anim": "appear",
+         "count": 3
+        },
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 40,
+         "anim": "rise"
+        },
+        {
+         "obj": "voiture",
+         "x": 45,
+         "y": 48,
+         "anim": "shake",
+         "count": 3
+        }
+       ],
+       "budget_note": "Hausse de taxe encaissée en entier : le déficit baisse."
+      },
+      {
+       "id": "e",
+       "label": "Organiser un grand débat national",
+       "label_expert": "Grand débat national et cahiers de doléances en mairie",
+       "plus": "Chacun peut s'exprimer, des idées remontent.",
+       "minus": "Des mois de débats, des attentes déçues.",
+       "budget": -0.01,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "mairie",
+         "x": 45,
+         "y": 45,
+         "anim": "grow",
+         "count": 3
+        },
+        {
+         "obj": "personnage",
+         "x": 46,
+         "y": 46,
+         "anim": "appear",
+         "count": 3
+        },
+        {
+         "obj": "bulle",
+         "x": 46,
+         "y": 42,
+         "anim": "appear",
+         "label": "Cahiers de doléances"
+        }
+       ],
+       "budget_note": "Coût d'organisation des débats : le déficit augmente très peu."
+      }
+     ]
+    },
     {
      "id": "v25_train_nuit",
      "kind": "banal",
@@ -1514,6 +1782,132 @@ const GAME = {
      ]
     },
     {
+     "id": "v41_alternants",
+     "kind": "banal",
+     "region": "pays_de_la_loire",
+     "sector": "salaires",
+     "title": "Le salaire des apprentis baisse",
+     "simple": "Les apprentis paient désormais des cotisations sur une partie de leur salaire. Leur paie nette baisse, mais l'État économise. Que faire ?",
+     "expert": "Fin progressive des exonérations de cotisations et de CSG-CRDS sur la rémunération des apprentis au-delà de 50 % du Smic.",
+     "context": "L'apprentissage a explosé grâce aux aides, mais son coût public est élevé ; les jeunes concernés y perdent chaque mois.",
+     "real": {
+      "date": "Depuis le 1er mars 2025 ; budget suivant",
+      "place": "France entière",
+      "fact": "Désormais, la part du salaire des apprentis au-delà de 50 % du Smic est soumise à la CSG-CRDS ; le budget suivant prévoyait d'aller plus loin.",
+      "figures": "Baisse estimée de 101 à 187 € net par mois pour les nouveaux contrats.",
+      "sources": [
+       {
+        "label": "Assemblée nationale : question sur la CSG des apprentis",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10377"
+       },
+       {
+        "label": "L'Étudiant : ce que prévoit le budget pour les apprentis",
+        "url": "https://www.letudiant.fr/etudes/alternance/des-salaires-plus-bas-la-fin-de-laide-au-permis-de-conduire-ce-que-prevoit-le-projet-de-budget-pour-les-apprentis.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "pays_de_la_loire",
+      "x": 30,
+      "y": 39,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "usine",
+       "x": 30,
+       "y": 39,
+       "anim": "smoke"
+      },
+      {
+       "obj": "eleves",
+       "x": 33,
+       "y": 40.5,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "pieces",
+       "x": 27,
+       "y": 40,
+       "anim": "rise",
+       "delay": 0.6
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Rétablir l'exonération totale",
+       "label_expert": "Rétablissement des exonérations sur le salaire des apprentis",
+       "plus": "Pouvoir d'achat des jeunes.",
+       "minus": "Coût pour la Sécurité sociale.",
+       "budget": -0.4,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "eleves",
+         "x": 28,
+         "y": 37.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Coût d'environ 0.4 Md€ par an : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Garder les règles actuelles",
+       "label_expert": "Maintien du plafond d'exonération à 50 % du Smic",
+       "plus": "Économies déjà votées.",
+       "minus": "Apprentis moins payés.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 30,
+         "y": 37.5,
+         "anim": "rise"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Aller plus loin et supprimer l'exonération",
+       "label_expert": "Suppression complète de l'exonération pour les nouveaux contrats",
+       "plus": "Économies en plus.",
+       "minus": "Moins d'attrait pour l'apprentissage.",
+       "budget": 0.3,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 32,
+         "y": 37.5,
+         "anim": "smoke"
+        }
+       ],
+       "budget_note": "Recette ou économie d'environ 0.3 Md€ par an : le déficit baisse."
+      }
+     ]
+    },
+    {
      "id": "v27_canicule_2019",
      "kind": "majeur",
      "region": "occitanie",
@@ -1751,389 +2145,6 @@ const GAME = {
          "x": 62,
          "y": 78,
          "anim": "rise"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "v22_louvre",
-     "kind": "banal",
-     "region": "ile_de_france",
-     "sector": "securite",
-     "title": "Les bijoux de la Couronne volés au Louvre",
-     "simple": "Un dimanche matin, des voleurs montent avec un monte-charge jusqu'à une fenêtre du Louvre. En moins de sept minutes, ils repartent avec des bijoux historiques. Le musée le plus visité du monde est sous le choc.",
-     "expert": "Vol dans la galerie d'Apollon : intrusion par l'extérieur, préjudice estimé à 88 M€. La Cour des comptes reproche au musée d'avoir privilégié les acquisitions et opérations visibles au détriment de la sécurité.",
-     "context": "Les musées nationaux sont financés en partie par l'État et en partie par la billetterie.",
-     "real": {
-      "date": "19 octobre 2025",
-      "place": "Musée du Louvre, galerie d'Apollon, Paris",
-      "fact": "Des voleurs ont dérobé huit objets des joyaux de la Couronne en moins de sept minutes. La Cour des comptes a ensuite critiqué le retard des investissements de sécurité du musée.",
-      "figures": "Préjudice estimé à 88 M€ par la conservatrice du musée ; vol en moins de 7 minutes.",
-      "sources": [
-       {
-        "label": "Euronews : cambriolage au Louvre, le préjudice évalué à 88 millions d'euros",
-        "url": "https://fr.euronews.com/2025/10/22/cambriolage-au-louvre-le-prejudice-evalue-par-le-musee-a-88-millions-deuros"
-       },
-       {
-        "label": "Brut : le Louvre a privilégié l'attractivité au détriment de la sécurité, selon la Cour des comptes",
-        "url": "https://www.brut.media/fr/articles/le-musee-du-louvre-a-privilegie-les-operations-visibles-et-attractives-au-detriment-de-la-securite-estime-la-cour-des-comptes"
-       }
-      ]
-     },
-     "camera": {
-      "region": "ile_de_france",
-      "x": 52,
-      "y": 24,
-      "zoom": 2.8
-     },
-     "fx": [
-      {
-       "obj": "parlement",
-       "x": 52,
-       "y": 24,
-       "anim": "appear",
-       "label": "Louvre"
-      },
-      {
-       "obj": "camion",
-       "x": 48.2,
-       "y": 24.8,
-       "anim": "move",
-       "to": {
-        "x": 53,
-        "y": 23.4
-       },
-       "delay": 0.3
-      },
-      {
-       "obj": "cadenas",
-       "x": 52,
-       "y": 22,
-       "anim": "shake",
-       "delay": 0.7
-      },
-      {
-       "obj": "bulle",
-       "x": 55.2,
-       "y": 20.9,
-       "anim": "appear",
-       "label": "7 minutes",
-       "delay": 1.1
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Plan d'urgence pour la sécurité des musées",
-       "label_expert": "Plan pluriannuel de sûreté des musées nationaux",
-       "plus": "Caméras et alarmes modernes dans tous les musées.",
-       "minus": "Des dizaines de millions, moins pour les expositions.",
-       "budget": 0,
-       "once": -0.1,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "cadenas",
-         "x": 52,
-         "y": 22,
-         "anim": "appear",
-         "stay": true
-        },
-        {
-         "obj": "antenne",
-         "x": 54.9,
-         "y": 23.7,
-         "anim": "spin"
-        },
-        {
-         "obj": "policiers",
-         "x": 51,
-         "y": 25,
-         "anim": "appear"
-        }
-       ],
-       "budget_note": "Caméras, alarmes et gardiens en plus : le déficit augmente une fois."
-      },
-      {
-       "id": "b",
-       "label": "Billet plus cher pour les visiteurs hors d'Europe",
-       "label_expert": "Tarification différenciée pour les visiteurs extra-européens",
-       "plus": "Les touristes financent la sécurité du musée.",
-       "minus": "Image moins accueillante, débat sur l'égalité.",
-       "budget": 0.03,
-       "axes": {
-        "eu": 1
-       },
-       "ind": {
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "file_attente",
-         "x": 52,
-         "y": 26,
-         "anim": "appear"
-        },
-        {
-         "obj": "etiquette",
-         "x": 52,
-         "y": 21,
-         "anim": "appear",
-         "label": "Nouveau tarif"
-        },
-        {
-         "obj": "pieces",
-         "x": 52,
-         "y": 23,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Recettes de billetterie en plus : le déficit baisse un peu."
-      },
-      {
-       "id": "c",
-       "label": "Laisser chaque musée gérer sa sécurité",
-       "label_expert": "Renvoyer la sûreté à l'autonomie de chaque établissement public",
-       "plus": "Chaque direction connaît ses bâtiments.",
-       "minus": "Les petits musées n'en ont pas les moyens.",
-       "budget": 0,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "services": -1
-       },
-       "fx": [
-        {
-         "obj": "bulle",
-         "x": 55.1,
-         "y": 21,
-         "anim": "appear",
-         "label": "À chacun ses moyens"
-        },
-        {
-         "obj": "parlement",
-         "x": 52,
-         "y": 24,
-         "anim": "pulse"
-        },
-        {
-         "obj": "cadenas",
-         "x": 52,
-         "y": 22,
-         "anim": "fade"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Confier la surveillance à des sociétés privées",
-       "label_expert": "Externaliser le gardiennage des musées nationaux",
-       "plus": "Moins cher, plus souple à organiser.",
-       "minus": "Moins de contrôle sur les agents.",
-       "budget": 0.01,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "services": -1,
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "bulle",
-         "x": 55.1,
-         "y": 20.9,
-         "anim": "appear",
-         "label": "Sécurité privée"
-        },
-        {
-         "obj": "parlement",
-         "x": 52,
-         "y": 24,
-         "anim": "pulse"
-        },
-        {
-         "obj": "cadenas",
-         "x": 52,
-         "y": 22,
-         "anim": "fade"
-        }
-       ],
-       "budget_note": "Gardiennage moins coûteux (estimation du jeu) : le déficit baisse un peu."
-      },
-      {
-       "id": "e",
-       "label": "Recruter des gardiens dans tous les musées publics",
-       "label_expert": "Créer des postes d'agents de surveillance dans les musées nationaux",
-       "plus": "Plus de gardiens, salles mieux protégées.",
-       "minus": "Une dépense durable pour l’État chaque année.",
-       "budget": -0.05,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "services": 1,
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "cadenas",
-         "x": 52,
-         "y": 22,
-         "anim": "appear",
-         "stay": true
-        },
-        {
-         "obj": "antenne",
-         "x": 54.8,
-         "y": 23.6,
-         "anim": "spin"
-        },
-        {
-         "obj": "policiers",
-         "x": 51,
-         "y": 25,
-         "anim": "appear"
-        }
-       ],
-       "budget_note": "Postes publics nouveaux (estimation du jeu) : le déficit augmente."
-      }
-     ]
-    },
-    {
-     "id": "v44_budget_sans_vote",
-     "kind": "majeur",
-     "region": "ile_de_france",
-     "sector": "fiscalite",
-     "title": "Le budget sera-t-il adopté sans vote ?",
-     "simple": "Les députés n'arrivent pas à voter le budget de l'année. Le gouvernement peut le faire adopter sans vote, mais il risque alors d'être renversé.",
-     "expert": "Engagement de la responsabilité du gouvernement sur le projet de loi de finances (article 49.3), avec risque de motion de censure ; alternative : accord de non-censure ou loi spéciale reconduisant le budget précédent.",
-     "context": "Sans budget voté avant la fin de l'année, l'État ne peut plus lever certains impôts ni engager de nouvelles dépenses. Chaque camp défend des priorités opposées : économies, impôts, services publics.",
-     "real": {
-      "date": "Début décembre 2026",
-      "place": "Assemblée nationale, Paris",
-      "fact": "Le Premier ministre a demandé l'autorisation d'engager éventuellement la responsabilité du gouvernement sur le budget de l'année suivante, et consulte les groupes pour éviter la censure.",
-      "figures": "Une motion de censure doit réunir la majorité absolue des députés pour faire tomber le gouvernement.",
-      "sources": [
-       {
-        "label": "TRT Français : budget, le gouvernement prêt à risquer la censure",
-        "url": "https://www.trtfrancais.com/article/c2ff51629877"
-       },
-       {
-        "label": "Public Sénat : le Premier ministre appelle à donner un budget à la France",
-        "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-du-2-decembre-2026-e50"
-       }
-      ]
-     },
-     "camera": {
-      "region": "ile_de_france",
-      "x": 50,
-      "y": 22,
-      "zoom": 2.2
-     },
-     "fx": [
-      {
-       "obj": "parlement",
-       "x": 50,
-       "y": 21.5,
-       "anim": "appear",
-       "delay": 0
-      },
-      {
-       "obj": "foule",
-       "x": 48,
-       "y": 24,
-       "anim": "appear",
-       "delay": 0.4
-      },
-      {
-       "obj": "etiquette",
-       "x": 50,
-       "y": 18,
-       "anim": "appear",
-       "delay": 0.7,
-       "label": "Budget en suspens"
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Faire adopter le budget sans vote",
-       "label_expert": "Engagement de responsabilité (49.3)",
-       "plus": "Le budget est adopté à temps.",
-       "minus": "Risque de censure et de crise politique.",
-       "budget": 0.3,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "services": 1,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "panneau",
-         "x": 49,
-         "y": 23,
-         "anim": "appear",
-         "delay": 0,
-         "label": "49.3"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Négocier un accord avec les oppositions",
-       "label_expert": "Accord de non-censure par concessions",
-       "plus": "Un budget soutenu par une large majorité.",
-       "minus": "Des mesures diluées, chacun cède quelque chose.",
-       "budget": -0.3,
-       "budget_note": "Dépense : le déficit augmente.",
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "bulle",
-         "x": 51,
-         "y": 22,
-         "anim": "appear",
-         "delay": 0,
-         "label": "Accord"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Reconduire le budget de l'an dernier",
-       "label_expert": "Loi spéciale reconduisant les crédits",
-       "plus": "Pas de crise, les services continuent.",
-       "minus": "Aucune réforme nouvelle, les problèmes restent.",
-       "budget": 0,
-       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
-       "axes": {
-        "eco": 0
-       },
-       "ind": {},
-       "fx": [
-        {
-         "obj": "etiquette",
-         "x": 52,
-         "y": 20,
-         "anim": "appear",
-         "delay": 0,
-         "label": "Reconduit"
         }
        ]
       }
@@ -3168,10 +3179,10 @@ const GAME = {
   {
    "day": 4,
    "season": "automne",
-   "title": "Numérique & services, école et logement",
+   "title": "Numérique & services, énergie et santé",
    "mood": "calme",
    "weather": "vent",
-   "intro": "Au programme : « Les données de millions de demandeurs d'emploi volées », « Faut-il faire payer plus cher l'université ? », « Bruxelles et les six nouveaux réacteurs » et « Fauteuils roulants : le remboursement à 100 % peine à s'appliquer ».",
+   "intro": "Au programme : « Les données de millions de demandeurs d'emploi volées », « Bruxelles et les six nouveaux réacteurs » et « Fauteuils roulants : le remboursement à 100 % peine à s'appliquer ».",
    "offer": [
     "renovation_massive",
     "referendum_immigration",
@@ -3332,219 +3343,6 @@ const GAME = {
          "anim": "rise"
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "v32_universite",
-     "kind": "majeur",
-     "region": "ile_de_france",
-     "sector": "ecole",
-     "title": "Faut-il faire payer plus cher l'université ?",
-     "simple": "Les universités manquent d'argent. Un rapport propose de passer les frais d'inscription d'environ 180 € à 900 € par an en licence, avec des aides pour les plus modestes. Que faire ?",
-     "expert": "Proposition des Assises du financement des universités : hausse des droits d'inscription (900 € en licence, 1 300 € en master) avec exonérations pour les boursiers.",
-     "context": "Plus de frais aident les universités mais peuvent décourager des étudiants. Plus d'argent public pèse sur le budget de l'État.",
-     "real": {
-      "date": "Juin 2026 (rapport remis au gouvernement)",
-      "place": "Universités de toute la France",
-      "fact": "Un rapport commandé par le gouvernement propose de multiplier par cinq les frais d'inscription des étudiants français, en gardant des exonérations pour les plus modestes.",
-      "figures": "Licence : 178 € aujourd'hui, 900 € proposés ; master : 254 €, 1 300 € proposés.",
-      "sources": [
-       {
-        "label": "Public Sénat : universités, vers une hausse des frais d'inscription ?",
-        "url": "https://www.publicsenat.fr/actualites/education/universites-vers-une-hausse-des-frais-dinscription"
-       },
-       {
-        "label": "L'Étudiant : rapport final des Assises du financement des universités",
-        "url": "https://www.letudiant.fr/educpros/actualite/assises-du-financement-des-universites-un-rapport-final-qui-prone-une-diversification-accrue-des-recettes.html"
-       }
-      ]
-     },
-     "camera": {
-      "region": "ile_de_france",
-      "x": 52,
-      "y": 24,
-      "zoom": 2.2
-     },
-     "fx": [
-      {
-       "obj": "ecole",
-       "x": 52,
-       "y": 24,
-       "anim": "pulse"
-      },
-      {
-       "obj": "eleves",
-       "x": 54,
-       "y": 25,
-       "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "manifestants",
-       "x": 50,
-       "y": 25,
-       "anim": "appear",
-       "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 53,
-       "y": 22,
-       "anim": "appear",
-       "label": "900 € ?",
-       "delay": 0.8
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Hausse forte avec exonération des boursiers",
-       "label_expert": "Droits à 900 et 1 300 euros, boursiers exonérés",
-       "plus": "Plus de moyens pour les universités.",
-       "minus": "Frein pour les classes moyennes.",
-       "budget": 1.5,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "services": 2,
-        "cohesion": -2
-       },
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 52,
-         "y": 24,
-         "anim": "grow"
-        },
-        {
-         "obj": "euro_flux",
-         "x": 54,
-         "y": 25,
-         "anim": "flow",
-         "to": {
-          "x": 49.5,
-          "y": 22.8
-         }
-        }
-       ],
-       "budget_note": "Environ 1,5 Md€ de recettes en plus : le déficit baisse."
-      },
-      {
-       "id": "b",
-       "label": "Hausse modérée et progressive",
-       "label_expert": "Augmentation limitée des droits d'inscription sur plusieurs années",
-       "plus": "Compromis plus acceptable.",
-       "minus": "Gain financier plus faible.",
-       "budget": 0.5,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "services": 1,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "etiquette",
-         "x": 53,
-         "y": 22,
-         "anim": "appear",
-         "label": "+ modéré"
-        }
-       ],
-       "budget_note": "Recettes en plus : le déficit baisse un peu."
-      },
-      {
-       "id": "c",
-       "label": "Garder des frais bas, l'État paie",
-       "label_expert": "Maintien des droits actuels et hausse de la dotation publique",
-       "plus": "L'université reste quasi gratuite.",
-       "minus": "Coûte cher au budget de l'État.",
-       "budget": -1.5,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "services": 2,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 50,
-         "y": 26,
-         "anim": "flow",
-         "to": {
-          "x": 53.5,
-          "y": 22.5
-         }
-        }
-       ],
-       "budget_note": "Dotation publique en plus : le déficit augmente."
-      },
-      {
-       "id": "d",
-       "label": "Faire payer surtout les étudiants étrangers",
-       "label_expert": "Hausse ciblée des droits pour les étudiants extra-européens",
-       "plus": "Épargne les étudiants français.",
-       "minus": "Moins d'étudiants étrangers attirés.",
-       "budget": 0.4,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "services": 1,
-        "souverainete": 0,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "avion",
-         "x": 50,
-         "y": 22,
-         "anim": "fade"
-        }
-       ],
-       "budget_note": "Recettes en plus : le déficit baisse un peu."
-      }
-     ],
-     "recall": [
-      {
-       "event": "v27_canicule_2019",
-       "choice": "a",
-       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Rénover et végétaliser toutes les écoles.",
-       "ind": {},
-       "budget": 0
-      },
-      {
-       "event": "v27_canicule_2019",
-       "choice": "b",
-       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Adapter le calendrier scolaire aux fortes chaleurs.",
-       "ind": {},
-       "budget": 0
-      },
-      {
-       "event": "v27_canicule_2019",
-       "choice": "c",
-       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Installer la climatisation dans les écoles.",
-       "ind": {},
-       "budget": 0
-      },
-      {
-       "event": "v27_canicule_2019",
-       "choice": "d",
-       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Financer l'adaptation par une taxe sur les climatiseurs.",
-       "ind": {},
-       "budget": 0
-      },
-      {
-       "event": "v27_canicule_2019",
-       "choice": "e",
-       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Reporter les travaux dans les écoles pour tenir le budget.",
-       "ind": {},
-       "budget": 0
       }
      ]
     },
@@ -3810,6 +3608,283 @@ const GAME = {
          "delay": 0
         }
        ]
+      }
+     ],
+     "recall": [
+      {
+       "event": "v22_canicule_2003",
+       "choice": "a",
+       "text": "Sur un sujet proche (« La canicule tue en silence »), vous aviez choisi : Plan d'alerte et registre des personnes fragiles.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "b",
+       "text": "Sur un sujet proche (« La canicule tue en silence »), vous aviez choisi : Travailler un jour férié pour financer l'aide aux aînés.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "c",
+       "text": "Sur un sujet proche (« La canicule tue en silence »), vous aviez choisi : Climatiser les maisons de retraite et les hôpitaux.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "d",
+       "text": "Sur un sujet proche (« La canicule tue en silence »), vous aviez choisi : Recruter des soignants dans les maisons de retraite.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "e",
+       "text": "Sur un sujet proche (« La canicule tue en silence »), vous aviez choisi : Planter des arbres dans les villes et les cours d'école.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "v26_ukraine",
+     "kind": "majeur",
+     "region": "frontiere_est",
+     "sector": "immigration",
+     "title": "Des familles fuient la guerre en Ukraine",
+     "simple": "La guerre a éclaté aux portes de l'Europe. Des millions de femmes et d'enfants fuient l'Ukraine. Des milliers arrivent en France, souvent avec une seule valise. Comment les accueillir ?",
+     "expert": "Activation par le Conseil de l'UE de la directive de protection temporaire : droit au séjour, accès au marché du travail, aux soins et à l'allocation pour demandeur d'asile. Enjeux : capacités d'hébergement, répartition sur le territoire, dépense non prévue en loi de finances.",
+     "context": "La protection temporaire évite à chacun une longue demande d'asile. Elle est accordée pour un an, renouvelable. Les pays voisins de l'Ukraine, comme la Pologne, ont accueilli bien plus de personnes que la France.",
+     "real": {
+      "date": "4 mars 2022 (protection temporaire activée) ; mars 2023 (bilan de la Cour des comptes)",
+      "place": "Frontières de l'Ukraine, puis grandes villes et régions de l'est de la France",
+      "fact": "Après l'invasion de l'Ukraine, l'Union européenne a activé pour la première fois la protection temporaire : séjour, droit au travail et aides pour les personnes déplacées. En France, une grande partie de l'accueil a reposé sur des particuliers.",
+      "figures": "Environ 115 000 personnes arrivées en France, surtout des femmes et des enfants ; 87 000 places d'hébergement créées ; l'accueil chez des particuliers représentait 43 % des solutions à la fin de l'été ; environ 634 M€ dépensés la première année par l'État et la Sécurité sociale.",
+      "sources": [
+       {
+        "label": "Maire-info : accueil des réfugiés ukrainiens, le bilan de la Cour des comptes",
+        "url": "https://www.maire-info.com/guerre-en-ukraine/accueil-des-refugies-ukrainiens-la-cour-des-comptes-fait-le-bilan-et-demande-%C3%A0-l'%C3%89tat-de-mieux-anticiper--article-27258"
+       }
+      ]
+     },
+     "camera": {
+      "region": "frontiere_est",
+      "x": 95.1,
+      "y": 14.2,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "foule",
+       "x": 97.7,
+       "y": 12.3,
+       "anim": "appear"
+      },
+      {
+       "obj": "train",
+       "x": 94.5,
+       "y": 16.3,
+       "anim": "move",
+       "to": {
+        "x": 80,
+        "y": 21
+       },
+       "delay": 0.4
+      },
+      {
+       "obj": "bus",
+       "x": 96.2,
+       "y": 18.3,
+       "anim": "move",
+       "to": {
+        "x": 78,
+        "y": 24
+       },
+       "delay": 0.7
+      },
+      {
+       "obj": "etiquette",
+       "x": 92,
+       "y": 10,
+       "anim": "appear",
+       "label": "Protection temporaire",
+       "delay": 1
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Accueillir largement, avec logement et allocation",
+       "label_expert": "Protection temporaire : séjour, allocation pour demandeur d'asile, hébergement",
+       "plus": "Les familles sont protégées dès leur arrivée.",
+       "minus": "Plus d'un demi-milliard, et peu de places libres.",
+       "budget": -0.6,
+       "axes": {
+        "soc": -1,
+        "eu": -1
+       },
+       "ind": {
+        "cohesion": 1,
+        "services": -1
+       },
+       "budget_note": "Allocations et hébergement payés par l'État : le déficit augmente.",
+       "real_note": "La France a appliqué la protection temporaire, avec allocation et hébergement d'urgence.",
+       "fx": [
+        {
+         "obj": "immeuble",
+         "x": 78,
+         "y": 24,
+         "anim": "grow"
+        },
+        {
+         "obj": "foule",
+         "x": 80,
+         "y": 22,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Loger les familles chez des habitants volontaires",
+       "label_expert": "Hébergement citoyen indemnisé, coordonné par les préfectures",
+       "plus": "Un accueil moins cher et plus chaleureux.",
+       "minus": "Les hôtes s'épuisent, l'accueil reste fragile.",
+       "budget": -0.2,
+       "axes": {
+        "soc": -1,
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": 2
+       },
+       "budget_note": "Indemnités aux familles qui hébergent : le déficit augmente un peu.",
+       "fx": [
+        {
+         "obj": "maison",
+         "x": 76,
+         "y": 26,
+         "anim": "appear",
+         "count": 2
+        },
+        {
+         "obj": "personnage",
+         "x": 78,
+         "y": 24,
+         "anim": "move",
+         "to": {
+          "x": 74.5,
+          "y": 27.5
+         }
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Aider surtout les pays voisins de l'Ukraine",
+       "label_expert": "Financer l'accueil en Pologne et en Moldavie via le budget de l'UE",
+       "plus": "L'aide va là où arrivent la plupart des réfugiés.",
+       "minus": "Moins de places en France, voisins débordés.",
+       "budget": -0.1,
+       "axes": {
+        "soc": 1,
+        "eu": -1
+       },
+       "ind": {
+        "cohesion": -1,
+        "souverainete": 1
+       },
+       "budget_note": "Contribution française à l'aide européenne : le déficit augmente un peu.",
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 63,
+         "y": 4,
+         "anim": "flow",
+         "to": {
+          "x": 97,
+          "y": 13
+         }
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 96,
+         "y": 14,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Accueillir en misant sur le travail plutôt que les allocations",
+       "label_expert": "Accès immédiat à l'emploi et allocation plafonnée dans le temps",
+       "plus": "Les réfugiés travaillent et paient des cotisations.",
+       "minus": "Des familles sans emploi vite à court d'argent.",
+       "budget": 0.05,
+       "axes": {
+        "eco": 1,
+        "soc": 1
+       },
+       "ind": {
+        "emploi": 1,
+        "cohesion": -1
+       },
+       "budget_note": "Cotisations des réfugiés au travail et aides plus courtes : le déficit baisse un peu.",
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 76,
+         "y": 26,
+         "anim": "pulse"
+        },
+        {
+         "obj": "personnage",
+         "x": 78,
+         "y": 24,
+         "anim": "move",
+         "to": {
+          "x": 74.5,
+          "y": 27.5
+         }
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Payer l'aide avec les revenus des avoirs russes gelés",
+       "label_expert": "Affecter les revenus des avoirs russes immobilisés à l'aide",
+       "plus": "L'agresseur paie, pas le contribuable.",
+       "minus": "Base juridique fragile, risques financiers.",
+       "budget": 0.1,
+       "axes": {
+        "eu": -1,
+        "soc": 1
+       },
+       "ind": {
+        "souverainete": 1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 63,
+         "y": 4,
+         "anim": "flow",
+         "to": {
+          "x": 97,
+          "y": 13
+         }
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 96,
+         "y": 14,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Une part de l'aide est financée sans impôt : le déficit baisse un peu."
       }
      ]
     }
@@ -4750,9 +4825,9 @@ const GAME = {
    "day": 6,
    "season": "automne",
    "title": "Fiscalité & budget, emploi & salaires et agriculture",
-   "mood": "calme",
+   "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « L'impôt sur l'épargne augmente », « Le virus revient : faut-il confiner ? », « Les pêcheurs de Boulogne privés d'eaux britanniques » et « Six réacteurs commandés, huit en option : on continue ? ».",
+   "intro": "Au programme : « L'impôt sur l'épargne augmente », « Le virus revient : faut-il confiner » et « Les pêcheurs de Boulogne privés d'eaux britanniques ».",
    "offer": [
     "ir_14_tranches",
     "non_remplacement_fonctionnaires",
@@ -5421,141 +5496,128 @@ const GAME = {
      ]
     },
     {
-     "id": "v44_huit_epr",
+     "id": "v41_ia_emploi",
      "kind": "majeur",
-     "region": "national",
-     "sector": "energie",
-     "title": "Six réacteurs commandés, huit en option : on continue ?",
-     "simple": "La feuille de route de l'énergie prévoit six nouveaux réacteurs et en laisse huit autres en option. Le prix est énorme et le calendrier dépend de Bruxelles. Que décider ?",
-     "expert": "Programmation pluriannuelle de l'énergie : six EPR2 (Penly, Gravelines, Bugey) et huit en option ; coût estimé à environ 72,8 Md€ en euros constants, soit 100 Md€ en euros courants hors financement ; procédure d'aides d'État ouverte par la Commission.",
-     "context": "Les partisans y voient une électricité décarbonée et indépendante. Les opposants soulignent le coût, les retards des chantiers précédents et préfèrent renouvelables et économies d'énergie.",
+     "region": "ile_de_france",
+     "sector": "salaires",
+     "title": "L'IA va-t-elle prendre nos emplois ?",
+     "simple": "Les embauches de jeunes en CDI chutent dans les métiers où l'intelligence artificielle travaille déjà vite : rédaction, traduction, programmation. Que faire ?",
+     "expert": "Effets de l'IA générative sur l'emploi : recul des embauches dans les métiers exposés, débat sur la formation, la taxation des usages et le partage des gains de productivité.",
+     "context": "L'IA peut créer de la richesse et de nouveaux métiers, mais elle touche d'abord les premiers emplois des jeunes diplômés.",
      "real": {
-      "date": "Programmation publiée le 12 février 2026",
-      "place": "France",
-      "fact": "La programmation de l'énergie confirme six EPR2, avec huit en option. Les premières mises en service sont attendues dans une douzaine d'années ; la Commission européenne examine l'aide publique.",
-      "figures": "72,8 Md€ en euros constants pour six réacteurs, soit 100 Md€ en euros courants.",
+      "date": "Note de l'Insee du 24 mars 2026 ; étude HEC - Banque de France",
+      "place": "France entière",
+      "fact": "Les embauches de jeunes en CDI dans les métiers les plus exposés à l'IA ont baissé de près de 30 % selon une étude d'HEC Paris et de la Banque de France.",
+      "figures": "Près de −30 % d'embauches en CDI de jeunes dans les métiers les plus exposés.",
       "sources": [
        {
-        "label": "Gouvernement : PPE 3, la nouvelle feuille de route énergétique",
-        "url": "https://www.info.gouv.fr/public/index.php/actualite/ppe-3-la-nouvelle-feuille-de-route-energetique-de-la-france"
+        "label": "HEC Paris : les embauches des jeunes dans les métiers exposés à l'IA reculent",
+        "url": "https://www.hec.edu/en/node/18834801"
        },
        {
-        "label": "Connaissance des énergies : lancer le programme EPR2 sous réserve de Bruxelles",
-        "url": "https://www.connaissancedesenergies.org/afp/macron-va-lancer-le-nouveau-programme-nucleaire-francais-soumis-au-feu-vert-de-bruxelles-261202"
-       },
-       {
-        "label": "Pilotable : pourquoi Bruxelles retarde le financement des six EPR2",
-        "url": "https://pilotable.fr/aides-etat-nucleaire-edf-bruxelles/"
+        "label": "Direction générale du Trésor : l'IA, quels effets sur l'emploi ?",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/06/30/l-intelligence-artificielle-quels-effets-sur-l-emploi"
        }
       ]
      },
      "camera": {
-      "region": "normandie",
-      "x": 43,
-      "y": 13,
-      "zoom": 1.8
+      "region": "ile_de_france",
+      "x": 52,
+      "y": 24,
+      "zoom": 2
      },
      "fx": [
       {
-       "obj": "centrale_nucleaire",
-       "x": 43,
-       "y": 13,
-       "anim": "appear",
-       "delay": 0
+       "obj": "immeuble",
+       "x": 52,
+       "y": 24,
+       "anim": "grow"
       },
       {
-       "obj": "chantier_grue",
-       "x": 45,
-       "y": 15,
-       "anim": "appear",
-       "delay": 0.4
+       "obj": "antenne",
+       "x": 55,
+       "y": 25.5,
+       "anim": "pulse",
+       "delay": 0.3
       },
       {
-       "obj": "etiquette",
-       "x": 46,
-       "y": 17,
-       "anim": "appear",
-       "delay": 0.8,
-       "label": "6 + 8 réacteurs"
+       "obj": "file_attente",
+       "x": 49,
+       "y": 25,
+       "anim": "pulse",
+       "delay": 0.6
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Lancer les six et décider des huit plus tard",
-       "label_expert": "Engagement ferme de six EPR2, option sur huit",
-       "plus": "Un programme réaliste, décidé par étapes.",
-       "minus": "Le calendrier peut encore glisser.",
-       "budget": -2,
-       "budget_note": "Dépense : le déficit augmente.",
+       "label": "Grand plan de formation aux métiers de l'IA",
+       "label_expert": "Plan national de reconversion et de formation à l'IA",
+       "plus": "Les salariés s'adaptent.",
+       "minus": "Coûteux, résultats lents.",
+       "budget": -1,
        "axes": {
-        "env": 1,
-        "eu": 0
+        "eco": -1
        },
        "ind": {
-        "souverainete": 2,
         "emploi": 1,
-        "co2": -1
+        "services": 1
        },
        "fx": [
         {
-         "obj": "chantier_grue",
-         "x": 44,
-         "y": 14,
-         "anim": "appear",
-         "delay": 0
+         "obj": "ecole",
+         "x": 50,
+         "y": 22.5,
+         "anim": "pulse"
         }
-       ]
+       ],
+       "budget_note": "Coût d'environ 1 Md€ par an : le déficit augmente."
       },
       {
        "id": "b",
-       "label": "Commander les quatorze maintenant",
-       "label_expert": "Commande immédiate de quatorze EPR2",
-       "plus": "Un grand programme industriel et plus d'électricité décarbonée.",
-       "minus": "Coût et risque de retard très élevés.",
-       "budget": -4,
-       "budget_note": "Dépense : le déficit augmente.",
+       "label": "Taxer les entreprises qui remplacent des salariés par l'IA",
+       "label_expert": "Contribution sur les gains de productivité liés à l'automatisation",
+       "plus": "Finance la protection sociale.",
+       "minus": "Peut freiner l'innovation.",
+       "budget": 1,
        "axes": {
-        "env": 1,
-        "eco": 1
+        "eco": -2
        },
        "ind": {
-        "souverainete": 4,
-        "emploi": 2,
-        "co2": -2
+        "emploi": 0,
+        "cohesion": 1,
+        "souverainete": -1
        },
        "fx": [
         {
-         "obj": "centrale_nucleaire",
-         "x": 44,
-         "y": 12,
-         "anim": "appear",
-         "delay": 0
+         "obj": "pieces",
+         "x": 52,
+         "y": 22.5,
+         "anim": "rise"
         }
-       ]
+       ],
+       "budget_note": "Recette ou économie d'environ 1 Md€ par an : le déficit baisse."
       },
       {
        "id": "c",
-       "label": "Geler les EPR2 et miser sur les renouvelables",
-       "label_expert": "Gel du programme EPR2, accélération des renouvelables et prolongation du parc",
-       "plus": "Des dizaines de milliards économisés.",
-       "minus": "Moins de capacité pilotable dans vingt ans.",
-       "budget": 1,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "label": "Laisser le marché s'adapter",
+       "label_expert": "Pas d'intervention publique spécifique sur l'IA",
+       "plus": "Innovation rapide.",
+       "minus": "Les jeunes paient la transition.",
+       "budget": 0,
        "axes": {
-        "env": -1
+        "eco": 2
        },
        "ind": {
-        "souverainete": -1,
-        "co2": 1
+        "emploi": -1,
+        "souverainete": 1
        },
        "fx": [
         {
-         "obj": "eolienne",
-         "x": 42,
-         "y": 12,
-         "anim": "appear",
-         "delay": 0
+         "obj": "antenne",
+         "x": 54,
+         "y": 22.5,
+         "anim": "pulse"
         }
        ]
       }
@@ -7989,10 +8051,10 @@ const GAME = {
   {
    "day": 10,
    "season": "automne",
-   "title": "Immigration, emploi & salaires et agriculture",
+   "title": "Emploi & salaires, agriculture et école",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Des familles fuient la guerre en Ukraine », « Les hauts-fourneaux de Florange s'éteignent » et « Plus de moutarde dans les rayons ».",
+   "intro": "Au programme : « Les hauts-fourneaux de Florange s'éteignent », « Plus de moutarde dans les rayons » et « Faut-il faire payer plus cher l'université ».",
    "offer": [
     "regularisation_metiers_tension",
     "fin_35_heures",
@@ -8002,246 +8064,6 @@ const GAME = {
     "csg_progressive"
    ],
    "events": [
-    {
-     "id": "v26_ukraine",
-     "kind": "majeur",
-     "region": "frontiere_est",
-     "sector": "immigration",
-     "title": "Des familles fuient la guerre en Ukraine",
-     "simple": "La guerre a éclaté aux portes de l'Europe. Des millions de femmes et d'enfants fuient l'Ukraine. Des milliers arrivent en France, souvent avec une seule valise. Comment les accueillir ?",
-     "expert": "Activation par le Conseil de l'UE de la directive de protection temporaire : droit au séjour, accès au marché du travail, aux soins et à l'allocation pour demandeur d'asile. Enjeux : capacités d'hébergement, répartition sur le territoire, dépense non prévue en loi de finances.",
-     "context": "La protection temporaire évite à chacun une longue demande d'asile. Elle est accordée pour un an, renouvelable. Les pays voisins de l'Ukraine, comme la Pologne, ont accueilli bien plus de personnes que la France.",
-     "real": {
-      "date": "4 mars 2022 (protection temporaire activée) ; mars 2023 (bilan de la Cour des comptes)",
-      "place": "Frontières de l'Ukraine, puis grandes villes et régions de l'est de la France",
-      "fact": "Après l'invasion de l'Ukraine, l'Union européenne a activé pour la première fois la protection temporaire : séjour, droit au travail et aides pour les personnes déplacées. En France, une grande partie de l'accueil a reposé sur des particuliers.",
-      "figures": "Environ 115 000 personnes arrivées en France, surtout des femmes et des enfants ; 87 000 places d'hébergement créées ; l'accueil chez des particuliers représentait 43 % des solutions à la fin de l'été ; environ 634 M€ dépensés la première année par l'État et la Sécurité sociale.",
-      "sources": [
-       {
-        "label": "Maire-info : accueil des réfugiés ukrainiens, le bilan de la Cour des comptes",
-        "url": "https://www.maire-info.com/guerre-en-ukraine/accueil-des-refugies-ukrainiens-la-cour-des-comptes-fait-le-bilan-et-demande-%C3%A0-l'%C3%89tat-de-mieux-anticiper--article-27258"
-       }
-      ]
-     },
-     "camera": {
-      "region": "frontiere_est",
-      "x": 95.1,
-      "y": 14.2,
-      "zoom": 2
-     },
-     "fx": [
-      {
-       "obj": "foule",
-       "x": 97.7,
-       "y": 12.3,
-       "anim": "appear"
-      },
-      {
-       "obj": "train",
-       "x": 94.5,
-       "y": 16.3,
-       "anim": "move",
-       "to": {
-        "x": 80,
-        "y": 21
-       },
-       "delay": 0.4
-      },
-      {
-       "obj": "bus",
-       "x": 96.2,
-       "y": 18.3,
-       "anim": "move",
-       "to": {
-        "x": 78,
-        "y": 24
-       },
-       "delay": 0.7
-      },
-      {
-       "obj": "etiquette",
-       "x": 92,
-       "y": 10,
-       "anim": "appear",
-       "label": "Protection temporaire",
-       "delay": 1
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Accueillir largement, avec logement et allocation",
-       "label_expert": "Protection temporaire : séjour, allocation pour demandeur d'asile, hébergement",
-       "plus": "Les familles sont protégées dès leur arrivée.",
-       "minus": "Plus d'un demi-milliard, et peu de places libres.",
-       "budget": -0.6,
-       "axes": {
-        "soc": -1,
-        "eu": -1
-       },
-       "ind": {
-        "cohesion": 1,
-        "services": -1
-       },
-       "budget_note": "Allocations et hébergement payés par l'État : le déficit augmente.",
-       "real_note": "La France a appliqué la protection temporaire, avec allocation et hébergement d'urgence.",
-       "fx": [
-        {
-         "obj": "immeuble",
-         "x": 78,
-         "y": 24,
-         "anim": "grow"
-        },
-        {
-         "obj": "foule",
-         "x": 80,
-         "y": 22,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Loger les familles chez des habitants volontaires",
-       "label_expert": "Hébergement citoyen indemnisé, coordonné par les préfectures",
-       "plus": "Un accueil moins cher et plus chaleureux.",
-       "minus": "Les hôtes s'épuisent, l'accueil reste fragile.",
-       "budget": -0.2,
-       "axes": {
-        "soc": -1,
-        "eco": 1
-       },
-       "ind": {
-        "cohesion": 2
-       },
-       "budget_note": "Indemnités aux familles qui hébergent : le déficit augmente un peu.",
-       "fx": [
-        {
-         "obj": "maison",
-         "x": 76,
-         "y": 26,
-         "anim": "appear",
-         "count": 2
-        },
-        {
-         "obj": "personnage",
-         "x": 78,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 74.5,
-          "y": 27.5
-         }
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Aider surtout les pays voisins de l'Ukraine",
-       "label_expert": "Financer l'accueil en Pologne et en Moldavie via le budget de l'UE",
-       "plus": "L'aide va là où arrivent la plupart des réfugiés.",
-       "minus": "Moins de places en France, voisins débordés.",
-       "budget": -0.1,
-       "axes": {
-        "soc": 1,
-        "eu": -1
-       },
-       "ind": {
-        "cohesion": -1,
-        "souverainete": 1
-       },
-       "budget_note": "Contribution française à l'aide européenne : le déficit augmente un peu.",
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 63,
-         "y": 4,
-         "anim": "flow",
-         "to": {
-          "x": 97,
-          "y": 13
-         }
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 96,
-         "y": 14,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Accueillir en misant sur le travail plutôt que les allocations",
-       "label_expert": "Accès immédiat à l'emploi et allocation plafonnée dans le temps",
-       "plus": "Les réfugiés travaillent et paient des cotisations.",
-       "minus": "Des familles sans emploi vite à court d'argent.",
-       "budget": 0.05,
-       "axes": {
-        "eco": 1,
-        "soc": 1
-       },
-       "ind": {
-        "emploi": 1,
-        "cohesion": -1
-       },
-       "budget_note": "Cotisations des réfugiés au travail et aides plus courtes : le déficit baisse un peu.",
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 76,
-         "y": 26,
-         "anim": "pulse"
-        },
-        {
-         "obj": "personnage",
-         "x": 78,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 74.5,
-          "y": 27.5
-         }
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Payer l'aide avec les revenus des avoirs russes gelés",
-       "label_expert": "Affecter les revenus des avoirs russes immobilisés à l'aide",
-       "plus": "L'agresseur paie, pas le contribuable.",
-       "minus": "Base juridique fragile, risques financiers.",
-       "budget": 0.1,
-       "axes": {
-        "eu": -1,
-        "soc": 1
-       },
-       "ind": {
-        "souverainete": 1,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 63,
-         "y": 4,
-         "anim": "flow",
-         "to": {
-          "x": 97,
-          "y": 13
-         }
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 96,
-         "y": 14,
-         "anim": "appear"
-        }
-       ],
-       "budget_note": "Une part de l'aide est financée sans impôt : le déficit baisse un peu."
-      }
-     ]
-    },
     {
      "id": "v22_florange",
      "kind": "majeur",
@@ -8747,6 +8569,219 @@ const GAME = {
          }
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "v32_universite",
+     "kind": "majeur",
+     "region": "ile_de_france",
+     "sector": "ecole",
+     "title": "Faut-il faire payer plus cher l'université ?",
+     "simple": "Les universités manquent d'argent. Un rapport propose de passer les frais d'inscription d'environ 180 € à 900 € par an en licence, avec des aides pour les plus modestes. Que faire ?",
+     "expert": "Proposition des Assises du financement des universités : hausse des droits d'inscription (900 € en licence, 1 300 € en master) avec exonérations pour les boursiers.",
+     "context": "Plus de frais aident les universités mais peuvent décourager des étudiants. Plus d'argent public pèse sur le budget de l'État.",
+     "real": {
+      "date": "Juin 2026 (rapport remis au gouvernement)",
+      "place": "Universités de toute la France",
+      "fact": "Un rapport commandé par le gouvernement propose de multiplier par cinq les frais d'inscription des étudiants français, en gardant des exonérations pour les plus modestes.",
+      "figures": "Licence : 178 € aujourd'hui, 900 € proposés ; master : 254 €, 1 300 € proposés.",
+      "sources": [
+       {
+        "label": "Public Sénat : universités, vers une hausse des frais d'inscription ?",
+        "url": "https://www.publicsenat.fr/actualites/education/universites-vers-une-hausse-des-frais-dinscription"
+       },
+       {
+        "label": "L'Étudiant : rapport final des Assises du financement des universités",
+        "url": "https://www.letudiant.fr/educpros/actualite/assises-du-financement-des-universites-un-rapport-final-qui-prone-une-diversification-accrue-des-recettes.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 52,
+      "y": 24,
+      "zoom": 2.2
+     },
+     "fx": [
+      {
+       "obj": "ecole",
+       "x": 52,
+       "y": 24,
+       "anim": "pulse"
+      },
+      {
+       "obj": "eleves",
+       "x": 54,
+       "y": 25,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "manifestants",
+       "x": 50,
+       "y": 25,
+       "anim": "appear",
+       "delay": 0.6
+      },
+      {
+       "obj": "etiquette",
+       "x": 53,
+       "y": 22,
+       "anim": "appear",
+       "label": "900 € ?",
+       "delay": 0.8
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Hausse forte avec exonération des boursiers",
+       "label_expert": "Droits à 900 et 1 300 euros, boursiers exonérés",
+       "plus": "Plus de moyens pour les universités.",
+       "minus": "Frein pour les classes moyennes.",
+       "budget": 1.5,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": 2,
+        "cohesion": -2
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 52,
+         "y": 24,
+         "anim": "grow"
+        },
+        {
+         "obj": "euro_flux",
+         "x": 54,
+         "y": 25,
+         "anim": "flow",
+         "to": {
+          "x": 49.5,
+          "y": 22.8
+         }
+        }
+       ],
+       "budget_note": "Environ 1,5 Md€ de recettes en plus : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Hausse modérée et progressive",
+       "label_expert": "Augmentation limitée des droits d'inscription sur plusieurs années",
+       "plus": "Compromis plus acceptable.",
+       "minus": "Gain financier plus faible.",
+       "budget": 0.5,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 53,
+         "y": 22,
+         "anim": "appear",
+         "label": "+ modéré"
+        }
+       ],
+       "budget_note": "Recettes en plus : le déficit baisse un peu."
+      },
+      {
+       "id": "c",
+       "label": "Garder des frais bas, l'État paie",
+       "label_expert": "Maintien des droits actuels et hausse de la dotation publique",
+       "plus": "L'université reste quasi gratuite.",
+       "minus": "Coûte cher au budget de l'État.",
+       "budget": -1.5,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "services": 2,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 50,
+         "y": 26,
+         "anim": "flow",
+         "to": {
+          "x": 53.5,
+          "y": 22.5
+         }
+        }
+       ],
+       "budget_note": "Dotation publique en plus : le déficit augmente."
+      },
+      {
+       "id": "d",
+       "label": "Faire payer surtout les étudiants étrangers",
+       "label_expert": "Hausse ciblée des droits pour les étudiants extra-européens",
+       "plus": "Épargne les étudiants français.",
+       "minus": "Moins d'étudiants étrangers attirés.",
+       "budget": 0.4,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "services": 1,
+        "souverainete": 0,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "avion",
+         "x": 50,
+         "y": 22,
+         "anim": "fade"
+        }
+       ],
+       "budget_note": "Recettes en plus : le déficit baisse un peu."
+      }
+     ],
+     "recall": [
+      {
+       "event": "v27_canicule_2019",
+       "choice": "a",
+       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Rénover et végétaliser toutes les écoles.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v27_canicule_2019",
+       "choice": "b",
+       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Adapter le calendrier scolaire aux fortes chaleurs.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v27_canicule_2019",
+       "choice": "c",
+       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Installer la climatisation dans les écoles.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v27_canicule_2019",
+       "choice": "d",
+       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Financer l'adaptation par une taxe sur les climatiseurs.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v27_canicule_2019",
+       "choice": "e",
+       "text": "Sur un sujet proche (« Record absolu de chaleur, le brevet est reporté »), vous aviez choisi : Reporter les travaux dans les écoles pour tenir le budget.",
+       "ind": {},
+       "budget": 0
       }
      ]
     }
@@ -11074,10 +11109,10 @@ const GAME = {
   {
    "day": 14,
    "season": "hiver",
-   "title": "Emploi & salaires, immigration et santé",
+   "title": "Immigration, santé et énergie",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « L'IA va-t-elle prendre nos emplois ? », « Mayotte : faut-il aller plus loin sur le droit du sol ? » et « La maternité de la petite ville ferme ».",
+   "intro": "Au programme : « Mayotte : faut-il aller plus loin sur le droit du sol », « La maternité de la petite ville ferme » et « Six réacteurs commandés, huit en option : on continue ».",
    "offer": [
     "smic_hausse",
     "jour_ferie_travaille",
@@ -11087,134 +11122,6 @@ const GAME = {
     "avantages_nature_cotisations"
    ],
    "events": [
-    {
-     "id": "v41_ia_emploi",
-     "kind": "majeur",
-     "region": "ile_de_france",
-     "sector": "salaires",
-     "title": "L'IA va-t-elle prendre nos emplois ?",
-     "simple": "Les embauches de jeunes en CDI chutent dans les métiers où l'intelligence artificielle travaille déjà vite : rédaction, traduction, programmation. Que faire ?",
-     "expert": "Effets de l'IA générative sur l'emploi : recul des embauches dans les métiers exposés, débat sur la formation, la taxation des usages et le partage des gains de productivité.",
-     "context": "L'IA peut créer de la richesse et de nouveaux métiers, mais elle touche d'abord les premiers emplois des jeunes diplômés.",
-     "real": {
-      "date": "Note de l'Insee du 24 mars 2026 ; étude HEC - Banque de France",
-      "place": "France entière",
-      "fact": "Les embauches de jeunes en CDI dans les métiers les plus exposés à l'IA ont baissé de près de 30 % selon une étude d'HEC Paris et de la Banque de France.",
-      "figures": "Près de −30 % d'embauches en CDI de jeunes dans les métiers les plus exposés.",
-      "sources": [
-       {
-        "label": "HEC Paris : les embauches des jeunes dans les métiers exposés à l'IA reculent",
-        "url": "https://www.hec.edu/en/node/18834801"
-       },
-       {
-        "label": "Direction générale du Trésor : l'IA, quels effets sur l'emploi ?",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/06/30/l-intelligence-artificielle-quels-effets-sur-l-emploi"
-       }
-      ]
-     },
-     "camera": {
-      "region": "ile_de_france",
-      "x": 52,
-      "y": 24,
-      "zoom": 2
-     },
-     "fx": [
-      {
-       "obj": "immeuble",
-       "x": 52,
-       "y": 24,
-       "anim": "grow"
-      },
-      {
-       "obj": "antenne",
-       "x": 55,
-       "y": 25.5,
-       "anim": "pulse",
-       "delay": 0.3
-      },
-      {
-       "obj": "file_attente",
-       "x": 49,
-       "y": 25,
-       "anim": "pulse",
-       "delay": 0.6
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Grand plan de formation aux métiers de l'IA",
-       "label_expert": "Plan national de reconversion et de formation à l'IA",
-       "plus": "Les salariés s'adaptent.",
-       "minus": "Coûteux, résultats lents.",
-       "budget": -1,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "emploi": 1,
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 50,
-         "y": 22.5,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Coût d'environ 1 Md€ par an : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "Taxer les entreprises qui remplacent des salariés par l'IA",
-       "label_expert": "Contribution sur les gains de productivité liés à l'automatisation",
-       "plus": "Finance la protection sociale.",
-       "minus": "Peut freiner l'innovation.",
-       "budget": 1,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "emploi": 0,
-        "cohesion": 1,
-        "souverainete": -1
-       },
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 52,
-         "y": 22.5,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Recette ou économie d'environ 1 Md€ par an : le déficit baisse."
-      },
-      {
-       "id": "c",
-       "label": "Laisser le marché s'adapter",
-       "label_expert": "Pas d'intervention publique spécifique sur l'IA",
-       "plus": "Innovation rapide.",
-       "minus": "Les jeunes paient la transition.",
-       "budget": 0,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "emploi": -1,
-        "souverainete": 1
-       },
-       "fx": [
-        {
-         "obj": "antenne",
-         "x": 54,
-         "y": 22.5,
-         "anim": "pulse"
-        }
-       ]
-      }
-     ]
-    },
     {
      "id": "v32_mayotte",
      "kind": "majeur",
@@ -11593,6 +11500,147 @@ const GAME = {
          "x": 47,
          "y": 44,
          "anim": "pulse"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v44_huit_epr",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "energie",
+     "title": "Six réacteurs commandés, huit en option : on continue ?",
+     "simple": "La feuille de route de l'énergie prévoit six nouveaux réacteurs et en laisse huit autres en option. Le prix est énorme et le calendrier dépend de Bruxelles. Que décider ?",
+     "expert": "Programmation pluriannuelle de l'énergie : six EPR2 (Penly, Gravelines, Bugey) et huit en option ; coût estimé à environ 72,8 Md€ en euros constants, soit 100 Md€ en euros courants hors financement ; procédure d'aides d'État ouverte par la Commission.",
+     "context": "Les partisans y voient une électricité décarbonée et indépendante. Les opposants soulignent le coût, les retards des chantiers précédents et préfèrent renouvelables et économies d'énergie.",
+     "real": {
+      "date": "Programmation publiée le 12 février 2026",
+      "place": "France",
+      "fact": "La programmation de l'énergie confirme six EPR2, avec huit en option. Les premières mises en service sont attendues dans une douzaine d'années ; la Commission européenne examine l'aide publique.",
+      "figures": "72,8 Md€ en euros constants pour six réacteurs, soit 100 Md€ en euros courants.",
+      "sources": [
+       {
+        "label": "Gouvernement : PPE 3, la nouvelle feuille de route énergétique",
+        "url": "https://www.info.gouv.fr/public/index.php/actualite/ppe-3-la-nouvelle-feuille-de-route-energetique-de-la-france"
+       },
+       {
+        "label": "Connaissance des énergies : lancer le programme EPR2 sous réserve de Bruxelles",
+        "url": "https://www.connaissancedesenergies.org/afp/macron-va-lancer-le-nouveau-programme-nucleaire-francais-soumis-au-feu-vert-de-bruxelles-261202"
+       },
+       {
+        "label": "Pilotable : pourquoi Bruxelles retarde le financement des six EPR2",
+        "url": "https://pilotable.fr/aides-etat-nucleaire-edf-bruxelles/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "normandie",
+      "x": 43,
+      "y": 13,
+      "zoom": 1.8
+     },
+     "fx": [
+      {
+       "obj": "centrale_nucleaire",
+       "x": 43,
+       "y": 13,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 45,
+       "y": 15,
+       "anim": "appear",
+       "delay": 0.4
+      },
+      {
+       "obj": "etiquette",
+       "x": 46,
+       "y": 17,
+       "anim": "appear",
+       "delay": 0.8,
+       "label": "6 + 8 réacteurs"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Lancer les six et décider des huit plus tard",
+       "label_expert": "Engagement ferme de six EPR2, option sur huit",
+       "plus": "Un programme réaliste, décidé par étapes.",
+       "minus": "Le calendrier peut encore glisser.",
+       "budget": -2,
+       "budget_note": "Dépense : le déficit augmente.",
+       "axes": {
+        "env": 1,
+        "eu": 0
+       },
+       "ind": {
+        "souverainete": 2,
+        "emploi": 1,
+        "co2": -1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 44,
+         "y": 14,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Commander les quatorze maintenant",
+       "label_expert": "Commande immédiate de quatorze EPR2",
+       "plus": "Un grand programme industriel et plus d'électricité décarbonée.",
+       "minus": "Coût et risque de retard très élevés.",
+       "budget": -4,
+       "budget_note": "Dépense : le déficit augmente.",
+       "axes": {
+        "env": 1,
+        "eco": 1
+       },
+       "ind": {
+        "souverainete": 4,
+        "emploi": 2,
+        "co2": -2
+       },
+       "fx": [
+        {
+         "obj": "centrale_nucleaire",
+         "x": 44,
+         "y": 12,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Geler les EPR2 et miser sur les renouvelables",
+       "label_expert": "Gel du programme EPR2, accélération des renouvelables et prolongation du parc",
+       "plus": "Des dizaines de milliards économisés.",
+       "minus": "Moins de capacité pilotable dans vingt ans.",
+       "budget": 1,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "axes": {
+        "env": -1
+       },
+       "ind": {
+        "souverainete": -1,
+        "co2": 1
+       },
+       "fx": [
+        {
+         "obj": "eolienne",
+         "x": 42,
+         "y": 12,
+         "anim": "appear",
+         "delay": 0
         }
        ]
       }
@@ -16490,10 +16538,10 @@ const GAME = {
   {
    "day": 22,
    "season": "hiver",
-   "title": "Énergie, fiscalité & budget et sécurité",
+   "title": "Énergie et fiscalité & budget",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Une catastrophe nucléaire au Japon relance le débat », « Les gilets jaunes occupent les ronds-points », « Plus de boulangerie, un distributeur de baguettes » et « L'épargne du Livret A pour le nucléaire ? ».",
+   "intro": "Au programme : « Une catastrophe nucléaire au Japon relance le débat », « Plus de boulangerie, un distributeur de baguettes » et « L'épargne du Livret A pour le nucléaire ».",
    "events": [
     {
      "id": "v22_fukushima",
@@ -16806,283 +16854,6 @@ const GAME = {
        "text": "Sur un sujet proche (« Le Nord sous l'eau pendant des semaines »), vous aviez choisi : Indemniser chaque foyer inondé sans attendre l'assurance.",
        "ind": {},
        "budget": 0
-      }
-     ]
-    },
-    {
-     "id": "v22_gilets_jaunes",
-     "kind": "majeur",
-     "region": "national",
-     "sector": "fiscalite",
-     "title": "Les gilets jaunes occupent les ronds-points",
-     "simple": "Une nouvelle hausse des taxes sur l'essence et le diesel est prévue. Des milliers de personnes enfilent un gilet jaune et bloquent les ronds-points. Beaucoup vivent loin et dépendent de leur voiture.",
-     "expert": "Mouvement social né contre la hausse de la composante carbone des taxes sur les carburants : revendications de pouvoir d'achat, de justice fiscale et de démocratie directe ; manifestations et violences à Paris.",
-     "context": "La taxe carbone est vue par beaucoup d'économistes comme un outil efficace contre le CO₂, mais elle pèse plus sur les ménages modestes et ruraux si elle n'est pas compensée.",
-     "real": {
-      "date": "17 novembre 2018 (premier samedi) ; 10 décembre 2018 (annonces)",
-      "place": "Ronds-points de toute la France, Paris",
-      "fact": "Face au mouvement, le gouvernement a annulé les hausses de taxe carbone et de taxes sur les carburants prévues, puis annoncé des mesures de pouvoir d'achat.",
-      "figures": "Annulation des hausses de taxes : environ 4 Md€ de recettes en moins ; mesures annoncées ensuite (prime d'activité, heures supplémentaires, CSG des retraités) : environ 6 Md€ ; environ 10 Md€ au total.",
-      "sources": [
-       {
-        "label": "Public Sénat : un discours à un milliard d'euros la minute",
-        "url": "https://www.publicsenat.fr/article/politique/annonces-de-macron-vu-du-senat-un-discours-a-un-milliard-d-euros-la-minute-136267"
-       },
-       {
-        "label": "Public Sénat : l'exécutif annule les hausses de taxe",
-        "url": "https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 52,
-      "y": 45,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "manifestants",
-       "x": 40,
-       "y": 45,
-       "anim": "appear",
-       "count": 3,
-       "label": "Gilets jaunes"
-      },
-      {
-       "obj": "manifestants",
-       "x": 65,
-       "y": 55,
-       "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "voiture",
-       "x": 43.8,
-       "y": 47.5,
-       "anim": "shake",
-       "count": 4,
-       "delay": 0.6
-      },
-      {
-       "obj": "station_service",
-       "x": 48.2,
-       "y": 39.3,
-       "anim": "blink",
-       "delay": 0.9
-      },
-      {
-       "obj": "bulle",
-       "x": 52,
-       "y": 30,
-       "anim": "appear",
-       "label": "On ne peut plus faire le plein",
-       "delay": 1.2
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Annuler la hausse des taxes sur les carburants",
-       "label_expert": "Geler la hausse de la composante carbone de la TICPE",
-       "plus": "Le plein ne coûte pas plus cher, la colère retombe.",
-       "minus": "Environ 4 milliards de recettes en moins, plus de CO₂.",
-       "budget": -4,
-       "axes": {
-        "env": 2,
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": 2,
-        "co2": 2,
-        "cohesion": 2
-       },
-       "real_note": "Choix fait : les hausses prévues ont été annulées (environ 4 Md€).",
-       "fx": [
-        {
-         "obj": "station_service",
-         "x": 50,
-         "y": 40,
-         "anim": "pulse"
-        },
-        {
-         "obj": "manifestants",
-         "x": 40,
-         "y": 45,
-         "anim": "fade"
-        },
-        {
-         "obj": "euro_flux",
-         "x": 52,
-         "y": 24,
-         "anim": "flow",
-         "to": {
-          "x": 45,
-          "y": 48
-         }
-        }
-       ],
-       "budget_note": "Taxe sur les carburants qui ne rentre pas : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "Annoncer des mesures de pouvoir d'achat",
-       "label_expert": "Loi d'urgence : prime d'activité relevée, heures supplémentaires défiscalisées",
-       "plus": "Les salariés modestes gagnent plus chaque mois.",
-       "minus": "Environ 6 milliards par an à financer.",
-       "budget": -10,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": 3,
-        "cohesion": 1
-       },
-       "real_note": "Choix fait ensuite : prime d'activité, heures supplémentaires défiscalisées, CSG réduite pour une partie des retraités (environ 6 Md€).",
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 45,
-         "y": 48,
-         "anim": "rise",
-         "count": 3
-        },
-        {
-         "obj": "maison",
-         "x": 40,
-         "y": 50,
-         "anim": "pulse",
-         "count": 3
-        },
-        {
-         "obj": "manifestants",
-         "x": 65,
-         "y": 55,
-         "anim": "fade"
-        }
-       ],
-       "budget_note": "Primes et exonérations versées chaque année : le déficit augmente."
-      },
-      {
-       "id": "c",
-       "label": "Garder la taxe et la reverser en chèque aux ménages modestes",
-       "label_expert": "Maintenir la taxe carbone avec redistribution forfaitaire ciblée",
-       "term": "Taxe carbone redistribuée",
-       "plus": "Moins de CO₂, et les modestes ne perdent pas.",
-       "minus": "Difficile à expliquer, la méfiance reste.",
-       "budget": 0,
-       "axes": {
-        "env": -2,
-        "eco": -1
-       },
-       "ind": {
-        "co2": -2,
-        "pouvoir_achat": 1,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 50,
-         "y": 40,
-         "anim": "flow",
-         "to": {
-          "x": 40,
-          "y": 50
-         }
-        },
-        {
-         "obj": "maison",
-         "x": 40,
-         "y": 50,
-         "anim": "pulse",
-         "count": 2
-        },
-        {
-         "obj": "station_service",
-         "x": 50,
-         "y": 40,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Maintenir la hausse sans compensation",
-       "label_expert": "Maintenir la trajectoire carbone sans mesure compensatoire",
-       "plus": "Recettes gardées et moins de CO₂.",
-       "minus": "Colère accrue, blocages prolongés.",
-       "budget": 4,
-       "axes": {
-        "env": -2,
-        "eco": 1
-       },
-       "ind": {
-        "co2": -2,
-        "pouvoir_achat": -2,
-        "cohesion": -4
-       },
-       "fx": [
-        {
-         "obj": "manifestants",
-         "x": 52,
-         "y": 25,
-         "anim": "appear",
-         "count": 3
-        },
-        {
-         "obj": "pieces",
-         "x": 50,
-         "y": 40,
-         "anim": "rise"
-        },
-        {
-         "obj": "voiture",
-         "x": 45,
-         "y": 48,
-         "anim": "shake",
-         "count": 3
-        }
-       ],
-       "budget_note": "Hausse de taxe encaissée en entier : le déficit baisse."
-      },
-      {
-       "id": "e",
-       "label": "Organiser un grand débat national",
-       "label_expert": "Grand débat national et cahiers de doléances en mairie",
-       "plus": "Chacun peut s'exprimer, des idées remontent.",
-       "minus": "Des mois de débats, des attentes déçues.",
-       "budget": -0.01,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "mairie",
-         "x": 45,
-         "y": 45,
-         "anim": "grow",
-         "count": 3
-        },
-        {
-         "obj": "personnage",
-         "x": 46,
-         "y": 46,
-         "anim": "appear",
-         "count": 3
-        },
-        {
-         "obj": "bulle",
-         "x": 46,
-         "y": 42,
-         "anim": "appear",
-         "label": "Cahiers de doléances"
-        }
-       ],
-       "budget_note": "Coût d'organisation des débats : le déficit augmente très peu."
       }
      ]
     },
@@ -17478,6 +17249,138 @@ const GAME = {
          "y": 17,
          "anim": "appear",
          "delay": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "v44_budget_sans_vote",
+     "kind": "majeur",
+     "region": "ile_de_france",
+     "sector": "fiscalite",
+     "title": "Le budget sera-t-il adopté sans vote ?",
+     "simple": "Les députés n'arrivent pas à voter le budget de l'année. Le gouvernement peut le faire adopter sans vote, mais il risque alors d'être renversé.",
+     "expert": "Engagement de la responsabilité du gouvernement sur le projet de loi de finances (article 49.3), avec risque de motion de censure ; alternative : accord de non-censure ou loi spéciale reconduisant le budget précédent.",
+     "context": "Sans budget voté avant la fin de l'année, l'État ne peut plus lever certains impôts ni engager de nouvelles dépenses. Chaque camp défend des priorités opposées : économies, impôts, services publics.",
+     "real": {
+      "date": "Début décembre 2026",
+      "place": "Assemblée nationale, Paris",
+      "fact": "Le Premier ministre a demandé l'autorisation d'engager éventuellement la responsabilité du gouvernement sur le budget de l'année suivante, et consulte les groupes pour éviter la censure.",
+      "figures": "Une motion de censure doit réunir la majorité absolue des députés pour faire tomber le gouvernement.",
+      "sources": [
+       {
+        "label": "TRT Français : budget, le gouvernement prêt à risquer la censure",
+        "url": "https://www.trtfrancais.com/article/c2ff51629877"
+       },
+       {
+        "label": "Public Sénat : le Premier ministre appelle à donner un budget à la France",
+        "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-du-2-decembre-2026-e50"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 50,
+      "y": 22,
+      "zoom": 2.2
+     },
+     "fx": [
+      {
+       "obj": "parlement",
+       "x": 50,
+       "y": 21.5,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "foule",
+       "x": 48,
+       "y": 24,
+       "anim": "appear",
+       "delay": 0.4
+      },
+      {
+       "obj": "etiquette",
+       "x": 50,
+       "y": 18,
+       "anim": "appear",
+       "delay": 0.7,
+       "label": "Budget en suspens"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Faire adopter le budget sans vote",
+       "label_expert": "Engagement de responsabilité (49.3)",
+       "plus": "Le budget est adopté à temps.",
+       "minus": "Risque de censure et de crise politique.",
+       "budget": 0.3,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 49,
+         "y": 23,
+         "anim": "appear",
+         "delay": 0,
+         "label": "49.3"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Négocier un accord avec les oppositions",
+       "label_expert": "Accord de non-censure par concessions",
+       "plus": "Un budget soutenu par une large majorité.",
+       "minus": "Des mesures diluées, chacun cède quelque chose.",
+       "budget": -0.3,
+       "budget_note": "Dépense : le déficit augmente.",
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 51,
+         "y": 22,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Accord"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Reconduire le budget de l'an dernier",
+       "label_expert": "Loi spéciale reconduisant les crédits",
+       "plus": "Pas de crise, les services continuent.",
+       "minus": "Aucune réforme nouvelle, les problèmes restent.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 20,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Reconduit"
         }
        ]
       }
@@ -26506,10 +26409,10 @@ const GAME = {
   {
    "day": 37,
    "season": "ete",
-   "title": "Transports, santé et emploi & salaires",
+   "title": "Transports, santé et agriculture",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « La justice arrête une autoroute à moitié construite », « Le chikungunya revient en force sur l'île de La Réunion », « Le salaire des apprentis baisse » et « Une loi agricole rouvre la porte à un pesticide interdit ».",
+   "intro": "Au programme : « La justice arrête une autoroute à moitié construite », « Le chikungunya revient en force sur l'île de La Réunion » et « Une loi agricole rouvre la porte à un pesticide interdit ».",
    "offer": [
     "privatiser_france_travail",
     "reduction_impot_familles",
@@ -26954,132 +26857,6 @@ const GAME = {
      ]
     },
     {
-     "id": "v41_alternants",
-     "kind": "banal",
-     "region": "pays_de_la_loire",
-     "sector": "salaires",
-     "title": "Le salaire des apprentis baisse",
-     "simple": "Les apprentis paient désormais des cotisations sur une partie de leur salaire. Leur paie nette baisse, mais l'État économise. Que faire ?",
-     "expert": "Fin progressive des exonérations de cotisations et de CSG-CRDS sur la rémunération des apprentis au-delà de 50 % du Smic.",
-     "context": "L'apprentissage a explosé grâce aux aides, mais son coût public est élevé ; les jeunes concernés y perdent chaque mois.",
-     "real": {
-      "date": "Depuis le 1er mars 2025 ; budget suivant",
-      "place": "France entière",
-      "fact": "Désormais, la part du salaire des apprentis au-delà de 50 % du Smic est soumise à la CSG-CRDS ; le budget suivant prévoyait d'aller plus loin.",
-      "figures": "Baisse estimée de 101 à 187 € net par mois pour les nouveaux contrats.",
-      "sources": [
-       {
-        "label": "Assemblée nationale : question sur la CSG des apprentis",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10377"
-       },
-       {
-        "label": "L'Étudiant : ce que prévoit le budget pour les apprentis",
-        "url": "https://www.letudiant.fr/etudes/alternance/des-salaires-plus-bas-la-fin-de-laide-au-permis-de-conduire-ce-que-prevoit-le-projet-de-budget-pour-les-apprentis.html"
-       }
-      ]
-     },
-     "camera": {
-      "region": "pays_de_la_loire",
-      "x": 30,
-      "y": 39,
-      "zoom": 2
-     },
-     "fx": [
-      {
-       "obj": "usine",
-       "x": 30,
-       "y": 39,
-       "anim": "smoke"
-      },
-      {
-       "obj": "eleves",
-       "x": 33,
-       "y": 40.5,
-       "anim": "pulse",
-       "delay": 0.3
-      },
-      {
-       "obj": "pieces",
-       "x": 27,
-       "y": 40,
-       "anim": "rise",
-       "delay": 0.6
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Rétablir l'exonération totale",
-       "label_expert": "Rétablissement des exonérations sur le salaire des apprentis",
-       "plus": "Pouvoir d'achat des jeunes.",
-       "minus": "Coût pour la Sécurité sociale.",
-       "budget": -0.4,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": 1,
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "eleves",
-         "x": 28,
-         "y": 37.5,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Coût d'environ 0.4 Md€ par an : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "Garder les règles actuelles",
-       "label_expert": "Maintien du plafond d'exonération à 50 % du Smic",
-       "plus": "Économies déjà votées.",
-       "minus": "Apprentis moins payés.",
-       "budget": 0,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "pouvoir_achat": -1
-       },
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 30,
-         "y": 37.5,
-         "anim": "rise"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Aller plus loin et supprimer l'exonération",
-       "label_expert": "Suppression complète de l'exonération pour les nouveaux contrats",
-       "plus": "Économies en plus.",
-       "minus": "Moins d'attrait pour l'apprentissage.",
-       "budget": 0.3,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "pouvoir_achat": -1,
-        "emploi": -1
-       },
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 32,
-         "y": 37.5,
-         "anim": "smoke"
-        }
-       ],
-       "budget_note": "Recette ou économie d'environ 0.3 Md€ par an : le déficit baisse."
-      }
-     ]
-    },
-    {
      "id": "v28_loi_pesticide",
      "kind": "banal",
      "region": "national",
@@ -27256,6 +27033,266 @@ const GAME = {
          "anim": "appear"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "v22_seine",
+     "kind": "banal",
+     "region": "ile_de_france",
+     "sector": "sante",
+     "title": "On se baigne de nouveau dans la Seine",
+     "simple": "Après un siècle d'interdiction, trois plages surveillées ouvrent dans Paris. Les Parisiens plongent entre les péniches. Les plus prudents regardent la couleur de l'eau.",
+     "expert": "Plan baignade lancé pour les Jeux olympiques : bassin de stockage des eaux de pluie d'Austerlitz, raccordement des péniches et des habitations au tout-à-l'égout, suivi bactériologique quotidien.",
+     "context": "Les jours de forte pluie, les égouts débordent encore dans la Seine : la baignade est alors fermée.",
+     "real": {
+      "date": "Juillet 2025 (premiers sites publics) ; plan lancé en 2015",
+      "place": "Paris : Bras Marie, Grenelle, Bercy",
+      "fact": "Trois sites de baignade publique surveillée ont ouvert dans la Seine, une première depuis environ cent ans, grâce au plan baignade préparé pour les Jeux.",
+      "figures": "Plus de 1,4 Md€ investis par l'État, la Ville de Paris et les collectivités ; bassin d'Austerlitz de 50 000 m³.",
+      "sources": [
+       {
+        "label": "Ville de Paris : la Seine s'ouvre à la baignade",
+        "url": "https://www.paris.fr/pages/se-baigner-dans-la-seine-en-2024-et-au-dela-6935"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 52,
+      "y": 24,
+      "zoom": 2.8
+     },
+     "fx": [
+      {
+       "obj": "personnage",
+       "x": 51,
+       "y": 24,
+       "anim": "appear",
+       "count": 5
+      },
+      {
+       "obj": "personnage",
+       "x": 49,
+       "y": 24,
+       "anim": "move",
+       "to": {
+        "x": 55,
+        "y": 24
+       }
+      },
+      {
+       "obj": "panneau",
+       "x": 53,
+       "y": 21.3,
+       "anim": "appear",
+       "label": "Baignade ouverte",
+       "delay": 0.6
+      },
+      {
+       "obj": "loupe",
+       "x": 50,
+       "y": 22,
+       "anim": "pulse",
+       "delay": 1
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Ouvrir d'autres plages gratuites et surveillées",
+       "label_expert": "Ouvrir de nouveaux sites de baignade surveillés par arrêté municipal",
+       "plus": "Un peu de fraîcheur gratuite pour tous.",
+       "minus": "Il faut payer des maîtres-nageurs en plus.",
+       "budget": -0.005,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 54,
+         "y": 25,
+         "anim": "pulse",
+         "count": 3
+        },
+        {
+         "obj": "panneau",
+         "x": 55,
+         "y": 23,
+         "anim": "appear",
+         "label": "Nouvelle plage"
+        },
+        {
+         "obj": "soignants",
+         "x": 53,
+         "y": 24,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Salaires des maîtres-nageurs : le déficit augmente très peu."
+      },
+      {
+       "id": "b",
+       "label": "Investir encore contre les débordements d'égouts",
+       "label_expert": "Bassins de stockage des eaux pluviales contre les surverses",
+       "plus": "Baignade ouverte même après la pluie.",
+       "minus": "Des centaines de millions pour de gros bassins.",
+       "budget": -0.05,
+       "axes": {
+        "env": -1
+       },
+       "ind": {
+        "services": 1,
+        "co2": -1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 49.2,
+         "y": 26,
+         "anim": "grow"
+        },
+        {
+         "obj": "barrage",
+         "x": 51.8,
+         "y": 26,
+         "anim": "appear",
+         "label": "Bassin"
+        },
+        {
+         "obj": "fleche",
+         "x": 51,
+         "y": 26,
+         "anim": "move",
+         "to": {
+          "x": 53.2,
+          "y": 21.5
+         }
+        }
+       ],
+       "budget_note": "Gros travaux d'assainissement aidés par l'État : le déficit augmente un peu."
+      },
+      {
+       "id": "c",
+       "label": "Fermer dès le moindre doute sur l'eau",
+       "label_expert": "Fermeture préventive dès dépassement des seuils bactériologiques",
+       "plus": "Aucun risque pour la santé des baigneurs.",
+       "minus": "Plages souvent fermées, déception des Parisiens.",
+       "budget": 0,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 53,
+         "y": 22,
+         "anim": "blink",
+         "label": "Baignade fermée"
+        },
+        {
+         "obj": "personnage",
+         "x": 51,
+         "y": 24,
+         "anim": "fade",
+         "count": 3
+        },
+        {
+         "obj": "loupe",
+         "x": 50,
+         "y": 22,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Arrêter de financer la baignade, garder l'argent",
+       "label_expert": "Suspendre les crédits publics du plan baignade",
+       "plus": "Économies, priorité à d'autres dépenses.",
+       "minus": "Les rivières restent sales en été.",
+       "budget": 0.05,
+       "axes": {
+        "eco": 1,
+        "env": 1
+       },
+       "ind": {
+        "services": -1,
+        "co2": 1
+       },
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 53,
+         "y": 22,
+         "anim": "blink",
+         "label": "Économies"
+        },
+        {
+         "obj": "personnage",
+         "x": 51,
+         "y": 24,
+         "anim": "fade",
+         "count": 3
+        },
+        {
+         "obj": "loupe",
+         "x": 50,
+         "y": 22,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Crédits annulés (estimation du jeu) : le déficit baisse un peu."
+      },
+      {
+       "id": "e",
+       "label": "Rendre baignables les rivières de toutes les grandes villes",
+       "label_expert": "Étendre l'objectif de baignade aux cours d'eau urbains",
+       "plus": "Eau plus propre et loisirs gratuits partout.",
+       "minus": "Gros travaux d'assainissement à financer.",
+       "budget": -0.2,
+       "axes": {
+        "env": -2,
+        "eco": -1
+       },
+       "ind": {
+        "services": 1,
+        "co2": -1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 49.2,
+         "y": 26,
+         "anim": "grow"
+        },
+        {
+         "obj": "barrage",
+         "x": 51.8,
+         "y": 26,
+         "anim": "appear",
+         "label": "Rivières propres"
+        },
+        {
+         "obj": "fleche",
+         "x": 51,
+         "y": 26,
+         "anim": "move",
+         "to": {
+          "x": 53.2,
+          "y": 21.5
+         }
+        }
+       ],
+       "budget_note": "Travaux d'assainissement aidés par l'État (estimation du jeu) : le déficit augmente."
       }
      ]
     }
@@ -35119,10 +35156,10 @@ const GAME = {
    ],
    "id": "annulation_dette_bce",
    "label": "Annuler la dette publique détenue par la Banque centrale européenne",
-   "term": "Annulation ou conversion en dette perpétuelle à taux zéro des titres publics détenus par la BCE",
+   "term": "Annulation par la BCE des titres de dette publique qu'elle détient",
    "sector": "europe",
    "simple": "On demande à la Banque centrale européenne d'effacer la part de la dette de l'État qu'elle possède.",
-   "expert": "Demande à la BCE (Banque centrale européenne) d'annuler les titres de dette publique qu'elle détient ou de les convertir en dette perpétuelle (jamais remboursée) à taux zéro.",
+   "expert": "Demande à la BCE (Banque centrale européenne) d'annuler les titres de dette publique qu'elle détient.",
    "budget": 0,
    "budget_note": "Pas d'effet direct notable sur le déficit (aucune hausse ni baisse chiffrée).",
    "axes": {
@@ -35144,11 +35181,7 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "L'Avenir en commun 2027 : une économie au service des besoins",
-     "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
-    },
-    {
-     "label": "République 2027 : programmes par thème",
+     "label": "République 2027 : programmes par thème (Budget et impôts)",
      "url": "https://republique2027.fr/programmes"
     }
    ]
@@ -35243,10 +35276,6 @@ const GAME = {
     "Recette incertaine."
    ],
    "sources": [
-    {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
-    },
     {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"
@@ -35345,10 +35374,6 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
-    },
-    {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"
     }
@@ -35416,7 +35441,7 @@ const GAME = {
    "simple": "La France fabrique ses propres avions et drones pour éteindre les feux de forêt.",
    "expert": "Soutien public à une filière industrielle de bombardiers d'eau et de drones de surveillance des incendies.",
    "budget": -0.5,
-   "budget_note": "Coût d'environ 0.5 Md€ par an : le déficit augmente.",
+   "budget_note": "Coût d'environ 0.5 Md€ par an : le déficit augmente. L'article source ne donne aucun montant : estimation du jeu.",
    "axes": {
     "eu": 1,
     "env": -1
@@ -35574,10 +35599,6 @@ const GAME = {
     "Conflits sociaux."
    ],
    "sources": [
-    {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
-    },
     {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"
@@ -35789,7 +35810,7 @@ const GAME = {
    "simple": "Les étrangers qui doivent quitter la France sont envoyés dans un centre en Afrique de l'Est en attendant leur retour.",
    "expert": "Participation à un centre de retour dans un pays tiers, rendu possible par le règlement européen « retour ».",
    "budget": -0.3,
-   "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente.",
+   "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente. Les sources ne donnent aucun montant : estimation du jeu.",
    "axes": {
     "soc": 2,
     "eu": 0
@@ -35820,6 +35841,10 @@ const GAME = {
     {
      "label": "Vie publique : cinq pays de l'UE vont établir des centres de retour",
      "url": "https://www.vie-publique.fr/en-bref/305358-cinq-pays-de-lue-vont-etablir-des-centres-pour-migrants-au-rwanda"
+    },
+    {
+     "label": "franceinfo : à Mayotte, un candidat veut mettre fin à l'« appel d'air » de l'immigration",
+     "url": "https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-fait-sa-rentree-politique-a-mayotte-et-promet-de-mettre-fin-a-l-appel-d-air-de-l-immigration_8156786.html"
     }
    ],
    "block": {
@@ -35908,6 +35933,14 @@ const GAME = {
     {
      "label": "Sud Radio : à Mayotte, promesse de mettre fin à « l'appel d'air »",
      "url": "https://www.sudradio.fr/societe/a-mayotte-edouard-philippe-promet-de-mettre-fin-a-lappel-dair-de-limmigration"
+    },
+    {
+     "label": "franceinfo : à Mayotte, un candidat veut mettre fin à l'« appel d'air » de l'immigration",
+     "url": "https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-fait-sa-rentree-politique-a-mayotte-et-promet-de-mettre-fin-a-l-appel-d-air-de-l-immigration_8156786.html"
+    },
+    {
+     "label": "LCP : Mayotte, « l'urgence est de fermer les vannes de l'immigration »",
+     "url": "https://lcp.fr/actualites/mayotte-pour-edouard-philippe-l-urgence-est-de-fermer-les-vannes-de-l-immigration-440519"
     }
    ],
    "block": {
@@ -36021,9 +36054,9 @@ const GAME = {
    "term": "Réaffectation d'agents administratifs vers les services de terrain",
    "sector": "salaires",
    "simple": "Des agents qui font de l'administratif vont renforcer les écoles, hôpitaux, commissariats.",
-   "expert": "Réaffectation de 300 000 postes de gestion vers les services au contact du public, en parallèle de suppressions de postes.",
+   "expert": "Réaffectation de 300 000 postes de gestion vers les services au contact du public (policiers, greffiers, soignants), dans une proposition qui prévoit au total 700 000 suppressions de postes administratifs.",
    "budget": 3,
-   "budget_note": "Économie ou recette d'environ 3 Md€ par an : le déficit baisse.",
+   "budget_note": "Économie ou recette d'environ 3 Md€ par an : le déficit baisse. Le programme ne chiffre pas l'économie : montant estimé par le jeu.",
    "axes": {
     "eco": 1
    },
@@ -36043,12 +36076,8 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "Polradar : réaffecter 300 000 postes administratifs vers le terrain",
-     "url": "https://polradar.fr/"
-    },
-    {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+     "label": "République 2027 : programmes par thème (Budget et impôts)",
+     "url": "https://republique2027.fr/programmes"
     }
    ]
   },
@@ -36072,9 +36101,9 @@ const GAME = {
    "term": "Refonte fiscale : suppression des niches et regroupement en neuf impôts",
    "sector": "fiscalite",
    "simple": "Les centaines d'impôts et de taxes sont remplacés par neuf impôts simples, sans niches.",
-   "expert": "Suppression de toutes les niches fiscales et sociales et regroupement en neuf impôts, dont un impôt unique sur la fortune et une CSG sur l'usage de l'intelligence artificielle.",
+   "expert": "Extinction des privilèges fiscaux et regroupement en neuf impôts (au lieu de plus de 400 taxes), avec notamment le rétablissement de l'impôt sur la fortune (barème proche de l'ancien ISF) et l'assujettissement des consommations d'IA des entreprises à la CSG.",
    "budget": 2,
-   "budget_note": "Économie ou recette d'environ 2 Md€ par an : le déficit baisse.",
+   "budget_note": "Économie ou recette d'environ 2 Md€ par an : le déficit baisse. Le programme ne chiffre pas l'effet : montant estimé par le jeu.",
    "axes": {
     "eco": 0
    },
@@ -36098,8 +36127,12 @@ const GAME = {
      "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
     },
     {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+     "label": "République 2027 : programmes par thème (Budget et impôts)",
+     "url": "https://republique2027.fr/programmes"
+    },
+    {
+     "label": "La France humaniste : programme « Réussir à nouveau » (propositions 047, 048, 010, 159)",
+     "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
     }
    ],
    "block": {
@@ -36145,7 +36178,7 @@ const GAME = {
    }
   },
   {
-   "origin": "Proposition présente dans au moins un programme présidentiel publié récemment",
+   "origin": "Proposition de loi constitutionnelle déposée à l'Assemblée nationale (n° 3395), inscrite à la journée réservée d'un groupe parlementaire",
    "once": 0,
    "later": [],
    "steps": [
@@ -36184,8 +36217,12 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "Votons 2027 : programme complet, mesures sourcées",
-     "url": "https://votons-2027.fr/candidats/villepin/programme"
+     "label": "Assemblée nationale : proposition de loi constitutionnelle n° 3395 (motion de censure constructive)",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instaurer_motion_censure_constructive_PPLC"
+    },
+    {
+     "label": "LCP : les textes de la prochaine journée réservée d'un groupe parlementaire",
+     "url": "https://lcp.fr/actualites/motion-de-censure-constructive-renovation-energetique-les-textes-de-la-niche"
     }
    ]
   },
@@ -36204,13 +36241,13 @@ const GAME = {
     }
    ],
    "id": "fonds_souverain",
-   "label": "Un fonds souverain de 100 milliards pour l'industrie et le climat",
-   "term": "Fonds souverain public pour la décarbonation et la réindustrialisation",
+   "label": "Un fonds national de 100 milliards pour réindustrialiser",
+   "term": "Fonds national de souveraineté et de solidarité (« Fonds France »)",
    "sector": "energie",
-   "simple": "L'État crée un grand fonds d'investissement pour financer des usines et la transition écologique.",
-   "expert": "Fonds souverain doté de 100 Md€ supplémentaires d'ici la fin du quinquennat pour financer la décarbonation et la réindustrialisation.",
+   "simple": "L'État réunit ses actifs dans un grand fonds et mobilise 100 milliards de plus pour financer l'industrie et l'économie réelle.",
+   "expert": "Fonds national de souveraineté et de solidarité réunissant les actifs de l'État (1 200 à 1 600 Md€) et mobilisant 100 Md€ supplémentaires pour l'investissement dans l'économie réelle, en priorité la réindustrialisation.",
    "budget": -2,
-   "budget_note": "Coût d'environ 2 Md€ par an : le déficit augmente.",
+   "budget_note": "Coût d'environ 2 Md€ par an : le déficit augmente. Le programme ne chiffre pas le coût annuel : montant estimé par le jeu.",
    "axes": {
     "eco": -1,
     "env": -1
@@ -36278,10 +36315,6 @@ const GAME = {
    ],
    "sources": [
     {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
-    },
-    {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"
     }
@@ -36327,10 +36360,6 @@ const GAME = {
     "Optimisation fiscale."
    ],
    "sources": [
-    {
-     "label": "Fondation iFRAP : comparateur des programmes 2027",
-     "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
-    },
     {
      "label": "République 2027 : programmes par thème",
      "url": "https://republique2027.fr/programmes"

@@ -1,0 +1,33 @@
+// Corrections de sources et de formulations (5 décembre 2026), après relecture des pages citées.
+// Usage : node scripts/corr_sources_dec.js
+const fs=require('fs'),F=__dirname+'/../src/data/game_data.js',S=fs.readFileSync(F,'utf8'),A=S.indexOf('{'),B=S.lastIndexOf('}')+1,G=JSON.parse(S.slice(A,B));
+const P=id=>G.programs.find(p=>p.id===id);
+const REP={label:'République 2027 : programmes par thème (Budget et impôts)',url:'https://republique2027.fr/programmes'};
+const IFRAP='https://www.ifrap.org/comparateurs/presidentielles-2027';
+const noIfrap=id=>{const p=P(id);p.sources=p.sources.filter(s=>s.url!==IFRAP);};
+['tranche_60','cotisation_revenus_financiers','temps_travail_fonction_publique','point_indice_inflation','succession_1m_exoneree'].forEach(noIfrap);
+let p=P('annulation_dette_bce');
+p.sources=[REP]; p.term='Annulation par la BCE des titres de dette publique qu\'elle détient';
+p.expert='Demande à la BCE (Banque centrale européenne) d\'annuler les titres de dette publique qu\'elle détient.';
+p=P('redeploiement_terrain');
+p.sources=[REP]; p.expert='Réaffectation de 300 000 postes de gestion vers les services au contact du public (policiers, greffiers, soignants), dans une proposition qui prévoit au total 700 000 suppressions de postes administratifs.';
+p.budget_note+=' Le programme ne chiffre pas l\'économie : montant estimé par le jeu.';
+p=P('big_bang_fiscal');
+p.sources=[{label:'LCP : une « nouvelle abolition des privilèges » et un « big bang » fiscal',url:'https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un'},REP,{label:'La France humaniste : programme « Réussir à nouveau » (propositions 047, 048, 010, 159)',url:'https://lafrancehumaniste.fr/programme/reussir-a-nouveau/'}];
+p.expert='Extinction des privilèges fiscaux et regroupement en neuf impôts (au lieu de plus de 400 taxes), avec notamment le rétablissement de l\'impôt sur la fortune (barème proche de l\'ancien ISF) et l\'assujettissement des consommations d\'IA des entreprises à la CSG.';
+p.budget_note+=' Le programme ne chiffre pas l\'effet : montant estimé par le jeu.';
+p=P('fonds_souverain');
+p.label='Un fonds national de 100 milliards pour réindustrialiser';
+p.term='Fonds national de souveraineté et de solidarité (« Fonds France »)';
+p.simple='L\'État réunit ses actifs dans un grand fonds et mobilise 100 milliards de plus pour financer l\'industrie et l\'économie réelle.';
+p.expert='Fonds national de souveraineté et de solidarité réunissant les actifs de l\'État (1 200 à 1 600 Md€) et mobilisant 100 Md€ supplémentaires pour l\'investissement dans l\'économie réelle, en priorité la réindustrialisation.';
+p.budget_note+=' Le programme ne chiffre pas le coût annuel : montant estimé par le jeu.';
+p=P('motion_defiance_constructive');
+p.origin='Proposition de loi constitutionnelle déposée à l\'Assemblée nationale (n° 3395), inscrite à la journée réservée d\'un groupe parlementaire';
+p.sources=[{label:'Assemblée nationale : proposition de loi constitutionnelle n° 3395 (motion de censure constructive)',url:'https://www.assemblee-nationale.fr/dyn/17/dossiers/instaurer_motion_censure_constructive_PPLC'},{label:'LCP : les textes de la prochaine journée réservée d\'un groupe parlementaire',url:'https://lcp.fr/actualites/motion-de-censure-constructive-renovation-energetique-les-textes-de-la-niche'}];
+const FI={label:'franceinfo : à Mayotte, un candidat veut mettre fin à l\'« appel d\'air » de l\'immigration',url:'https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-fait-sa-rentree-politique-a-mayotte-et-promet-de-mettre-fin-a-l-appel-d-air-de-l-immigration_8156786.html'};
+p=P('centre_retour_afrique'); p.sources.push(FI); p.budget_note+=' Les sources ne donnent aucun montant : estimation du jeu.';
+p=P('suspension_droit_sol_mayotte'); p.sources.push(FI,{label:'LCP : Mayotte, « l\'urgence est de fermer les vannes de l\'immigration »',url:'https://lcp.fr/actualites/mayotte-pour-edouard-philippe-l-urgence-est-de-fermer-les-vannes-de-l-immigration-440519'});
+p=P('bombardiers_eau'); p.budget_note+=' L\'article source ne donne aucun montant : estimation du jeu.';
+fs.writeFileSync(F,S.slice(0,A)+JSON.stringify(G,null,1)+S.slice(B));
+console.log('ok');
