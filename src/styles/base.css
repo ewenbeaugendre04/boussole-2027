@@ -391,12 +391,12 @@ details.ctx p{margin:0;padding:0 12px 11px;font-size:14px;color:var(--ink-2)}
 .depth small{display:block;margin-top:6px;font-size:13px;color:var(--ink-2);line-height:1.3;min-height:34px}
 /* Cap (mascotte) */
 .pic-intro{display:flex;align-items:flex-end;gap:8px;margin-bottom:4px}
-.pic-intro img{width:168px;flex:none;margin-left:-56px;margin-right:-20px}
+
 .pic-intro .g-bulle{flex:1;background:var(--paper-2);border-radius:18px 18px 18px 4px;padding:10px 12px;box-shadow:0 3px 0 var(--tranche);position:relative}
 .pic-intro .g-bulle b{font-size:15.5px;font-weight:900}.pic-intro .g-bulle p{margin:4px 0 0;font-size:14px;line-height:1.4;color:var(--ink-2)}
 #pic{position:fixed;left:0;right:10px;bottom:calc(112px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:flex-end;gap:6px;animation:picIn .35s ease-out;pointer-events:none}
 #pic>*{pointer-events:auto}
-#pic img{width:150px;flex:none;margin-left:-52px;margin-right:-18px}
+
 #pic .g-bulle{flex:1;background:var(--paper);border:2.5px solid var(--line);border-radius:18px 18px 18px 4px;padding:10px 12px;box-shadow:0 4px 0 var(--tranche);position:relative}
 #pic .g-bulle b{font-size:15px;font-weight:900}#pic .g-bulle p{margin:3px 0 8px;font-size:13.5px;line-height:1.4;color:var(--ink-2)}
 #pic .btn{padding:6px 12px;font-size:14px}
@@ -404,6 +404,20 @@ details.ctx p{margin:0;padding:0 12px 11px;font-size:14px;color:var(--ink-2)}
 @keyframes picIn{from{opacity:0;transform:translateY(14px)}}
 @media (prefers-reduced-motion:reduce){#pic{animation:none}}
 
-.g-cap{width:150px!important;margin-left:-46px;margin-right:-16px}
 .pic-intro,#pic{overflow:visible}
 #pic{padding-right:10px}
+
+/* Cap grand, ancré au bord de l'écran, sans fond : seule la bulle change */
+.pic-cap,.go-cap{width:230px;flex:none;margin-left:-84px;margin-right:-34px;animation:capBob 2.6s ease-in-out infinite;transform-origin:50% 100%;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.18))}
+#guideO{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;justify-content:flex-end;padding:0 14px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(20,35,40,0) 20%,rgba(20,35,40,.82) 75%);animation:picIn .3s ease-out}
+#guideO.out{opacity:0;transition:.2s}
+.go-row{display:flex;align-items:flex-end;margin:0 -14px 6px;padding-right:14px;cursor:pointer}
+.go-bulle{flex:1;margin-bottom:46px;background:var(--paper);border:2.5px solid var(--line);box-shadow:0 4px 0 var(--tranche)}
+.go-bulle.pop{animation:bulPop .28s ease-out}
+.go-bulle p{font-size:14.5px!important;color:var(--ink-2)}
+@keyframes bulPop{from{transform:scale(.92);opacity:.4}}
+#guideO .g-dots{margin:2px 0 10px}#guideO .g-dots i{background:rgba(255,255,255,.55)}#guideO .g-dots i.on{background:var(--brass)}
+#guideO .g-legal{color:#fff;text-align:center;font-size:12px;margin:0 0 8px;min-height:0}#guideO .g-legal a{color:#fff}
+.pic-intro{margin:0 -22px 4px 0}
+@media (prefers-reduced-motion:reduce){.pic-cap,.go-cap,#guideO,.go-bulle.pop{animation:none}}
+#pic .pic-cap{width:190px;margin-left:-68px;margin-right:-26px}

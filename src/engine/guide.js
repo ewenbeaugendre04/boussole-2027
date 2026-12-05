@@ -13,29 +13,38 @@ var GUIDE = [
   ['Vos données restent chez vous', 'Pas de compte, pas de profil. Vos réponses ne quittent jamais votre appareil : elles ne sont ni envoyées, ni vendues, ni utilisées pour cibler qui que ce soit.']
 ];
 function guideSeen(){ try{ return localStorage.getItem(GUIDE_KEY) === '1'; }catch(e){ return true; } }
+/* Cap : 4 poses (sourire/salut, parle, yeux fermés, aile basse) enchaînées en douceur ; reste en place, seule la bulle change */
+var CAP_SEQ = [1, 0, 1, 0, 3, 0, 2, 0, 1, 0, 1, 3];
+function capSrc(k){ return SPR_DIR + 'mascotte' + (k ? '_' + k : '') + '.png'; }
+function capImg(cls){ return '<img class="' + cls + '" data-cap="1" src="' + capSrc(0) + '" alt="Cap, le coq">'; }
+function capAnimate(root){
+  var im = root && root.querySelector('[data-cap]'); if(!im) return;
+  [1, 2, 3].forEach(function(k){ var p = new Image(); p.src = capSrc(k); });
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  var n = 0, t = setInterval(function(){ if(!im.isConnected){ clearInterval(t); return; } im.src = capSrc(CAP_SEQ[n++ % CAP_SEQ.length]); }, 420);
+}
 function openGuide(after){
-  var i = 0;
+  var i = 0, o = document.createElement('div'); o.id = 'guideO'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Guide');
+  o.innerHTML = '<div class="go-row">' + capImg('go-cap') + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
+    '<p class="g-legal" id="goL"></p><div class="g-dots" id="goD"></div><div class="g-btns" id="goBt"></div>';
+  document.body.appendChild(o); capAnimate(o);
+  function done(){ try{ localStorage.setItem(GUIDE_KEY, '1'); }catch(e){} o.classList.add('out'); setTimeout(function(){ o.remove(); }, 220); if(after) after(); }
   function draw(){
-    var g = GUIDE[i], last = i === GUIDE.length - 1;
-    var html = '<div class="guide"><div class="g-scene"><img class="g-cap" src="' + SPR_DIR + 'mascotte.png" alt="Cap, le coq">' +
-      '<div class="g-bulle"><b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p></div></div>' +
-      '<p class="g-hint">Touchez la bulle ou glissez pour continuer</p><div class="g-dots">' + GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('') + '</div>' +
-      '<div class="g-btns">' + (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
-      '<button class="btn brass pressable" id="gNext">' + (last ? 'C\'est parti' : 'Suivant') + '</button></div>' +
-      (last ? '<p class="g-legal">En continuant, vous acceptez les <a href="#" id="gCgu">conditions d\'utilisation</a>.</p>' : '') + '</div>';
-    openCard(html, { label:'Guide', onClose:function(){} });
-    var c = document.querySelector('.card .guide'); if(!c) return;
-    function done(){ try{ localStorage.setItem(GUIDE_KEY, '1'); }catch(e){} closeCard(true); if(after) after(); }
-    c.querySelector('#gNext').onclick = function(){ if(last) done(); else { i++; draw(); } };
-    var p = c.querySelector('#gPrev'); if(p) p.onclick = function(){ i--; draw(); };
-    var s = c.querySelector('#gSkip'); if(s) s.onclick = done;
-    /* un toucher sur la bulle ou un glissement passe à l'explication suivante */
-    c.querySelector('.g-scene').onclick = function(){ if(!last){ i++; draw(); } };
-    var x0 = null; c.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, { passive:true });
-    c.addEventListener('touchend', function(e){ if(x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-      if(dx < -40 && !last){ i++; draw(); } else if(dx > 40 && i){ i--; draw(); } }, { passive:true });
-    var l = c.querySelector('#gCgu'); if(l) l.onclick = function(e){ e.preventDefault(); openLegal('cgu', function(){ draw(); }); };
+    var g = GUIDE[i], last = i === GUIDE.length - 1, b = o.querySelector('#goB');
+    b.innerHTML = '<b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p>'; b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+    o.querySelector('#goD').innerHTML = GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('');
+    o.querySelector('#goBt').innerHTML = (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
+      '<button class="btn brass pressable" id="gNext">' + (last ? 'C\'est parti' : 'Suivant') + '</button>';
+    o.querySelector('#goL').innerHTML = last ? 'En continuant, vous acceptez les <a href="#" id="gCgu">conditions d\'utilisation</a>.' : '';
+    o.querySelector('#gNext').onclick = function(){ if(last) done(); else { i++; draw(); } };
+    var p = o.querySelector('#gPrev'); if(p) p.onclick = function(){ i--; draw(); };
+    var s = o.querySelector('#gSkip'); if(s) s.onclick = done;
+    var l = o.querySelector('#gCgu'); if(l) l.onclick = function(e){ e.preventDefault(); o.style.display = 'none'; openLegal('cgu', function(){ o.style.display = ''; }); };
   }
+  o.querySelector('.go-row').onclick = function(){ if(i < GUIDE.length - 1){ i++; draw(); } };
+  var x0 = null; o.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, { passive:true });
+  o.addEventListener('touchend', function(e){ if(x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if(dx < -40 && i < GUIDE.length - 1){ i++; draw(); } else if(dx > 40 && i){ i--; draw(); } }, { passive:true });
   draw();
 }
 var LEGAL = {
@@ -99,7 +108,7 @@ function picTip(){
   if(!t || S.pics.indexOf(wk) >= 0 || document.getElementById('pic')) return;
   S.pics.push(wk); save();
   var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
-  d.innerHTML = '<img src="' + SPR_DIR + 'mascotte.png" alt=""><div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
-  document.body.appendChild(d);
+  d.innerHTML = capImg('pic-cap') + '<div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
+  document.body.appendChild(d); capAnimate(d);
   d.querySelector('#picOk').onclick = function(){ d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); };
 }
