@@ -227,3 +227,11 @@
 .is-night #sprl .feu-eol,[data-theme=dark] #sprl .feu-eol{animation:feuEol 1.6s steps(1) infinite}
 @keyframes feuEol{0%{opacity:1}35%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.phare-faisceau,#sprl .feu-eol{animation:none!important}}
+/* début de semaine : très court, on attend un clic (aucun bouton) */
+.dt-w{display:none}
+.dt-sub{font-size:19px}
+#dayTitle .dt-tap{position:absolute;left:0;right:0;bottom:calc(34px + env(safe-area-inset-bottom));text-align:center;font-family:var(--f-display);font-weight:800;font-size:18px;color:var(--ink-2);animation:dtTap 1.6s ease-in-out 1.2s infinite both;opacity:0}
+@keyframes dtTap{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#dayTitle .dt-tap{animation:none;opacity:1}}
+#dayTitle:focus{outline:none}
+body.dt-on #hud,body.dt-on #dock,body.dt-on #ribbon,body.dt-on #launch,body.dt-on #quests,body.dt-on #reforms,body.dt-on #caption{opacity:0;pointer-events:none}

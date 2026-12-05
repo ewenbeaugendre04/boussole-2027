@@ -20,9 +20,12 @@ function startDayView(intro){
   renderPins(pop);
   if(!d) return;
   showDayTitle(fresh.ids.length, function(){ S.introShown = S.dayIdx;
+    /* une bulle de Cap ou une annonce attend le joueur : on revient au plateau ; sinon un clic lance directement la première situation */
+    var tip = (d.unlock && !S.unlockSeen[S.dayIdx]) || (typeof PIC_TIPS !== 'undefined' && PIC_TIPS[S.dayIdx + 1] && (S.pics || []).indexOf(S.dayIdx + 1) < 0);
     var rn = arr(S.reformNews); S.reformNews = [];
     rn.forEach(function(x, i){ setTimeout(function(){ if(typeof x === 'string') toast('<b>Réforme adoptée :</b>&nbsp;' + esc(x), 3200); else announce('Réforme adoptée', x.label, x, 4400); }, 200 + i * 4700); });
-    save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900); });
+    save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900);
+    if(!tip && !rn.length && !RUN.busy && nextInQueue()) setTimeout(playNext, 250); });
 }
 function revealNotes(){
   var ids = [], changed = {};
@@ -45,12 +48,12 @@ function showDayTitle(nNotes, cb){
   $('dtW').innerHTML = weatherSvg(d.weather); $('dtWx').textContent = WEATHER[d.weather] || '';
   $('dtQ').innerHTML = '<span>' + evs.length + (evs.length > 1 ? ' événements' : ' événement') + ' cette semaine' + (nNotes ? ', ' + nNotes + (nNotes > 1 ? ' conséquences' : ' conséquence') : '') + '</span><span class="dt-tok">' +
     evs.map(function(e, i){ return '<i class="' + (e.kind === 'majeur' ? 'maj' : '') + '" style="animation-delay:' + (1 + i * .12) + 's"><svg viewBox="-2.6 -2.6 5.2 5.2">' + iconSvg(e.sector) + '</svg></i>'; }).join('') + '</span>';
-  el.classList.remove('out'); void el.offsetWidth; el.classList.add('on');
+  el.classList.remove('out'); void el.offsetWidth; el.classList.add('on'); document.body.classList.add('dt-on');
   snd('day');
   var done = false;
-  function fin(){ if(done) return; done = true; el.classList.add('out'); setTimeout(function(){ el.classList.remove('on', 'out'); cb && cb(); }, reduceMotion ? 0 : 450); }
-  el.onclick = fin;
-  setTimeout(fin, reduceMotion ? 600 : 2400);
+  function fin(){ if(done) return; done = true; document.body.classList.remove('dt-on'); el.onclick = null; el.onkeydown = null; el.classList.add('out'); setTimeout(function(){ el.classList.remove('on', 'out'); cb && cb(); }, reduceMotion ? 0 : 300); }
+  el.onclick = fin; el.onkeydown = function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); fin(); } };
+  el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Semaine ' + (S.dayIdx + 1) + ' : cliquer pour commencer'); try{ el.focus({ preventScroll:true }); }catch(e){}
 }
 function showDayIntro(nNotes, quiet){
   var d = today(); if(!d) return;
