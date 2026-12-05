@@ -44,7 +44,9 @@ function showLevel(){
   s.querySelectorAll('.lvl').forEach(function(b){ b.addEventListener('click', function(){
     snd('tap'); vibe(8); lvl = +b.getAttribute('data-lvl');
     s.querySelectorAll('.lvl').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-    if(go.hidden){ go.hidden = false; go.classList.add('pop'); }
+    s.querySelector('.lvls').classList.add('chosen');
+    go.textContent = 'Commencer en niveau ' + b.querySelector('b').textContent;
+    if(go.hidden){ go.hidden = false; go.classList.add('pop'); } else { go.classList.remove('pop'); void go.offsetWidth; go.classList.add('pop'); }
   }); });
   go.addEventListener('click', function(){
     if(!lvl) return; snd('tap'); vibe(8);
@@ -52,19 +54,26 @@ function showLevel(){
     cloudReveal(function(){ hideScreen(); }, function(){ showNews(function(){ enterGame(true); }); });
   });
 }
-/* les nuages se referment sur l'écran, puis s'écartent sur les côtés pour découvrir la carte */
+/* Entrée dans le jeu : un ciel se referme (nuages qui arrivent des deux côtés, logo qui apparaît), puis les nuages s'écartent en profondeur
+   pendant que la carte « descend » vers sa place ; l'interface arrive ensuite par étapes (haut, bas, le reste). */
 function cloudReveal(under, after){
   var rm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
   if(rm){ under(); document.body.classList.remove('prelaunch'); setTimeout(after, 250); return; }
   var o = document.createElement('div'); o.id = 'cloudO'; o.setAttribute('aria-hidden', 'true');
-  var h = '', n = 9;
-  for(var i = 0; i < n; i++){ var side = i % 2 ? 'r' : 'l'; h += '<i class="cl ' + side + '" style="top:' + (-6 + i * 12.5) + '%;--w:' + (74 + (i * 7) % 18) + '%;' + (side === 'l' ? 'left:' + (-14 + (i * 5) % 9) : 'right:' + (-14 + (i * 7) % 9)) + '%"></i>'; }
+  var h = '<i class="sky"></i>', n = 14;
+  for(var i = 0; i < n; i++){
+    var side = i % 2 ? 'r' : 'l', d = 1 + i % 3;                         /* d = plan : 1 loin, 3 proche */
+    var w = 52 + d * 14 + (i * 7) % 16, off = -20 + (i * 5) % 14;
+    h += '<i class="cl ' + side + ' d' + d + '" style="top:' + (-8 + i * 7.6) + '%;--w:' + w + '%;--in:' + (i * 38) + 'ms;--out:' + (d === 3 ? 1500 : d === 2 ? 2000 : 2500) + 'ms;--dl:' + (i % 4) * 90 + 'ms;' + (side === 'l' ? 'left:' : 'right:') + off + '%"></i>';
+  }
+  h += '<div class="cl-title"><span class="cl-compass">' + COMPASS + '</span><b>2027</b><em>jeu politique</em></div>';
   o.innerHTML = h; document.body.appendChild(o);
-  requestAnimationFrame(function(){ o.classList.add('in'); });
-  setTimeout(function(){ under(); }, 420);
-  setTimeout(function(){ document.body.classList.remove('prelaunch'); o.classList.add('open'); }, 700);
-  setTimeout(function(){ after(); }, 1700);
-  setTimeout(function(){ o.remove(); }, 2700);
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ o.classList.add('in'); }); });
+  setTimeout(function(){ under(); }, 600);
+  setTimeout(function(){ o.classList.add('open'); document.body.classList.add('descend'); }, 2100);
+  setTimeout(function(){ document.body.classList.remove('prelaunch'); }, 2700);
+  setTimeout(function(){ after(); }, 3500);
+  setTimeout(function(){ o.remove(); document.body.classList.remove('descend'); }, 5000);
 }
 /* service d'actualités retiré : on passe directement au plateau (le guide s'insère ici au premier lancement) */
 function showNews(after){ if(after) after(); }
