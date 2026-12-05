@@ -1,4 +1,4 @@
-# Boussole 2027
+# 2027 : jeu politique (anciennement Boussole 2027)
 
 Jeu sérieux et neutre pour se situer avant l'élection présidentielle de 2027. La France est une île : chaque semaine, des situations inspirées de faits réels arrivent sur le plateau, le joueur décide, le budget de l'État et les indicateurs bougent. Aucune donnée ne quitte le téléphone (sauvegarde locale uniquement).
 

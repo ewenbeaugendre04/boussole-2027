@@ -6,7 +6,7 @@
    ========================================================= */
 var GUIDE_KEY = 'boussole27_guide_vu2';
 var GUIDE = [
-  ['Bienvenue dans Boussole 2027', 'Gouvernez une année, tranchez de vraies questions. Ici, tout est neutre, sourcé et mis à jour avec l\'actualité. Résultat : de la culture générale, et une idée claire de vos priorités.'],
+  ['Bienvenue dans 2027 : jeu politique', 'Gouvernez une année, tranchez de vraies questions. Ici, tout est neutre, sourcé et mis à jour avec l\'actualité. Résultat : de la culture générale, et une idée claire de vos priorités.'],
   ['Bonjour, je suis Cap !', 'Chaque semaine, des situations inspirées de faits réels arrivent sur la carte. À vous de décider : je vous guide, et je repasse de temps en temps.'],
   ['Vos décisions ont des effets', 'Budget, dette, emploi, pouvoir d\'achat, climat… Chaque choix fait bouger les jauges. Les vrais résultats arrivent parfois quelques semaines plus tard, comme dans la réalité.'],
   ['Découvrir vos orientations', 'Au fil des semaines, « Mon orientation » montre vos tendances, secteur par secteur. Le but : mieux comprendre les enjeux, pas vous dire pour qui voter.'],
@@ -49,7 +49,7 @@ function openGuide(after){
 }
 var LEGAL = {
   cgu:['Conditions d\'utilisation', [
-    'Boussole 2027 est un jeu pédagogique gratuit. Il simule des décisions publiques à partir de faits réels simplifiés ; ses résultats sont indicatifs et ne constituent ni un sondage, ni une consigne de vote, ni un conseil.',
+    '« 2027 : jeu politique » est un jeu pédagogique gratuit. Il simule des décisions publiques à partir de faits réels simplifiés ; ses résultats sont indicatifs et ne constituent ni un sondage, ni une consigne de vote, ni un conseil.',
     'Les chiffres (budget, dette, effets des mesures) sont des ordres de grandeur sourcés ou des estimations signalées comme telles. Ils peuvent comporter des erreurs : signalez-les, nous les corrigerons.',
     'Le dossier des candidats résume des positions publiques à une date donnée, sans jugement. Il ne remplace pas la lecture des programmes officiels.',
     'L\'application est fournie « en l\'état », sans garantie. Vous vous engagez à ne pas l\'utiliser pour diffuser de fausses informations ou détourner son contenu.',
@@ -64,7 +64,7 @@ var LEGAL = {
     'Aucune publicité politique, militante ou électorale n\'est acceptée. Les publicités ne dépendent jamais de vos réponses dans le jeu.',
     'Selon la réglementation (RGPD, directive ePrivacy), un éventuel ciblage publicitaire nécessiterait votre consentement explicite, que vous pourrez refuser sans perdre l\'accès au jeu.']],
   mentions:['À propos et mentions', [
-    'Boussole 2027 — projet indépendant, sans lien avec un parti, un candidat ou une administration.',
+    '2027 : jeu politique — projet indépendant, sans lien avec un parti, un candidat ou une administration.',
     'Code source public : github.com/ewenbeaugendre04/boussole-2027. Illustrations générées avec Recraft (IA), retouchées pour le jeu.',
     'Sources des chiffres : Insee, Cour des comptes, ministères, presse ; chaque événement cite les siennes.',
     'Éditeur, contact et hébergeur : à compléter avant publication sur les magasins d\'applications.']]

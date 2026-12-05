@@ -16,7 +16,7 @@ function showTitle(){
   RUN.busy = false; RUN.ev = null; $('result').classList.remove('on'); $('fxl').innerHTML = ''; hideCaption(); camHome(0);
   // le plateau tourne en fond
   if(!S){ S = freshState(1); S._preview = true; renderAll(); $('pinl').innerHTML = ''; $('stayl').innerHTML = ''; buildClouds('soleil'); setWeather('soleil'); }
-  var html = '<div class="logo">' + COMPASS + '<h1>Boussole<span>2027</span></h1></div>' +
+  var html = '<div class="logo">' + COMPASS + '<h1>2027<span>jeu politique</span></h1></div>' +
     '<p class="pitch">Aux commandes du pays, semaine après semaine. Des choix concrets, un budget qui tourne, et votre boussole qui se dessine.</p>';
   if(saved && !saved.finished){
     var pc = Math.round(100 * saved.dayIdx / Math.max(1, DAYS.length));

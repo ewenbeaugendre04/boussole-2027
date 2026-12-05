@@ -1,4 +1,4 @@
-# Suivi du projet Boussole 2027 (à lire en début de session)
+# Suivi du projet « 2027 : jeu politique » (ex-Boussole 2027) (à lire en début de session)
 
 ## Vision (Ewen)
 - Appli gratuite, strictement neutre, pour aider les électeurs à se situer avant la présidentielle 2027. Web d'abord (GitHub Pages), puis App Store / Play Store.

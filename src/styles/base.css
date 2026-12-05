@@ -449,3 +449,6 @@ body.prelaunch #ribbon,body.prelaunch #launch,body.prelaunch #quests,body.prelau
 #cloudO.open .cl.l{transform:translateX(-135%)}#cloudO.open .cl.r{transform:translateX(135%)}
 
 #hud,#dock{--fs:1}
+/* Nouveau nom : « 2027 » en grand, « jeu politique » en dessous */
+.logo h1{font-size:58px;color:var(--paper);-webkit-text-stroke:2.5px var(--line);paint-order:stroke fill;text-shadow:0 4px 0 var(--tranche);line-height:.95}
+.logo h1 span{font-size:24px;-webkit-text-stroke:0;text-shadow:none;color:inherit;letter-spacing:-.01em;margin-top:2px}

@@ -1,6 +1,6 @@
 'use strict';
 /* =========================================================
-   Boussole 2027 : moteur du plateau
+   2027 : jeu politique, moteur du plateau
    Lit la constante globale GAME (voir SCHEMA.md).
    ========================================================= */
 var G = (typeof GAME !== 'undefined' && GAME) ? GAME : null;

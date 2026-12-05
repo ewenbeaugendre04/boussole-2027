@@ -1,4 +1,4 @@
-# Matrice des poids de Boussole 2027
+# Matrice des poids du jeu 2027
 
 Fichier généré par `node scripts/matrice.js` à partir de `src/data/game_data.js`. Ne pas modifier à la main : corriger les données puis relancer le script.
 

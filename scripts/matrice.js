@@ -64,7 +64,7 @@ rows.forEach(r => {
 
 /* Markdown */
 const md = [];
-md.push('# Matrice des poids de Boussole 2027', '', 'Fichier généré par `node scripts/matrice.js` à partir de `src/data/game_data.js`. Ne pas modifier à la main : corriger les données puis relancer le script.', '');
+md.push('# Matrice des poids du jeu 2027', '', 'Fichier généré par `node scripts/matrice.js` à partir de `src/data/game_data.js`. Ne pas modifier à la main : corriger les données puis relancer le script.', '');
 md.push('## Barème : ce que vaut 1 point', '', '| Indicateur | 1 point ≈ | Base de calcul |', '|---|---|---|');
 IND.forEach(k => md.push('| ' + LAB[k] + ' | ' + BAREME[k].txt + ' | ' + BAREME[k].src + ' |'));
 md.push('', 'Le budget est déjà en milliards d’euros par an (`budget`) et en coût ponctuel (`once`). Les indicateurs comptent les effets directs et les effets différés (`later`).', '');
