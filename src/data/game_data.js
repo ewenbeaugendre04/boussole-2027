@@ -3771,12 +3771,12 @@ const GAME = {
         },
         {
          "obj": "personnage",
-         "x": 78,
-         "y": 24,
+         "x": 77,
+         "y": 26.6,
          "anim": "move",
          "to": {
           "x": 74.5,
-          "y": 27.5
+          "y": 28.4
          }
         }
        ]
@@ -6626,8 +6626,8 @@ const GAME = {
        "fx": [
         {
          "obj": "immeuble",
-         "x": 70,
-         "y": 79,
+         "x": 67.8,
+         "y": 79.4,
          "anim": "appear"
         },
         {
@@ -6636,8 +6636,8 @@ const GAME = {
          "y": 80.9,
          "anim": "move",
          "to": {
-          "x": 67.9,
-          "y": 78.3
+          "x": 65.8,
+          "y": 79.6
          }
         }
        ]
@@ -14860,7 +14860,7 @@ const GAME = {
         {
          "obj": "bulle",
          "x": 52,
-         "y": 7,
+         "y": 5.8,
          "anim": "appear",
          "label": "Plus d'argent"
         }
@@ -16235,7 +16235,7 @@ const GAME = {
         {
          "obj": "bulle",
          "x": 56,
-         "y": 7.5,
+         "y": 6.2,
          "anim": "appear",
          "label": "Dialogue"
         }
@@ -25048,7 +25048,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 7,
-       "y": 86,
+       "y": 83.5,
        "anim": "appear",
        "label": "Sols pollués",
        "delay": 1
@@ -25500,7 +25500,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 52,
-       "y": 31,
+       "y": 33,
        "anim": "appear",
        "label": "Repas à 1 €",
        "delay": 1
@@ -27193,7 +27193,7 @@ const GAME = {
         {
          "obj": "panneau",
          "x": 53,
-         "y": 22,
+         "y": 20.2,
          "anim": "blink",
          "label": "Baignade fermée"
         },
