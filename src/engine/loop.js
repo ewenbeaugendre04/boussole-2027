@@ -41,7 +41,7 @@ function showDayTitle(nNotes, cb){
   var d = today(), el = $('dayTitle'), evs = todayEvents();
   $('dtK').textContent = S.dayIdx === 0 ? 'Le jeu commence' : (SEASON[d.season] || 'Nouvelle semaine');
   $('dtBig').innerHTML = '<span>Semaine</span> <b>' + (S.dayIdx + 1) + '</b>';
-  $('dtSub').innerHTML = esc(d.title || '') + (d.intro ? '<small>' + esc(d.intro) + '</small>' : '');
+  $('dtSub').textContent = d.title || ''; /* idées principales seulement : plus de résumé « Au programme » */
   $('dtW').innerHTML = weatherSvg(d.weather); $('dtWx').textContent = WEATHER[d.weather] || '';
   $('dtQ').innerHTML = '<span>' + evs.length + (evs.length > 1 ? ' événements' : ' événement') + ' cette semaine' + (nNotes ? ', ' + nNotes + (nNotes > 1 ? ' conséquences' : ' conséquence') : '') + '</span><span class="dt-tok">' +
     evs.map(function(e, i){ return '<i class="' + (e.kind === 'majeur' ? 'maj' : '') + '" style="animation-delay:' + (1 + i * .12) + 's"><svg viewBox="-2.6 -2.6 5.2 5.2">' + iconSvg(e.sector) + '</svg></i>'; }).join('') + '</span>';
@@ -50,7 +50,7 @@ function showDayTitle(nNotes, cb){
   var done = false;
   function fin(){ if(done) return; done = true; el.classList.add('out'); setTimeout(function(){ el.classList.remove('on', 'out'); cb && cb(); }, reduceMotion ? 0 : 450); }
   el.onclick = fin;
-  setTimeout(fin, reduceMotion ? 600 : 3000);
+  setTimeout(fin, reduceMotion ? 600 : 2400);
 }
 function showDayIntro(nNotes, quiet){
   var d = today(); if(!d) return;
