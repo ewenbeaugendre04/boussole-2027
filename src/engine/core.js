@@ -75,7 +75,7 @@ function termLine(o, cls){ if(!o.term) return ''; return levelMode() === 'expert
 function termDetail(o){ if(!o.term || levelMode() === 'expert') return ''; return '<p class="muted" style="margin:2px 0 6px">Le terme exact : <i>' + esc(o.term) + '</i></p>'; }
 
 /* ---------- Préférences ---------- */
-var PREF = Object.assign({ theme:null, sound:false, vib:false }, fetchStore(PKEY) || {});
+var PREF = Object.assign({ theme:null, sound:false, vib:false, font:'normal' }, fetchStore(PKEY) || {});
 function savePrefs(){ store(PKEY, PREF); }
 function applyTheme(){
   var t = PREF.theme || 'light';
@@ -84,6 +84,8 @@ function applyTheme(){
   var m = document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content', t === 'dark' ? '#2D2B46' : '#86AEB0');
 }
 applyTheme();
+function applyFont(){ document.documentElement.style.setProperty('--fs', PREF.font === 'big' ? '1.2' : '1'); }
+applyFont();
 
 /* ---------- Sons et vibrations (désactivés par défaut) ---------- */
 var AC = null;

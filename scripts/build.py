@@ -5,7 +5,8 @@ import re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 src = root / 'src'
 html = (src / 'index.html').read_text(encoding='utf-8')
-def css(m): return '<style>\n' + (src / m.group(1)).read_text(encoding='utf-8').replace('../assets/', 'assets/') + '</style>'
+def fs(t): return re.sub(r'font-size:\s*(\d+(?:\.\d+)?)px', lambda m: 'font-size:calc(%spx*var(--fs,1))' % m.group(1), t)
+def css(m): return '<style>\n' + fs((src / m.group(1)).read_text(encoding='utf-8')).replace('../assets/', 'assets/') + '</style>'
 def js(m):  return '<script>\n' + (src / m.group(1)).read_text(encoding='utf-8') + '</script>'
 html = re.sub(r'<link rel="stylesheet" href="([^"]+)">', css, html)
 html = re.sub(r'<script src="([^"]+)"></script>', js, html)

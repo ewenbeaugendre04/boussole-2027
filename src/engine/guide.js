@@ -6,12 +6,14 @@
    ========================================================= */
 var GUIDE_KEY = 'boussole27_guide_vu2';
 var GUIDE = [
-  ['Bonjour, je suis Cap !', 'Vous êtes aux commandes du pays jusqu\'aux prochaines élections. Chaque semaine, des situations inspirées de faits réels arrivent sur la carte : à vous de décider.'],
+  ['Bienvenue dans Boussole 2027', 'Gouvernez une année, tranchez de vraies questions. Ici, tout est neutre, sourcé et mis à jour avec l\'actualité. Résultat : de la culture générale, et une idée claire de vos priorités.'],
+  ['Bonjour, je suis Cap !', 'Chaque semaine, des situations inspirées de faits réels arrivent sur la carte. À vous de décider : je vous guide, et je repasse de temps en temps.'],
   ['Vos décisions ont des effets', 'Budget, dette, emploi, pouvoir d\'achat, climat… Chaque choix fait bouger les jauges. Les vrais résultats arrivent parfois quelques semaines plus tard, comme dans la réalité.'],
-  ['Découvrir vos orientations', 'Au fil des semaines, « Mon orientation » montre vos tendances, secteur par secteur. Le but : mieux comprendre les enjeux et vos propres priorités, pas vous dire pour qui voter.'],
-  ['Une application neutre', 'Aucun parti, aucune couleur politique dans le jeu. Les propositions viennent de tout l\'éventail politique et chaque chiffre est sourcé. Le dossier des candidats est indicatif.'],
+  ['Découvrir vos orientations', 'Au fil des semaines, « Mon orientation » montre vos tendances, secteur par secteur. Le but : mieux comprendre les enjeux, pas vous dire pour qui voter.'],
+  ['Contre l\'ingérence et les fausses informations', 'Aucun parti, aucun candidat, aucune publicité politique ne peut influencer le contenu. Chaque chiffre est sourcé, vérifié, et corrigé s\'il est faux. Toutes les propositions sont traitées de la même façon.'],
   ['Vos données restent chez vous', 'Pas de compte, pas de profil. Vos réponses ne quittent jamais votre appareil : elles ne sont ni envoyées, ni vendues, ni utilisées pour cibler qui que ce soit.']
 ];
+var GUIDE_POSE = [null, 0, 3, 2, 1, 0];
 function guideSeen(){ try{ return localStorage.getItem(GUIDE_KEY) === '1'; }catch(e){ return true; } }
 /* Cap : 4 poses (sourire/salut, parle, yeux fermés, aile basse) enchaînées en douceur ; reste en place, seule la bulle change */
 /* Cap : 4 poses fixes (0 salut, 1 parle, 2 yeux fermés, 3 aile basse) ; une pose par bulle, aucune animation */
@@ -21,13 +23,14 @@ function capImg(cls, k){ return '<img class="' + cls + '" data-cap="1" src="' + 
 function capAnimate(root){ [0, 1, 2, 3].forEach(function(k){ var p = new Image(); p.src = capSrc(k); }); }
 function openGuide(after){
   var i = 0, o = document.createElement('div'); o.id = 'guideO'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Guide');
-  o.innerHTML = '<div class="go-row">' + capImg('go-cap', CAP_STEP[0]) + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
+  o.innerHTML = '<div class="go-row">' + capImg('go-cap', 0) + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
     '<p class="g-legal" id="goL"></p><div class="g-dots" id="goD"></div><div class="g-btns" id="goBt"></div>';
   document.body.appendChild(o); capAnimate(o);
   function done(){ try{ localStorage.setItem(GUIDE_KEY, '1'); }catch(e){} o.classList.add('out'); setTimeout(function(){ o.remove(); }, 220); if(after) after(); }
   function draw(){
     var g = GUIDE[i], last = i === GUIDE.length - 1, b = o.querySelector('#goB');
-    o.querySelector('[data-cap]').src = capSrc(CAP_STEP[i % CAP_STEP.length]);
+    var cp = o.querySelector('[data-cap]'), ps = GUIDE_POSE[i]; cp.style.display = ps == null ? 'none' : ''; if(ps != null) cp.src = capSrc(ps);
+    o.classList.toggle('nocap', ps == null);
     b.innerHTML = '<b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p>'; b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
     o.querySelector('#goD').innerHTML = GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('');
     o.querySelector('#goBt').innerHTML = (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
@@ -73,8 +76,6 @@ function openLegal(k, after){
   openCard(html, { label:L[0], onClose:function(){ if(after) after(); } });
 }
 (function(){
-  var _news = showNews;
-  showNews = function(after){ var a = arguments, self = this; if(!guideSeen()) openGuide(function(){ _news.apply(self, a); }); else _news.apply(self, a); };
   var _menu = openMenu;
   openMenu = function(){
     _menu.apply(this, arguments);
@@ -95,7 +96,7 @@ var PIC_TIPS = {
   5: ['Votre orientation', 'Le bouton « Mon orientation » résume vos tendances, secteur par secteur. C\'est un repère, pas une consigne de vote.'],
   12: ['Le budget', 'Chaque décision coûte ou rapporte. Surveillez le déficit et la dette en haut de l\'écran.'],
   17: ['Les candidats', 'Dans « Mon orientation », vous pouvez comparer vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
-  24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : l\'essentiel ou plus de détails.'],
+  24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : partie rapide ou plus de détails.'],
   32: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
 };
 /* Cap prend la parole pour une nouveauté : titre, texte, boutons [{l, brass, go}] */

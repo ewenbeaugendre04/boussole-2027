@@ -430,3 +430,22 @@ body.prelaunch #ribbon,body.prelaunch #launch,body.prelaunch #quests,body.prelau
 @media (prefers-reduced-motion:reduce){#hud,#dock,#launch,#quests,#reforms,#ribbon,#pinl,#stayl{transition:none}}
 
 .pic-btns{display:flex;gap:8px;flex-wrap:wrap}
+
+/* niveau : choix façon jeu, bouton Commencer */
+.lvls{display:grid;gap:8px;margin:2px 0 4px}
+.lvl[aria-pressed=true]{outline:3px solid var(--brass);outline-offset:1px;background:var(--paper-2)}
+#btnGo{margin-top:10px}#btnGo.pop{animation:bulPop .3s ease-out}
+.screen.lvlscr .pic-intro{margin-bottom:0}
+/* première bulle du guide sans Cap */
+#guideO.nocap .go-row{margin:0}#guideO.nocap .go-bulle{margin-bottom:34px;padding:16px 16px 14px}#guideO.nocap .go-bulle b{font-size:21px}
+#guideO.nocap .go-bulle:before{display:none}
+/* nuages d'ouverture */
+#cloudO{position:fixed;inset:0;z-index:95;overflow:hidden;pointer-events:all;opacity:0;transition:opacity .35s}
+#cloudO.in{opacity:1}
+#cloudO .cl{position:absolute;width:var(--w);height:16%;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,100,130,.16);transition:transform 1.9s cubic-bezier(.55,.05,.35,1)}
+#cloudO .cl:before,#cloudO .cl:after{content:"";position:absolute;background:#fff;border-radius:50%}
+#cloudO .cl:before{width:34%;height:190%;left:16%;top:-85%}#cloudO .cl:after{width:28%;height:150%;right:18%;top:-55%}
+#cloudO.open{opacity:1;transition:opacity 1.6s ease .5s;opacity:0}
+#cloudO.open .cl.l{transform:translateX(-135%)}#cloudO.open .cl.r{transform:translateX(135%)}
+
+#hud,#dock{--fs:1}
