@@ -185,3 +185,4 @@
 - Lancement : classe `body.prelaunch` (ajoutée dans showTitle, retirée dans enterGame) → seule la carte est visible (titre, intro, niveau, guide) ; HUD, dock, bandeau météo, repères apparaissent en fondu quand la partie démarre.
 - Cap réapparaît à chaque nouveauté via `capSay(titre, texte, boutons, pose)` (guide.js) : nouveauté « Les réformes / Propositions » (semaine 2, ex-carte `maybeUnlock` dans hud.js) + astuces `PIC_TIPS` (semaines 3, 4, 5, 12, 17, 24, 32). Pour une future nouveauté : ajouter une entrée dans PIC_TIPS ou appeler `capSay`.
 - Détourage de Cap refait plus agressif (érosion + trous blancs retirés, bord recoloré avec la couleur intérieure) : plus de liseré clair.
+- Cap : contours lissés (masque flouté puis reseuillé, bande de bord recolorée) : plus aucun bout blanc sur les 4 poses.
