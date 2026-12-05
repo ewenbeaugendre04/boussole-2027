@@ -190,3 +190,7 @@
 - Taille du texte : réglage « Normal / Grand » (PREF.font, variable `--fs` = 1 ou 1.2). `scripts/build.py` réécrit chaque `font-size:Npx` du CSS en `calc(Npx*var(--fs,1))` ; HUD et dock restent à 1 (serrés). Les `font-size` écrits en dur dans le JS ne suivent pas.
 - Détourage de Cap : œil droit protégé (il était rogné), script de référence non versionné (/tmp/cutcap.py) — à recopier dans scripts/ si on régénère des poses.
 - Icône de l'app : version finale du 05/12 (coq + urne + enveloppe + carte de France neutre et îles d'outre-mer en perspective isométrique, ciel bleu ; jauges retirées pour ne pas être rognées par les coins arrondis). Fichiers assets/icons (192, 512, maskable 512, apple-touch 180, favicon 64, source 1024 sans coins arrondis pour les magasins).
+
+## Session du 05/12/2026
+- Nouveau nom (choisi par Ewen) : **2027 : jeu politique** (titre, manifest `short_name` « Jeu 2027 », écran titre « 2027 » + « jeu politique », guide, README). Dépôt/URL inchangés. À vérifier avant publication : disponibilité du nom sur Google Play et à l'INPI.
+- Cap stable pendant le guide : `capStack()` empile les 4 poses dans un cadre fixe (230×197 px), `capPose()` bascule la visibilité ; la ligne légale réserve sa hauteur (plus de saut à la dernière slide). Pixels blancs restants (patte, bords) recolorés dans les 4 PNG.

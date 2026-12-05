@@ -452,3 +452,9 @@ body.prelaunch #ribbon,body.prelaunch #launch,body.prelaunch #quests,body.prelau
 /* Nouveau nom : « 2027 » en grand, « jeu politique » en dessous */
 .logo h1{font-size:58px;color:var(--paper);-webkit-text-stroke:2.5px var(--line);paint-order:stroke fill;text-shadow:0 4px 0 var(--tranche);line-height:.95}
 .logo h1 span{font-size:24px;-webkit-text-stroke:0;text-shadow:none;color:inherit;letter-spacing:-.01em;margin-top:2px}
+/* Cap stable : cadre à taille fixe, poses empilées, réserve de hauteur pour la ligne légale */
+.pic-cap,.go-cap{aspect-ratio:640/547;height:auto}
+.capw{position:relative;width:230px;height:196.6px;flex:none;margin-left:-84px;margin-right:-34px;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.18))}
+.capw img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+#guideO .g-legal{min-height:18px;line-height:18px;margin:0 0 8px}
+#guideO.nocap .go-cap{display:none}

@@ -19,17 +19,20 @@ function guideSeen(){ try{ return localStorage.getItem(GUIDE_KEY) === '1'; }catc
 /* Cap : 4 poses fixes (0 salut, 1 parle, 2 yeux fermés, 3 aile basse) ; une pose par bulle, aucune animation */
 var CAP_STEP = [1, 0, 3, 2, 1];
 function capSrc(k){ return SPR_DIR + 'mascotte' + (k ? '_' + k : '') + '.png'; }
-function capImg(cls, k){ return '<img class="' + cls + '" data-cap="1" src="' + capSrc(k || 0) + '" alt="Cap, le coq">'; }
+function capImg(cls, k){ return '<img class="' + cls + '" data-cap="1" width="640" height="547" src="' + capSrc(k || 0) + '" alt="Cap, le coq">'; }
+/* guide : les 4 poses sont empilées dans un cadre de taille fixe ; seule la pose visible change (aucun saut de taille ni de position) */
+function capStack(cls){ return '<div class="' + cls + ' capw" data-cap="1" role="img" aria-label="Cap, le coq">' + [0, 1, 2, 3].map(function(k){ return '<img width="640" height="547" alt="" src="' + capSrc(k) + '" data-pose="' + k + '">'; }).join('') + '</div>'; }
+function capPose(root, k){ var im = root.querySelectorAll('[data-pose]'); for(var j = 0; j < im.length; j++) im[j].style.visibility = (+im[j].getAttribute('data-pose') === k) ? 'visible' : 'hidden'; }
 function capAnimate(root){ [0, 1, 2, 3].forEach(function(k){ var p = new Image(); p.src = capSrc(k); }); }
 function openGuide(after){
   var i = 0, o = document.createElement('div'); o.id = 'guideO'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Guide');
-  o.innerHTML = '<div class="go-row">' + capImg('go-cap', 0) + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
+  o.innerHTML = '<div class="go-row">' + capStack('go-cap') + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
     '<p class="g-legal" id="goL"></p><div class="g-dots" id="goD"></div><div class="g-btns" id="goBt"></div>';
   document.body.appendChild(o); capAnimate(o);
   function done(){ try{ localStorage.setItem(GUIDE_KEY, '1'); }catch(e){} o.classList.add('out'); setTimeout(function(){ o.remove(); }, 220); if(after) after(); }
   function draw(){
     var g = GUIDE[i], last = i === GUIDE.length - 1, b = o.querySelector('#goB');
-    var cp = o.querySelector('[data-cap]'), ps = GUIDE_POSE[i]; cp.style.display = ps == null ? 'none' : ''; if(ps != null) cp.src = capSrc(ps);
+    var cp = o.querySelector('[data-cap]'), ps = GUIDE_POSE[i]; cp.style.visibility = ps == null ? 'hidden' : 'visible'; if(ps != null) capPose(cp, ps);
     o.classList.toggle('nocap', ps == null);
     b.innerHTML = '<b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p>'; b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
     o.querySelector('#goD').innerHTML = GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('');
