@@ -14,23 +14,20 @@ var GUIDE = [
 ];
 function guideSeen(){ try{ return localStorage.getItem(GUIDE_KEY) === '1'; }catch(e){ return true; } }
 /* Cap : 4 poses (sourire/salut, parle, yeux fermés, aile basse) enchaînées en douceur ; reste en place, seule la bulle change */
-var CAP_SEQ = [1, 0, 1, 0, 3, 0, 2, 0, 1, 0, 1, 3];
+/* Cap : 4 poses fixes (0 salut, 1 parle, 2 yeux fermés, 3 aile basse) ; une pose par bulle, aucune animation */
+var CAP_STEP = [1, 0, 3, 2, 1];
 function capSrc(k){ return SPR_DIR + 'mascotte' + (k ? '_' + k : '') + '.png'; }
-function capImg(cls){ return '<img class="' + cls + '" data-cap="1" src="' + capSrc(0) + '" alt="Cap, le coq">'; }
-function capAnimate(root){
-  var im = root && root.querySelector('[data-cap]'); if(!im) return;
-  [1, 2, 3].forEach(function(k){ var p = new Image(); p.src = capSrc(k); });
-  if(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  var n = 0, t = setInterval(function(){ if(!im.isConnected){ clearInterval(t); return; } im.src = capSrc(CAP_SEQ[n++ % CAP_SEQ.length]); }, 420);
-}
+function capImg(cls, k){ return '<img class="' + cls + '" data-cap="1" src="' + capSrc(k || 0) + '" alt="Cap, le coq">'; }
+function capAnimate(root){ [0, 1, 2, 3].forEach(function(k){ var p = new Image(); p.src = capSrc(k); }); }
 function openGuide(after){
   var i = 0, o = document.createElement('div'); o.id = 'guideO'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Guide');
-  o.innerHTML = '<div class="go-row">' + capImg('go-cap') + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
+  o.innerHTML = '<div class="go-row">' + capImg('go-cap', CAP_STEP[0]) + '<div class="g-bulle go-bulle" id="goB"></div></div>' +
     '<p class="g-legal" id="goL"></p><div class="g-dots" id="goD"></div><div class="g-btns" id="goBt"></div>';
   document.body.appendChild(o); capAnimate(o);
   function done(){ try{ localStorage.setItem(GUIDE_KEY, '1'); }catch(e){} o.classList.add('out'); setTimeout(function(){ o.remove(); }, 220); if(after) after(); }
   function draw(){
     var g = GUIDE[i], last = i === GUIDE.length - 1, b = o.querySelector('#goB');
+    o.querySelector('[data-cap]').src = capSrc(CAP_STEP[i % CAP_STEP.length]);
     b.innerHTML = '<b>' + esc(g[0]) + '</b><p>' + esc(g[1]) + '</p>'; b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
     o.querySelector('#goD').innerHTML = GUIDE.map(function(_, k){ return '<i' + (k === i ? ' class="on"' : '') + '></i>'; }).join('');
     o.querySelector('#goBt').innerHTML = (i ? '<button class="btn pressable" id="gPrev">Retour</button>' : '<button class="btn pressable" id="gSkip">Passer</button>') +
@@ -108,7 +105,7 @@ function picTip(){
   if(!t || S.pics.indexOf(wk) >= 0 || document.getElementById('pic')) return;
   S.pics.push(wk); save();
   var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
-  d.innerHTML = capImg('pic-cap') + '<div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
+  d.innerHTML = capImg('pic-cap', [1, 2, 0, 3][S.pics.length % 4]) + '<div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
   document.body.appendChild(d); capAnimate(d);
   d.querySelector('#picOk').onclick = function(){ d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); };
 }

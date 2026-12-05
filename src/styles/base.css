@@ -408,7 +408,7 @@ details.ctx p{margin:0;padding:0 12px 11px;font-size:14px;color:var(--ink-2)}
 #pic{padding-right:10px}
 
 /* Cap grand, ancré au bord de l'écran, sans fond : seule la bulle change */
-.pic-cap,.go-cap{width:230px;flex:none;margin-left:-84px;margin-right:-34px;animation:capBob 2.6s ease-in-out infinite;transform-origin:50% 100%;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.18))}
+.pic-cap,.go-cap{width:230px;flex:none;margin-left:-84px;margin-right:-34px;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.18))}
 #guideO{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;justify-content:flex-end;padding:0 14px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(20,35,40,0) 20%,rgba(20,35,40,.82) 75%);animation:picIn .3s ease-out}
 #guideO.out{opacity:0;transition:.2s}
 .go-row{display:flex;align-items:flex-end;margin:0 -14px 6px;padding-right:14px;cursor:pointer}
