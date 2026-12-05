@@ -421,3 +421,12 @@ details.ctx p{margin:0;padding:0 12px 11px;font-size:14px;color:var(--ink-2)}
 .pic-intro{margin:0 -22px 4px 0}
 @media (prefers-reduced-motion:reduce){.pic-cap,.go-cap,#guideO,.go-bulle.pop{animation:none}}
 #pic .pic-cap{width:190px;margin-left:-68px;margin-right:-26px}
+
+/* lancement : seule la carte est visible ; l'interface apparaît quand la partie commence */
+#hud,#dock,#launch,#quests,#reforms,#ribbon,#pinl,#stayl{transition:opacity .7s ease,transform .7s ease}
+body.prelaunch #hud{opacity:0;transform:translateY(-14px);pointer-events:none}
+body.prelaunch #dock{opacity:0;transform:translateY(18px);pointer-events:none}
+body.prelaunch #ribbon,body.prelaunch #launch,body.prelaunch #quests,body.prelaunch #reforms,body.prelaunch #pinl,body.prelaunch #stayl,body.prelaunch #caption{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#hud,#dock,#launch,#quests,#reforms,#ribbon,#pinl,#stayl{transition:none}}
+
+.pic-btns{display:flex;gap:8px;flex-wrap:wrap}

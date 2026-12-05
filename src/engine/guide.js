@@ -90,22 +90,27 @@ function openLegal(k, after){
 
 /* ---------- Cap repasse de temps en temps (une astuce par semaine choisie, une seule fois) ---------- */
 var PIC_TIPS = {
-  2: ['Une ancienne décision revient', 'Certaines situations rappellent un choix passé : ses effets se font sentir avec le temps, comme dans la réalité.'],
-  3: ['Touchez les repères', 'Chaque pastille sur la carte est une situation. Touchez-la pour la lire, puis choisissez une réponse.'],
+  3: ['Une ancienne décision revient', 'Certaines situations rappellent un choix passé : ses effets se font sentir avec le temps, comme dans la réalité.'],
+  4: ['Touchez les repères', 'Chaque pastille sur la carte est une situation. Touchez-la pour la lire, puis choisissez une réponse.'],
   5: ['Votre orientation', 'Le bouton « Mon orientation » résume vos tendances, secteur par secteur. C\'est un repère, pas une consigne de vote.'],
-  8: ['Les propositions', 'Le bouton « Propositions » regroupe des mesures venues de tout l\'éventail politique, toutes présentées de la même façon.'],
   12: ['Le budget', 'Chaque décision coûte ou rapporte. Surveillez le déficit et la dette en haut de l\'écran.'],
   17: ['Les candidats', 'Dans « Mon orientation », vous pouvez comparer vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
   24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : l\'essentiel ou plus de détails.'],
   32: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
 };
-function picTip(){
-  if(!S || typeof document === 'undefined') return;
-  var wk = (S.dayIdx || 0) + 1, t = PIC_TIPS[wk]; S.pics = S.pics || [];
-  if(!t || S.pics.indexOf(wk) >= 0 || document.getElementById('pic')) return;
-  S.pics.push(wk); save();
+/* Cap prend la parole pour une nouveauté : titre, texte, boutons [{l, brass, go}] */
+function capSay(title, text, btns, pose){
+  if(typeof document === 'undefined' || document.getElementById('pic')) return false;
   var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
-  d.innerHTML = capImg('pic-cap', [1, 2, 0, 3][S.pics.length % 4]) + '<div class="g-bulle"><b>' + esc(t[0]) + '</b><p>' + esc(t[1]) + '</p><button class="btn pressable" id="picOk">Merci Cap</button></div>';
-  document.body.appendChild(d); capAnimate(d);
-  d.querySelector('#picOk').onclick = function(){ d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); };
+  d.innerHTML = capImg('pic-cap', pose == null ? 1 : pose) + '<div class="g-bulle"><b>' + esc(title) + '</b><p>' + esc(text) + '</p><div class="pic-btns">' +
+    btns.map(function(b, i){ return '<button class="btn pressable' + (b.brass ? ' brass' : '') + '" data-i="' + i + '">' + esc(b.l) + '</button>'; }).join('') + '</div></div>';
+  document.body.appendChild(d);
+  d.querySelectorAll('button').forEach(function(el){ el.onclick = function(){ var b = btns[+el.getAttribute('data-i')]; d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); if(b.go) b.go(); }; });
+  return true;
+}
+function picTip(){
+  if(!S) return;
+  var wk = (S.dayIdx || 0) + 1, t = PIC_TIPS[wk]; S.pics = S.pics || [];
+  if(!t || S.pics.indexOf(wk) >= 0) return;
+  if(capSay(t[0], t[1], [{ l:'Merci Cap' }], [1, 2, 0, 3][S.pics.length % 4])){ S.pics.push(wk); save(); }
 }

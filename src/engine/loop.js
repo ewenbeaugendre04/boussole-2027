@@ -3,6 +3,7 @@
    Boucle des jours
    ========================================================= */
 function enterGame(isNew){
+  document.body.classList.remove('prelaunch');
   delete S._preview;
   shown = { def:null, debt:null, solde:null };
   if(S.finished || S.dayIdx >= DAYS.length){ S.finished = true; startDayView(false); setTimeout(showEnd, 300); return; }

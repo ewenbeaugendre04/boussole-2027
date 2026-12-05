@@ -87,11 +87,10 @@ function maybeUnlock(){
   S.unlockSeen[S.dayIdx] = true; save();
   var u = d.unlock;
   setTimeout(function(){
-    var card = openCard('<div class="chead"><div class="medal major"><svg viewBox="-2.6 -2.6 5.2 5.2">' + ICON.social + '</svg></div><div class="meta"><b>Nouveau</b><br>À partir de cette semaine</div></div><h2 class="ctitle">' + esc(u.title || 'Les réformes sont ouvertes') + '</h2><p class="ctext">' + esc(u.text || '') + '</p>',
-      { label:u.title || 'Réformes', cls:'sheet unlock', anim:'flipin', footer:'<div class="confirm-row" style="margin:0"><button class="btn pressable" data-close>Plus tard</button><button class="btn brass pressable" id="ulGo">Voir les propositions</button></div>' });
     $('deckBtn').classList.add('hint');
-    card.querySelector('#ulGo').addEventListener('click', function(){ closeCard(true); $('deckBtn').classList.remove('hint'); openDeck(); });
-  }, 250);
+    var ok = capSay(u.title || 'Les réformes sont ouvertes', u.text || '', [{ l:'Plus tard', go:function(){ $('deckBtn').classList.remove('hint'); } }, { l:'Voir les propositions', brass:true, go:function(){ $('deckBtn').classList.remove('hint'); openDeck(); } }], 0);
+    if(!ok) $('deckBtn').classList.remove('hint');
+  }, 900);
 }
 function placeOverlays(){ var f0 = FRAME, f1 = measureFrame(); if(f0.W && (Math.abs(f0.t - f1.t) > 4 || Math.abs(f0.b - f1.b) > 4) && !RUN.busy){ clearTimeout(refitT); refitT = setTimeout(refitBoard, 60); } else FRAME = f0.W ? f0 : f1;
   var b = $('hud').getBoundingClientRect().bottom; document.documentElement.style.setProperty('--hudb', b + 'px'); $('dayIntro').style.top = (b + 4) + 'px'; $('toasts').style.top = (b + 52) + 'px'; }

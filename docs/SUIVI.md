@@ -182,3 +182,6 @@
 - Cap : détourage refait (PNG transparent sans liseré), plus gros et « en coin » : il dépasse du bord gauche de l'écran (intro, guide, astuces).
 - Cap animé : 4 poses PNG détourées (assets/sprites/mascotte.png, _1, _2, _3, générées avec Recraft/nano_banana depuis la même image) : désormais fixes, une pose par bulle (`CAP_STEP`), aucune animation. Guide de départ refait sans carte blanche : overlay `#guideO`, Cap grand ancré au bord gauche, seule la bulle change (anim « pop »). Même Cap sur l'intro et les astuces (`#pic`).
 - Cap sans animation : une pose différente par bulle, il reste en place.
+- Lancement : classe `body.prelaunch` (ajoutée dans showTitle, retirée dans enterGame) → seule la carte est visible (titre, intro, niveau, guide) ; HUD, dock, bandeau météo, repères apparaissent en fondu quand la partie démarre.
+- Cap réapparaît à chaque nouveauté via `capSay(titre, texte, boutons, pose)` (guide.js) : nouveauté « Les réformes / Propositions » (semaine 2, ex-carte `maybeUnlock` dans hud.js) + astuces `PIC_TIPS` (semaines 3, 4, 5, 12, 17, 24, 32). Pour une future nouveauté : ajouter une entrée dans PIC_TIPS ou appeler `capSay`.
+- Détourage de Cap refait plus agressif (érosion + trous blancs retirés, bord recoloré avec la couleur intérieure) : plus de liseré clair.

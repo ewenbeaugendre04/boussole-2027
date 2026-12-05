@@ -11,6 +11,7 @@ function hideScreen(cb){
   s.classList.add('hide'); setTimeout(function(){ s.remove(); if(cb) cb(); }, reduceMotion ? 0 : 420);
 }
 function showTitle(){
+  document.body.classList.add('prelaunch');
   var saved = loadSave();
   RUN.busy = false; RUN.ev = null; $('result').classList.remove('on'); $('fxl').innerHTML = ''; hideCaption(); camHome(0);
   // le plateau tourne en fond
