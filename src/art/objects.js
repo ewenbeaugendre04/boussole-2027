@@ -294,7 +294,13 @@ var OBJ = {
   cadenas:{ cat:'symboles', w:12, h:14, d:
     sh(4) + P_('M-2.6,-6.4V-8.6A2.6,2.6 0 0 1 2.6,-8.6V-6.4', 'none', ' stroke="var(--roof-d)" stroke-width="1.1"') + R_(-4, -6.6, 8, 6.4, 'var(--brass)', SK + ' rx="1"') + C_(0, -4, .9, '#5E3F0E') + R_(-.3, -4, .6, 1.8, '#5E3F0E') },
   loupe:{ cat:'symboles', w:14, h:14, d:
-    '<g transform="translate(0,-6)">' + C_(-1.2, -1.2, 3.6, 'rgba(255,255,255,.45)', ' stroke="var(--roof-d)" stroke-width=".9"') + P_('M1.4,1.4L4.6,4.6', 'none', ' stroke="var(--roof-d)" stroke-width="1.5" stroke-linecap="round"') + P_('M-3,-2.6Q-2.4,-3.6 -1,-3.8', 'none', ' stroke="#FBF8F1" stroke-width=".5"') + '</g>' }
+    '<g transform="translate(0,-6)">' + C_(-1.2, -1.2, 3.6, 'rgba(255,255,255,.45)', ' stroke="var(--roof-d)" stroke-width=".9"') + P_('M1.4,1.4L4.6,4.6', 'none', ' stroke="var(--roof-d)" stroke-width="1.5" stroke-linecap="round"') + P_('M-3,-2.6Q-2.4,-3.6 -1,-3.8', 'none', ' stroke="#FBF8F1" stroke-width=".5"') + '</g>' },
+  livret:{ cat:'symboles', w:14, h:10, d:
+    sh(5) + R_(-6, -6, 12, 8, 'var(--roof)', SK + ' rx="1"') + R_(-6, -4, 12, 2.4, 'var(--house)') + C_(3, -3, 1.6, 'var(--brass)', SK) },
+  crypto:{ cat:'symboles', w:10, h:14, d:
+    sh(4) + C_(0, -6, 4.6, '#7B62C9', SK) + C_(0, -6, 3.2, 'none', ' stroke="#C9B8FF" stroke-width=".7"') + P_('M-1,-8V-4M1,-8V-4', 'none', ' stroke="#C9B8FF" stroke-width=".7"') },
+  notation:{ cat:'symboles', w:10, h:15, d:
+    sh(4) + P_('M-2,-4L-3,2L-1,1L0,3L1,-4Z', '#C8403C') + C_(0, -8, 4.4, '#D9473F', SK) + C_(0, -8, 1.4, '#F7C66B') }
 };
 OBJ.voiture2 = null; delete OBJ.voiture2;
 var OBJ_CATS = [['transports', 'Transports'], ['energie', 'Énergie'], ['batiments', 'Bâtiments'], ['personnes', 'Personnes'], ['nature', 'Nature et climat'], ['symboles', 'Symboles et infos']];

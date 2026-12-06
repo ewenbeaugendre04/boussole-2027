@@ -148,7 +148,7 @@ $('launch').addEventListener('click', function(){ snd('tap'); vibe(10); playNext
 $('orientBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openOrientation(); } });
 $('menuBtn').addEventListener('click', function(){ snd('tap'); openMenu(); });
 $('plate').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openBudget(); } });
-$('dayToken').addEventListener('click', function(){ if(S && !S._preview && !RUN.busy) showDayIntro(0, true); });
+$('dayToken').addEventListener('click', function(){ if(S && !S._preview && !RUN.busy) openPlanning(); });
 
 
 /* ---------- Planche de test de la bibliothèque (game.html#planche) ---------- */

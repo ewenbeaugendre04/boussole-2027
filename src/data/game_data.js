@@ -744,7 +744,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "etiquette",
+       "obj": "notation",
        "x": 45.4,
        "y": 47.2,
        "anim": "appear",
@@ -6395,8 +6395,8 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Viser un budget hors intérêts à l'équilibre",
-       "label_expert": "Objectif de solde primaire nul en deux ans",
+       "label": "Viser un budget hors intérêts à l'équilibre en dix ans",
+       "label_expert": "Objectif de solde primaire nul en dix ans",
        "plus": "La dette arrête de grossir.",
        "minus": "Effort de dizaines de milliards.",
        "budget": 8,
@@ -6415,7 +6415,7 @@ const GAME = {
          "anim": "rise"
         }
        ],
-       "budget_note": "Environ 8 Md€ d'effort par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "Hors intérêts, le déficit approche 80 Md€ : le ramener à zéro en dix ans demande environ 8 Md€ d'effort nouveau chaque année : le déficit baisse."
       },
       {
        "id": "b",
@@ -6532,10 +6532,10 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "pieces",
+       "obj": "livret",
        "x": 52,
        "y": 45,
-       "anim": "rise"
+       "anim": "appear"
       },
       {
        "obj": "ecole",
@@ -6570,10 +6570,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "pieces",
+         "obj": "livret",
          "x": 50,
          "y": 43.5,
-         "anim": "rise"
+         "anim": "appear"
         }
        ],
        "budget_note": "Intérêts défiscalisés sur plus d'épargne : environ 0,1 Md€ par an (estimation du jeu) : le déficit augmente."
@@ -9902,7 +9902,7 @@ const GAME = {
          "anim": "rise"
         }
        ],
-       "budget_note": "Environ 9 Md€ de recettes par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "10 % des 91 Md€ que coûtent les niches, moins celles qu'on ne peut pas raboter (dons, handicap) : environ 9 Md€ par an (estimation du jeu) : le déficit baisse."
       },
       {
        "id": "b",
@@ -10037,10 +10037,10 @@ const GAME = {
        "anim": "appear"
       },
       {
-       "obj": "pieces",
+       "obj": "crypto",
        "x": 58.6,
        "y": 48.3,
-       "anim": "rise",
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -10068,10 +10068,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "pieces",
+         "obj": "crypto",
          "x": 50,
          "y": 43.5,
-         "anim": "rise"
+         "anim": "appear"
         }
        ],
        "budget_note": "Environ 0,2 Md€ par an (estimation du jeu) : le déficit baisse."
@@ -19521,7 +19521,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "Les agences de notation menacent la France",
-     "simple": "Les trois grandes agences qui notent la qualité de la dette française l'ont toutes placée « sous surveillance négative ». La France est en récession. Une nouvelle mauvaise note ferait monter les taux. Que faire ?",
+     "simple": "Les trois grandes agences qui notent la qualité de la dette française l'ont toutes placée « sous surveillance négative ». La croissance est presque à l'arrêt. Une nouvelle mauvaise note ferait monter les taux. Que faire ?",
      "expert": "Perspectives négatives chez S&P (A+), Fitch (A+) et Moody's (Aa3) ; S&P prévoit un déficit de 5,3 % contre 5 % visés. Une dégradation exclut la dette de certains fonds et renchérit le coût d'emprunt.",
      "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. Les taux des crédits immobiliers des ménages suivent aussi ceux de l'État.",
      "real": {
@@ -19552,7 +19552,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "loupe",
+       "obj": "notation",
        "x": 52,
        "y": 45,
        "anim": "appear"
@@ -19724,10 +19724,10 @@ const GAME = {
        "anim": "appear"
       },
       {
-       "obj": "pieces",
+       "obj": "livret",
        "x": 58.6,
        "y": 48.3,
-       "anim": "rise",
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -19756,10 +19756,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "pieces",
+         "obj": "livret",
          "x": 50,
          "y": 43.5,
-         "anim": "rise"
+         "anim": "appear"
         }
        ],
        "budget_note": "Aides au logement social à compenser : environ 0,2 Md€ par an (estimation du jeu) : le déficit augmente."
@@ -22525,11 +22525,11 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Augmenter plutôt la CSG d'un point",
-       "label_expert": "Hausse d'un point de CSG",
+       "label": "Augmenter la CSG d'un demi-point à la place des économies sur les soins",
+       "label_expert": "Hausse d'un demi-point de CSG au lieu des économies maladie",
        "plus": "Soins préservés.",
        "minus": "Tous les revenus taxés.",
-       "budget": 4,
+       "budget": 3.4,
        "axes": {
         "eco": -1
        },
@@ -22544,7 +22544,7 @@ const GAME = {
          "anim": "pulse"
         }
        ],
-       "budget_note": "Environ 4 Md€ de recettes (estimation du jeu, hors mesures déjà comptées) : le déficit baisse."
+       "budget_note": "Un point de CSG rapporte environ 15 Md€ (elle rapporte 157 Md€ par an) : un demi-point apporte 7,5 Md€, moins les 4,1 Md€ d'économies maladie abandonnées, soit environ 3,4 Md€ : le déficit baisse."
       },
       {
        "id": "c",
@@ -22552,7 +22552,7 @@ const GAME = {
        "label_expert": "Retrait des mesures sur l'assurance maladie",
        "plus": "Pas de franchise en plus.",
        "minus": "Le déficit reste à 20 milliards.",
-       "budget": -4,
+       "budget": -4.1,
        "axes": {
         "eco": -1
        },
@@ -22567,7 +22567,7 @@ const GAME = {
          "anim": "appear"
         }
        ],
-       "budget_note": "Environ 4 Md€ de déficit en plus : le déficit augmente."
+       "budget_note": "Les 4,1 Md€ d'économies prévues sur l'assurance maladie sont abandonnées : le déficit augmente."
       }
      ],
      "recall": [
@@ -25289,7 +25289,7 @@ const GAME = {
          "anim": "appear"
         }
        ],
-       "budget_note": "Environ 10 Md€ de déficit en plus : le déficit augmente."
+       "budget_note": "Le plan coûte 10 Md€ ; un point de croissance en moins creuse déjà le déficit d'environ 15 Md€ (règle de calcul usuelle : 0,5 point de richesse nationale) : le déficit augmente."
       },
       {
        "id": "b",
@@ -25335,7 +25335,7 @@ const GAME = {
          "anim": "rise"
         }
        ],
-       "budget_note": "Économies maintenues malgré la crise : environ 1 Md€ (estimation du jeu), le déficit baisse."
+       "budget_note": "Les économies sont tenues, mais la récession fait baisser les impôts encaissés : gain net d'environ 1 Md€ (estimation du jeu) : le déficit baisse."
       }
      ]
     },
@@ -25416,7 +25416,7 @@ const GAME = {
          "anim": "rise"
         }
        ],
-       "budget_note": "Environ 1 Md€ par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "Les foyers concernés ont plus de 30 000 € de pensions par an ; perte d'avantage moyenne de quelques centaines d'euros pour quelques millions de foyers : environ 1 Md€ par an (estimation du jeu, sur un coût total de 5,6 Md€) : le déficit baisse."
       },
       {
        "id": "b",
@@ -25441,7 +25441,7 @@ const GAME = {
          "label": "1 000 €"
         }
        ],
-       "budget_note": "Environ 2 Md€ par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "Un forfait de 2 000 € par retraité devait rapporter 1,2 Md€ selon le projet de budget précédent ; à 1 000 €, l'avantage est réduit pour presque tous : environ 2 Md€ par an (estimation du jeu) : le déficit baisse."
       },
       {
        "id": "c",
@@ -28227,7 +28227,7 @@ const GAME = {
        "label_expert": "Jours de carence non compensés généralisés",
        "plus": "Moins d'arrêts courts.",
        "minus": "Malades modestes pénalisés.",
-       "budget": 1.5,
+       "budget": 0.5,
        "axes": {
         "eco": 2
        },
@@ -28243,7 +28243,7 @@ const GAME = {
          "anim": "rise"
         }
        ],
-       "budget_note": "Environ 1,5 Md€ par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "Passer à trois jours de carence dans la fonction publique rapporte 0,2 à 0,3 Md€ (Sénat, inspections générales) ; avec moins d'arrêts courts dans le privé, environ 0,5 Md€ par an (estimation du jeu) : le déficit baisse."
       },
       {
        "id": "b",
@@ -28251,7 +28251,7 @@ const GAME = {
        "label_expert": "Contrôles ciblés des arrêts et des plateformes",
        "plus": "Vise les abus.",
        "minus": "Gain incertain.",
-       "budget": 0.5,
+       "budget": 0.3,
        "axes": {
         "eco": 0
        },
@@ -28266,7 +28266,7 @@ const GAME = {
          "anim": "appear"
         }
        ],
-       "budget_note": "Environ 0,5 Md€ par an (estimation du jeu) : le déficit baisse."
+       "budget_note": "Contrôles ciblés : gain incertain, environ 0,3 Md€ par an (estimation du jeu) : le déficit baisse."
       },
       {
        "id": "c",
@@ -40952,7 +40952,7 @@ const GAME = {
    "expert": "Fin du prélèvement forfaitaire unique de 12,8 % ; imposition des revenus du capital au barème progressif, en plus des prélèvements sociaux de 18,6 %.",
    "budget": 2,
    "once": 0,
-   "budget_note": "Recette d'environ 2 Md€ par an selon les hypothèses du jeu : les plus gros revenus du capital paieraient jusqu'à 45 % d'impôt.",
+   "budget_note": "À sa création, le taux unique sur les revenus du capital devait coûter environ 1,3 Md€ par an, puis davantage avec la hausse des dividendes : revenir au barème rapporterait environ 2 Md€ par an (estimation du jeu), les plus gros revenus du capital payant jusqu'à 45 % : le déficit baisse.",
    "axes": {
     "eco": -2
    },
@@ -41063,7 +41063,7 @@ const GAME = {
    "expert": "Règle organique d'affectation des plus-values fiscales et des produits de cession au désendettement, sur le modèle de pays d'Europe du Nord.",
    "budget": 1,
    "once": 0,
-   "budget_note": "Environ 1 Md€ par an de dépenses nouvelles évitées (estimation du jeu) : le déficit baisse.",
+   "budget_note": "La règle bloque environ 1 Md€ de dépenses nouvelles chaque année (estimation du jeu) : le déficit baisse.",
    "axes": {
     "eco": 2
    },

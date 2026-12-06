@@ -92,7 +92,7 @@ Transports : tracteur, camion, voiture, bus, train, tgv, avion, cargo, ferry, ba
 Bâtiments : maison, immeuble, usine, usine_fermee, chantier_grue, ecole, hopital, cabinet_medical, mairie, commissariat, prison, boulangerie, commerce, supermarche, entrepot, port, aeroport, parlement, batiment_ue, ferme
 Personnes : foule, manifestants, barrage_agricole, policiers, soignants, eleves, file_attente, personnage
 Nature et climat : champ, troupeau, foret, incendie, inondation, canicule, secheresse, neige, tempete, orage, moustique
-Symboles et infos : drapeau_ue, frontiere, douane, panneau (avec label), bulle (avec label), etiquette (avec label), pieces, euro_flux, fleche, satellite, cyberattaque, antenne, colis, conteneurs, cadenas, loupe
+Symboles et infos : livret (Livret A), crypto (cryptomonnaie), notation (note de la dette), drapeau_ue, frontiere, douane, panneau (avec label), bulle (avec label), etiquette (avec label), pieces, euro_flux, fleche, satellite, cyberattaque, antenne, colis, conteneurs, cadenas, loupe
 
 ## ANIMATIONS
 appear (apparaît avec un petit rebond), fade (disparaît), move (se déplace vers `to`), flow (flux continu de points ou de flèches de x,y vers `to`, ex. importations), pulse (pulsation d'alerte), smoke (fumée ou vapeur), spin (rotation, ex. pales), shake (tremble), blink (clignote), rise (monte et disparaît, ex. pièces), grow (pousse/se construit), close (se ferme : rideau, lumière éteinte)

@@ -12,7 +12,7 @@ const OBJS = new Set(('tribunal mine char missile chien chat tracteur camion voi
   'maison immeuble usine usine_fermee chantier_grue ecole hopital cabinet_medical mairie commissariat prison boulangerie commerce supermarche entrepot port aeroport parlement batiment_ue ferme ' +
   'foule manifestants barrage_agricole policiers soignants eleves file_attente personnage ' +
   'champ troupeau foret incendie inondation canicule secheresse neige tempete orage moustique ' +
-  'drapeau_ue frontiere douane panneau bulle etiquette pieces euro_flux fleche satellite cyberattaque antenne colis conteneurs cadenas loupe').split(' '));
+  'drapeau_ue frontiere douane panneau bulle etiquette pieces euro_flux fleche satellite cyberattaque antenne colis conteneurs cadenas livret crypto notation loupe').split(' '));
 const ANIMS = new Set('appear fade move flow pulse smoke spin shake blink rise grow close'.split(' '));
 const V2 = /^0\.2/.test(GAME.version);
 const V21 = /^0\.2\.[1-9]/.test(GAME.version);

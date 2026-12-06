@@ -6,7 +6,7 @@ var layer = $('layer'), cardWrap = $('cardWrap'), onClose = null, lastFocus = nu
 function openCard(html, opts){
   opts = opts || {};
   /* navigation dans les menus : la carte précédente est gardée (avec ses actions) pour un retour en arrière */
-  var prev = cardWrap.firstChild, MENU = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan)/;
+  var prev = cardWrap.firstChild, MENU = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan|Planning)/;
   if(prev && layer.classList.contains('on') && MENU.test(prev.getAttribute('aria-label') || '') && opts.back !== false){ CARD_STACK.push({ el:prev, onClose:onClose }); cardWrap.removeChild(prev); }
   else if(CARD_PEND && opts.back !== false){ CARD_STACK = CARD_PEND.stack.concat([{ el:CARD_PEND.el, onClose:null }]); CARD_PEND = null; }
   else { if(!layer.classList.contains('on')) lastFocus = document.activeElement; CARD_STACK = []; }
@@ -39,7 +39,7 @@ function cardBack(){
   top.el.classList.remove('leave', 'flipin'); top.el.classList.add('risein'); cardWrap.appendChild(top.el); onClose = top.onClose;
   try{ (top.el.querySelector('.xbtn') || top.el).focus({ preventScroll:true }); }catch(e){}
 }
-var CARD_PEND = null, MENU_RX = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan)/;
+var CARD_PEND = null, MENU_RX = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan|Planning)/;
 function closeCard(instant){
   var c0 = cardWrap.firstChild;
   /* fermeture immédiate suivie d'une ouverture (passage d'un menu à un autre) : on garde la carte pour le retour */
