@@ -39,7 +39,7 @@
 
 ## Lot du 21/11 midi
 - Dette à jour : 3 595,5 Md€ (Insee, fin T2 2026, publié le 29/09/2026 ; prochain chiffre T3 fin décembre) avec `dette_source`.
-- Web app : `src/manifest.webmanifest` + icônes `assets/icons/` (logo Recraft : île + rose des vents).
+- Web app : `src/manifest.webmanifest` + icônes `assets/icons/` (logo provisoire, déc. : France verte en relief + enveloppe fermée + boussole, style des éléments de l'appli, vectorisé à aplats sur fond turquoise #3EC3E0, sans la Corse ; version « maskable » réduite à 66 % pour la zone de sécurité).
 - Grande-Bretagne redessinée ; plus de noms de régions françaises (pays voisins seulement).
 - Réponses : une seule, sauf événements `multi` = une au court terme + une au long terme (`choice.terme`), validation possible avec une seule des deux.
 - FPS : sprites cuits dans l'image du décor (data URI + `<use>`), zoom max 2,6 ; repli sur la couche HTML si le chargement échoue (file://).
@@ -205,3 +205,5 @@
 - Ambulance redessinée (carrosserie blanche, vitres bleues, gyrophare bleu : l'ancienne paraissait transparente) ; sprite « personnage » réduit (échelle 0,9 → 0,5, l'ouvrier apparaissait en énorme à la fin de la situation 1). Le flux d'euros (euro_flux) reste une longue barre blanche : à revoir si gênant.
 - Audit des scènes (tests/audit_scenes.py + .js) : 3 540 objets animés relus ; contour clair semi-transparent sur personnages et véhicules (da.css, attribut data-cat posé par placement.js) ; animations d'apparition/pulsation plus sobres (moins de « grossissement ») ; étiquettes et personnages décalés dans 7 scènes (scripts/corr_fx_dec.js). Reste ≤ 33 % de recouvrement entre quelques étiquettes et des personnages (boulangerie, permis, Seine).
 - Début de semaine en un clic : écran « Semaine N » (titre court + icônes), l'interface est masquée (body.dt-on), « Cliquer pour commencer » en bas, aucune minuterie ni bouton ; le clic lance directement la première situation (loop.js, startDayView/showDayTitle). Exception : semaines avec bulle de Cap (propositions en S2, PIC_TIPS) ou annonce de réforme → retour au plateau.
+
+- Logo (déc.) : nombreuses pistes testées (coq, bocal, jauges, plans pliés façon messagerie) ; retenu pour l'instant la France + enveloppe + boussole en iso, aplats, fond turquoise. Préférences d'Ewen : sobre, lisible en petit, « jeu mais sérieux », pas trop d'éléments, France reconnaissable. Recraft : générer 1 image à la fois (crédits limités) ; le style appli (82b1136e…) impose la vue iso ; retouches via image_edit (modèle externe) ≈ 7 crédits. Sur iPhone, supprimer puis remettre le raccourci pour voir la nouvelle icône.
