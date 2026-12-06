@@ -30,11 +30,17 @@ function terrainU(ux, uy){
   return MASK.m[j * MASK.W + i];
 }
 function terrainPx(px, py){ return terrainU(px / VBK + VBX, py / VBK + VBY); }
+/* cadre outre-mer : les îles n'appartiennent pas au masque de la métropole, on y pose les objets librement */
+function inInset(fx){
+  var r = REGIONS.filter(function(r){ return r.inset; })[0]; if(!r || !fx) return false;
+  var x = num(fx.x, 50), y = num(fx.y, 45), x0 = num(r.x, 12), y0 = num(r.y, 89);
+  return x > x0 - 14 && x < x0 + 13 && y > y0 - 14 && y < y0 + 17;
+}
 /* règle d'un fx : 'sea', 'land' ou null (libre) */
 function placeRule(fx){
   if(!PLACE_ON || !MASK || !fx) return null;
   var o = fx.obj;
-  if(FREEOBJ[o] || fx.anim === 'flow') return null;
+  if(FREEOBJ[o] || fx.anim === 'flow' || inInset(fx)) return null;
   var u = RP(fx.x, fx.y), t = terrainU(u[0], u[1]);
   if(MARINE[o]) return 'sea';
   if(o === 'conteneurs') return t === 0 ? 'sea' : 'land';
@@ -202,7 +208,8 @@ function placeLabel(el, x, y, labLayer, sf, ownRc, fontPx, inPlanche){
 var VEH_LEFT = { char:1, train:1, cargo:1, tracteur:1, camion:1, voiture:1, bus:1, tgv:1, ferry:1, voiture_police:1 };
 function spawnFx(fx, layer, opts){
   opts = opts || {};
-  var k = opts.k || fxK(), n = clamp(Math.round(num(fx.count, 1)), 1, 12), def = OBJ[fx.obj] || OBJ.etiquette;
+  var om = !opts.px && inInset(fx); /* outre-mer : objets plus petits (îles miniatures), posés exactement sur l'île */
+  var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : 12), def = OBJ[fx.obj] || OBJ.etiquette;
   var ds = opts.delayScale == null ? 1 : opts.delayScale;
   var a = opts.still ? (fx.anim === 'close' ? 'closed' : 'still') : (fx.anim || 'appear');
   var planche = !!opts.px;
@@ -215,7 +222,7 @@ function spawnFx(fx, layer, opts){
   var dx = to ? to[0] - p0[0] : 0, dy = to ? to[1] - p0[1] : 0, dist = Math.hypot(dx, dy) || 1;
   var spread = (def.spread || (def.w > 24 ? 1.8 : 1)) * k;
   var labLayer = opts.labLayer || (planche ? layer : $('labl'));
-  var sf = planche ? null : safeRect();
+  var sf = planche || om ? null : safeRect();
   var els = [], delay = num(fx.delay) * ds, groupOff = null;
   for(var i = 0; i < n; i++){
     var el = objEl(fx.obj, k, i === 0 ? fx.label : null, moving && def.veh && (VEH_LEFT[fx.obj] ? dx > 0 : dx < 0)); /* le véhicule regarde toujours vers où il roule */
@@ -225,7 +232,7 @@ function spawnFx(fx, layer, opts){
       var per = n > 3 ? 3 : n, row = Math.floor(i / per), col = i % per - (Math.min(per, n - row * per) - 1) / 2;
       var gap = (def.w || 20) * LOCAL * k * 1.08, back = gap * row, side = gap * .8 * col;
       x = to[0] - dx / dist * back - dy / dist * side; y = to[1] - dy / dist * back + dx / dist * side * .62;
-      if(!planche){
+      if(!planche && !om){
         if(i === 0){
           var ux = -dx / dist, uy = -dy / dist, L = (def.w || 20) * LOCAL * k * 1.08 * (Math.ceil(n / (n > 3 ? 3 : n)) - 1) + 1;
           var ex = n > 1 ? gap * .8 * (Math.min(per, n) - 1) / 2 : 0, rel = { l:Math.min(0, ux * L) - el._pw / 2 - ex, r:Math.max(0, ux * L) + el._pw / 2 + ex, t:Math.min(0, uy * L) - el._ph + 2 * el._sc, b:Math.max(0, uy * L) + 2 * el._sc };
@@ -236,7 +243,7 @@ function spawnFx(fx, layer, opts){
       }
     } else {
       var c = CLUSTER[i % CLUSTER.length]; x = p0[0] + c[0] * spread; y = p0[1] + c[1] * spread * .8;
-      if(!planche && def.d){
+      if(!planche && !om && def.d){
         var rel2 = { l:-el._pw / 2, r:el._pw / 2, t:-el._ph + 2 * el._sc, b:2 * el._sc };
         if(el._lab){ var fp = labPx(), lw2 = el._lab.textContent.length * fp * .56 + 18; rel2.t -= fp * 1.5 + 10; rel2.l = Math.min(rel2.l, -lw2 / 2); rel2.r = Math.max(rel2.r, lw2 / 2); }
         var sp2 = findSpot(x, y, 0, 0, 0, SCENE.occ, sf, null, rel2, valid); x = sp2.x; y = sp2.y;
@@ -247,7 +254,7 @@ function spawnFx(fx, layer, opts){
     el._rc = rc; el._pos = [x, y]; el._valid = valid; el._rule = rule;
     el.style.left = F(x) + 'px'; el.style.top = F(y) + 'px'; el.style.zIndex = 1000 + Math.round(y);
     /* garde-fou : un sprite terrestre jamais en mer ni chez un voisin ; un sprite marin jamais sur terre */
-    if(!planche && OBJ_SPR[fx.obj] && SPR_AR[OBJ_SPR[fx.obj]]){ var tt = terrainPx(x, y), mar = !!SPR_MARINE[OBJ_SPR[fx.obj]]; if(mar ? tt !== 0 : tt !== 1) el.style.display = 'none'; }
+    if(!planche && !inInset(fx) && OBJ_SPR[fx.obj] && SPR_AR[OBJ_SPR[fx.obj]]){ var tt = terrainPx(x, y), mar = !!SPR_MARINE[OBJ_SPR[fx.obj]]; if(mar ? tt !== 0 : tt !== 1) el.style.display = 'none'; }
     if(fx.stay){ el.setAttribute('data-stay', '1'); if(!opts.still) el.classList.add('fresh'); }
     layer.appendChild(el);
     var b = el.firstChild, dl = delay + (moving ? i * .3 : (a === 'rise' || a === 'grow' || a === 'appear') ? i * .14 : 0);
