@@ -161,8 +161,8 @@ const GAME = {
   {
    "id": "outre_mer",
    "label": "Outre-mer",
-   "x": 7,
-   "y": 90,
+   "x": 12,
+   "y": 89,
    "inset": true
   },
   {

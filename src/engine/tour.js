@@ -14,7 +14,7 @@ function boardTour(done){
     { cam:[50, 44, 1.2], t:'Bienvenue sur votre plateau', p:'Voici la France. Chaque semaine, des situations tirées de faits réels apparaissent sur la carte. Vous pouvez la déplacer et zoomer du doigt.' },
     { pin:true, t:'Les pastilles', p:'Cette pastille est une situation de la semaine. En la touchant, vous découvrez ce qui se passe et vous choisissez quoi faire.' },
     { demo:true, t:'Une carte qui vous ressemble', p:'Vos choix restent sur la carte. Par exemple, si vous aidez les agriculteurs, un champ comme celui-ci apparaît ; si vous investissez dans l\'éducation, une école. Centres de santé, usines, logements : pareil.' },
-    { hl:'#plate', zoom:1.05, t:'Le budget', p:'Le déficit et la dette de l\'État. Chaque décision coûte ou rapporte : les chiffres bougent aussitôt.' },
+    { hl:'#plate', zoom:1.18, t:'Le budget', p:'Le déficit et la dette de l\'État. Chaque décision coûte ou rapporte : les chiffres bougent aussitôt.' },
     { hl:'#gauges', zoom:1.07, t:'Les six jauges', p:'Pouvoir d\'achat, emploi, climat, cohésion sociale, souveraineté, services publics : vos choix les font monter ou descendre.' },
     { hl:'#dayToken', zoom:1.12, t:'Votre planning', p:'Ce bouton ouvre le planning : une case par semaine jusqu\'au second tour de l\'élection présidentielle. Vous pourrez y revoir vos choix.' },
     { hl:'#mainBtn', zoom:1.04, t:'À vous de jouer', p:'Rien ne démarre sans vous. Explorez la carte si vous voulez, puis touchez « Lancer la semaine » quand vous êtes prêt.' }
@@ -55,7 +55,7 @@ function boardTour(done){
       var pin = tourPin(), m = pin && EVMAP[pin.getAttribute('data-id')];
       if(!pin || !m){ i++; return step(); }
       camHome(900); wait = 1000;
-      setTimeout(function(){ pin = tourPin() || pin; pin.classList.add('tour-pin'); target = pin.querySelector('svg') || pin; }, 900);
+      setTimeout(function(){ pin = tourPin() || pin; var pe = pin.querySelector('svg') || pin, rc = pe.getBoundingClientRect(); target = { getBoundingClientRect:function(){ return rc; }, querySelector:function(){ return null; } }; pin.classList.add('tour-pin'); }, 900);
     } else if(s.demo){
       var x = 46, y = 38; camTo(x + 1, y - 1, 2.4, 1400); wait = 1500;
       setTimeout(function(){

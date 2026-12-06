@@ -145,21 +145,25 @@ function insetSvg(){
   var p = RP(r.x, r.y), x = p[0], y = p[1], o = '<g class="inset">';
   o += '<rect x="' + F(x - 9) + '" y="' + F(y - 7.5) + '" width="18" height="13" rx="2.2" fill="var(--sea-deep)" opacity=".55" stroke="var(--foam)" stroke-width=".35" stroke-dasharray="1 .8"/>';
   /* territoires d'outre-mer : silhouettes simplifiées mais reconnaissables (échelles non respectées) */
+  /* les 5 départements et régions d'outre-mer + les collectivités habitées ; grille 3 colonnes, nom toujours sur l'eau, sous l'île */
   var OM = [
-    ['Guadeloupe', -5.6, -3.2, [[-1.4,-.9],[-.9,-1.5],[-.4,-1.2],[-.05,-.3],[-.1,.3],[-.6,1.3],[-1.3,1.1],[-1.6,.2]], [[-.3,-.45],[.4,-1.3],[1.1,-1.5],[1.6,-1.0],[1.0,-.5],[.5,-.05],[-.1,.15]]],
-    ['Martinique', -1.6, -3.6, [[-.7,-1.3],[-.1,-1.6],[.4,-1],[.9,-.4],[1,.5],[.6,1.3],[.1,1],[-.4,.6],[-.9,.4],[-.6,-.3]]],
-    ['Guyane', 3.4, -2.6, [[-1.6,-1.6],[.2,-1.9],[1.6,-1.1],[2.1,.1],[1.4,1.4],[.2,2.1],[-.9,1.9],[-1.5,.8],[-1.9,-.4]]],
-    ['La Réunion', -5.4, 2.4, [[-1.2,-.5],[-.5,-1.1],[.5,-1],[1.2,-.4],[1.1,.5],[.4,1],[-.6,.9],[-1.2,.3]]],
-    ['Mayotte', -2.2, 1.6, [[-.3,-.9],[.3,-.8],[.4,0],[.1,.8],[-.3,.6],[-.5,-.1]]],
-    ['Nouvelle-Calédonie', 1.6, 2.6, [[-2.4,-1.2],[-1.6,-1.2],[.4,0],[2.4,1],[2.2,1.4],[1.2,1.2],[-.6,.2],[-2.3,-.8]]],
-    ['Polynésie', 6.1, 2.2, [[-.3,-.3],[.3,-.3],[.3,.3],[-.3,.3]], [[.8,.5],[1.2,.5],[1.2,.9],[.8,.9]], [[-.9,.8],[-.5,.8],[-.5,1.2],[-.9,1.2]]]
+    ['St-Pierre-et-|Miquelon', -6.2, -7.6, [[-.3,-.9],[.25,-.8],[.3,-.1],[-.2,0]], [[.1,.35],[.5,.4],[.45,.9],[.05,.85]]],
+    ['St-Martin,|St-Barthélemy', 0, -7.6, [[-.9,-.6],[.1,-.75],[.3,-.3],[-.6,-.1]], [[.5,.3],[1.0,.25],[1.05,.6],[.55,.7]]],
+    ['Guadeloupe', 6.2, -7.6, [[-1.4,-.9],[-.9,-1.5],[-.4,-1.2],[-.05,-.3],[-.1,.3],[-.6,1.3],[-1.3,1.1],[-1.6,.2]], [[-.3,-.45],[.4,-1.3],[1.1,-1.5],[1.6,-1.0],[1.0,-.5],[.5,-.05],[-.1,.15]]],
+    ['Martinique', -6.2, -2.4, [[-.7,-1.3],[-.1,-1.6],[.4,-1],[.9,-.4],[1,.5],[.6,1.3],[.1,1],[-.4,.6],[-.9,.4],[-.6,-.3]]],
+    ['Guyane', 0, -2.6, [[-1.4,-1.4],[.2,-1.65],[1.4,-.95],[1.8,.1],[1.2,1.2],[.2,1.8],[-.8,1.65],[-1.3,.7],[-1.65,-.35]]],
+    ['La Réunion', 6.2, -2.4, [[-1.2,-.5],[-.5,-1.1],[.5,-1],[1.2,-.4],[1.1,.5],[.4,1],[-.6,.9],[-1.2,.3]]],
+    ['Mayotte', -6.2, 2.9, [[-.3,-.9],[.3,-.8],[.4,0],[.1,.8],[-.3,.6],[-.5,-.1]]],
+    ['Nouvelle-Calédonie', 0, 2.9, [[-2.1,-1.05],[-1.4,-1.05],[.35,0],[2.1,.9],[1.9,1.25],[1.05,1.05],[-.5,.2],[-2,-.7]]],
+    ['Wallis-et-Futuna', 6.2, 2.9, [[-1.1,-.5],[-.6,-.6],[-.5,-.1],[-1,0]], [[.4,.2],[.9,.15],[1,.6],[.5,.7]]],
+    ['Polynésie', 0, 7.8, [[-.3,-.3],[.3,-.3],[.3,.3],[-.3,.3]], [[.8,.5],[1.2,.5],[1.2,.9],[.8,.9]], [[-.9,.8],[-.5,.8],[-.5,1.2],[-.9,1.2]]]
   ];
   if(true){ /* V2 : cadre plus grand, plages, palmiers, reliefs, lagons */
-    var K = 1.35, palm = function(px, py, k){ k = k || 1; return '<g transform="translate(' + F(px) + ',' + F(py) + ') scale(' + k + ')"><path d="M0,0 Q.15,-.6 .05,-1.2" stroke="#8B5A2B" stroke-width=".14" fill="none"/><path d="M.05,-1.2 q.45,-.15 .7,.15 M.05,-1.2 q-.45,-.15 -.7,.15 M.05,-1.2 q.3,-.4 .55,-.35 M.05,-1.2 q-.3,-.4 -.55,-.35" stroke="#2E9E4F" stroke-width=".16" fill="none" stroke-linecap="round"/></g>'; },
+    var K = 1.38, palm = function(px, py, k){ k = k || 1; return '<g transform="translate(' + F(px) + ',' + F(py) + ') scale(' + k + ')"><path d="M0,0 Q.15,-.6 .05,-1.2" stroke="#8B5A2B" stroke-width=".14" fill="none"/><path d="M.05,-1.2 q.45,-.15 .7,.15 M.05,-1.2 q-.45,-.15 -.7,.15 M.05,-1.2 q.3,-.4 .55,-.35 M.05,-1.2 q-.3,-.4 -.55,-.35" stroke="#2E9E4F" stroke-width=".16" fill="none" stroke-linecap="round"/></g>'; },
       relief = function(px, py, k, neige){ return '<path d="M' + F(px - .9 * k) + ',' + F(py) + 'L' + F(px) + ',' + F(py - 1.3 * k) + 'L' + F(px + .9 * k) + ',' + F(py) + 'Z" fill="#7C8B5A"/><path d="M' + F(px) + ',' + F(py - 1.3 * k) + 'L' + F(px + .9 * k) + ',' + F(py) + 'L' + F(px + .2 * k) + ',' + F(py) + 'Z" fill="#5E6D44"/>' + (neige ? '<path d="M' + F(px - .25 * k) + ',' + F(py - .95 * k) + 'L' + F(px) + ',' + F(py - 1.3 * k) + 'L' + F(px + .25 * k) + ',' + F(py - .95 * k) + 'Z" fill="#9AA27A"/>' : ''); };
     o = '<g class="inset"><g transform="translate(' + F(x - 1) + ',' + F(y + 1) + ') scale(' + K + ') translate(' + F(-x) + ',' + F(-y) + ')">';
-    o += '<rect x="' + F(x - 9.4) + '" y="' + F(y - 7.6) + '" width="18.8" height="13.4" rx="2.2" fill="var(--sea-deep)" opacity=".6" stroke="var(--foam)" stroke-width=".3" stroke-dasharray="1 .8"/>';
-    var LAG = { 'Nouvelle-Calédonie':1, 'Polynésie':1, 'Mayotte':1 };
+    o += '<rect x="' + F(x - 9.6) + '" y="' + F(y - 10.2) + '" width="19.2" height="21.4" rx="2.4" fill="var(--sea-deep)" opacity=".6" stroke="var(--foam)" stroke-width=".3" stroke-dasharray="1 .8"/>';
+    var LAG = { 'Nouvelle-Calédonie':1, 'Polynésie':1, 'Mayotte':1, 'Wallis-et-Futuna':1 };
     OM.forEach(function(t){
       var cx = x + t[1], cy = y + t[2];
       if(LAG[t[0]]) t.slice(3).forEach(function(pts){ o += '<path d="' + smooth(pts.map(function(q){ return [cx + q[0] * 1.25, cy + q[1] * 1.35]; }), true) + '" fill="#8FE3DA" opacity=".55"/>'; }); /* lagon */
@@ -172,11 +176,15 @@ function insetSvg(){
       if(t[0] === 'Guyane') o += '<circle cx="' + F(cx - .6) + '" cy="' + F(cy + .2) + '" r=".55" fill="#1F7A3E"/><circle cx="' + F(cx + .3) + '" cy="' + F(cy + .7) + '" r=".6" fill="#23864A"/><circle cx="' + F(cx + .4) + '" cy="' + F(cy - .4) + '" r=".5" fill="#1F7A3E"/><circle cx="' + F(cx - .2) + '" cy="' + F(cy + 1.3) + '" r=".45" fill="#2A9455"/><path d="M' + F(cx + 1.2) + ',' + F(cy - .6) + 'l.12,-.9 .12,.9z" fill="#fff" stroke="#9AA" stroke-width=".05"/>'; /* forêt et fusée de Kourou */
       if(t[0] === 'La Réunion') o += relief(cx - .1, cy + .3, .85, 1) + relief(cx + .6, cy + .5, .5) + palm(cx - .9, cy + .7, .55);
       if(t[0] === 'Mayotte') o += palm(cx, cy + .3, .5);
+      if(t[0] === 'St-Pierre-et-|Miquelon') o += relief(cx - .05, cy - .3, .35);
+      if(t[0] === 'Wallis-et-Futuna') o += palm(cx + .7, cy + .55, .4);
+      if(t[0] === 'St-Martin,|St-Barthélemy') o += palm(cx - .35, cy - .35, .4);
       if(t[0] === 'Nouvelle-Calédonie') o += relief(cx - .6, cy - .1, .5) + relief(cx + .4, cy + .45, .45) + palm(cx + 1.8, cy + 1.2, .5);
       if(t[0] === 'Polynésie') o += palm(cx, cy, .45) + palm(cx + 1, cy + .7, .4);
-      o += '<text x="' + F(cx) + '" y="' + F(cy + 2.5) + '" text-anchor="middle" font-size=".75" fill="#fff" opacity=".85" style="font-family:var(--f-display)">' + esc(t[0]) + '</text>';
+      var my = Math.max.apply(null, t.slice(3).map(function(pts){ return Math.max.apply(null, pts.map(function(q){ return q[1]; })); })) * (LAG[t[0]] ? 1.35 : 1);
+      o += '<text x="' + F(cx) + '" y="' + F(cy + my + 1.35) + '" text-anchor="middle" font-size=".62" fill="#fff" opacity=".85" style="font-family:var(--f-display)">' + t[0].split('|').map(function(l, k){ return '<tspan x="' + F(cx) + '" dy="' + (k ? '.72' : '0') + '">' + esc(l) + '</tspan>'; }).join('') + '</text>';
     });
-    o += '</g><text class="rlabel" x="' + F(x - 1) + '" y="' + F(y + 1 + 8.6 * K) + '" text-anchor="middle" style="stroke:var(--sea)">' + esc(r.label || 'Outre-mer') + '</text></g>';
+    o += '</g><text class="rlabel" x="' + F(x - 1) + '" y="' + F(y + 1 + 13.7 * K) + '" text-anchor="middle" style="stroke:var(--sea)">' + esc(r.label || 'Outre-mer') + '</text></g>';
     return o;
   }
   OM.forEach(function(t){

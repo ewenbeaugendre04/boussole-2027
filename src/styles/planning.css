@@ -75,5 +75,5 @@ body.await-week:not(.touring) #mainBtn::before{content:"Quand vous êtes prêt";
 @keyframes tourHl{50%{box-shadow:0 0 0 4px var(--roof),0 0 0 15px color-mix(in srgb,var(--roof) 10%,transparent),0 0 0 2000px rgba(20,40,50,.18)}}
 .tour-zoom{transform:scale(var(--tz,1));transition:transform .35s cubic-bezier(.3,1.4,.5,1);position:relative;z-index:31}
 #hud .tour-zoom{transform-origin:50% 0}
-.pin.tour-pin{animation:tourPin .9s ease-in-out infinite;transform-origin:50% 100%}
-@keyframes tourPin{50%{transform:translateY(-6px) scale(1.15)}}
+.pin.tour-pin{animation:tourPin 1.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes tourPin{50%{transform:translateY(-2px) scale(1.05)}}
