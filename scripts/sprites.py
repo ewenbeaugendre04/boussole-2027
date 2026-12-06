@@ -8,7 +8,9 @@ ROOT = Path(__file__).resolve().parent.parent
 LIB, OUT = ROOT/'assets/library', ROOT/'assets/sprites'
 SIZE = int(os.environ.get('SIZE', 1024))
 ALLWHITE = {'chantier_naval'}
-REPLACE = {'chaine_pyrenees': {'221,222,221': '146,158,134'}, 'voilier': {'91,208,233': 'none', '56,194,224': 'none', '107,215,237': 'none'}}  # moins de neige : ombres de neige -> roche
+# fond retiré dans le SVG lui-même (1er rectangle blanc plein) : les parties blanches du dessin (toits, nuages, coques) restent pleines
+BGRECT = {'nuage_neige', 'drone', 'voilier', 'ferry', 'vache', 'voiture_police', 'prison'}
+REPLACE = {'chaine_pyrenees': {'221,222,221': '146,158,134'}, 'voilier': {'91,208,233': 'none', '56,194,224': 'none', '107,215,237': 'none', '246,192,99': 'none', '200,238,244': 'none'}}  # moins de neige : ombres de neige -> roche
 MUTE = {'massif_alpes_a', 'chaine_pyrenees'}  # couleurs adoucies (demande d'Ewen)
 SNOW_OFFWHITE = {'chaine_alpes', 'chaine_pyrenees', 'massif_alpes_a', 'massif_alpes_b'}  # neige presque blanche : sinon le retrait du fond blanc la rend transparente
 RULES = json.load(open(LIB/'recolor.json'))
@@ -49,12 +51,13 @@ def main(ids):
             sw, sh = (SIZE, SIZE * ar_) if ar_ <= 1 else (SIZE / ar_, SIZE)  # garder les proportions (les SVG Recraft ont preserveAspectRatio="none")
             svg = re.sub(r'<svg ', f'<svg style="width:{sw:.0f}px;height:{sh:.0f}px" ', svg, count=1)
             svg = re.sub(r'\swidth="\d+" height="\d+"', '', svg, count=1)
+            if i in BGRECT: svg = re.sub(r'<path[^>]*fill="rgb\(255,255,255\)"[^>]*d="M 0 0 L [\d.]+ 0 L [\d.]+ [\d.]+ L 0 [\d.]+ L 0 0 z"/>', '', svg, count=1)
             pg.set_content(f'<html><body style="margin:0;background:transparent">{svg}</body></html>')
             im = Image.open(io.BytesIO(pg.screenshot(omit_background=True, clip={'x':0,'y':0,'width':SIZE,'height':SIZE}))).convert('RGBA')
             # fond blanc -> transparent (les SVG Recraft ont un fond blanc plein)
             px = im.load(); w, h = im.size
             from collections import deque
-            q = deque([(0,0),(w-1,0),(0,h-1),(w-1,h-1)]); seen = set(q)
+            q = deque([] if i in BGRECT else [(0,0),(w-1,0),(0,h-1),(w-1,h-1)]); seen = set(q)
             while q:
                 x, y = q.popleft(); r, g, bl, a = px[x, y]
                 if a == 0 or (r > 245 and g > 245 and bl > 245):
