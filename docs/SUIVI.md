@@ -217,3 +217,9 @@
 - 3 propositions ajoutées : `pfu_bareme` (fin de la flat tax), `regle_desendettement`, `loi_integrale_vss` (classées dans check_data).
 - Sources : chiffres du PLF/PLFSS 2027, Sénat, Assemblée, Cour des comptes, AFT, Insee, agences de notation (octobre-novembre 2026). Les petits montants marqués « estimation du jeu » restent à vérifier.
 - À faire : vérifier sur iPhone le rythme des 50 semaines ; éventuels objets Recraft dédiés (Livret A, cryptomonnaie) ; relire les textes des nouvelles situations.
+
+## 6/12/2026 (suite) : planning, estimations, objets
+- **Planning de l'année** (`src/engine/planning.js`, `src/styles/planning.css`) : bouton de la semaine (en haut à gauche) ou menu « Planning de l'année ». Une ligne = un mois (4 semaines + ★ bilan). Semaines passées (vert) : on revoit ses situations, son choix, le fait réel et les sources (lecture seule). Semaine en cours (orange). Deux semaines suivantes : seulement les thèmes (icônes), sans spoiler. Au-delà : cadenas. En début de semaine, une frise de 7 cases montre le pion qui avance.
+- Estimations n27 précisées (`scripts/fix_estimations_n27.js`) : CSG (1 point ≈ 15 Md€, choix passé à un demi-point net 3,4), carence (0,5), abattement retraités (calculs détaillés), charge de la dette (solde primaire nul en dix ans), récession (règle 0,5 point), taux unique sur le capital (1,3 Md€ à sa création). Incohérence corrigée : la notation (S28) ne parle plus de récession avant l'événement récession (S38).
+- Objets Recraft : livret, crypto, notation (assets/sprites, OBJ_SPR, SPR_W, OBJS des tests). Grossis et détourés de blanc (da.css) pour ressortir. 12 crédits.
+- Idées : afficher dans le planning l'effet budgétaire cumulé par semaine ; « valider la semaine » avec une petite récompense visuelle.
