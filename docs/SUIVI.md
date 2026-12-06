@@ -39,7 +39,7 @@
 
 ## Lot du 21/11 midi
 - Dette à jour : 3 595,5 Md€ (Insee, fin T2 2026, publié le 29/09/2026 ; prochain chiffre T3 fin décembre) avec `dette_source`.
-- Web app : `src/manifest.webmanifest` + icônes `assets/icons/` (logo provisoire, déc. : France verte en relief + enveloppe fermée + boussole, style des éléments de l'appli, vectorisé à aplats sur fond turquoise #3EC3E0, sans la Corse ; version « maskable » réduite à 66 % pour la zone de sécurité).
+- Web app : `src/manifest.webmanifest` + icônes `assets/icons/` (logo du 6/12 : « 2027 » blanc en haut sur ciel bleu, la France en île 3D avec centrale, Assemblée nationale, urne, hôpital, commissariat, supermarché, train, éoliennes en Bretagne, porte-conteneurs ; liseré bleu-blanc-rouge fin en bas ; version maskable à 82 % sur fond prolongé, sans liseré).
 - Grande-Bretagne redessinée ; plus de noms de régions françaises (pays voisins seulement).
 - Réponses : une seule, sauf événements `multi` = une au court terme + une au long terme (`choice.terme`), validation possible avec une seule des deux.
 - FPS : sprites cuits dans l'image du décor (data URI + `<use>`), zoom max 2,6 ; repli sur la couche HTML si le chargement échoue (file://).
@@ -207,3 +207,5 @@
 - Début de semaine en un clic : écran « Semaine N » (titre court + icônes), l'interface est masquée (body.dt-on), « Cliquer pour commencer » en bas, aucune minuterie ni bouton ; le clic lance directement la première situation (loop.js, startDayView/showDayTitle). Exception : semaines avec bulle de Cap (propositions en S2, PIC_TIPS) ou annonce de réforme → retour au plateau.
 
 - Logo (déc.) : nombreuses pistes testées (coq, bocal, jauges, plans pliés façon messagerie) ; retenu pour l'instant la France + enveloppe + boussole en iso, aplats, fond turquoise. Préférences d'Ewen : sobre, lisible en petit, « jeu mais sérieux », pas trop d'éléments, France reconnaissable. Recraft : générer 1 image à la fois (crédits limités) ; le style appli (82b1136e…) impose la vue iso ; retouches via image_edit (modèle externe) ≈ 7 crédits. Sur iPhone, supprimer puis remettre le raccourci pour voir la nouvelle icône.
+
+- Logo définitif (6/12) : inspiré des icônes de jeux de gestion (2027 en titre blanc, scène 3D dessous), généré puis retouché avec Recraft (image_edit). Source : assets/icons/icon-1024-source.png. Idées non faites : urne transparente au lieu de grise, forme de France plus fidèle.
