@@ -374,9 +374,9 @@ const GAME = {
    "day": 1,
    "season": "ete",
    "title": "Une semaine sous le soleil et sous pression",
-   "mood": "calme",
+   "mood": "tendu",
    "weather": "canicule",
-   "intro": "Au programme : « La canicule tue en silence », « Les bijoux de la Couronne volés au Louvre » et « L'Europe signe l'accord avec l'Amérique du Sud, les tracteurs montent à Paris ».",
+   "intro": "Au programme : « La canicule tue en silence », « La France emprunte plus cher que l'Italie » et « Les bijoux de la Couronne volés au Louvre ».",
    "offer": [],
    "events": [
     {
@@ -689,6 +689,170 @@ const GAME = {
       ],
       "hint": "Une réponse pour le court terme, une pour le long terme."
      }
+    },
+    {
+     "id": "n27_oat_italie",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "La France emprunte plus cher que l'Italie",
+     "simple": "Pour la première fois, les prêteurs demandent plus d'intérêts à la France qu'à l'Italie pour lui prêter sur dix ans. Le taux dépasse même 5 % quelques jours. Que faire ?",
+     "expert": "Le rendement de l'obligation française à dix ans (OAT) dépasse celui de l'Italie ; l'écart avec l'Allemagne (« spread ») atteint 130 à 150 points de base, un niveau inédit depuis la crise des dettes européennes.",
+     "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. L'État doit emprunter un record de 340 milliards d'euros l'an prochain : chaque point de taux en plus finit par coûter des milliards par an.",
+     "real": {
+      "date": "Août à octobre 2026",
+      "place": "France entière",
+      "fact": "La France a emprunté à dix ans un peu plus cher que l'Italie, puis son taux a dépassé 5 %, au plus haut depuis plus de vingt ans. L'État prévoit d'emprunter 340 milliards d'euros l'an prochain, un record.",
+      "figures": "Taux à dix ans : 4,117 % pour la France contre 4,113 % pour l'Italie ; plus de 5 % ensuite. Emprunts prévus : 340 Md€.",
+      "sources": [
+       {
+        "label": "France Épargne : la France emprunte à 4,12 % sur dix ans, plus cher que l'Italie",
+        "url": "https://www.france-epargne.fr/news/dette-souveraine-la-france-emprunte-a-412-sur-dix-ans-plus-cher-que-litalie"
+       },
+       {
+        "label": "Trading Economics : le taux à 10 ans français a dépassé 5 %",
+        "url": "https://tradingeconomics.com/france/government-bond-yield/news/589851"
+       },
+       {
+        "label": "Fondation iFRAP : peur sur la dette négociable française ? (écart avec l'Allemagne)",
+        "url": "https://www.ifrap.org/budget-et-fiscalite/peur-sur-la-dette-negociable-francaise"
+       },
+       {
+        "label": "Econostrum : la France s'apprête à emprunter 340 milliards d'euros",
+        "url": "https://econostrum.info/dette-france-emprunte-340-milliards-deuros-en-2027/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "pieces",
+       "x": 52,
+       "y": 45,
+       "anim": "rise"
+      },
+      {
+       "obj": "fleche",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "5 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Annoncer tout de suite 10 milliards d'économies",
+       "label_expert": "Plan d'économies immédiat sur les dépenses de l'État",
+       "plus": "Les prêteurs sont rassurés.",
+       "minus": "Services publics réduits.",
+       "budget": 10,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "services": -2,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 10 Md€ d'économies par an (estimation du jeu) : le déficit baisse nettement."
+      },
+      {
+       "id": "b",
+       "label": "Taxer davantage les plus riches et les grandes entreprises",
+       "label_expert": "Hausse ciblée des prélèvements sur les hauts revenus et les grands groupes",
+       "plus": "Recettes sans couper de services.",
+       "minus": "Risque de départs et moins d'investissement.",
+       "budget": 6,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "cohesion": 1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 43.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Environ 6 Md€ de recettes par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Moitié économies, moitié recettes",
+       "label_expert": "Ajustement mixte dépenses et prélèvements",
+       "plus": "Effort partagé entre tous.",
+       "minus": "Mécontente tout le monde un peu.",
+       "budget": 7,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 7 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "d",
+       "label": "Ne rien changer et attendre la croissance",
+       "label_expert": "Maintien du budget sans mesure nouvelle",
+       "plus": "Aucun effort demandé.",
+       "minus": "Les taux peuvent encore monter.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "followup": "Les marchés doutent : la France emprunte encore plus cher et les intérêts de la dette augmentent.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1
+       },
+       "followup_budget": -2,
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 56,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Attendre"
+        }
+       ],
+       "budget_note": "Pas de coût immédiat, mais un risque sur les taux d'intérêt."
+      }
+     ]
     },
     {
      "id": "v22_louvre",
@@ -2155,17 +2319,482 @@ const GAME = {
   {
    "day": 3,
    "season": "automne",
+   "title": "Sécurité et fiscalité & budget",
+   "mood": "calme",
+   "weather": "soleil",
+   "intro": "Au programme : « Faire payer une partie de leur détention aux détenus », « 43 milliards à trouver avant la présidentielle » et « L'État rembourse les campagnes présidentielles ».",
+   "offer": [
+    "smic_hausse",
+    "retraite_60",
+    "regularisation_metiers_tension",
+    "encadrement_loyers",
+    "plafonner_allegements",
+    "report_age_65"
+   ],
+   "events": [
+    {
+     "id": "v44_detenus_frais",
+     "kind": "banal",
+     "region": "national",
+     "sector": "securite",
+     "title": "Faire payer une partie de leur détention aux détenus ?",
+     "simple": "Une journée en prison coûte cher à l'État. Plusieurs textes proposent que les détenus paient une part de leurs frais, sur leurs revenus ou leur travail en prison. D'autres craignent plus de récidive.",
+     "expert": "Contribution forfaitaire aux frais d'incarcération, prélevée sur les ressources ou le travail des personnes détenues condamnées ; opposants : endettement à la sortie, sorties sèches, effet sur la réinsertion.",
+     "context": "Selon l'exposé des motifs d'un des textes, une journée de détention coûte environ 105 euros. Les partisans y voient une responsabilisation, les opposants un frein à la réinsertion.",
+     "real": {
+      "date": "Propositions de loi déposées depuis 2018",
+      "place": "Assemblée nationale et Sénat",
+      "fact": "Des propositions de loi successives veulent instaurer une participation des détenus aux frais d'incarcération. Un rapport a été examiné en commission des lois ; des amendements d'opposants s'y opposent.",
+      "figures": "Environ 105 € par journée de détention (exposé des motifs d'un texte) ; près des deux tiers des détenus sortent sans aménagement de peine (argument d'opposants).",
+      "sources": [
+       {
+        "label": "Assemblée nationale : rapport sur la participation des détenus aux frais d'incarcération",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1585_rapport-fond.pdf"
+       },
+       {
+        "label": "Assemblée nationale : proposition de loi sur la contribution obligatoire",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1059_proposition-loi.pdf"
+       },
+       {
+        "label": "Assemblée nationale : amendement d'opposition au texte",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1585/AN/18.pdf"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 50,
+      "y": 40,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "prison",
+       "x": 50,
+       "y": 40,
+       "anim": "appear",
+       "delay": 0
+      },
+      {
+       "obj": "pieces",
+       "x": 52,
+       "y": 38,
+       "anim": "appear",
+       "delay": 0.4
+      },
+      {
+       "obj": "bulle",
+       "x": 47,
+       "y": 37,
+       "anim": "appear",
+       "delay": 0.8,
+       "label": "Débat"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Instaurer une contribution forfaitaire par jour",
+       "label_expert": "Contribution forfaitaire par journée de détention",
+       "plus": "Une recette et une responsabilisation.",
+       "minus": "Dettes à la sortie, plus de risque de récidive.",
+       "budget": 0.1,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Prélever seulement sur le travail en prison",
+       "label_expert": "Prélèvement sur le produit du travail pénitentiaire",
+       "plus": "Lien avec l'effort, plus de travail en détention.",
+       "minus": "Peu de recettes, peu de postes disponibles.",
+       "budget": 0.03,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "axes": {
+        "soc": 0
+       },
+       "ind": {
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 51,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Ne rien faire payer, investir dans la réinsertion",
+       "label_expert": "Renoncement à la contribution, programmes de réinsertion",
+       "plus": "Moins de récidive attendue à terme.",
+       "minus": "Une charge qui reste pour le contribuable.",
+       "budget": -0.2,
+       "budget_note": "Dépense : le déficit augmente.",
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 49,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_effort_43",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "43 milliards à trouver avant la présidentielle",
+     "simple": "Le projet de budget prévoit 43 milliards d'euros d'efforts pour ramener le déficit de 5,4 % à 5 % de la richesse produite. Où les trouver ?",
+     "expert": "Projet de loi de finances et projet de loi de financement de la Sécurité sociale : 43 Md€ de mesures nouvelles (54 Md€ avec la montée en charge de mesures passées) ; sans elles, le déficit se creuserait d'environ 1 point de PIB.",
+     "context": "La dette passerait de 115,7 % de la richesse produite à 121,7 % en deux ans. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
+     "real": {
+      "date": "Projet de budget présenté le 1er octobre 2026",
+      "place": "France entière",
+      "fact": "Le gouvernement a présenté un budget avec 43 milliards d'euros de mesures nouvelles. Les crédits des ministères sont gelés, sauf la défense. Les intérêts de la dette atteindraient 91 milliards d'euros.",
+      "figures": "Déficit visé : 5 % (contre 5,4 %). Dette : 121,7 % du PIB. Intérêts : environ 91 Md€ contre 79 Md€.",
+      "sources": [
+       {
+        "label": "La finance pour tous : le budget 2027 sous haute tension",
+        "url": "https://www.lafinancepourtous.com/2026/10/08/projet-de-loi-de-finances-le-budget-2027-sous-haute-tension/"
+       },
+       {
+        "label": "Public Sénat : le budget 2027 prévoit un effort de 43 milliards d'euros",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       },
+       {
+        "label": "Ministère de l'Économie : présentation du projet de loi de finances pour 2027",
+        "url": "https://www.economie.gouv.fr/actualites/video-presentation-du-projet-de-loi-de-finances-pour-2027"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "parlement",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "43 Md€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Surtout des économies sur les dépenses",
+       "label_expert": "Ajustement porté aux trois quarts par la dépense",
+       "plus": "Pas de hausse d'impôts.",
+       "minus": "Aides et services réduits.",
+       "budget": 2,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "services": -2,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Un peu plus d'économies que prévu, environ 2 Md€ (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Surtout des hausses d'impôts",
+       "label_expert": "Ajustement porté aux trois quarts par les prélèvements",
+       "plus": "Services publics préservés.",
+       "minus": "Impôts parmi les plus hauts d'Europe.",
+       "budget": 2,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "emploi": -1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 43.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Un peu plus de recettes que prévu, environ 2 Md€ (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Garder le plan prévu",
+       "label_expert": "Adoption du projet en l'état",
+       "plus": "Cap clair pour les prêteurs.",
+       "minus": "Effort jugé injuste par beaucoup.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "5 %"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Repousser l'effort après l'élection",
+       "label_expert": "Report de l'ajustement budgétaire",
+       "plus": "Aucune mesure impopulaire.",
+       "minus": "Déficit plus haut, taux en hausse.",
+       "budget": -10,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "followup": "Les agences de notation et les prêteurs s'inquiètent : les taux d'intérêt de la France montent encore.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1
+       },
+       "followup_budget": -2,
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 56,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Plus tard"
+        }
+       ],
+       "budget_note": "Environ 10 Md€ de déficit en plus (estimation du jeu) : le déficit augmente."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_oat_italie",
+       "choice": "a",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Annoncer tout de suite 10 milliards d'économies.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "b",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Taxer davantage les plus riches et les grandes entreprises.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "c",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Moitié économies, moitié recettes.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "d",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Ne rien changer et attendre la croissance.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_campagnes",
+     "kind": "banal",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "L'État rembourse les campagnes présidentielles",
+     "simple": "Un candidat qui dépasse 5 % des voix se fait rembourser jusqu'à 8 millions d'euros de frais de campagne. En dessous, environ 800 000 €. Faut-il changer ces règles ?",
+     "expert": "Remboursement forfaitaire par l'État : 47,5 % du plafond de dépenses (16,851 M€ au premier tour, 22,509 M€ au second) au-dessus de 5 % des suffrages, 4,75 % en dessous, sous réserve d'un compte validé par la Commission des comptes de campagne.",
+     "context": "Le remboursement aide des candidats sans fortune à se présenter. Mais il coûte des dizaines de millions d'euros à chaque élection et pousse certains à dépenser au maximum.",
+     "real": {
+      "date": "Règles de la présidentielle (premier tour le 18 avril 2027)",
+      "place": "France entière",
+      "fact": "Seuls quatre des douze candidats de la dernière présidentielle ont dépassé 5 % et touché le grand remboursement. Les autres n'ont reçu qu'environ 800 000 €.",
+      "figures": "Plafond : 16,851 M€ (1er tour), 22,509 M€ (2nd tour). Remboursement : 47,5 % au-dessus de 5 %, 4,75 % en dessous.",
+      "sources": [
+       {
+        "label": "Public Sénat : remboursement des frais de campagne sous et au-dessus de 5 %",
+        "url": "https://www.publicsenat.fr/actualites/politique/appel-aux-dons-de-yannick-jadot-et-valerie-pecresse-quel-est-le-remboursement-des"
+       },
+       {
+        "label": "Info.gouv : présidentielle 2027, dates et informations clés",
+        "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "bulle",
+       "x": 52,
+       "y": 45,
+       "anim": "appear",
+       "label": "5 % des voix"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "8 M€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Rembourser deux fois moins",
+       "label_expert": "Abaissement du remboursement forfaitaire à 23,75 % du plafond",
+       "plus": "Argent public économisé.",
+       "minus": "Avantage aux candidats riches.",
+       "budget": 0.02,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Quelques dizaines de millions d'euros économisés par élection (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Baisser le plafond des dépenses de campagne",
+       "label_expert": "Réduction du plafond de dépenses électorales",
+       "plus": "Campagnes plus sobres.",
+       "minus": "Moins de meetings et d'affiches.",
+       "budget": 0.01,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Plafond"
+        }
+       ],
+       "budget_note": "Remboursements un peu plus faibles (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Garder les règles actuelles",
+       "label_expert": "Maintien du droit en vigueur",
+       "plus": "Égalité des chances préservée.",
+       "minus": "Coût inchangé pour l'État.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "season": "automne",
    "title": "Emploi & salaires, sécurité et défense",
    "mood": "calme",
    "weather": "pluie",
-   "intro": "Au programme : « Les piscines ferment, faute de maîtres-nageurs », « Le plus grand incendie depuis plus de 70 ans », « L'arme atomique française pour protéger l'Europe ? », « Notre-Dame rouvre : faut-il payer pour entrer ? » et « Faire payer une partie de leur détention aux détenus ? ».",
+   "intro": "Au programme : « Les piscines ferment, faute de maîtres-nageurs », « Le plus grand incendie depuis plus de 70 ans » et « L'arme atomique française pour protéger l'Europe ».",
    "offer": [
+    "regle_desendettement",
     "relance_nucleaire",
     "sortie_nucleaire",
     "sortie_marche_electricite",
-    "smic_hausse",
     "peines_planchers",
-    "plafonner_allegements"
+    "non_remplacement_fonctionnaires"
    ],
    "events": [
     {
@@ -3039,145 +3668,11 @@ const GAME = {
        "budget_note": "Subventions de restauration (estimation du jeu) : le déficit augmente."
       }
      ]
-    },
-    {
-     "id": "v44_detenus_frais",
-     "kind": "banal",
-     "region": "national",
-     "sector": "securite",
-     "title": "Faire payer une partie de leur détention aux détenus ?",
-     "simple": "Une journée en prison coûte cher à l'État. Plusieurs textes proposent que les détenus paient une part de leurs frais, sur leurs revenus ou leur travail en prison. D'autres craignent plus de récidive.",
-     "expert": "Contribution forfaitaire aux frais d'incarcération, prélevée sur les ressources ou le travail des personnes détenues condamnées ; opposants : endettement à la sortie, sorties sèches, effet sur la réinsertion.",
-     "context": "Selon l'exposé des motifs d'un des textes, une journée de détention coûte environ 105 euros. Les partisans y voient une responsabilisation, les opposants un frein à la réinsertion.",
-     "real": {
-      "date": "Propositions de loi déposées depuis 2018",
-      "place": "Assemblée nationale et Sénat",
-      "fact": "Des propositions de loi successives veulent instaurer une participation des détenus aux frais d'incarcération. Un rapport a été examiné en commission des lois ; des amendements d'opposants s'y opposent.",
-      "figures": "Environ 105 € par journée de détention (exposé des motifs d'un texte) ; près des deux tiers des détenus sortent sans aménagement de peine (argument d'opposants).",
-      "sources": [
-       {
-        "label": "Assemblée nationale : rapport sur la participation des détenus aux frais d'incarcération",
-        "url": "https://questions.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1585_rapport-fond.pdf"
-       },
-       {
-        "label": "Assemblée nationale : proposition de loi sur la contribution obligatoire",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1059_proposition-loi.pdf"
-       },
-       {
-        "label": "Assemblée nationale : amendement d'opposition au texte",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1585/AN/18.pdf"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 50,
-      "y": 40,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "prison",
-       "x": 50,
-       "y": 40,
-       "anim": "appear",
-       "delay": 0
-      },
-      {
-       "obj": "pieces",
-       "x": 52,
-       "y": 38,
-       "anim": "appear",
-       "delay": 0.4
-      },
-      {
-       "obj": "bulle",
-       "x": 47,
-       "y": 37,
-       "anim": "appear",
-       "delay": 0.8,
-       "label": "Débat"
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Instaurer une contribution forfaitaire par jour",
-       "label_expert": "Contribution forfaitaire par journée de détention",
-       "plus": "Une recette et une responsabilisation.",
-       "minus": "Dettes à la sortie, plus de risque de récidive.",
-       "budget": 0.1,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 50,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Prélever seulement sur le travail en prison",
-       "label_expert": "Prélèvement sur le produit du travail pénitentiaire",
-       "plus": "Lien avec l'effort, plus de travail en détention.",
-       "minus": "Peu de recettes, peu de postes disponibles.",
-       "budget": 0.03,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
-       "axes": {
-        "soc": 0
-       },
-       "ind": {
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 51,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Ne rien faire payer, investir dans la réinsertion",
-       "label_expert": "Renoncement à la contribution, programmes de réinsertion",
-       "plus": "Moins de récidive attendue à terme.",
-       "minus": "Une charge qui reste pour le contribuable.",
-       "budget": -0.2,
-       "budget_note": "Dépense : le déficit augmente.",
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 49,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
-        }
-       ]
-      }
-     ]
     }
    ]
   },
   {
-   "day": 4,
+   "day": 5,
    "season": "automne",
    "title": "Numérique & services, énergie et santé",
    "mood": "calme",
@@ -3186,10 +3681,10 @@ const GAME = {
    "offer": [
     "renovation_massive",
     "referendum_immigration",
-    "encadrement_loyers",
     "interets_emprunt_deductibles",
     "reseaux_sociaux_15",
-    "simplification_normes"
+    "simplification_normes",
+    "baisse_cotisations_net"
    ],
    "events": [
     {
@@ -3891,19 +4386,19 @@ const GAME = {
    ]
   },
   {
-   "day": 5,
+   "day": 6,
    "season": "automne",
    "title": "Santé, agriculture et emploi & salaires",
    "mood": "calme",
    "weather": "soleil",
-   "intro": "Au programme : « Pas d'antibiotique pour les enfants », « Une maladie de la peau frappe les vaches des Alpes », « Faute de neige, la station de ski ferme pour de bon » et « Une brume de pollution sur Lyon ».",
+   "intro": "Au programme : « Pas d'antibiotique pour les enfants », « Une maladie de la peau frappe les vaches des Alpes » et « Faute de neige, la station de ski ferme pour de bon ».",
    "offer": [
     "prix_planchers_agricoles",
     "recrutements_publics",
-    "baisse_cotisations_net",
     "regulation_installation_medecins",
     "sortie_pesticides",
-    "abroger_reformes_chomage"
+    "abroger_reformes_chomage",
+    "assurance_chomage"
    ],
    "events": [
     {
@@ -4822,7 +5317,7 @@ const GAME = {
    ]
   },
   {
-   "day": 6,
+   "day": 7,
    "season": "automne",
    "title": "Fiscalité & budget, emploi & salaires et agriculture",
    "mood": "tendu",
@@ -4830,11 +5325,11 @@ const GAME = {
    "intro": "Au programme : « L'impôt sur l'épargne augmente », « Le virus revient : faut-il confiner » et « Les pêcheurs de Boulogne privés d'eaux britanniques ».",
    "offer": [
     "ir_14_tranches",
-    "non_remplacement_fonctionnaires",
     "lutte_fraude",
     "niches_brunes",
     "tva_premiere_necessite",
-    "plan_chomage_jeunes"
+    "plan_chomage_jeunes",
+    "cessions_actifs"
    ],
    "events": [
     {
@@ -5626,19 +6121,526 @@ const GAME = {
    ]
   },
   {
-   "day": 7,
+   "day": 8,
+   "season": "automne",
+   "title": "Énergie et fiscalité & budget",
+   "mood": "tendu",
+   "weather": "pluie",
+   "intro": "Au programme : « Les stations-service à sec », « Les intérêts de la dette, premier budget de l'État » et « Le plafond du Livret A relevé pour la première fois depuis treize ans ».",
+   "offer": [
+    "defense_europeenne_emprunt",
+    "fusion_agences",
+    "leasing_electrique",
+    "taxe_billets_premium",
+    "service_militaire",
+    "tva_energie_5_5"
+   ],
+   "events": [
+    {
+     "id": "v27_carburant",
+     "kind": "banal",
+     "region": "national",
+     "sector": "energie",
+     "title": "Les stations-service à sec",
+     "simple": "Une grève dans les raffineries bloque l'essence. Près d'une station sur trois n'a plus rien à vendre. Les files d'attente s'allongent ; certains ne peuvent plus aller travailler.",
+     "expert": "Grève dans les raffineries et dépôts pour des hausses de salaires après des profits exceptionnels : ruptures d'approvisionnement, déblocage des stocks stratégiques et réquisition de personnels.",
+     "context": "La France a peu de raffineries en activité. L'État garde des stocks stratégiques de carburant pour les crises. Le droit de réquisition existe, mais il est encadré.",
+     "real": {
+      "date": "Fin septembre à fin octobre 2022",
+      "place": "Raffineries de Normandie, du Nord et de Provence ; stations de toute la France",
+      "fact": "Une grève pour les salaires dans les raffineries de TotalEnergies et d'ExxonMobil a provoqué une pénurie de carburant. Le gouvernement a réquisitionné des grévistes et puisé dans les stocks stratégiques.",
+      "figures": "Près d'une station-service sur trois en difficulté au pire de la crise ; hausse de salaires de 7 % obtenue chez TotalEnergies.",
+      "sources": [
+       {
+        "label": "Connaissance des énergies (AFP) : près d'une station sur trois sans rien à vendre",
+        "url": "https://www.connaissancedesenergies.org/afp/carburants-pres-dune-station-service-sur-trois-en-france-navait-rien-vendre-au-pire-de-la-penurie-selon-une-analyse-afp-221021"
+       },
+       {
+        "label": "Maire-info : carburant, les raisons d'une pénurie",
+        "url": "https://www.maire-info.com/energie/carburant-les-raisons-dune-penurie-qui-devient-preoccupante-art26-26775"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 50,
+      "y": 35,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "voiture",
+       "x": 50.8,
+       "y": 23.5,
+       "anim": "appear",
+       "count": 4
+      },
+      {
+       "obj": "usine",
+       "x": 35.8,
+       "y": 16.8,
+       "anim": "close",
+       "delay": 0.3
+      },
+      {
+       "obj": "camion",
+       "x": 39.6,
+       "y": 20.6,
+       "anim": "move",
+       "to": {
+        "x": 50,
+        "y": 24
+       },
+       "delay": 0.6
+      },
+      {
+       "obj": "etiquette",
+       "x": 52,
+       "y": 20,
+       "anim": "appear",
+       "label": "Une station sur trois à sec",
+       "delay": 1
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Réquisitionner les grévistes",
+       "label_expert": "Réquisition préfectorale des personnels des dépôts",
+       "plus": "L'essence revient vite à la pompe.",
+       "minus": "Les syndicats dénoncent un recul.",
+       "budget": 0,
+       "axes": {
+        "soc": 2
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 36.6,
+         "y": 17.6,
+         "anim": "pulse"
+        },
+        {
+         "obj": "camion",
+         "x": 38.4,
+         "y": 19.4,
+         "anim": "move",
+         "to": {
+          "x": 50,
+          "y": 24
+         },
+         "count": 2
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Taxer les superprofits pour financer les hausses de salaires",
+       "label_expert": "Contribution exceptionnelle sur les bénéfices des pétroliers",
+       "plus": "Une recette, et les salaires montent.",
+       "minus": "Les entreprises investissent moins en France.",
+       "budget": 0.5,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "emploi": -1
+       },
+       "budget_note": "Recette de la contribution : le déficit baisse (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 37,
+         "y": 18,
+         "anim": "rise"
+        },
+        {
+         "obj": "usine",
+         "x": 37,
+         "y": 18,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Puiser dans les stocks stratégiques",
+       "label_expert": "Déblocage des stocks stratégiques pétroliers, reconstitués par les pétroliers",
+       "plus": "Les stations sont livrées sans contrainte.",
+       "minus": "Moins de réserve si une crise plus grave arrive.",
+       "budget": 0,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "souverainete": -1
+       },
+       "fx": [
+        {
+         "obj": "entrepot",
+         "x": 43.8,
+         "y": 21.5,
+         "anim": "appear"
+        },
+        {
+         "obj": "camion",
+         "x": 46.2,
+         "y": 22.5,
+         "anim": "move",
+         "to": {
+          "x": 51,
+          "y": 24
+         }
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Baisser les taxes sur le carburant pendant la crise",
+       "label_expert": "Remise temporaire sur l'accise des carburants",
+       "plus": "Le plein coûte moins cher pour tous.",
+       "minus": "Des centaines de millions de recettes en moins.",
+       "budget": -0.8,
+       "axes": {
+        "env": 2
+       },
+       "ind": {
+        "pouvoir_achat": 2
+       },
+       "budget_note": "Taxes non perçues : le déficit augmente (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "voiture",
+         "x": 46,
+         "y": 28,
+         "anim": "move",
+         "to": {
+          "x": 51,
+          "y": 24
+         },
+         "count": 3
+        },
+        {
+         "obj": "pieces",
+         "x": 52,
+         "y": 24,
+         "anim": "rise"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_charge_dette",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Les intérêts de la dette, premier budget de l'État",
+     "simple": "L'État dépense désormais plus pour payer les intérêts de sa dette que pour l'école ou l'armée. Comment arrêter cette spirale ?",
+     "expert": "La charge de la dette devient le premier poste du budget général de l'État ; selon la Cour des comptes, elle explique la moitié du déficit public, et son poids dans la richesse nationale a doublé en six ans.",
+     "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. Cet argent ne finance aucun service : il rémunère ceux qui ont prêté.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "Les rapporteurs du budget constatent que la charge de la dette est devenue le premier poste du budget de l'État. Toutes administrations confondues, les intérêts passeraient de 79 à 91 milliards d'euros en un an.",
+      "figures": "Intérêts : 91,2 Md€ contre 79,2 Md€. Poids dans la richesse nationale doublé en six ans.",
+      "sources": [
+       {
+        "label": "Assemblée nationale, rapport général sur le PLF 2027 : la charge de la dette, premier poste du budget",
+        "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw"
+       },
+       {
+        "label": "Ministère de l'Économie : présentation du projet de loi de finances pour 2027",
+        "url": "https://www.economie.gouv.fr/actualites/video-presentation-du-projet-de-loi-de-finances-pour-2027"
+       },
+       {
+        "label": "Public Sénat : la charge de la dette explique la moitié du déficit (Cour des comptes)",
+        "url": "https://www.publicsenat.fr/actualites/economie/budget-2027-contraint-par-le-cout-croissant-de-la-dette-et-des-armees-bercy-met-a-la-diete-lessentiel-des-ministeres"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "pieces",
+       "x": 52,
+       "y": 45,
+       "anim": "rise"
+      },
+      {
+       "obj": "euro_flux",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "91 Md€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Viser un budget hors intérêts à l'équilibre",
+       "label_expert": "Objectif de solde primaire nul en deux ans",
+       "plus": "La dette arrête de grossir.",
+       "minus": "Effort de dizaines de milliards.",
+       "budget": 8,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "services": -2,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 8 Md€ d'effort par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Emprunter plus longtemps pour figer les taux",
+       "label_expert": "Allongement de la maturité des émissions",
+       "plus": "Protège contre une hausse future.",
+       "minus": "Un peu plus cher aujourd'hui.",
+       "budget": -0.3,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "cadenas",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Les emprunts longs coûtent un peu plus : environ 0,3 Md€ par an (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Continuer à emprunter pour investir",
+       "label_expert": "Maintien de l'investissement financé par la dette",
+       "plus": "Écoles, rails et énergie financés.",
+       "minus": "La facture des intérêts grimpe.",
+       "budget": -2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": 1,
+        "services": 1
+       },
+       "followup": "La charge de la dette continue d'augmenter : il faut trouver de nouvelles économies ailleurs.",
+       "followup_in": 2,
+       "followup_budget": -1,
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 2 Md€ de déficit en plus (estimation du jeu) : le déficit augmente."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_oat_italie",
+       "choice": "a",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Annoncer tout de suite 10 milliards d'économies.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "b",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Taxer davantage les plus riches et les grandes entreprises.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "c",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Moitié économies, moitié recettes.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_oat_italie",
+       "choice": "d",
+       "text": "Quand la France empruntait plus cher que l'Italie, vous aviez choisi : Ne rien changer et attendre la croissance.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_livret_plafond",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Le plafond du Livret A relevé pour la première fois depuis treize ans",
+     "simple": "Le plafond du Livret A, bloqué à 22 950 €, doit passer entre 25 000 et 30 000 €. L'argent servirait à adapter les lycées et bâtiments publics à la chaleur. Jusqu'où aller ?",
+     "expert": "Relèvement réglementaire du plafond du Livret A ; l'épargne centralisée à la Caisse des dépôts finance surtout le logement social. Les banques craignent une fuite de leurs dépôts et la Banque de France s'inquiète d'une hausse trop forte.",
+     "context": "Le Livret A rapporte peu mais ses intérêts ne sont pas imposés : chaque euro de plus déposé coûte un peu en impôts non perçus. En échange, l'État dispose d'une épargne bon marché pour financer des travaux sans s'endetter sur les marchés.",
+     "real": {
+      "date": "Annonce du 3 novembre 2026, application prévue le 1er février 2027",
+      "place": "France entière",
+      "fact": "Le Premier ministre a annoncé à l'Assemblée un relèvement du plafond du Livret A, figé depuis treize ans, pour financer l'adaptation au changement climatique. Le montant exact restait à fixer.",
+      "figures": "Plafond actuel : 22 950 €. Nouveau plafond : entre 25 000 et 30 000 €. Taux : 1,7 %.",
+      "sources": [
+       {
+        "label": "Toutsurmesfinances : le plafond du Livret A porté entre 25 000 et 30 000 euros",
+        "url": "https://www.toutsurmesfinances.com/actualites/a/plafond-du-livret-a-lecornu-annonce-une-hausse-entre-25-000-et-30-000-euros-en-fevrier-2027"
+       },
+       {
+        "label": "Selectra : la Banque de France inquiète d'une hausse forte du plafond",
+        "url": "https://selectra.info/finance/actualites/marche/livret-a-plafond-banque-de-france-lecornu-fevrier"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "pieces",
+       "x": 52,
+       "y": 45,
+       "anim": "rise"
+      },
+      {
+       "obj": "ecole",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "22 950 €"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Monter le plafond à 30 000 €",
+       "label_expert": "Plafond porté à 30 000 €",
+       "plus": "Plus d'argent pour les travaux.",
+       "minus": "Banques et Bourse moins financées.",
+       "budget": -0.1,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1,
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Intérêts défiscalisés sur plus d'épargne : environ 0,1 Md€ par an (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Le monter à 25 000 € seulement",
+       "label_expert": "Plafond porté à 25 000 €",
+       "plus": "Hausse prudente.",
+       "minus": "Peu de travaux en plus.",
+       "budget": -0.03,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "25 000 €"
+        }
+       ],
+       "budget_note": "Petite perte d'impôt sur les intérêts (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Garder 22 950 € et emprunter autrement",
+       "label_expert": "Maintien du plafond à 22 950 €",
+       "plus": "Banques rassurées.",
+       "minus": "Travaux financés par la dette.",
+       "budget": 0.02,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Pas d'intérêts défiscalisés en plus : environ 0,02 Md€ préservés, le déficit baisse très légèrement par rapport à une hausse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
    "season": "automne",
    "title": "Sécurité, énergie et défense",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Nuits d'émeutes après la mort d'un adolescent », « Les deux dernières centrales à charbon », « Fin de l'avion de combat commun avec l'Allemagne » et « Les stations-service à sec ».",
+   "intro": "Au programme : « Nuits d'émeutes après la mort d'un adolescent », « Les deux dernières centrales à charbon » et « Fin de l'avion de combat commun avec l'Allemagne ».",
    "offer": [
-    "cessions_actifs",
-    "fusion_agences",
+    "pfu_bareme",
     "taxe_superprofits",
-    "service_militaire",
     "blocage_prix_essentiels",
-    "rsa_suspendu_condamnes"
+    "rsa_suspendu_condamnes",
+    "contribution_ue",
+    "controle_prestations"
    ],
    "events": [
     {
@@ -6239,221 +7241,23 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v27_carburant",
-     "kind": "banal",
-     "region": "national",
-     "sector": "energie",
-     "title": "Les stations-service à sec",
-     "simple": "Une grève dans les raffineries bloque l'essence. Près d'une station sur trois n'a plus rien à vendre. Les files d'attente s'allongent ; certains ne peuvent plus aller travailler.",
-     "expert": "Grève dans les raffineries et dépôts pour des hausses de salaires après des profits exceptionnels : ruptures d'approvisionnement, déblocage des stocks stratégiques et réquisition de personnels.",
-     "context": "La France a peu de raffineries en activité. L'État garde des stocks stratégiques de carburant pour les crises. Le droit de réquisition existe, mais il est encadré.",
-     "real": {
-      "date": "Fin septembre à fin octobre 2022",
-      "place": "Raffineries de Normandie, du Nord et de Provence ; stations de toute la France",
-      "fact": "Une grève pour les salaires dans les raffineries de TotalEnergies et d'ExxonMobil a provoqué une pénurie de carburant. Le gouvernement a réquisitionné des grévistes et puisé dans les stocks stratégiques.",
-      "figures": "Près d'une station-service sur trois en difficulté au pire de la crise ; hausse de salaires de 7 % obtenue chez TotalEnergies.",
-      "sources": [
-       {
-        "label": "Connaissance des énergies (AFP) : près d'une station sur trois sans rien à vendre",
-        "url": "https://www.connaissancedesenergies.org/afp/carburants-pres-dune-station-service-sur-trois-en-france-navait-rien-vendre-au-pire-de-la-penurie-selon-une-analyse-afp-221021"
-       },
-       {
-        "label": "Maire-info : carburant, les raisons d'une pénurie",
-        "url": "https://www.maire-info.com/energie/carburant-les-raisons-dune-penurie-qui-devient-preoccupante-art26-26775"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 50,
-      "y": 35,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "voiture",
-       "x": 50.8,
-       "y": 23.5,
-       "anim": "appear",
-       "count": 4
-      },
-      {
-       "obj": "usine",
-       "x": 35.8,
-       "y": 16.8,
-       "anim": "close",
-       "delay": 0.3
-      },
-      {
-       "obj": "camion",
-       "x": 39.6,
-       "y": 20.6,
-       "anim": "move",
-       "to": {
-        "x": 50,
-        "y": 24
-       },
-       "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 52,
-       "y": 20,
-       "anim": "appear",
-       "label": "Une station sur trois à sec",
-       "delay": 1
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Réquisitionner les grévistes",
-       "label_expert": "Réquisition préfectorale des personnels des dépôts",
-       "plus": "L'essence revient vite à la pompe.",
-       "minus": "Les syndicats dénoncent un recul.",
-       "budget": 0,
-       "axes": {
-        "soc": 2
-       },
-       "ind": {
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 36.6,
-         "y": 17.6,
-         "anim": "pulse"
-        },
-        {
-         "obj": "camion",
-         "x": 38.4,
-         "y": 19.4,
-         "anim": "move",
-         "to": {
-          "x": 50,
-          "y": 24
-         },
-         "count": 2
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Taxer les superprofits pour financer les hausses de salaires",
-       "label_expert": "Contribution exceptionnelle sur les bénéfices des pétroliers",
-       "plus": "Une recette, et les salaires montent.",
-       "minus": "Les entreprises investissent moins en France.",
-       "budget": 0.5,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "pouvoir_achat": 1,
-        "emploi": -1
-       },
-       "budget_note": "Recette de la contribution : le déficit baisse (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 37,
-         "y": 18,
-         "anim": "rise"
-        },
-        {
-         "obj": "usine",
-         "x": 37,
-         "y": 18,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Puiser dans les stocks stratégiques",
-       "label_expert": "Déblocage des stocks stratégiques pétroliers, reconstitués par les pétroliers",
-       "plus": "Les stations sont livrées sans contrainte.",
-       "minus": "Moins de réserve si une crise plus grave arrive.",
-       "budget": 0,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "souverainete": -1
-       },
-       "fx": [
-        {
-         "obj": "entrepot",
-         "x": 43.8,
-         "y": 21.5,
-         "anim": "appear"
-        },
-        {
-         "obj": "camion",
-         "x": 46.2,
-         "y": 22.5,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 24
-         }
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Baisser les taxes sur le carburant pendant la crise",
-       "label_expert": "Remise temporaire sur l'accise des carburants",
-       "plus": "Le plein coûte moins cher pour tous.",
-       "minus": "Des centaines de millions de recettes en moins.",
-       "budget": -0.8,
-       "axes": {
-        "env": 2
-       },
-       "ind": {
-        "pouvoir_achat": 2
-       },
-       "budget_note": "Taxes non perçues : le déficit augmente (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "voiture",
-         "x": 46,
-         "y": 28,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 24
-         },
-         "count": 3
-        },
-        {
-         "obj": "pieces",
-         "x": 52,
-         "y": 24,
-         "anim": "rise"
-        }
-       ]
-      }
-     ]
     }
    ]
   },
   {
-   "day": 8,
+   "day": 10,
    "season": "automne",
    "title": "Logement, europe et sécurité",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Deux immeubles s'effondrent au cœur de la ville », « La Grèce au bord de la sortie de l'euro », « Le pays passe en alerte maximale » et « Démanteler pour de bon la centrale de Fessenheim ? ».",
+   "intro": "Au programme : « Deux immeubles s'effondrent au cœur de la ville », « La Grèce au bord de la sortie de l'euro » et « Le pays passe en alerte maximale ».",
    "offer": [
     "requisition_logements_vacants",
-    "contribution_ue",
     "retraite_60",
     "report_age_65",
     "recrutement_justice",
-    "plafond_heritage"
+    "plafond_heritage",
+    "rsa_jeunes"
    ],
    "events": [
     {
@@ -7291,19 +8095,19 @@ const GAME = {
    ]
   },
   {
-   "day": 9,
+   "day": 11,
    "season": "automne",
    "title": "Santé, transports et école",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Du lait pour bébé contaminé à la salmonelle », « La pêche fermée un mois pour sauver les dauphins », « Cours le matin, sport et ateliers l'après-midi ? » et « Une IA française pour rester indépendants ? ».",
+   "intro": "Au programme : « Du lait pour bébé contaminé à la salmonelle », « La pêche fermée un mois pour sauver les dauphins » et « Cours le matin, sport et ateliers l'après-midi ».",
    "offer": [
     "participation_detenus_frais",
     "renationaliser_autoroutes",
-    "assurance_chomage",
     "conge_aidants",
     "secu_100",
-    "annulation_dette_bce"
+    "annulation_dette_bce",
+    "jour_ferie_travaille"
    ],
    "events": [
     {
@@ -8049,7 +8853,7 @@ const GAME = {
    ]
   },
   {
-   "day": 10,
+   "day": 12,
    "season": "automne",
    "title": "Emploi & salaires, agriculture et école",
    "mood": "tendu",
@@ -8788,12 +9592,548 @@ const GAME = {
    ]
   },
   {
-   "day": 11,
+   "day": 13,
+   "season": "automne",
+   "title": "Agriculture et fiscalité & budget",
+   "mood": "tendu",
+   "weather": "vent",
+   "intro": "Au programme : « Plus de beurre au supermarché », « 470 avantages fiscaux qui coûtent plus de 90 milliards » et « Vos cryptomonnaies désormais signalées au fisc ».",
+   "offer": [
+    "tva_sociale",
+    "vols_courts_train",
+    "sortie_otan",
+    "supprimer_ame",
+    "alleger_succession",
+    "privatiser_france_travail"
+   ],
+   "events": [
+    {
+     "id": "v25_beurre",
+     "kind": "banal",
+     "region": "normandie",
+     "sector": "agriculture",
+     "title": "Plus de beurre au supermarché",
+     "simple": "Les rayons de beurre sont vides. Le beurre coûte beaucoup plus cher à fabriquer, mais les supermarchés refusent de le payer plus cher. Certains fabricants arrêtent de livrer.",
+     "expert": "Flambée du cours du beurre industriel liée à une demande mondiale en hausse et à une collecte laitière en baisse. Les prix annuels négociés avec la distribution n'ont pas suivi, d'où des arrêts de livraison, surtout pour les marques de distributeurs.",
+     "context": "Chaque année, fabricants et supermarchés négocient les prix une fois pour toutes. Quand les coûts bougent fortement en cours d'année, le système se bloque, et les éleveurs laitiers sont souvent les derniers payés.",
+     "real": {
+      "date": "Automne 2017",
+      "place": "Supermarchés de toute la France",
+      "fact": "Des rayons de beurre se sont vidés : le prix du beurre en gros avait fortement augmenté, mais les prix fixés avec la grande distribution en début d'année n'avaient pas suivi, et certains industriels ont cessé de livrer.",
+      "figures": "Beurre industriel : environ 4 400 € la tonne en début d'année, 6 900 € à la mi-automne (FranceAgriMer, cité par l'INC).",
+      "sources": [
+       {
+        "label": "Institut national de la consommation : que se passe-t-il sur le marché du beurre ?",
+        "url": "https://www.inc-conso.fr/content/que-se-passe-t-il-sur-le-marche-du-beurre"
+       }
+      ]
+     },
+     "camera": {
+      "region": "normandie",
+      "x": 39,
+      "y": 21,
+      "zoom": 2.2
+     },
+     "fx": [
+      {
+       "obj": "supermarche",
+       "x": 41,
+       "y": 20,
+       "anim": "grow"
+      },
+      {
+       "obj": "etiquette",
+       "x": 39.8,
+       "y": 16.5,
+       "anim": "appear",
+       "label": "Plus de beurre",
+       "delay": 0.4
+      },
+      {
+       "obj": "troupeau",
+       "x": 32.9,
+       "y": 21.6,
+       "anim": "appear",
+       "delay": 0.7
+      },
+      {
+       "obj": "file_attente",
+       "x": 42,
+       "y": 22,
+       "anim": "appear",
+       "delay": 1
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Rouvrir les négociations entre fabricants et supermarchés",
+       "label_expert": "Rouvrir les négociations commerciales annuelles en cours d'année",
+       "plus": "Les prix suivent enfin le coût du lait.",
+       "minus": "Le beurre coûte plus cher aux familles.",
+       "budget": 0,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "emploi": 1
+       },
+       "real_note": "Des hausses ont été acceptées en cours d'année, puis une loi sur l'alimentation a revu les règles des négociations.",
+       "fx": [
+        {
+         "obj": "camion",
+         "x": 36,
+         "y": 23,
+         "anim": "move",
+         "to": {
+          "x": 41,
+          "y": 20
+         }
+        },
+        {
+         "obj": "pieces",
+         "x": 36,
+         "y": 23,
+         "anim": "rise"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Laisser les prix s'ajuster tout seuls",
+       "label_expert": "Laisser jouer le marché, sans intervention publique",
+       "plus": "Pas d'intervention, le marché se rééquilibre.",
+       "minus": "Des semaines de rayons vides et d'inquiétude.",
+       "budget": 0,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "supermarche",
+         "x": 41,
+         "y": 20,
+         "anim": "pulse"
+        },
+        {
+         "obj": "file_attente",
+         "x": 42,
+         "y": 22,
+         "anim": "fade"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Limiter le nombre de plaquettes par client",
+       "label_expert": "Rationner en magasin par un plafond d'achat par client",
+       "plus": "Chacun trouve encore un peu de beurre.",
+       "minus": "Des contrôles en caisse, des clients fâchés.",
+       "budget": 0,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "panneau",
+         "x": 41,
+         "y": 17,
+         "anim": "appear",
+         "label": "2 par client"
+        },
+        {
+         "obj": "file_attente",
+         "x": 42,
+         "y": 22,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Importer du beurre d'autres pays d'Europe",
+       "label_expert": "Recourir aux importations intra-européennes de beurre",
+       "plus": "Les rayons se remplissent en quelques jours.",
+       "minus": "Nos éleveurs ne profitent pas de la hausse.",
+       "budget": 0,
+       "axes": {
+        "eu": -1,
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "souverainete": -1
+       },
+       "fx": [
+        {
+         "obj": "camion",
+         "x": 75,
+         "y": 22,
+         "anim": "move",
+         "to": {
+          "x": 41,
+          "y": 20
+         }
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 75,
+         "y": 20,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Plafonner les marges des supermarchés sur le beurre",
+       "label_expert": "Encadrer les marges de la grande distribution sur les produits de base",
+       "plus": "Prix plus bas en rayon.",
+       "minus": "Marques et rayons moins fournis.",
+       "budget": 0,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "camion",
+         "x": 36,
+         "y": 23,
+         "anim": "move",
+         "to": {
+          "x": 41,
+          "y": 20
+         }
+        },
+        {
+         "obj": "pieces",
+         "x": 36,
+         "y": 23,
+         "anim": "rise"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_niches",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "470 avantages fiscaux qui coûtent plus de 90 milliards",
+     "simple": "Crédits d'impôt, réductions, exonérations : près de 470 « niches fiscales » réduisent les impôts de certains. Elles coûtent plus de 90 milliards d'euros par an. Faut-il tailler dedans ?",
+     "expert": "Dépenses fiscales : plus de 91 Md€ dans le projet de budget, 105,6 Md€ à périmètre constant selon la Cour des comptes. Les deux premières : crédit d'impôt recherche (7,4 Md€) et crédit d'impôt pour l'emploi à domicile (7,1 Md€).",
+     "context": "Chaque niche a ses défenseurs : chercheurs, familles qui emploient une aide à domicile, agriculteurs, outre-mer… Les supprimer rapporte gros, mais revient à augmenter les impôts de ceux qui en profitent.",
+     "real": {
+      "date": "Note de la Cour des comptes, 9 novembre 2026",
+      "place": "France entière",
+      "fact": "La Cour des comptes recommande de plafonner le coût total des niches et de supprimer celles dont l'efficacité n'est pas prouvée, en commençant par les plus chères.",
+      "figures": "Plus de 91 Md€ par an ; 15 niches font plus de la moitié du coût.",
+      "sources": [
+       {
+        "label": "Légifiscal : niches fiscales, 105,6 Md€, la Cour des comptes conseille de plafonner leur coût",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4730-niches-fiscales-1056-md-2025-cour-comptes-conseille-plafonner-cout-evaluer.html"
+       },
+       {
+        "label": "Moneyvox : les 15 niches fiscales les plus coûteuses pour l'État",
+        "url": "https://www.moneyvox.fr/impot/actualites/110898/impots-quelle-est-la-liste-des-15-niches-fiscales-les-plus-couteuses-pour-etat"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "loupe",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "91 Md€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Raboter toutes les niches de 10 %",
+       "label_expert": "Réduction uniforme de 10 % des dépenses fiscales",
+       "plus": "Effort partagé, gros gain.",
+       "minus": "Chacun paie un peu plus.",
+       "budget": 9,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 9 Md€ de recettes par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Réduire de moitié le crédit d'impôt recherche",
+       "label_expert": "Recentrage du crédit d'impôt recherche",
+       "plus": "Près de 4 milliards récupérés.",
+       "minus": "Laboratoires privés fragilisés.",
+       "budget": 3.7,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": -1,
+        "souverainete": -1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 3,7 Md€ par an (moitié du coût du crédit d'impôt recherche) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Plafonner le crédit pour l'emploi à domicile",
+       "label_expert": "Plafonnement renforcé du crédit d'impôt services à la personne",
+       "plus": "Vise les ménages les plus aisés.",
+       "minus": "Plus de travail non déclaré.",
+       "budget": 1.5,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": -1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "maison",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 1,5 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "d",
+       "label": "Ne pas toucher aux niches",
+       "label_expert": "Maintien des dépenses fiscales",
+       "plus": "Pas d'impôt en plus.",
+       "minus": "Aucune économie trouvée.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 56,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Statu quo"
+        }
+       ]
+      }
+     ],
+     "recall": [
+      {
+       "event": "v41_flat_tax",
+       "choice": "a",
+       "text": "Sur l'impôt sur l'épargne, vous aviez choisi : Monter la flat tax à 35 %.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v41_flat_tax",
+       "choice": "b",
+       "text": "Sur l'impôt sur l'épargne, vous aviez choisi : Revenir à 30 %.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "v41_flat_tax",
+       "choice": "c",
+       "text": "Sur l'impôt sur l'épargne, vous aviez choisi : Garder 31,4 %.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_crypto",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Vos cryptomonnaies désormais signalées au fisc",
+     "simple": "Les plateformes de cryptomonnaies doivent maintenant transmettre automatiquement au fisc les achats et ventes de leurs clients. Les gains sont taxés à 31,4 %. Faut-il aller plus loin ?",
+     "expert": "Directive européenne DAC8 : échange automatique d'informations par les prestataires de services sur crypto-actifs. Plus-values imposées au prélèvement forfaitaire unique de 31,4 % (12,8 % d'impôt et 18,6 % de prélèvements sociaux), au-delà de 305 € de cessions par an.",
+     "context": "Beaucoup de gains en cryptomonnaies n'étaient pas déclarés. Mieux les contrôler rapporte, mais une taxation trop dure pousserait les détenteurs vers des plateformes hors d'Europe.",
+     "real": {
+      "date": "Depuis le 1er janvier 2026",
+      "place": "France entière",
+      "fact": "La directive européenne DAC8 oblige les plateformes à collecter et transmettre les données de leurs clients au fisc. La taxe sur les plus-values est passée de 30 % à 31,4 %.",
+      "figures": "31,4 % de taxe sur les gains ; vente sans impôt jusqu'à 305 € par an ; pénalités jusqu'à 80 % en cas de fraude.",
+      "sources": [
+       {
+        "label": "Cryptoast : la directive DAC8 entre en application, partage automatique des données",
+        "url": "https://cryptoast.fr/?p=199741"
+       },
+       {
+        "label": "Maxcompta : fiscalité des cryptomonnaies en France en 2026",
+        "url": "https://www.maxcompta.com/blogs/actualites/fiscalite-cryptomonnaies-france-2026"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "antenne",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "31,4 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Taxer les cryptos plus que l'épargne classique",
+       "label_expert": "Taux spécifique de 36 % sur les plus-values d'actifs numériques",
+       "plus": "Placement spéculatif découragé.",
+       "minus": "Fuite vers l'étranger.",
+       "budget": 0.2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 0,2 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Garder 31,4 % et contrôler mieux",
+       "label_expert": "Exploitation des données DAC8 et contrôles ciblés",
+       "plus": "Fraude réduite, règles stables.",
+       "minus": "Contrôles coûteux à monter.",
+       "budget": 0.3,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "loupe",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,3 Md€ de fraude récupérée par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Exonérer les petits gains jusqu'à 3 000 €",
+       "label_expert": "Relèvement du seuil d'exonération des cessions",
+       "plus": "Simple pour les petits épargnants.",
+       "minus": "Recette perdue pour l'État.",
+       "budget": -0.1,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "3 000 €"
+        }
+       ],
+       "budget_note": "Environ 0,1 Md€ de recette en moins par an (estimation du jeu) : le déficit augmente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 14,
    "season": "automne",
    "title": "Énergie, défense et fiscalité & budget",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Une tempête géante prive la Bretagne d'électricité », « L'armée française a quitté l'Afrique de l'Ouest », « Des bitcoins dans les réserves de l'État ? » et « Plus de beurre au supermarché ».",
+   "intro": "Au programme : « Une tempête géante prive la Bretagne d'électricité », « L'armée française a quitté l'Afrique de l'Ouest » et « Des bitcoins dans les réserves de l'État ».",
    "offer": [
     "regle_or",
     "pub_polluants",
@@ -9383,229 +10723,11 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v25_beurre",
-     "kind": "banal",
-     "region": "normandie",
-     "sector": "agriculture",
-     "title": "Plus de beurre au supermarché",
-     "simple": "Les rayons de beurre sont vides. Le beurre coûte beaucoup plus cher à fabriquer, mais les supermarchés refusent de le payer plus cher. Certains fabricants arrêtent de livrer.",
-     "expert": "Flambée du cours du beurre industriel liée à une demande mondiale en hausse et à une collecte laitière en baisse. Les prix annuels négociés avec la distribution n'ont pas suivi, d'où des arrêts de livraison, surtout pour les marques de distributeurs.",
-     "context": "Chaque année, fabricants et supermarchés négocient les prix une fois pour toutes. Quand les coûts bougent fortement en cours d'année, le système se bloque, et les éleveurs laitiers sont souvent les derniers payés.",
-     "real": {
-      "date": "Automne 2017",
-      "place": "Supermarchés de toute la France",
-      "fact": "Des rayons de beurre se sont vidés : le prix du beurre en gros avait fortement augmenté, mais les prix fixés avec la grande distribution en début d'année n'avaient pas suivi, et certains industriels ont cessé de livrer.",
-      "figures": "Beurre industriel : environ 4 400 € la tonne en début d'année, 6 900 € à la mi-automne (FranceAgriMer, cité par l'INC).",
-      "sources": [
-       {
-        "label": "Institut national de la consommation : que se passe-t-il sur le marché du beurre ?",
-        "url": "https://www.inc-conso.fr/content/que-se-passe-t-il-sur-le-marche-du-beurre"
-       }
-      ]
-     },
-     "camera": {
-      "region": "normandie",
-      "x": 39,
-      "y": 21,
-      "zoom": 2.2
-     },
-     "fx": [
-      {
-       "obj": "supermarche",
-       "x": 41,
-       "y": 20,
-       "anim": "grow"
-      },
-      {
-       "obj": "etiquette",
-       "x": 39.8,
-       "y": 16.5,
-       "anim": "appear",
-       "label": "Plus de beurre",
-       "delay": 0.4
-      },
-      {
-       "obj": "troupeau",
-       "x": 32.9,
-       "y": 21.6,
-       "anim": "appear",
-       "delay": 0.7
-      },
-      {
-       "obj": "file_attente",
-       "x": 42,
-       "y": 22,
-       "anim": "appear",
-       "delay": 1
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Rouvrir les négociations entre fabricants et supermarchés",
-       "label_expert": "Rouvrir les négociations commerciales annuelles en cours d'année",
-       "plus": "Les prix suivent enfin le coût du lait.",
-       "minus": "Le beurre coûte plus cher aux familles.",
-       "budget": 0,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": -1,
-        "emploi": 1
-       },
-       "real_note": "Des hausses ont été acceptées en cours d'année, puis une loi sur l'alimentation a revu les règles des négociations.",
-       "fx": [
-        {
-         "obj": "camion",
-         "x": 36,
-         "y": 23,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
-        },
-        {
-         "obj": "pieces",
-         "x": 36,
-         "y": 23,
-         "anim": "rise"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Laisser les prix s'ajuster tout seuls",
-       "label_expert": "Laisser jouer le marché, sans intervention publique",
-       "plus": "Pas d'intervention, le marché se rééquilibre.",
-       "minus": "Des semaines de rayons vides et d'inquiétude.",
-       "budget": 0,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "supermarche",
-         "x": 41,
-         "y": 20,
-         "anim": "pulse"
-        },
-        {
-         "obj": "file_attente",
-         "x": 42,
-         "y": 22,
-         "anim": "fade"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Limiter le nombre de plaquettes par client",
-       "label_expert": "Rationner en magasin par un plafond d'achat par client",
-       "plus": "Chacun trouve encore un peu de beurre.",
-       "minus": "Des contrôles en caisse, des clients fâchés.",
-       "budget": 0,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "panneau",
-         "x": 41,
-         "y": 17,
-         "anim": "appear",
-         "label": "2 par client"
-        },
-        {
-         "obj": "file_attente",
-         "x": 42,
-         "y": 22,
-         "anim": "pulse"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Importer du beurre d'autres pays d'Europe",
-       "label_expert": "Recourir aux importations intra-européennes de beurre",
-       "plus": "Les rayons se remplissent en quelques jours.",
-       "minus": "Nos éleveurs ne profitent pas de la hausse.",
-       "budget": 0,
-       "axes": {
-        "eu": -1,
-        "eco": 1
-       },
-       "ind": {
-        "pouvoir_achat": 1,
-        "souverainete": -1
-       },
-       "fx": [
-        {
-         "obj": "camion",
-         "x": 75,
-         "y": 22,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 75,
-         "y": 20,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Plafonner les marges des supermarchés sur le beurre",
-       "label_expert": "Encadrer les marges de la grande distribution sur les produits de base",
-       "plus": "Prix plus bas en rayon.",
-       "minus": "Marques et rayons moins fournis.",
-       "budget": 0,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "pouvoir_achat": 1,
-        "emploi": -1
-       },
-       "fx": [
-        {
-         "obj": "camion",
-         "x": 36,
-         "y": 23,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
-        },
-        {
-         "obj": "pieces",
-         "x": 36,
-         "y": 23,
-         "anim": "rise"
-        }
-       ]
-      }
-     ]
     }
    ]
   },
   {
-   "day": 12,
+   "day": 15,
    "season": "automne",
    "title": "Europe, logement et sécurité",
    "mood": "tendu",
@@ -9614,10 +10736,10 @@ const GAME = {
    "offer": [
     "retraite_points",
     "taxe_billets_premium",
-    "sortie_otan",
     "encadrement_loyers",
-    "privatiser_france_travail",
-    "investissements_verts_hors_deficit"
+    "investissements_verts_hors_deficit",
+    "plan_economies_200",
+    "capitalisation_complement"
    ],
    "events": [
     {
@@ -10312,19 +11434,19 @@ const GAME = {
    ]
   },
   {
-   "day": 13,
+   "day": 16,
    "season": "hiver",
    "title": "École, santé et transports",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Des groupes de niveau au collège », « 151 territoires en manque de médecins », « Les vélos en libre-service ne marchent plus » et « Transformer les bureaux vides en logements ».",
+   "intro": "Au programme : « Des groupes de niveau au collège », « 151 territoires en manque de médecins » et « Les vélos en libre-service ne marchent plus ».",
    "offer": [
     "pass_rail",
     "aah_seuil_pauvrete",
     "recrutements_publics",
-    "plan_economies_200",
     "interdire_jets_prives",
-    "cotisation_revenus_financiers"
+    "cotisation_revenus_financiers",
+    "tenue_unique"
    ],
    "events": [
     {
@@ -11107,7 +12229,7 @@ const GAME = {
    ]
   },
   {
-   "day": 14,
+   "day": 17,
    "season": "hiver",
    "title": "Immigration, santé et énergie",
    "mood": "tendu",
@@ -11116,10 +12238,10 @@ const GAME = {
    "offer": [
     "smic_hausse",
     "jour_ferie_travaille",
-    "capitalisation_complement",
-    "tva_sociale",
     "bombardiers_eau",
-    "avantages_nature_cotisations"
+    "avantages_nature_cotisations",
+    "cantine_bio_locale",
+    "quotas_etudiants"
    ],
    "events": [
     {
@@ -11645,23 +12767,575 @@ const GAME = {
        ]
       }
      ]
+    },
+    {
+     "id": "n27_tv_tva",
+     "kind": "banal",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "La télévision par abonnement plus taxée",
+     "simple": "Les abonnements à la télévision payante bénéficient d'une TVA réduite. Le budget prévoit de l'augmenter. Faut-il le faire ?",
+     "expert": "Relèvement du taux de TVA applicable aux services de télévision linéaire par abonnement, aujourd'hui au taux réduit.",
+     "context": "C'est une petite niche fiscale parmi des centaines. Prises une par une, elles semblent minuscules ; additionnées, elles pèsent des milliards.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "Le projet de budget relève la TVA sur la télévision linéaire payante, qui bénéficiait d'un taux réduit.",
+      "figures": "Une des près de 470 niches fiscales.",
+      "sources": [
+       {
+        "label": "Public Sénat : le budget 2027 relève la TVA de la télévision par abonnement",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "antenne",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "TVA"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Appliquer la TVA normale",
+       "label_expert": "Passage au taux normal",
+       "plus": "Recette pour l'État.",
+       "minus": "Abonnements plus chers.",
+       "budget": 0.2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 0,2 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Garder le taux réduit",
+       "label_expert": "Maintien du taux réduit",
+       "plus": "Prix inchangés.",
+       "minus": "Recette perdue.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "antenne",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Taxer aussi les plateformes de vidéo",
+       "label_expert": "Contribution des plateformes de streaming",
+       "plus": "Égalité entre diffuseurs.",
+       "minus": "Abonnés en ligne touchés.",
+       "budget": 0.3,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "souverainete": 1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Streaming"
+        }
+       ],
+       "budget_note": "Environ 0,3 Md€ par an (estimation du jeu) : le déficit baisse."
+      }
+     ]
     }
    ]
   },
   {
-   "day": 15,
+   "day": 18,
+   "season": "hiver",
+   "title": "Transports, retraites et sécurité",
+   "mood": "tendu",
+   "weather": "vent",
+   "intro": "Au programme : « Un drone de loisir bloque un aéroport régional », « Geler les retraites au-dessus de 1 260 € par mois » et « Violences sexuelles : 1,5 ou 3 milliards ».",
+   "offer": [
+    "immigration_selon_chomage",
+    "part_fiscale_2e_enfant",
+    "demi_part_veufs",
+    "privatiser_audiovisuel",
+    "temps_travail_fonction_publique",
+    "gel_prestations"
+   ],
+   "events": [
+    {
+     "id": "v35_aeroport",
+     "kind": "banal",
+     "region": "auvergne_rhone_alpes",
+     "sector": "transports",
+     "title": "Un drone de loisir bloque un aéroport régional",
+     "simple": "Un drone de loisir a survolé les pistes d'un aéroport : les vols ont été suspendus une heure. Faut-il durcir les règles pour les particuliers ?",
+     "expert": "Survols non autorisés de zones aéroportuaires par des drones de loisir ; signalements recensés par la gendarmerie des transports aériens.",
+     "context": "La plupart des pilotes sont de bonne foi ; mais un seul drone peut bloquer des milliers de passagers. Contrôler demande des moyens.",
+     "real": {
+      "date": "2025",
+      "place": "Aéroports français",
+      "fact": "La gendarmerie des transports aériens a recensé des centaines de signalements de drones sur l'année, autorisés ou non.",
+      "figures": "Plus de 700 signalements de vols de drones recensés en France sur l'année.",
+      "sources": [
+       {
+        "label": "Next : face aux incursions de drones, la meilleure réponse",
+        "url": "https://next.ink/216098/face-aux-incursions-de-drones-les-pays-europeens-cherchent-la-meilleure-reponse/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "auvergne_rhone_alpes",
+      "x": 66,
+      "y": 58,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "aeroport",
+       "x": 65.7,
+       "y": 57.6,
+       "anim": "pulse"
+      },
+      {
+       "obj": "avion",
+       "x": 63.3,
+       "y": 56.7,
+       "anim": "blink",
+       "delay": 0.3
+      },
+      {
+       "obj": "panneau",
+       "x": 68,
+       "y": 57,
+       "anim": "appear",
+       "label": "Vols suspendus",
+       "delay": 0.5
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Amendes lourdes et immatriculation des drones",
+       "label_expert": "Immatriculation obligatoire et sanctions renforcées pour les drones",
+       "plus": "Pilotes identifiables et responsables.",
+       "minus": "Contraintes pour les amateurs.",
+       "budget": 0.02,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 67,
+         "y": 56,
+         "anim": "appear",
+         "label": "Immatriculé"
+        }
+       ],
+       "budget_note": "Amendes et frais d'immatriculation : petite recette, le déficit baisse un peu."
+      },
+      {
+       "id": "b",
+       "label": "Brouilleurs autour des aéroports",
+       "label_expert": "Installation de brouilleurs anti-drones autour des aéroports",
+       "plus": "Protection technique directe.",
+       "minus": "Coût d'installation.",
+       "budget": -0.05,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "services": 1,
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "antenne",
+         "x": 67.4,
+         "y": 59.4,
+         "anim": "grow"
+        }
+       ],
+       "budget_note": "Équipements : faible coût, le déficit augmente très peu."
+      },
+      {
+       "id": "c",
+       "label": "Former les pilotes plutôt que punir",
+       "label_expert": "Formation obligatoire en ligne pour les pilotes de loisir",
+       "plus": "Moins d'erreurs par ignorance.",
+       "minus": "N'arrête pas les malveillants.",
+       "budget": 0,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 65,
+         "y": 59,
+         "anim": "pulse"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_gel_pensions",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "retraites",
+     "title": "Geler les retraites au-dessus de 1 260 € par mois ?",
+     "simple": "Pour réduire le déficit de la Sécurité sociale, les pensions de plus de 1 260 € par mois ne suivraient pas les prix l'an prochain. Les petites pensions, elles, seraient augmentées. Que décider ?",
+     "expert": "Projet de loi de financement de la Sécurité sociale : gel de la revalorisation des pensions au-delà de 1 260 € mensuels, pour un rendement de 4,1 Md€, dont 3 Md€ pour la Sécurité sociale ; le Sénat a proposé de relever le seuil à 1 500 €.",
+     "context": "Les retraites représentent environ 14 % de la richesse produite, le premier poste de dépenses publiques. Geler rapporte beaucoup, mais fait perdre du pouvoir d'achat à des millions de retraités modestes ou moyens.",
+     "real": {
+      "date": "Projet de budget de la Sécurité sociale pour 2027",
+      "place": "France entière",
+      "fact": "Le gouvernement veut ramener le déficit de la Sécurité sociale de 21,8 à 12,7 milliards d'euros, en partie grâce à ce gel des pensions moyennes et hautes.",
+      "figures": "Gel au-dessus de 1 260 €/mois : 4,1 Md€. Seuil à 1 500 € : environ 0,2 Md€ de coût en plus.",
+      "sources": [
+       {
+        "label": "Sénat, l'essentiel du PLFSS 2027",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       },
+       {
+        "label": "Vidal : PLFSS, quelles mesures prévues pour 2027 ?",
+        "url": "https://www.vidal.fr/actualites/38384-plfss-quelles-mesures-prevues-pour-2027.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "1 260 €"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Geler au-dessus de 1 260 €",
+       "label_expert": "Gel des pensions supérieures à 1 260 € mensuels",
+       "plus": "4 milliards économisés.",
+       "minus": "Retraités moyens appauvris.",
+       "budget": 4.1,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": -2,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 4,1 Md€ par an (chiffre du projet de budget) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Geler seulement au-dessus de 1 500 €",
+       "label_expert": "Seuil de gel relevé à 1 500 €",
+       "plus": "Plus de retraités protégés.",
+       "minus": "Économie un peu plus faible.",
+       "budget": 3.9,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 50,
+         "y": 39.5,
+         "anim": "appear",
+         "label": "1 500 €"
+        }
+       ],
+       "budget_note": "Environ 3,9 Md€ par an (estimation tirée des travaux du Sénat) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Augmenter toutes les pensions comme les prix",
+       "label_expert": "Revalorisation intégrale sur l'inflation",
+       "plus": "Aucun retraité perdant.",
+       "minus": "Le déficit de la Sécu reste haut.",
+       "budget": 0,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "followup": "Le déficit de la Sécurité sociale reste élevé : la caisse doit emprunter davantage, à des taux plus hauts.",
+       "followup_in": 2,
+       "followup_budget": -0.5,
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Pas de coût immédiat, mais un risque sur les taux d'intérêt."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_effort_43",
+       "choice": "a",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Surtout des économies sur les dépenses.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "b",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Surtout des hausses d'impôts.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "c",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Garder le plan prévu.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "d",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Repousser l'effort après l'élection.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_vss",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "securite",
+     "title": "Violences sexuelles : 1,5 ou 3 milliards ?",
+     "simple": "Une loi « intégrale » contre les violences sexistes et sexuelles est en préparation. L'État prévoit 1,5 milliard d'euros, comme l'an dernier. Les associations disent qu'il en faut au moins 3. Que faire ?",
+     "expert": "Crédits interministériels de lutte contre les violences sexistes et sexuelles stables à environ 1,5 Md€, plus 2,6 Md€ pour la protection de l'enfance ; la Fondation des femmes estime le besoin entre 2,6 et 5,4 Md€ par an.",
+     "context": "Plaintes en hausse, délais d'enquête longs, places d'hébergement d'urgence insuffisantes : la loi prévoit des moyens, mais sans argent elle risque de rester sur le papier.",
+     "real": {
+      "date": "Annonce du 15 septembre 2026, budget 2027",
+      "place": "France entière",
+      "fact": "Le gouvernement a annoncé près de 1,5 milliard d'euros contre les violences sexistes et sexuelles, un montant égal à celui de l'année précédente. Les associations le jugent insuffisant pour appliquer la loi intégrale.",
+      "figures": "Prévu : 1,5 Md€. Besoin selon les associations : 3 Md€ au moins (2,6 à 5,4 Md€).",
+      "sources": [
+       {
+        "label": "Public Sénat : les 1,5 milliard annoncés contre les violences sexuelles sont-ils à la hauteur ?",
+        "url": "https://www.publicsenat.fr/actualites/politique/loi-integrale-les-15-milliard-deuros-annonces-par-le-gouvernement-sont-ils-a-la-hauteur-des-besoins-revendiques-par-les-associations"
+       },
+       {
+        "label": "LCP : loi intégrale, les associations déçues par les moyens",
+        "url": "https://lcp.fr/actualites/loi-integrale-contre-les-violences-sexuelles-les-associations-decues-par-les-moyens"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "commissariat",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "personnage",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "bulle",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "1,5 Md€ ?"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Doubler à 3 milliards",
+       "label_expert": "Doublement des crédits de lutte contre les VSS",
+       "plus": "Loi appliquée pleinement.",
+       "minus": "1,5 milliard de déficit en plus.",
+       "budget": -1.5,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 2,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "commissariat",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 1,5 Md€ de dépenses en plus par an : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "500 millions de plus pour enquêteurs et hébergement",
+       "label_expert": "Hausse ciblée de 0,5 Md€",
+       "plus": "Moyens là où ça bloque.",
+       "minus": "Loin des besoins chiffrés.",
+       "budget": -0.5,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "cohesion": 1,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "policiers",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,5 Md€ par an : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Garder 1,5 milliard et chercher des fonds européens",
+       "label_expert": "Maintien des crédits et cofinancements européens",
+       "plus": "Pas de dépense nouvelle.",
+       "minus": "Associations débordées.",
+       "budget": 0.05,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Stable"
+        }
+       ],
+       "budget_note": "Fonds européens mobilisés : environ 0,05 Md€ économisés (estimation du jeu), le déficit baisse un peu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 19,
    "season": "hiver",
    "title": "Énergie, retraites et agriculture",
    "mood": "tendu",
    "weather": "neige",
-   "intro": "Au programme : « Le Nord sous l'eau pendant des semaines », « Grève record dans les trains et le métro », « Des algues vertes toxiques envahissent une plage » et « Un drone de loisir bloque un aéroport régional ».",
+   "intro": "Au programme : « Le Nord sous l'eau pendant des semaines », « Grève record dans les trains et le métro » et « Des algues vertes toxiques envahissent une plage ».",
    "offer": [
+    "loi_integrale_vss",
     "fauteuils_libre_choix",
     "report_age_65",
     "relance_nucleaire",
     "vols_courts_train",
-    "demi_part_veufs",
-    "privatiser_audiovisuel"
+    "fin_subventions_presse_syndicats"
    ],
    "events": [
     {
@@ -12377,134 +14051,11 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v35_aeroport",
-     "kind": "banal",
-     "region": "auvergne_rhone_alpes",
-     "sector": "transports",
-     "title": "Un drone de loisir bloque un aéroport régional",
-     "simple": "Un drone de loisir a survolé les pistes d'un aéroport : les vols ont été suspendus une heure. Faut-il durcir les règles pour les particuliers ?",
-     "expert": "Survols non autorisés de zones aéroportuaires par des drones de loisir ; signalements recensés par la gendarmerie des transports aériens.",
-     "context": "La plupart des pilotes sont de bonne foi ; mais un seul drone peut bloquer des milliers de passagers. Contrôler demande des moyens.",
-     "real": {
-      "date": "2025",
-      "place": "Aéroports français",
-      "fact": "La gendarmerie des transports aériens a recensé des centaines de signalements de drones sur l'année, autorisés ou non.",
-      "figures": "Plus de 700 signalements de vols de drones recensés en France sur l'année.",
-      "sources": [
-       {
-        "label": "Next : face aux incursions de drones, la meilleure réponse",
-        "url": "https://next.ink/216098/face-aux-incursions-de-drones-les-pays-europeens-cherchent-la-meilleure-reponse/"
-       }
-      ]
-     },
-     "camera": {
-      "region": "auvergne_rhone_alpes",
-      "x": 66,
-      "y": 58,
-      "zoom": 2
-     },
-     "fx": [
-      {
-       "obj": "aeroport",
-       "x": 65.7,
-       "y": 57.6,
-       "anim": "pulse"
-      },
-      {
-       "obj": "avion",
-       "x": 63.3,
-       "y": 56.7,
-       "anim": "blink",
-       "delay": 0.3
-      },
-      {
-       "obj": "panneau",
-       "x": 68,
-       "y": 57,
-       "anim": "appear",
-       "label": "Vols suspendus",
-       "delay": 0.5
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Amendes lourdes et immatriculation des drones",
-       "label_expert": "Immatriculation obligatoire et sanctions renforcées pour les drones",
-       "plus": "Pilotes identifiables et responsables.",
-       "minus": "Contraintes pour les amateurs.",
-       "budget": 0.02,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "etiquette",
-         "x": 67,
-         "y": 56,
-         "anim": "appear",
-         "label": "Immatriculé"
-        }
-       ],
-       "budget_note": "Amendes et frais d'immatriculation : petite recette, le déficit baisse un peu."
-      },
-      {
-       "id": "b",
-       "label": "Brouilleurs autour des aéroports",
-       "label_expert": "Installation de brouilleurs anti-drones autour des aéroports",
-       "plus": "Protection technique directe.",
-       "minus": "Coût d'installation.",
-       "budget": -0.05,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "services": 1,
-        "souverainete": 1
-       },
-       "fx": [
-        {
-         "obj": "antenne",
-         "x": 67.4,
-         "y": 59.4,
-         "anim": "grow"
-        }
-       ],
-       "budget_note": "Équipements : faible coût, le déficit augmente très peu."
-      },
-      {
-       "id": "c",
-       "label": "Former les pilotes plutôt que punir",
-       "label_expert": "Formation obligatoire en ligne pour les pilotes de loisir",
-       "plus": "Moins d'erreurs par ignorance.",
-       "minus": "N'arrête pas les malveillants.",
-       "budget": 0,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "personnage",
-         "x": 65,
-         "y": 59,
-         "anim": "pulse"
-        }
-       ]
-      }
-     ]
     }
    ]
   },
   {
-   "day": 16,
+   "day": 20,
    "season": "hiver",
    "title": "Sécurité, logement et fiscalité & budget",
    "mood": "tendu",
@@ -12516,7 +14067,7 @@ const GAME = {
     "renovation_massive",
     "impot_fortune_financiere",
     "surtaxe_grandes_entreprises",
-    "temps_travail_fonction_publique"
+    "centre_retour_afrique"
    ],
    "events": [
     {
@@ -13264,12 +14815,20 @@ const GAME = {
    ]
   },
   {
-   "day": 17,
+   "day": 21,
    "season": "hiver",
    "title": "École, transports et numérique & services",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Une nouvelle plateforme trie les futurs étudiants », « Des airbags dangereux : 1,7 million de voitures à l'arrêt », « Un seul chargeur pour tous les ordinateurs » et « Le nucléaire iranien : lever ou garder les sanctions ? ».",
+   "intro": "Au programme : « Une nouvelle plateforme trie les futurs étudiants », « Des airbags dangereux : 1,7 million de voitures à l'arrêt » et « Un seul chargeur pour tous les ordinateurs ».",
+   "offer": [
+    "taxe_kerosene_train",
+    "service_militaire",
+    "renationaliser_autoroutes",
+    "reseaux_sociaux_15",
+    "proportionnelle_legislatives",
+    "suspension_droit_sol_mayotte"
+   ],
    "events": [
     {
      "id": "v27_parcoursup",
@@ -13904,23 +15463,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "taxe_kerosene_train",
-    "service_militaire",
-    "renationaliser_autoroutes",
-    "reseaux_sociaux_15",
-    "gel_prestations",
-    "proportionnelle_legislatives"
    ]
   },
   {
-   "day": 18,
+   "day": 22,
    "season": "hiver",
-   "title": "Santé, emploi & salaires et énergie",
+   "title": "Santé, emploi & salaires et école",
    "mood": "tendu",
    "weather": "neige",
    "intro": "Au programme : « À Mayotte, l'eau ne coule plus qu'un jour sur trois », « L'aciérie du Nord annonce des centaines de suppressions de postes » et « Nos chercheurs et ingénieurs partent à l'étranger ».",
+   "offer": [
+    "sortie_nucleaire",
+    "sortie_marche_electricite",
+    "plafonner_allegements",
+    "baisse_cotisations_net",
+    "abroger_reformes_chomage",
+    "aucun_nouvel_impot"
+   ],
    "events": [
     {
      "id": "v27_mayotte_eau",
@@ -14576,23 +16135,515 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "sortie_nucleaire",
-    "sortie_marche_electricite",
-    "plafonner_allegements",
-    "baisse_cotisations_net",
-    "abroger_reformes_chomage",
-    "fin_subventions_presse_syndicats"
    ]
   },
   {
-   "day": 19,
+   "day": 23,
+   "season": "hiver",
+   "title": "Emploi & salaires et agriculture",
+   "mood": "tendu",
+   "weather": "neige",
+   "intro": "Au programme : « La dernière usine d'électroménager du pays ferme », « Quatrième année sans hausse pour les fonctionnaires » et « Le budget de l'agriculture baisse encore ».",
+   "offer": [
+    "redeploiement_terrain",
+    "big_bang_fiscal",
+    "motion_defiance_constructive",
+    "fonds_souverain",
+    "point_indice_inflation",
+    "succession_1m_exoneree"
+   ],
+   "events": [
+    {
+     "id": "v28_brandt",
+     "kind": "banal",
+     "region": "centre_val_de_loire",
+     "sector": "salaires",
+     "title": "La dernière usine d'électroménager du pays ferme",
+     "simple": "Le dernier fabricant français de fours et de lave-linge est liquidé. Environ 700 salariés perdent leur emploi près d'Orléans et dans le Loir-et-Cher. Que faire ?",
+     "expert": "Liquidation judiciaire du groupe Brandt faute d'offre de reprise industrielle viable, malgré un projet de société coopérative soutenu par les collectivités.",
+     "context": "Les appareils fabriqués en Asie coûtent moins cher. Sauver une usine demande de l'argent public sans garantie ; la laisser partir fait perdre des savoir-faire.",
+     "real": {
+      "date": "11 décembre 2025",
+      "place": "Saint-Jean-de-la-Ruelle (Loiret) et Vendôme (Loir-et-Cher)",
+      "fact": "Le tribunal a prononcé la liquidation de Brandt, dernier fabricant de gros électroménager en France. Un projet de reprise en coopérative n'a pas abouti.",
+      "figures": "Environ 700 emplois supprimés.",
+      "sources": [
+       {
+        "label": "Public Sénat : Brandt en liquidation judiciaire, 700 emplois supprimés",
+        "url": "https://www.publicsenat.fr/actualites/economie/brandt-en-liquidation-judiciaire-quelque-700-emplois-supprimes"
+       },
+       {
+        "label": "Banque des territoires : la liquidation de Brandt suscite la consternation",
+        "url": "https://www.banquedesterritoires.fr/la-liquidation-de-brandt-dernier-fabricant-delectromenager-en-france-suscite-la-consternation"
+       }
+      ]
+     },
+     "camera": {
+      "region": "centre_val_de_loire",
+      "x": 47,
+      "y": 35,
+      "zoom": 2.4
+     },
+     "fx": [
+      {
+       "obj": "usine",
+       "x": 47.2,
+       "y": 34.1,
+       "anim": "close"
+      },
+      {
+       "obj": "manifestants",
+       "x": 48,
+       "y": 36,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "camion",
+       "x": 44.2,
+       "y": 33.8,
+       "anim": "move",
+       "to": {
+        "x": 39.5,
+        "y": 32.1
+       },
+       "delay": 0.6
+      }
+     ],
+     "recall": [
+      {
+       "event": "v28_arcelor_dunkerque",
+       "choice": "a",
+       "text": "Il y a deux semaines, vous avez nationalisé l'aciérie du Nord : les salariés d'ici demandent la même chose."
+      },
+      {
+       "event": "v28_arcelor_dunkerque",
+       "choice": "b",
+       "text": "Il y a deux semaines, vous avez demandé des quotas sur l'acier importé : on réclame la même protection pour l'électroménager."
+      },
+      {
+       "event": "v28_arcelor_dunkerque",
+       "choice": "c",
+       "text": "Il y a deux semaines, vous avez financé un acier moins polluant : on attend une aide comparable ici."
+      },
+      {
+       "event": "v28_arcelor_dunkerque",
+       "choice": "d",
+       "text": "Il y a deux semaines, vous avez laissé l'aciérie décider seule : vous restez cohérent, ou vous changez de ligne."
+      },
+      {
+       "event": "v28_arcelor_dunkerque",
+       "choice": "e",
+       "text": "Il y a deux semaines, vous avez exigé le remboursement des aides de l'aciérie : la même règle s'appliquerait ici."
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Financer la reprise par les salariés en coopérative",
+       "label_expert": "Prêt public et participation des collectivités à une SCOP",
+       "plus": "Les savoir-faire restent en France.",
+       "minus": "Un pari risqué pour l'argent public.",
+       "budget": -0.05,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": 1,
+        "souverainete": 1
+       },
+       "budget_note": "Prêt et subvention : le déficit augmente (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 47,
+         "y": 35,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Réserver une part des achats publics au « fabriqué en France »",
+       "label_expert": "Critères d'origine dans la commande publique",
+       "plus": "Des débouchés pour les usines françaises.",
+       "minus": "Des achats publics plus chers.",
+       "budget": -0.03,
+       "axes": {
+        "eu": 1
+       },
+       "ind": {
+        "emploi": 1
+       },
+       "budget_note": "Achats plus chers : le déficit augmente un peu (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "entrepot",
+         "x": 45.6,
+         "y": 36.4,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Accompagner les salariés vers d'autres emplois",
+       "label_expert": "Cellule de reclassement et formations financées",
+       "plus": "Une aide concrète aux familles.",
+       "minus": "L'usine et ses savoir-faire disparaissent.",
+       "budget": 0.02,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "emploi": -1
+       },
+       "budget_note": "Pas d'argent dans l'usine : le déficit baisse un peu (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 48.4,
+         "y": 36.8,
+         "anim": "appear"
+        },
+        {
+         "obj": "usine",
+         "x": 46.8,
+         "y": 34.7,
+         "anim": "fade"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Baisser les impôts de production des usines",
+       "label_expert": "Allègement de la cotisation foncière des entreprises industrielles",
+       "plus": "Les usines restantes deviennent plus compétitives.",
+       "minus": "Moins de recettes pour les communes et l'État.",
+       "budget": -0.2,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "emploi": 1
+       },
+       "budget_note": "Moins d'impôts perçus : le déficit augmente (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 49,
+         "y": 34,
+         "anim": "appear"
+        },
+        {
+         "obj": "pieces",
+         "x": 47,
+         "y": 35,
+         "anim": "fade"
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Laisser faire le marché",
+       "label_expert": "Aucune intervention publique dans la liquidation",
+       "plus": "Pas de dépense publique.",
+       "minus": "Une région fragilisée.",
+       "budget": 0.05,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "emploi": -2,
+        "cohesion": -1
+       },
+       "budget_note": "Aucune aide : le déficit baisse (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 47,
+         "y": 35,
+         "anim": "close"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_point_indice",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "salaires",
+     "title": "Quatrième année sans hausse pour les fonctionnaires",
+     "simple": "Le point d'indice, qui sert à calculer le salaire de base de 5,7 millions d'agents publics, reste gelé. Les syndicats ont fait grève. Augmenter de 1 % coûterait 2,4 milliards. Que décider ?",
+     "expert": "Gel de la valeur du point d'indice de la fonction publique pour la quatrième année consécutive ; relèvement de l'indice minimum pour que 400 000 agents gagnent plus que le SMIC.",
+     "context": "Infirmières, enseignants, policiers, agents des mairies : tous sont concernés. Le gel économise environ 2 milliards par an, mais les métiers publics attirent moins de candidats.",
+     "real": {
+      "date": "Projet de budget pour 2027 ; grève du 29 septembre 2026",
+      "place": "France entière",
+      "fact": "Le gouvernement a confirmé le gel du point d'indice et proposé à la place de relever les plus bas salaires. Les syndicats de la fonction publique ont appelé à la grève.",
+      "figures": "Gel : environ 2 Md€ d'économies. Hausse de 1 % : 2,4 Md€. 400 000 agents au niveau du SMIC.",
+      "sources": [
+       {
+        "label": "LCP : pourquoi les fonctionnaires réclament une hausse des salaires",
+        "url": "https://lcp.fr/actualites/greve-du-29-septembre-pourquoi-les-fonctionnaires-reclament-une-hausse-des-salaires"
+       },
+       {
+        "label": "Selectra : gel du point d'indice en 2027, ce que cela change",
+        "url": "https://selectra.info/finance/actualites/marche/point-indice-gel-2027-fonctionnaires-salaire"
+       },
+       {
+        "label": "LCP : relever l'indice minimum des agents publics",
+        "url": "https://lcp.fr/index%2ephp/actualites/salaire-des-fonctionnaires-le-ministre-david-amiel-propose-aux-syndicats-de-relever-l"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "manifestants",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "ecole",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "Gel"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Geler, mais relever les plus bas salaires",
+       "label_expert": "Gel du point, relèvement de l'indice minimum",
+       "plus": "Économie préservée.",
+       "minus": "Colère des agents.",
+       "budget": 2,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Le gel économise environ 2 Md€ par an (chiffre du gouvernement) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Augmenter le point de 1 %",
+       "label_expert": "Revalorisation du point de 1 %",
+       "plus": "Geste pour tous les agents.",
+       "minus": "2,4 milliards à financer.",
+       "budget": -0.4,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Une hausse de 1 % coûte 2,4 Md€, au lieu des 2 Md€ économisés par le gel : le déficit augmente d'environ 0,4 Md€."
+      },
+      {
+       "id": "c",
+       "label": "Suivre les prix (1,8 %)",
+       "label_expert": "Indexation du point sur l'inflation prévue",
+       "plus": "Salaires maintenus.",
+       "minus": "Plus de 4 milliards par an.",
+       "budget": -2.3,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "pouvoir_achat": 2,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "hopital",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Suivre les prix coûte environ 4,3 Md€ au lieu de 2 Md€ économisés : le déficit augmente d'environ 2,3 Md€."
+      }
+     ]
+    },
+    {
+     "id": "n27_agri_budget",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "agriculture",
+     "title": "Le budget de l'agriculture baisse encore",
+     "simple": "Les crédits du ministère de l'Agriculture reculent pour la troisième année. Le gouvernement promet 500 à 700 millions pour les agriculteurs touchés par la sécheresse. Que faire ?",
+     "expert": "Mission « Agriculture, alimentation » : environ 4 Md€, crédits de paiement en recul de 4,12 à 3,58 Md€ selon le Sénat ; fonds de gestion des risques porté à 600 M€ ; la PAC européenne apporte environ 9 Md€ par an.",
+     "context": "Sécheresses, maladies des animaux, concurrence des importations : les agriculteurs demandent de l'aide. Mais chaque aide nouvelle doit être financée.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "Le Sénat relève une baisse des crédits de la mission agriculture. Le Premier ministre a annoncé un effort de 500 à 700 millions d'euros, en partie déjà prévu ailleurs.",
+      "figures": "Crédits de paiement : 3,58 Md€ contre 4,12 Md€. Fonds pour les agriculteurs sinistrés : 600 M€.",
+      "sources": [
+       {
+        "label": "Sénat : crédits de la mission Agriculture dans le PLF 2027",
+        "url": "https://www.senat.fr/rap/l26-156-33/l26-156-33-syn.pdf"
+       },
+       {
+        "label": "Ministère de l'Agriculture : le PLF 2027 pour l'agriculture",
+        "url": "https://agriculture.gouv.fr/projet-de-loi-de-finances-pour-2027-le-ministere-de-lagriculture-finance-les-priorites-agricoles"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "tracteur",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "champ",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "-13 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Ajouter 700 millions d'aides",
+       "label_expert": "Abondement de 0,7 Md€ des aides de crise",
+       "plus": "Fermes sinistrées soutenues.",
+       "minus": "Déficit un peu plus haut.",
+       "budget": -0.7,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "souverainete": 1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "tracteur",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,7 Md€ par an : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Garder la baisse",
+       "label_expert": "Maintien des crédits prévus",
+       "plus": "Économie tenue.",
+       "minus": "Colère dans les campagnes.",
+       "budget": 0.3,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 52,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Économie d'environ 0,3 Md€ par rapport à une hausse (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Lier les aides à la transition écologique",
+       "label_expert": "Conditionnalité environnementale des aides",
+       "plus": "Moins d'eau et de pesticides.",
+       "minus": "Contraintes pour les fermes.",
+       "budget": 0,
+       "axes": {
+        "env": -1
+       },
+       "ind": {
+        "co2": -1
+       },
+       "fx": [
+        {
+         "obj": "champ",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 24,
    "season": "hiver",
    "title": "Europe, immigration et agriculture",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Les États-Unis capturent le président du Venezuela », « Londres paie, Paris surveille : à quel prix ? », « Record d'animaux abandonnés pendant l'été » et « La dernière usine d'électroménager du pays ferme ».",
+   "intro": "Au programme : « Les États-Unis capturent le président du Venezuela », « Londres paie, Paris surveille : à quel prix » et « Record d'animaux abandonnés pendant l'été ».",
+   "offer": [
+    "referendum_immigration",
+    "plan_chomage_jeunes",
+    "assurance_chomage",
+    "defense_europeenne_emprunt",
+    "prix_planchers_agricoles",
+    "vote_obligatoire"
+   ],
    "events": [
     {
      "id": "v33_venezuela",
@@ -15072,240 +17123,24 @@ const GAME = {
        "budget_note": "Amendes : petite recette, le déficit baisse très peu."
       }
      ]
-    },
-    {
-     "id": "v28_brandt",
-     "kind": "banal",
-     "region": "centre_val_de_loire",
-     "sector": "salaires",
-     "title": "La dernière usine d'électroménager du pays ferme",
-     "simple": "Le dernier fabricant français de fours et de lave-linge est liquidé. Environ 700 salariés perdent leur emploi près d'Orléans et dans le Loir-et-Cher. Que faire ?",
-     "expert": "Liquidation judiciaire du groupe Brandt faute d'offre de reprise industrielle viable, malgré un projet de société coopérative soutenu par les collectivités.",
-     "context": "Les appareils fabriqués en Asie coûtent moins cher. Sauver une usine demande de l'argent public sans garantie ; la laisser partir fait perdre des savoir-faire.",
-     "real": {
-      "date": "11 décembre 2025",
-      "place": "Saint-Jean-de-la-Ruelle (Loiret) et Vendôme (Loir-et-Cher)",
-      "fact": "Le tribunal a prononcé la liquidation de Brandt, dernier fabricant de gros électroménager en France. Un projet de reprise en coopérative n'a pas abouti.",
-      "figures": "Environ 700 emplois supprimés.",
-      "sources": [
-       {
-        "label": "Public Sénat : Brandt en liquidation judiciaire, 700 emplois supprimés",
-        "url": "https://www.publicsenat.fr/actualites/economie/brandt-en-liquidation-judiciaire-quelque-700-emplois-supprimes"
-       },
-       {
-        "label": "Banque des territoires : la liquidation de Brandt suscite la consternation",
-        "url": "https://www.banquedesterritoires.fr/la-liquidation-de-brandt-dernier-fabricant-delectromenager-en-france-suscite-la-consternation"
-       }
-      ]
-     },
-     "camera": {
-      "region": "centre_val_de_loire",
-      "x": 47,
-      "y": 35,
-      "zoom": 2.4
-     },
-     "fx": [
-      {
-       "obj": "usine",
-       "x": 47.2,
-       "y": 34.1,
-       "anim": "close"
-      },
-      {
-       "obj": "manifestants",
-       "x": 48,
-       "y": 36,
-       "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "camion",
-       "x": 44.2,
-       "y": 33.8,
-       "anim": "move",
-       "to": {
-        "x": 39.5,
-        "y": 32.1
-       },
-       "delay": 0.6
-      }
-     ],
-     "recall": [
-      {
-       "event": "v28_arcelor_dunkerque",
-       "choice": "a",
-       "text": "Il y a deux semaines, vous avez nationalisé l'aciérie du Nord : les salariés d'ici demandent la même chose."
-      },
-      {
-       "event": "v28_arcelor_dunkerque",
-       "choice": "b",
-       "text": "Il y a deux semaines, vous avez demandé des quotas sur l'acier importé : on réclame la même protection pour l'électroménager."
-      },
-      {
-       "event": "v28_arcelor_dunkerque",
-       "choice": "c",
-       "text": "Il y a deux semaines, vous avez financé un acier moins polluant : on attend une aide comparable ici."
-      },
-      {
-       "event": "v28_arcelor_dunkerque",
-       "choice": "d",
-       "text": "Il y a deux semaines, vous avez laissé l'aciérie décider seule : vous restez cohérent, ou vous changez de ligne."
-      },
-      {
-       "event": "v28_arcelor_dunkerque",
-       "choice": "e",
-       "text": "Il y a deux semaines, vous avez exigé le remboursement des aides de l'aciérie : la même règle s'appliquerait ici."
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Financer la reprise par les salariés en coopérative",
-       "label_expert": "Prêt public et participation des collectivités à une SCOP",
-       "plus": "Les savoir-faire restent en France.",
-       "minus": "Un pari risqué pour l'argent public.",
-       "budget": -0.05,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "emploi": 1,
-        "souverainete": 1
-       },
-       "budget_note": "Prêt et subvention : le déficit augmente (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 47,
-         "y": 35,
-         "anim": "grow"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Réserver une part des achats publics au « fabriqué en France »",
-       "label_expert": "Critères d'origine dans la commande publique",
-       "plus": "Des débouchés pour les usines françaises.",
-       "minus": "Des achats publics plus chers.",
-       "budget": -0.03,
-       "axes": {
-        "eu": 1
-       },
-       "ind": {
-        "emploi": 1
-       },
-       "budget_note": "Achats plus chers : le déficit augmente un peu (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "entrepot",
-         "x": 45.6,
-         "y": 36.4,
-         "anim": "grow"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Accompagner les salariés vers d'autres emplois",
-       "label_expert": "Cellule de reclassement et formations financées",
-       "plus": "Une aide concrète aux familles.",
-       "minus": "L'usine et ses savoir-faire disparaissent.",
-       "budget": 0.02,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "emploi": -1
-       },
-       "budget_note": "Pas d'argent dans l'usine : le déficit baisse un peu (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 48.4,
-         "y": 36.8,
-         "anim": "appear"
-        },
-        {
-         "obj": "usine",
-         "x": 46.8,
-         "y": 34.7,
-         "anim": "fade"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Baisser les impôts de production des usines",
-       "label_expert": "Allègement de la cotisation foncière des entreprises industrielles",
-       "plus": "Les usines restantes deviennent plus compétitives.",
-       "minus": "Moins de recettes pour les communes et l'État.",
-       "budget": -0.2,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "emploi": 1
-       },
-       "budget_note": "Moins d'impôts perçus : le déficit augmente (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 49,
-         "y": 34,
-         "anim": "appear"
-        },
-        {
-         "obj": "pieces",
-         "x": 47,
-         "y": 35,
-         "anim": "fade"
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Laisser faire le marché",
-       "label_expert": "Aucune intervention publique dans la liquidation",
-       "plus": "Pas de dépense publique.",
-       "minus": "Une région fragilisée.",
-       "budget": 0.05,
-       "axes": {
-        "eco": 2
-       },
-       "ind": {
-        "emploi": -2,
-        "cohesion": -1
-       },
-       "budget_note": "Aucune aide : le déficit baisse (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 47,
-         "y": 35,
-         "anim": "close"
-        }
-       ]
-      }
-     ]
     }
-   ],
-   "offer": [
-    "referendum_immigration",
-    "plan_chomage_jeunes",
-    "assurance_chomage",
-    "defense_europeenne_emprunt",
-    "prix_planchers_agricoles",
-    "centre_retour_afrique"
    ]
   },
   {
-   "day": 20,
+   "day": 25,
    "season": "hiver",
-   "title": "Logement, sécurité et transports",
+   "title": "Logement, sécurité et défense",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Une ville de l'Ouest les pieds dans l'eau », « La Guyane bloquée par un grand mouvement social » et « Gaza : envoyer des soldats, de l'aide ou de l'argent ? ».",
+   "intro": "Au programme : « Une ville de l'Ouest les pieds dans l'eau », « La Guyane bloquée par un grand mouvement social » et « Gaza : envoyer des soldats, de l'aide ou de l'argent ».",
+   "offer": [
+    "interets_emprunt_deductibles",
+    "recrutement_justice",
+    "requisition_logements_vacants",
+    "rsa_suspendu_condamnes",
+    "cannabis_legal",
+    "majorite_penale_16"
+   ],
    "events": [
     {
      "id": "v28_rennes_crue",
@@ -15928,23 +17763,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "interets_emprunt_deductibles",
-    "recrutement_justice",
-    "requisition_logements_vacants",
-    "rsa_suspendu_condamnes",
-    "suspension_droit_sol_mayotte",
-    "vote_obligatoire"
    ]
   },
   {
-   "day": 21,
+   "day": 26,
    "season": "hiver",
-   "title": "Défense, école et numérique & services",
+   "title": "Défense, école et santé",
    "mood": "tendu",
    "weather": "neige",
-   "intro": "Au programme : « Des soldats français pour garantir la paix en Ukraine ? », « Lycéens et étudiants dans la rue contre la vie chère », « Le gaz hilarant au volant » et « Encore une enseigne piratée ».",
+   "intro": "Au programme : « Des soldats français pour garantir la paix en Ukraine », « Lycéens et étudiants dans la rue contre la vie chère » et « Le gaz hilarant au volant ».",
+   "offer": [
+    "non_remplacement_fonctionnaires",
+    "conge_aidants",
+    "niches_brunes",
+    "controle_prestations",
+    "sortie_otan",
+    "referendum_initiative_citoyenne"
+   ],
    "events": [
     {
      "id": "v30_ukraine",
@@ -16525,23 +18360,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "non_remplacement_fonctionnaires",
-    "conge_aidants",
-    "niches_brunes",
-    "controle_prestations",
-    "sortie_otan",
-    "aucun_nouvel_impot"
    ]
   },
   {
-   "day": 22,
+   "day": 27,
    "season": "hiver",
-   "title": "Énergie et fiscalité & budget",
+   "title": "Énergie, fiscalité & budget et emploi & salaires",
    "mood": "tendu",
    "weather": "pluie",
    "intro": "Au programme : « Une catastrophe nucléaire au Japon relance le débat », « Plus de boulangerie, un distributeur de baguettes » et « L'épargne du Livret A pour le nucléaire ».",
+   "offer": [
+    "fusion_agences",
+    "taxe_superprofits",
+    "tva_energie_5_5",
+    "blocage_prix_essentiels",
+    "reduction_impot_familles",
+    "travail_dimanche"
+   ],
    "events": [
     {
      "id": "v22_fukushima",
@@ -17385,24 +19220,637 @@ const GAME = {
        ]
       }
      ]
+    },
+    {
+     "id": "n27_ruptures",
+     "kind": "banal",
+     "region": "national",
+     "sector": "salaires",
+     "title": "Les grosses indemnités de départ moins avantagées",
+     "simple": "Quand un salarié quitte son entreprise avec une indemnité, une partie échappe aux cotisations. Le budget veut réduire cet avantage pour les 5 % d'indemnités les plus élevées. Bonne idée ?",
+     "expert": "Réduction de la niche sociale sur les indemnités de rupture du contrat de travail (licenciements, ruptures conventionnelles) pour les plus hauts montants.",
+     "context": "La mesure vise les cadres très bien payés. Mais elle peut rendre les départs négociés plus coûteux pour les entreprises.",
+     "real": {
+      "date": "Projet de budget de la Sécurité sociale pour 2027",
+      "place": "France entière",
+      "fact": "Le projet réduit l'exonération de cotisations des indemnités de rupture pour les salariés qui reçoivent les montants les plus élevés.",
+      "figures": "Seuls les 5 % d'indemnités les plus élevées sont concernés.",
+      "sources": [
+       {
+        "label": "Infirmiers.com : le projet de budget de la Sécurité sociale (indemnités de rupture)",
+        "url": "https://www.infirmiers.com/profession-ide/actualite-sociale/projet-de-budget-de-la-securite-sociale-coup-de-frein-sur-les-depenses-notamment-en-sante"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "immeuble",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "Top 5 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Réduire l'avantage pour les grosses indemnités",
+       "label_expert": "Assujettissement partiel des hautes indemnités",
+       "plus": "Plus juste.",
+       "minus": "Départs plus chers.",
+       "budget": 0.2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 0,2 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Supprimer l'avantage pour toutes les indemnités",
+       "label_expert": "Fin de l'exonération des indemnités de rupture",
+       "plus": "Recette plus forte.",
+       "minus": "Salariés modestes touchés.",
+       "budget": 0.6,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Tous"
+        }
+       ],
+       "budget_note": "Environ 0,6 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Ne rien changer",
+       "label_expert": "Maintien du régime actuel",
+       "plus": "Règles stables.",
+       "minus": "Aucune recette.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "immeuble",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      }
+     ]
     }
-   ],
-   "offer": [
-    "fusion_agences",
-    "taxe_superprofits",
-    "tva_energie_5_5",
-    "blocage_prix_essentiels",
-    "reduction_impot_familles",
-    "redeploiement_terrain"
    ]
   },
   {
-   "day": 23,
+   "day": 28,
+   "season": "hiver",
+   "title": "Défense, fiscalité & budget et logement",
+   "mood": "tendu",
+   "weather": "pluie",
+   "intro": "Au programme : « Combien dépenser pour réarmer le pays », « Les agences de notation menacent la France » et « Le taux du Livret A : épargnants contre logements sociaux ».",
+   "offer": [
+    "assouplir_sru",
+    "autoroute_110",
+    "huit_epr2",
+    "taxe_hauts_patrimoines",
+    "revalorisation_enseignants",
+    "peines_planchers"
+   ],
+   "events": [
+    {
+     "id": "v36_rearmement",
+     "kind": "banal",
+     "region": "grand_est",
+     "sector": "defense",
+     "title": "Combien dépenser pour réarmer le pays ?",
+     "simple": "Avec la guerre en Europe, l'armée manque de munitions, de drones et de défense antiaérienne. Le Parlement a ajouté 36 milliards sur cinq ans ; certains veulent 50, d'autres jugent cela trop cher. Que faire ?",
+     "expert": "Actualisation de la loi de programmation militaire : +36 Md€ sur cinq ans, priorité aux munitions, à la défense sol-air et aux drones ; objectif d'effort de défense à 5 % du PIB à long terme.",
+     "context": "Plus de dépenses militaires renforcent la sécurité et l'industrie ; mais chaque milliard manque ailleurs ou creuse le déficit.",
+     "real": {
+      "date": "Loi du 16 août 2026",
+      "place": "Parlement",
+      "fact": "La loi a ajouté 36 milliards d'euros sur cinq ans aux 413 milliards prévus, pour un total de 435,7 milliards ; une commission du Sénat voulait porter l'effort à 50 milliards.",
+      "figures": "Budget de la Défense : 57,1 Md€ hors pensions.",
+      "sources": [
+       {
+        "label": "Vie publique : loi actualisant la programmation militaire",
+        "url": "https://www.vie-publique.fr/node/302742"
+       },
+       {
+        "label": "Sénat : compte rendu, effort porté de 36 à 50 milliards en commission",
+        "url": "https://www.senat.fr/cra/s20260602/s20260602_mono.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "grand_est",
+      "x": 74,
+      "y": 22,
+      "zoom": 1.8
+     },
+     "fx": [
+      {
+       "obj": "char",
+       "x": 71.8,
+       "y": 22.9,
+       "anim": "move",
+       "to": {
+        "x": 77,
+        "y": 22
+       }
+      },
+      {
+       "obj": "usine",
+       "x": 76,
+       "y": 20,
+       "anim": "smoke",
+       "delay": 0.3
+      },
+      {
+       "obj": "missile",
+       "x": 74.3,
+       "y": 24.1,
+       "anim": "rise",
+       "delay": 0.6
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Aller jusqu'à 50 milliards",
+       "label_expert": "Relèvement de l'effort supplémentaire à 50 Md€ sur cinq ans",
+       "plus": "Armée renforcée plus vite.",
+       "minus": "Lourd pour le budget.",
+       "budget": -2.8,
+       "axes": {
+        "eu": 0,
+        "soc": 1
+       },
+       "ind": {
+        "souverainete": 2,
+        "emploi": 1,
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "char",
+         "x": 71.9,
+         "y": 23,
+         "anim": "grow"
+        }
+       ],
+       "budget_note": "14 milliards de plus sur cinq ans : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "S'en tenir aux 36 milliards votés",
+       "label_expert": "Maintien de la trajectoire votée",
+       "plus": "Effort déjà important.",
+       "minus": "Les armées réclament plus.",
+       "budget": 0,
+       "axes": {
+        "eu": 0
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 76,
+         "y": 20,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Acheter européen en commun",
+       "label_expert": "Achats groupés d'armement avec les partenaires européens",
+       "plus": "Moins cher, industrie européenne.",
+       "minus": "Moins de contrôle national.",
+       "budget": 0.5,
+       "axes": {
+        "eu": 2
+       },
+       "ind": {
+        "souverainete": 0,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "drapeau_ue",
+         "x": 75,
+         "y": 19,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Achats groupés : un peu d'économies, le déficit baisse."
+      },
+      {
+       "id": "d",
+       "label": "Ralentir la hausse",
+       "label_expert": "Étalement des crédits militaires supplémentaires",
+       "plus": "Moins de déficit.",
+       "minus": "Armée moins prête.",
+       "budget": 2,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "souverainete": -1,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 73,
+         "y": 21,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Crédits étalés : le déficit baisse."
+      }
+     ]
+    },
+    {
+     "id": "n27_notation",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Les agences de notation menacent la France",
+     "simple": "Les trois grandes agences qui notent la qualité de la dette française l'ont toutes placée « sous surveillance négative ». La France est en récession. Une nouvelle mauvaise note ferait monter les taux. Que faire ?",
+     "expert": "Perspectives négatives chez S&P (A+), Fitch (A+) et Moody's (Aa3) ; S&P prévoit un déficit de 5,3 % contre 5 % visés. Une dégradation exclut la dette de certains fonds et renchérit le coût d'emprunt.",
+     "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. Les taux des crédits immobiliers des ménages suivent aussi ceux de l'État.",
+     "real": {
+      "date": "Octobre et novembre 2026",
+      "place": "France entière",
+      "fact": "Les agences ont maintenu leurs notes mais les ont toutes assorties d'une perspective négative. Le ministre de l'Économie a réclamé un budget voté vite, avec un déficit de 5 % au plus.",
+      "figures": "S&P : A+ négative. Fitch : A+ négative. Moody's : Aa3 négative. Recul du PIB de 0,2 % au troisième trimestre.",
+      "sources": [
+       {
+        "label": "Moneyvox : S&P maintient la note de la France mais menace de la dégrader",
+        "url": "https://www.moneyvox.fr/credit/actualites/111473/dette-de-la-france-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader"
+       },
+       {
+        "label": "Moneyvox : Moody's maintient la note de la France à Aa3, perspective négative",
+        "url": "https://www.moneyvox.fr/placement/actualites/110976/agence-moodys-maintient-la-note-de-la-dette-francaise-a-aa3-avec-perspective-negative"
+       },
+       {
+        "label": "Vie publique : le rôle des agences de notation",
+        "url": "https://www.vie-publique.fr/questions-reponses/289661-dette-publique-le-role-des-agences-de-notation"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "loupe",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "fleche",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "A+"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Voter vite un budget à 5 % de déficit",
+       "label_expert": "Adoption rapide d'un budget conforme à la trajectoire",
+       "plus": "Note probablement sauvée.",
+       "minus": "Économies douloureuses.",
+       "budget": 3,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -1,
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 3 Md€ d'économies supplémentaires (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Relancer l'économie d'abord",
+       "label_expert": "Priorité à la croissance, consolidation reportée",
+       "plus": "Sortie de récession plus rapide.",
+       "minus": "Dégradation probable de la note.",
+       "budget": -4,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": 2
+       },
+       "followup": "Une agence abaisse la note de la France : les taux d'emprunt montent pour l'État et les ménages.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1,
+        "pouvoir_achat": -1
+       },
+       "followup_budget": -1.5,
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 4 Md€ de déficit en plus (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Engager de grandes réformes de long terme",
+       "label_expert": "Réformes structurelles (marché du travail, retraites, État)",
+       "plus": "Crédibilité à long terme.",
+       "minus": "Conflits sociaux assurés.",
+       "budget": 1,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "cohesion": -1,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Réformes"
+        }
+       ],
+       "budget_note": "Gains surtout futurs, environ 1 Md€ la première année (estimation du jeu) : le déficit baisse."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_effort_43",
+       "choice": "a",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Surtout des économies sur les dépenses.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "b",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Surtout des hausses d'impôts.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "c",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Garder le plan prévu.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_effort_43",
+       "choice": "d",
+       "text": "Pour les 43 milliards du budget, vous aviez choisi : Repousser l'effort après l'élection.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_livret_taux",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "logement",
+     "title": "Le taux du Livret A : épargnants contre logements sociaux",
+     "simple": "Le taux du Livret A est passé de 1,5 % à 1,7 % et doit encore monter. C'est une bonne nouvelle pour les épargnants, mais les organismes HLM empruntent cet argent : leurs crédits coûtent plus cher. Que privilégier ?",
+     "expert": "Taux fixé selon une formule (moyenne de l'inflation et du taux interbancaire €STR) ; les prêts au logement social de la Caisse des dépôts sont indexés sur le taux du Livret A. Le LEP, réservé aux revenus modestes, rapporte 2,5 %.",
+     "context": "Plus de 50 millions de Français ont un Livret A. Un point de taux en plus rapporte aux épargnants, mais renchérit la construction de logements sociaux, que l'État doit parfois compenser.",
+     "real": {
+      "date": "Taux de 1,5 % au 1er février 2026, puis 1,7 % au 1er août 2026",
+      "place": "France entière",
+      "fact": "Le taux du Livret A a baissé à 1,5 % puis remonté à 1,7 %. Celui du livret d'épargne populaire est resté à 2,5 %.",
+      "figures": "Livret A : 1,7 %. LEP : 2,5 %. Plafond du LEP : 10 000 €.",
+      "sources": [
+       {
+        "label": "Info.gouv : le taux du Livret A passe à 1,7 %",
+        "url": "https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026"
+       },
+       {
+        "label": "Ministère de l'Économie : nouveaux taux du Livret A et du LEP",
+        "url": "https://www.economie.gouv.fr/actualites/epargne-reglementee-de-nouveaux-taux-pour-le-livret-et-le-lep-au-1er-fevrier-2026"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "immeuble",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "1,7 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Monter le taux à 2,5 %",
+       "label_expert": "Taux fixé au-dessus de la formule",
+       "plus": "Épargne mieux payée.",
+       "minus": "HLM plus chers à construire.",
+       "budget": -0.2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 1,
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Aides au logement social à compenser : environ 0,2 Md€ par an (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Appliquer strictement la formule",
+       "label_expert": "Application de la formule réglementaire",
+       "plus": "Règle neutre et prévisible.",
+       "minus": "Petite rémunération.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Formule"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Plafonner le taux pour aider les HLM",
+       "label_expert": "Gel du taux à 1,7 %",
+       "plus": "Plus de logements sociaux.",
+       "minus": "Épargnants perdants face aux prix.",
+       "budget": 0.1,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "immeuble",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Moins d'aides à verser au logement social : environ 0,1 Md€ par an (estimation du jeu) : le déficit baisse."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_livret_plafond",
+       "choice": "a",
+       "text": "Pour le plafond du Livret A, vous aviez choisi : Monter le plafond à 30 000 €.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_livret_plafond",
+       "choice": "b",
+       "text": "Pour le plafond du Livret A, vous aviez choisi : Le monter à 25 000 € seulement.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_livret_plafond",
+       "choice": "c",
+       "text": "Pour le plafond du Livret A, vous aviez choisi : Garder 22 950 € et emprunter autrement.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 29,
    "season": "hiver",
    "title": "Agriculture, immigration et emploi & salaires",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Affrontements autour d'une réserve d'eau agricole », « Le voisin allemand contrôle toutes ses frontières », « Plus d'heures pour les élus du personnel ? » et « Combien dépenser pour réarmer le pays ? ».",
+   "intro": "Au programme : « Affrontements autour d'une réserve d'eau agricole », « Le voisin allemand contrôle toutes ses frontières » et « Plus d'heures pour les élus du personnel ».",
+   "offer": [
+    "quotas_etudiants",
+    "regularisation_metiers_tension",
+    "fin_35_heures",
+    "interdire_licenciements_boursiers",
+    "big_bang_fiscal",
+    "regle_desendettement"
+   ],
    "events": [
     {
      "id": "v27_sainte_soline",
@@ -17999,180 +20447,24 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v36_rearmement",
-     "kind": "banal",
-     "region": "grand_est",
-     "sector": "defense",
-     "title": "Combien dépenser pour réarmer le pays ?",
-     "simple": "Avec la guerre en Europe, l'armée manque de munitions, de drones et de défense antiaérienne. Le Parlement a ajouté 36 milliards sur cinq ans ; certains veulent 50, d'autres jugent cela trop cher. Que faire ?",
-     "expert": "Actualisation de la loi de programmation militaire : +36 Md€ sur cinq ans, priorité aux munitions, à la défense sol-air et aux drones ; objectif d'effort de défense à 5 % du PIB à long terme.",
-     "context": "Plus de dépenses militaires renforcent la sécurité et l'industrie ; mais chaque milliard manque ailleurs ou creuse le déficit.",
-     "real": {
-      "date": "Loi du 16 août 2026",
-      "place": "Parlement",
-      "fact": "La loi a ajouté 36 milliards d'euros sur cinq ans aux 413 milliards prévus, pour un total de 435,7 milliards ; une commission du Sénat voulait porter l'effort à 50 milliards.",
-      "figures": "Budget de la Défense : 57,1 Md€ hors pensions.",
-      "sources": [
-       {
-        "label": "Vie publique : loi actualisant la programmation militaire",
-        "url": "https://www.vie-publique.fr/node/302742"
-       },
-       {
-        "label": "Sénat : compte rendu, effort porté de 36 à 50 milliards en commission",
-        "url": "https://www.senat.fr/cra/s20260602/s20260602_mono.html"
-       }
-      ]
-     },
-     "camera": {
-      "region": "grand_est",
-      "x": 74,
-      "y": 22,
-      "zoom": 1.8
-     },
-     "fx": [
-      {
-       "obj": "char",
-       "x": 71.8,
-       "y": 22.9,
-       "anim": "move",
-       "to": {
-        "x": 77,
-        "y": 22
-       }
-      },
-      {
-       "obj": "usine",
-       "x": 76,
-       "y": 20,
-       "anim": "smoke",
-       "delay": 0.3
-      },
-      {
-       "obj": "missile",
-       "x": 74.3,
-       "y": 24.1,
-       "anim": "rise",
-       "delay": 0.6
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Aller jusqu'à 50 milliards",
-       "label_expert": "Relèvement de l'effort supplémentaire à 50 Md€ sur cinq ans",
-       "plus": "Armée renforcée plus vite.",
-       "minus": "Lourd pour le budget.",
-       "budget": -2.8,
-       "axes": {
-        "eu": 0,
-        "soc": 1
-       },
-       "ind": {
-        "souverainete": 2,
-        "emploi": 1,
-        "services": -1
-       },
-       "fx": [
-        {
-         "obj": "char",
-         "x": 71.9,
-         "y": 23,
-         "anim": "grow"
-        }
-       ],
-       "budget_note": "14 milliards de plus sur cinq ans : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "S'en tenir aux 36 milliards votés",
-       "label_expert": "Maintien de la trajectoire votée",
-       "plus": "Effort déjà important.",
-       "minus": "Les armées réclament plus.",
-       "budget": 0,
-       "axes": {
-        "eu": 0
-       },
-       "ind": {
-        "souverainete": 1
-       },
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 76,
-         "y": 20,
-         "anim": "pulse"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Acheter européen en commun",
-       "label_expert": "Achats groupés d'armement avec les partenaires européens",
-       "plus": "Moins cher, industrie européenne.",
-       "minus": "Moins de contrôle national.",
-       "budget": 0.5,
-       "axes": {
-        "eu": 2
-       },
-       "ind": {
-        "souverainete": 0,
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "drapeau_ue",
-         "x": 75,
-         "y": 19,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Achats groupés : un peu d'économies, le déficit baisse."
-      },
-      {
-       "id": "d",
-       "label": "Ralentir la hausse",
-       "label_expert": "Étalement des crédits militaires supplémentaires",
-       "plus": "Moins de déficit.",
-       "minus": "Armée moins prête.",
-       "budget": 2,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "souverainete": -1,
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 73,
-         "y": 21,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Crédits étalés : le déficit baisse."
-      }
-     ]
     }
-   ],
-   "offer": [
-    "quotas_etudiants",
-    "regularisation_metiers_tension",
-    "fin_35_heures",
-    "interdire_licenciements_boursiers",
-    "big_bang_fiscal",
-    "cannabis_legal"
    ]
   },
   {
-   "day": 24,
+   "day": 30,
    "season": "hiver",
    "title": "Logement, europe et transports",
    "mood": "tendu",
    "weather": "neige",
-   "intro": "Au programme : « De retour de vacances, sa maison est occupée », « La France a reconnu l'État de Palestine : et maintenant ? » et « Le tunnel de l'A13 fermé neuf mois ».",
+   "intro": "Au programme : « De retour de vacances, sa maison est occupée », « La France a reconnu l'État de Palestine : et maintenant » et « Le tunnel de l'A13 fermé neuf mois ».",
+   "offer": [
+    "rsa_jeunes",
+    "alleger_succession",
+    "regle_or",
+    "taxe_billets_premium",
+    "motion_defiance_constructive",
+    "simplification_normes"
+   ],
    "events": [
     {
      "id": "v33_squat",
@@ -18660,23 +20952,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "huit_epr2",
-    "rsa_jeunes",
-    "alleger_succession",
-    "regle_or",
-    "taxe_billets_premium",
-    "motion_defiance_constructive"
    ]
   },
   {
-   "day": 25,
+   "day": 31,
    "season": "hiver",
-   "title": "Santé, numérique & services et école",
+   "title": "Santé, numérique & services et énergie",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Des « polluants éternels » dans les œufs du sud de Lyon », « Une boulangère refuse la carte sous 5 € », « Ouvrir une mine de lithium en France ? » et « Des villages ravitaillés en eau par camion ».",
+   "intro": "Au programme : « Des « polluants éternels » dans les œufs du sud de Lyon », « Une boulangère refuse la carte sous 5 € » et « Ouvrir une mine de lithium en France ».",
+   "offer": [
+    "recrutements_publics",
+    "allocation_sociale_unique",
+    "tenue_unique",
+    "cantine_bio_locale",
+    "pub_polluants",
+    "fonds_souverain"
+   ],
    "events": [
     {
      "id": "v25_pfas",
@@ -19391,23 +21683,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "recrutements_publics",
-    "allocation_sociale_unique",
-    "tenue_unique",
-    "cantine_bio_locale",
-    "pub_polluants",
-    "fonds_souverain"
    ]
   },
   {
-   "day": 26,
+   "day": 32,
    "season": "printemps",
-   "title": "Sécurité, énergie et école",
+   "title": "Sécurité et énergie",
    "mood": "tendu",
    "weather": "soleil",
    "intro": "Au programme : « Une usine chimique brûle en pleine ville », « Le nouveau réacteur normand est enfin raccordé » et « Refus d'obtempérer et rodéos filmés pour les réseaux ».",
+   "offer": [
+    "retraite_points",
+    "pass_rail",
+    "immigration_selon_chomage",
+    "privatiser_france_travail",
+    "point_indice_inflation",
+    "majorite_penale_16"
+   ],
    "events": [
     {
      "id": "v27_lubrizol",
@@ -20012,23 +22304,439 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "retraite_points",
-    "pass_rail",
-    "immigration_selon_chomage",
-    "privatiser_france_travail",
-    "point_indice_inflation",
-    "majorite_penale_16"
    ]
   },
   {
-   "day": 27,
+   "day": 33,
    "season": "printemps",
-   "title": "Immigration, défense et emploi & salaires",
+   "title": "École et santé",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Des canots surchargés quittent les plages du Nord », « Des drones inconnus survolent une base militaire », « La canicule a tué des centaines de milliers de poules » et « Sans affectation, une lycéenne attend une place ».",
+   "intro": "Au programme : « Sans affectation, une lycéenne attend une place », « Le trou de la Sécurité sociale à moitié rebouché » et « 180 000 élèves de moins : moins de professeurs ».",
+   "offer": [
+    "regulation_installation_medecins",
+    "sortie_pesticides",
+    "cessions_actifs",
+    "ir_14_tranches",
+    "tva_premiere_necessite",
+    "leasing_electrique"
+   ],
+   "events": [
+    {
+     "id": "v32_parcoursup",
+     "kind": "banal",
+     "region": "national",
+     "sector": "ecole",
+     "title": "Sans affectation, une lycéenne attend une place",
+     "simple": "Une lycéenne n'a reçu aucune proposition sur Parcoursup. Le recteur peut aujourd'hui imposer son inscription. Des sénateurs veulent supprimer ce pouvoir. Que faire ?",
+     "expert": "Proposition sénatoriale de supprimer le pouvoir du recteur d'imposer l'inscription des candidats restés sans affectation sur Parcoursup.",
+     "context": "Les universités veulent choisir leurs étudiants pour les faire réussir ; sans ce pouvoir, des jeunes risquent de rester sans formation.",
+     "real": {
+      "date": "Septembre 2026",
+      "place": "Sénat",
+      "fact": "Une commission d'enquête du Sénat recommande plus de sélection à l'université et la fin du pouvoir du recteur d'imposer une inscription.",
+      "figures": "Proposition issue d'une commission d'enquête sénatoriale.",
+      "sources": [
+       {
+        "label": "Banque des territoires : le Sénat propose une réforme de rupture des universités",
+        "url": "https://www.banquedesterritoires.fr/universites-selection-droits-dinscription-gouvernance-le-senat-propose-une-reforme-de-rupture"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 40,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "eleves",
+       "x": 52,
+       "y": 40,
+       "anim": "pulse"
+      },
+      {
+       "obj": "file_attente",
+       "x": 54,
+       "y": 41,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "panneau",
+       "x": 50,
+       "y": 39,
+       "anim": "appear",
+       "label": "En attente",
+       "delay": 0.5
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Garder le pouvoir du recteur",
+       "label_expert": "Maintien de l'affectation imposée par le recteur",
+       "plus": "Aucun bachelier laissé sans place.",
+       "minus": "Étudiants placés dans des filières non choisies.",
+       "budget": 0,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 52,
+         "y": 40,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Laisser les universités choisir",
+       "label_expert": "Suppression du pouvoir d'affectation du recteur",
+       "plus": "Universités maîtresses de leur recrutement.",
+       "minus": "Plus de jeunes sans formation.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": -1,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "cadenas",
+         "x": 52,
+         "y": 40,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Créer des places en plus dans les filières demandées",
+       "label_expert": "Ouverture de places supplémentaires dans les filières en tension",
+       "plus": "Plus de jeunes satisfaits.",
+       "minus": "Coûte au budget de l'enseignement supérieur.",
+       "budget": -0.15,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 54,
+         "y": 41,
+         "anim": "grow"
+        }
+       ],
+       "budget_note": "Places en plus : le déficit augmente un peu."
+      }
+     ]
+    },
+    {
+     "id": "n27_secu",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "sante",
+     "title": "Le trou de la Sécurité sociale à moitié rebouché ?",
+     "simple": "La Sécurité sociale perd environ 22 milliards d'euros par an. Le plan prévoit 15 milliards de mesures : médicaments moins chers, franchises, prestations gelées. Qu'en penser ?",
+     "expert": "Projet de loi de financement de la Sécurité sociale : environ 15 Md€ de mesures (9 Md€ de dépenses, 6 Md€ de recettes), objectif de dépenses d'assurance maladie fixé à 278,7 Md€, déficit ramené à 12,7 Md€.",
+     "context": "La dette de la Sécurité sociale est financée à court terme : chaque hausse des taux pèse vite sur ses comptes. Ne pas agir, c'est laisser la facture aux générations suivantes.",
+     "real": {
+      "date": "Projet de budget de la Sécurité sociale pour 2027",
+      "place": "France entière",
+      "fact": "Le gouvernement vise un déficit de 12,7 milliards d'euros contre 21,8 milliards, avec des économies sur la maladie, les retraites et la famille.",
+      "figures": "Mesures : environ 15 Md€. Maladie : 4,1 Md€ d'économies. Famille : 1,6 Md€.",
+      "sources": [
+       {
+        "label": "Sénat, l'essentiel du PLFSS 2027",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       },
+       {
+        "label": "Vidal : PLFSS, quelles mesures prévues pour 2027 ?",
+        "url": "https://www.vidal.fr/actualites/38384-plfss-quelles-mesures-prevues-pour-2027.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "hopital",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "-22 Md€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Adopter tout le plan de 15 milliards",
+       "label_expert": "Adoption du PLFSS en l'état",
+       "plus": "Déficit presque divisé par deux.",
+       "minus": "Patients et familles mis à contribution.",
+       "budget": 3,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 3 Md€ de plus que les mesures déjà comptées (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Augmenter plutôt la CSG d'un point",
+       "label_expert": "Hausse d'un point de CSG",
+       "plus": "Soins préservés.",
+       "minus": "Tous les revenus taxés.",
+       "budget": 4,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -2
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 43.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Environ 4 Md€ de recettes (estimation du jeu, hors mesures déjà comptées) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Renoncer aux économies sur les soins",
+       "label_expert": "Retrait des mesures sur l'assurance maladie",
+       "plus": "Pas de franchise en plus.",
+       "minus": "Le déficit reste à 20 milliards.",
+       "budget": -4,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "hopital",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 4 Md€ de déficit en plus : le déficit augmente."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_gel_pensions",
+       "choice": "a",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Geler au-dessus de 1 260 €.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_gel_pensions",
+       "choice": "b",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Geler seulement au-dessus de 1 500 €.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_gel_pensions",
+       "choice": "c",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Augmenter toutes les pensions comme les prix.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_ecole_postes",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "ecole",
+     "title": "180 000 élèves de moins : moins de professeurs ?",
+     "simple": "Il naît moins d'enfants : 180 000 élèves de moins à la prochaine rentrée. Suivre cette baisse supprimerait 9 600 postes de professeurs. Le budget en supprime environ 3 600. Que faire ?",
+     "expert": "Projet de budget : reprise de 3 644 emplois d'enseignants au titre de la démographie (9 600 en proportionnalité stricte), 1 588 titulaires en moins, 1 300 accompagnants d'élèves handicapés en plus.",
+     "context": "Moins d'élèves, c'est l'occasion soit d'économiser, soit d'avoir des classes plus petites, soit de mieux payer les enseignants.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "Le ministère choisit de ne pas suivre toute la baisse démographique pour réduire le nombre d'élèves par classe. Le Sénat souhaitait aller plus loin dans les suppressions.",
+      "figures": "180 000 élèves de moins. 9 600 postes en stricte proportion ; 3 644 repris.",
+      "sources": [
+       {
+        "label": "Banque des Territoires : l'Éducation nationale dans le PLF 2027",
+        "url": "https://www.banquedesterritoires.fr/leducation-nationale-preservee-par-le-projet-de-loi-de-finances-pour-2027"
+       },
+       {
+        "label": "L'Étudiant : postes d'enseignants dans le budget 2027",
+        "url": "https://www.letudiant.fr/educpros/enquetes/dans-un-contexte-de-mobilisation-de-la-jeunesse-le-gouvernement-presente-son-projet-de-loi-finances-pour-l-annee-2027.html"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "ecole",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "eleves",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "-180 000"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Suivre la démographie (9 600 postes)",
+       "label_expert": "Ajustement proportionnel des effectifs",
+       "plus": "Économie d'environ 0,5 milliard.",
+       "minus": "Classes rurales fermées.",
+       "budget": 0.3,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 0,3 Md€ de plus que le plan (6 000 postes de plus supprimés) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Garder tous les postes pour des classes plus petites",
+       "label_expert": "Maintien des effectifs enseignants",
+       "plus": "Plus d'attention par élève.",
+       "minus": "Pas d'économie.",
+       "budget": -0.2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "eleves",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,2 Md€ de plus par an : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Supprimer et mieux payer ceux qui restent",
+       "label_expert": "Redéploiement vers la revalorisation",
+       "plus": "Métier plus attractif.",
+       "minus": "Classes un peu plus chargées.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "ecole",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "season": "printemps",
+   "title": "Immigration, défense et agriculture",
+   "mood": "tendu",
+   "weather": "soleil",
+   "intro": "Au programme : « Des canots surchargés quittent les plages du Nord », « Des drones inconnus survolent une base militaire » et « La canicule a tué des centaines de milliers de poules ».",
+   "offer": [
+    "capitalisation_complement",
+    "interdire_jets_prives",
+    "part_fiscale_2e_enfant",
+    "smic_hausse",
+    "jour_ferie_travaille",
+    "succession_1m_exoneree"
+   ],
    "events": [
     {
      "id": "v29_manche",
@@ -20575,146 +23283,24 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v32_parcoursup",
-     "kind": "banal",
-     "region": "national",
-     "sector": "ecole",
-     "title": "Sans affectation, une lycéenne attend une place",
-     "simple": "Une lycéenne n'a reçu aucune proposition sur Parcoursup. Le recteur peut aujourd'hui imposer son inscription. Des sénateurs veulent supprimer ce pouvoir. Que faire ?",
-     "expert": "Proposition sénatoriale de supprimer le pouvoir du recteur d'imposer l'inscription des candidats restés sans affectation sur Parcoursup.",
-     "context": "Les universités veulent choisir leurs étudiants pour les faire réussir ; sans ce pouvoir, des jeunes risquent de rester sans formation.",
-     "real": {
-      "date": "Septembre 2026",
-      "place": "Sénat",
-      "fact": "Une commission d'enquête du Sénat recommande plus de sélection à l'université et la fin du pouvoir du recteur d'imposer une inscription.",
-      "figures": "Proposition issue d'une commission d'enquête sénatoriale.",
-      "sources": [
-       {
-        "label": "Banque des territoires : le Sénat propose une réforme de rupture des universités",
-        "url": "https://www.banquedesterritoires.fr/universites-selection-droits-dinscription-gouvernance-le-senat-propose-une-reforme-de-rupture"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 52,
-      "y": 40,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "eleves",
-       "x": 52,
-       "y": 40,
-       "anim": "pulse"
-      },
-      {
-       "obj": "file_attente",
-       "x": 54,
-       "y": 41,
-       "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "panneau",
-       "x": 50,
-       "y": 39,
-       "anim": "appear",
-       "label": "En attente",
-       "delay": 0.5
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Garder le pouvoir du recteur",
-       "label_expert": "Maintien de l'affectation imposée par le recteur",
-       "plus": "Aucun bachelier laissé sans place.",
-       "minus": "Étudiants placés dans des filières non choisies.",
-       "budget": 0,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 52,
-         "y": 40,
-         "anim": "grow"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Laisser les universités choisir",
-       "label_expert": "Suppression du pouvoir d'affectation du recteur",
-       "plus": "Universités maîtresses de leur recrutement.",
-       "minus": "Plus de jeunes sans formation.",
-       "budget": 0,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "cohesion": -1,
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "cadenas",
-         "x": 52,
-         "y": 40,
-         "anim": "pulse"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Créer des places en plus dans les filières demandées",
-       "label_expert": "Ouverture de places supplémentaires dans les filières en tension",
-       "plus": "Plus de jeunes satisfaits.",
-       "minus": "Coûte au budget de l'enseignement supérieur.",
-       "budget": -0.15,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "services": 1,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "ecole",
-         "x": 54,
-         "y": 41,
-         "anim": "grow"
-        }
-       ],
-       "budget_note": "Places en plus : le déficit augmente un peu."
-      }
-     ]
     }
-   ],
-   "offer": [
-    "capitalisation_complement",
-    "interdire_jets_prives",
-    "part_fiscale_2e_enfant",
-    "smic_hausse",
-    "jour_ferie_travaille",
-    "succession_1m_exoneree"
    ]
   },
   {
-   "day": 28,
+   "day": 35,
    "season": "printemps",
    "title": "Logement, transports et santé",
    "mood": "tendu",
    "weather": "pluie",
    "intro": "Au programme : « La Seine sort de son lit », « Incendies volontaires sur les lignes à grande vitesse » et « IVG : un droit inscrit dans la Constitution mais difficile d'accès ».",
+   "offer": [
+    "participation_detenus_frais",
+    "vols_courts_train",
+    "demi_part_veufs",
+    "renationaliser_autoroutes",
+    "interets_emprunt_deductibles",
+    "renovation_massive"
+   ],
    "events": [
     {
      "id": "v26_crue_seine",
@@ -21271,23 +23857,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "participation_detenus_frais",
-    "vols_courts_train",
-    "demi_part_veufs",
-    "renationaliser_autoroutes",
-    "interets_emprunt_deductibles",
-    "renovation_massive"
    ]
   },
   {
-   "day": 29,
+   "day": 36,
    "season": "printemps",
-   "title": "Numérique & services, agriculture et énergie",
+   "title": "Numérique & services, emploi & salaires et logement",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Une loi contre la mode à tout petit prix », « Ouvrir les boulangeries les jours fériés et le dimanche ? », « Librairies et cinémas indépendants ferment » et « Des caméras qui repèrent seules les situations à risque ».",
+   "intro": "Au programme : « Une loi contre la mode à tout petit prix », « Ouvrir les boulangeries les jours fériés et le dimanche » et « Librairies et cinémas indépendants ferment ».",
+   "offer": [
+    "sortie_marche_electricite",
+    "retraite_60",
+    "report_age_65",
+    "relance_nucleaire",
+    "reseaux_sociaux_15",
+    "referendum_initiative_citoyenne"
+   ],
    "events": [
     {
      "id": "v36_fastfashion",
@@ -21880,23 +24466,23 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "sortie_marche_electricite",
-    "retraite_60",
-    "report_age_65",
-    "relance_nucleaire",
-    "reseaux_sociaux_15",
-    "referendum_initiative_citoyenne"
    ]
   },
   {
-   "day": 30,
+   "day": 37,
    "season": "printemps",
-   "title": "Sécurité, fiscalité & budget et école",
+   "title": "Sécurité, fiscalité & budget et énergie",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Présumer légal l'usage de l'arme par les policiers ? », « Taxer les yachts et bijoux rangés dans des holdings », « Relancer les barrages hydroélectriques » et « Rejoindre les centres de retour hors d'Europe ? ».",
+   "intro": "Au programme : « Présumer légal l'usage de l'arme par les policiers », « Taxer les yachts et bijoux rangés dans des holdings » et « Relancer les barrages hydroélectriques ».",
+   "offer": [
+    "impot_fortune_financiere",
+    "taxe_hauts_patrimoines",
+    "baisse_impots_production",
+    "lutte_fraude",
+    "niches_brunes",
+    "surtaxe_grandes_entreprises"
+   ],
    "events": [
     {
      "id": "v41_legitime",
@@ -22473,30 +25059,458 @@ const GAME = {
       }
      ]
     }
-   ],
-   "offer": [
-    "impot_fortune_financiere",
-    "taxe_hauts_patrimoines",
-    "baisse_impots_production",
-    "lutte_fraude",
-    "niches_brunes",
-    "surtaxe_grandes_entreprises"
    ]
   },
   {
-   "day": 31,
+   "day": 38,
+   "season": "printemps",
+   "title": "Emploi & salaires et retraites",
+   "mood": "tendu",
+   "weather": "soleil",
+   "intro": "Au programme : « Payer ses pâtes avec un titre-restaurant », « La France entre en récession » et « L'avantage fiscal des retraités plafonné ».",
+   "offer": [
+    "contribution_ue",
+    "pfu_bareme",
+    "plafond_heritage",
+    "secu_100",
+    "annulation_dette_bce",
+    "semaine_4_jours"
+   ],
+   "events": [
+    {
+     "id": "v33_titres",
+     "kind": "banal",
+     "region": "national",
+     "sector": "salaires",
+     "title": "Payer ses pâtes avec un titre-restaurant",
+     "simple": "Des millions de salariés utilisent leurs titres-restaurant pour faire les courses au supermarché. Les restaurateurs y perdent des clients. Faut-il garder cette possibilité pour de bon ?",
+     "expert": "Pérennisation de l'usage des titres-restaurant pour tous les produits alimentaires en supermarché, dématérialisation et usage le dimanche.",
+     "context": "Pour les salariés, c'est du pouvoir d'achat ; pour les restaurants, une perte de clientèle. Ces titres bénéficient d'avantages fiscaux.",
+     "real": {
+      "date": "Octobre 2026",
+      "place": "Assemblée nationale",
+      "fact": "Les députés ont adopté à l'unanimité un texte pérennisant l'usage des titres-restaurant pour les courses alimentaires, avec dématérialisation.",
+      "figures": "Plus de cinq millions de salariés utilisent des titres-restaurant.",
+      "sources": [
+       {
+        "label": "Journal de l'économie : pérennisation des titres-restaurant en supermarché",
+        "url": "https://www.journaldeleconomie.fr/?p=49784"
+       },
+       {
+        "label": "Europe 1 : la réforme des titres-restaurant",
+        "url": "https://www.europe1.fr/node/761104"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "supermarche",
+       "x": 52,
+       "y": 45,
+       "anim": "pulse"
+      },
+      {
+       "obj": "commerce",
+       "x": 55.4,
+       "y": 44.4,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "pieces",
+       "x": 53,
+       "y": 46,
+       "anim": "flow",
+       "to": {
+        "x": 49.5,
+        "y": 42.5
+       },
+       "delay": 0.5
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Garder les courses au supermarché pour de bon",
+       "label_expert": "Pérennisation de l'usage des titres pour toutes les courses",
+       "plus": "Pouvoir d'achat préservé.",
+       "minus": "Les restaurateurs perdent des clients.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "supermarche",
+         "x": 52,
+         "y": 45,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Revenir aux seuls repas au restaurant",
+       "label_expert": "Retour à l'usage limité aux repas prêts à consommer",
+       "plus": "Soutient les restaurants.",
+       "minus": "Moins de liberté pour les salariés.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "commerce",
+         "x": 55,
+         "y": 44,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Deux plafonds : un pour les courses, un pour le resto",
+       "label_expert": "Double plafond d'utilisation entre courses et restauration",
+       "plus": "Compromis entre les deux camps.",
+       "minus": "Système plus compliqué à comprendre.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "pouvoir_achat": 0,
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 54,
+         "y": 43,
+         "anim": "appear",
+         "label": "2 plafonds"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_recession",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "salaires",
+     "title": "La France entre en récession",
+     "simple": "La production recule deux trimestres de suite : c'est une récession. Moins d'activité, c'est moins d'impôts qui rentrent et plus de chômage. Relancer coûte cher, quand la dette est déjà haute. Que faire ?",
+     "expert": "Recul du PIB de 0,2 % au troisième trimestre après un deuxième trimestre négatif (récession technique) ; les recettes fiscales ralentissent, le déficit risque de dépasser l'objectif.",
+     "context": "En récession, couper trop vite les dépenses peut aggraver la crise ; dépenser plus peut inquiéter les prêteurs. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
+     "real": {
+      "date": "Chiffres de l'Insee publiés le 27 novembre 2026",
+      "place": "France entière",
+      "fact": "L'Insee a révisé le troisième trimestre à -0,2 %, confirmant la récession. Le même jour, une agence de notation a placé la France sous perspective négative.",
+      "figures": "PIB : -0,2 % au troisième trimestre. Croissance prévue : 0,5 % sur l'année.",
+      "sources": [
+       {
+        "label": "L'Économie Matin : S&P maintient le A+, la France en récession technique",
+        "url": "https://www.economiematin.fr/?p=245075"
+       },
+       {
+        "label": "Moneyvox : S&P maintient la note de la France mais menace de la dégrader",
+        "url": "https://www.moneyvox.fr/credit/actualites/111473/dette-de-la-france-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "usine_fermee",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "fleche",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "-0,2 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Plan de relance de 10 milliards",
+       "label_expert": "Relance budgétaire de 0,3 point de PIB",
+       "plus": "Emplois et entreprises soutenus.",
+       "minus": "Dette et taux en hausse.",
+       "budget": -10,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "emploi": 2,
+        "pouvoir_achat": 1
+       },
+       "followup": "Les prêteurs exigent plus d'intérêts : une partie de la relance est mangée par la charge de la dette.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1
+       },
+       "followup_budget": -1.5,
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 10 Md€ de déficit en plus : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Aider seulement les secteurs en difficulté",
+       "label_expert": "Soutien ciblé (chômage partiel, prêts)",
+       "plus": "Coût limité.",
+       "minus": "Effet plus faible.",
+       "budget": -2,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 2 Md€ par an : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Garder le cap des économies",
+       "label_expert": "Maintien de la consolidation",
+       "plus": "Crédibilité auprès des prêteurs.",
+       "minus": "Chômage en hausse.",
+       "budget": 1,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "emploi": -2
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 54,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Économies maintenues malgré la crise : environ 1 Md€ (estimation du jeu), le déficit baisse."
+      }
+     ]
+    },
+    {
+     "id": "n27_abattement",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "retraites",
+     "title": "L'avantage fiscal des retraités plafonné ?",
+     "simple": "Les retraités déduisent 10 % de leur pension de leurs revenus imposables. Cet avantage coûte 5,6 milliards par an. Le budget voulait le limiter à 3 000 € par foyer, mais l'Assemblée a refusé. Que décider ?",
+     "expert": "Abattement de 10 % sur les pensions pour frais professionnels, alors que les retraités n'en ont plus ; plafond actuel d'environ 4 500 € par foyer, que le projet voulait ramener à 3 000 €.",
+     "context": "Cet avantage profite surtout aux retraités aisés, qui paient l'impôt sur le revenu. Le supprimer rapporte, mais touche aussi des retraités moyens.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "La baisse du plafond de l'abattement des retraités de 4 500 € à 3 000 € a été rejetée à l'Assemblée nationale en première lecture.",
+      "figures": "Coût de l'abattement : environ 5,6 Md€ par an.",
+      "sources": [
+       {
+        "label": "Moneyvox : le top 7 des niches de l'impôt sur le revenu en 2027 (abattement des retraités)",
+        "url": "https://www.moneyvox.fr/impot/actualites/110670/impot-sur-le-revenu-le-top-7-des-niches-fiscales-les-plus-couteuses-pour-etat-en-2027"
+       },
+       {
+        "label": "La finance pour tous : le budget 2027 sous haute tension",
+        "url": "https://www.lafinancepourtous.com/2026/10/08/projet-de-loi-de-finances-le-budget-2027-sous-haute-tension/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "10 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Plafonner à 3 000 €",
+       "label_expert": "Abaissement du plafond de l'abattement",
+       "plus": "Vise les plus aisés.",
+       "minus": "Retraités moyens touchés.",
+       "budget": 1,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 1 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Remplacer par 1 000 € pour tous",
+       "label_expert": "Abattement forfaitaire de 1 000 € par retraité",
+       "plus": "Plus juste pour les petites pensions.",
+       "minus": "Hausse d'impôt pour beaucoup.",
+       "budget": 2,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1,
+        "pouvoir_achat": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 50,
+         "y": 39.5,
+         "anim": "appear",
+         "label": "1 000 €"
+        }
+       ],
+       "budget_note": "Environ 2 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Garder l'avantage",
+       "label_expert": "Maintien de l'abattement actuel de 10 %",
+       "plus": "Pas d'impôt en plus.",
+       "minus": "Aucune économie.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {},
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_niches",
+       "choice": "a",
+       "text": "Pour les niches fiscales, vous aviez choisi : Raboter toutes les niches de 10 %.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_niches",
+       "choice": "b",
+       "text": "Pour les niches fiscales, vous aviez choisi : Réduire de moitié le crédit d'impôt recherche.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_niches",
+       "choice": "c",
+       "text": "Pour les niches fiscales, vous aviez choisi : Plafonner le crédit pour l'emploi à domicile.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_niches",
+       "choice": "d",
+       "text": "Pour les niches fiscales, vous aviez choisi : Ne pas toucher aux niches.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 39,
    "season": "printemps",
    "title": "Défense, emploi & salaires et santé",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « Pas assez d'avions de chasse pour nos armées ? », « Une taxe de quelques euros sur les petits colis », « Rupture de stock à la pharmacie du village » et « Payer ses pâtes avec un titre-restaurant ».",
+   "intro": "Au programme : « Pas assez d'avions de chasse pour nos armées », « Une taxe de quelques euros sur les petits colis » et « Rupture de stock à la pharmacie du village ».",
    "offer": [
     "plafonner_allegements",
     "peines_planchers",
     "regulation_installation_medecins",
-    "semaine_4_jours",
     "service_militaire",
-    "abroger_reformes_chomage"
+    "abroger_reformes_chomage",
+    "csg_progressive"
    ],
    "events": [
     {
@@ -22917,140 +25931,11 @@ const GAME = {
        ]
       }
      ]
-    },
-    {
-     "id": "v33_titres",
-     "kind": "banal",
-     "region": "national",
-     "sector": "salaires",
-     "title": "Payer ses pâtes avec un titre-restaurant",
-     "simple": "Des millions de salariés utilisent leurs titres-restaurant pour faire les courses au supermarché. Les restaurateurs y perdent des clients. Faut-il garder cette possibilité pour de bon ?",
-     "expert": "Pérennisation de l'usage des titres-restaurant pour tous les produits alimentaires en supermarché, dématérialisation et usage le dimanche.",
-     "context": "Pour les salariés, c'est du pouvoir d'achat ; pour les restaurants, une perte de clientèle. Ces titres bénéficient d'avantages fiscaux.",
-     "real": {
-      "date": "Octobre 2026",
-      "place": "Assemblée nationale",
-      "fact": "Les députés ont adopté à l'unanimité un texte pérennisant l'usage des titres-restaurant pour les courses alimentaires, avec dématérialisation.",
-      "figures": "Plus de cinq millions de salariés utilisent des titres-restaurant.",
-      "sources": [
-       {
-        "label": "Journal de l'économie : pérennisation des titres-restaurant en supermarché",
-        "url": "https://www.journaldeleconomie.fr/?p=49784"
-       },
-       {
-        "label": "Europe 1 : la réforme des titres-restaurant",
-        "url": "https://www.europe1.fr/node/761104"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 52,
-      "y": 45,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "supermarche",
-       "x": 52,
-       "y": 45,
-       "anim": "pulse"
-      },
-      {
-       "obj": "commerce",
-       "x": 55.4,
-       "y": 44.4,
-       "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "pieces",
-       "x": 53,
-       "y": 46,
-       "anim": "flow",
-       "to": {
-        "x": 49.5,
-        "y": 42.5
-       },
-       "delay": 0.5
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Garder les courses au supermarché pour de bon",
-       "label_expert": "Pérennisation de l'usage des titres pour toutes les courses",
-       "plus": "Pouvoir d'achat préservé.",
-       "minus": "Les restaurateurs perdent des clients.",
-       "budget": 0,
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "pouvoir_achat": 1
-       },
-       "fx": [
-        {
-         "obj": "supermarche",
-         "x": 52,
-         "y": 45,
-         "anim": "grow"
-        }
-       ]
-      },
-      {
-       "id": "b",
-       "label": "Revenir aux seuls repas au restaurant",
-       "label_expert": "Retour à l'usage limité aux repas prêts à consommer",
-       "plus": "Soutient les restaurants.",
-       "minus": "Moins de liberté pour les salariés.",
-       "budget": 0,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "pouvoir_achat": -1,
-        "emploi": 1
-       },
-       "fx": [
-        {
-         "obj": "commerce",
-         "x": 55,
-         "y": 44,
-         "anim": "grow"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Deux plafonds : un pour les courses, un pour le resto",
-       "label_expert": "Double plafond d'utilisation entre courses et restauration",
-       "plus": "Compromis entre les deux camps.",
-       "minus": "Système plus compliqué à comprendre.",
-       "budget": 0,
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "pouvoir_achat": 0,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "etiquette",
-         "x": 54,
-         "y": 43,
-         "anim": "appear",
-         "label": "2 plafonds"
-        }
-       ]
-      }
-     ]
     }
    ]
   },
   {
-   "day": 32,
+   "day": 40,
    "season": "printemps",
    "title": "Europe, énergie et transports",
    "mood": "tendu",
@@ -23742,12 +26627,12 @@ const GAME = {
    ]
   },
   {
-   "day": 33,
+   "day": 41,
    "season": "printemps",
    "title": "Agriculture, numérique & services et transports",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Les vins de Bordeaux taxés à 15 % aux États-Unis », « Des pirates paralysent un hôpital et demandent une rançon », « Des mois d'attente pour passer le permis » et « Les voitures de fonction coûtent plus cher ».",
+   "intro": "Au programme : « Les vins de Bordeaux taxés à 15 % aux États-Unis », « Des pirates paralysent un hôpital et demandent une rançon » et « Des mois d'attente pour passer le permis ».",
    "offer": [
     "huit_epr2",
     "sortie_pesticides",
@@ -24451,9 +27336,9 @@ const GAME = {
    ]
   },
   {
-   "day": 34,
+   "day": 42,
    "season": "printemps",
-   "title": "Logement, fiscalité & budget et emploi & salaires",
+   "title": "Logement, fiscalité & budget et énergie",
    "mood": "tendu",
    "weather": "pluie",
    "intro": "Au programme : « Une famille expulsée pour loyers impayés », « Fraudes aux aides à la rénovation et à la formation » et « L'Espagne et le Portugal plongés dans le noir ».",
@@ -24978,12 +27863,469 @@ const GAME = {
    ]
   },
   {
-   "day": 35,
+   "day": 43,
    "season": "printemps",
-   "title": "Santé, emploi & salaires et énergie",
+   "title": "Sécurité, retraites et santé",
+   "mood": "tendu",
+   "weather": "pluie",
+   "intro": "Au programme : « Deux ans d'attente pour être jugé aux prud'hommes », « Retraites : la réforme suspendue, et après » et « Les arrêts maladie coûtent un milliard de plus chaque année ».",
+   "offer": [
+    "tva_sociale",
+    "supprimer_ame",
+    "tranche_60",
+    "electricite_prix_coutant",
+    "encadrement_loyers",
+    "plan_economies_200"
+   ],
+   "events": [
+    {
+     "id": "v41_prudhommes",
+     "kind": "banal",
+     "region": "ile_de_france",
+     "sector": "securite",
+     "title": "Deux ans d'attente pour être jugé aux prud'hommes",
+     "simple": "Un salarié licencié peut attendre deux ans un jugement aux prud'hommes, cinq ans avec l'appel. La justice manque de greffiers et de juges. Que faire ?",
+     "expert": "Engorgement des juridictions civiles et prud'homales : délais de jugement excessifs, manque de greffiers, recours à la médiation et au numérique.",
+     "context": "Recruter coûte ; simplifier les procédures peut réduire les droits des justiciables.",
+     "real": {
+      "date": "Plan d'action de la Chancellerie, circulaire du 31 décembre 2025",
+      "place": "Créteil et Île-de-France",
+      "fact": "Au conseil de prud'hommes de Créteil, une affaire prend environ deux ans en première instance et jusqu'à cinq ans avec l'appel.",
+      "figures": "Environ 100 000 affaires par an pour 211 conseils de prud'hommes.",
+      "sources": [
+       {
+        "label": "Assemblée nationale : question sur les délais aux prud'hommes",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-10575QE.htm"
+       },
+       {
+        "label": "Ministère de la Justice : circulaire sur les délais prud'homaux",
+        "url": "https://www.justice.gouv.fr/node/19467"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 52,
+      "y": 24,
+      "zoom": 2
+     },
+     "fx": [
+      {
+       "obj": "tribunal",
+       "x": 52,
+       "y": 24,
+       "anim": "pulse"
+      },
+      {
+       "obj": "file_attente",
+       "x": 55,
+       "y": 25.5,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "personnage",
+       "x": 49,
+       "y": 25,
+       "anim": "pulse",
+       "delay": 0.6
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Recruter greffiers et juges",
+       "label_expert": "Recrutement massif de greffiers et de magistrats",
+       "plus": "Délais réduits.",
+       "minus": "Coût durable.",
+       "budget": -0.3,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 2
+       },
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 50,
+         "y": 22.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Médiation obligatoire avant le procès",
+       "label_expert": "Tentative de médiation préalable obligatoire",
+       "plus": "Désengorge vite.",
+       "minus": "Pression sur les salariés.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 52,
+         "y": 22.5,
+         "anim": "appear",
+         "label": "Médiation"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Audiences et dossiers numériques",
+       "label_expert": "Dématérialisation des procédures judiciaires",
+       "plus": "Gain de temps.",
+       "minus": "Fracture numérique.",
+       "budget": -0.1,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "antenne",
+         "x": 54,
+         "y": 22.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Coût d'environ 0.1 Md€ par an : le déficit augmente."
+      }
+     ]
+    },
+    {
+     "id": "n27_retraites_suspension",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "retraites",
+     "title": "Retraites : la réforme suspendue, et après ?",
+     "simple": "Le recul de l'âge de départ à 64 ans est suspendu jusqu'après la présidentielle. Cela coûte 1,4 milliard l'an prochain, et environ 10 milliards par an si c'était définitif. Que faire ?",
+     "expert": "Suspension de la réforme précédente jusqu'après la présidentielle (âge légal et durée de cotisation) ; coût brut de 1,4 Md€ l'an prochain pour la branche vieillesse, une dizaine de milliards par an en régime de croisière.",
+     "context": "Les retraites pèsent environ 14 % de la richesse produite. Partir plus tard rapporte, mais pèse sur ceux qui ont commencé tôt ou dont le métier est pénible.",
+     "real": {
+      "date": "Loi de financement de la Sécurité sociale pour 2026",
+      "place": "France entière",
+      "fact": "La suspension a été votée pour apaiser la crise politique. Le Sénat a proposé de l'annuler pour économiser 0,6 milliard d'euros.",
+      "figures": "Coût : 1,4 Md€ l'an prochain ; environ 10 Md€ par an si la suspension devenait définitive.",
+      "sources": [
+       {
+        "label": "La finance pour tous : suspension de la réforme des retraites de 2023",
+        "url": "https://www.lafinancepourtous.com/2025/10/16/retraites-suspension-de-la-reforme-des-retraites-de-2023/"
+       },
+       {
+        "label": "Sénat, rapport sur le PLFSS 2026 : coût d'une suspension pérenne",
+        "url": "https://www.senat.fr/rap/l25-131-1/l25-131-11.pdf"
+       },
+       {
+        "label": "Sénat, l'essentiel du PLFSS 2027",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "manifestants",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "personnage",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "64 ans ?"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Reprendre la réforme comme prévu",
+       "label_expert": "Fin de la suspension",
+       "plus": "Comptes des retraites améliorés.",
+       "minus": "Colère sociale.",
+       "budget": 1.4,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "cohesion": -2,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 1,4 Md€ par an au début, davantage ensuite : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Abroger définitivement la réforme",
+       "label_expert": "Retour à 62 ans",
+       "plus": "Départ plus tôt pour tous.",
+       "minus": "Jusqu'à 10 milliards par an.",
+       "budget": -5,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "cohesion": 2,
+        "emploi": -1
+       },
+       "followup": "Les agences de notation jugent la trajectoire des retraites intenable : les taux de la France montent.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1
+       },
+       "followup_budget": -1,
+       "fx": [
+        {
+         "obj": "personnage",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 5 Md€ par an en moyenne, puis 10 Md€ (estimation du Sénat) : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Prolonger la suspension et négocier",
+       "label_expert": "Conférence sociale sur les retraites",
+       "plus": "Temps pour un compromis.",
+       "minus": "Incertitude prolongée.",
+       "budget": -1.4,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 50,
+         "y": 39.5,
+         "anim": "appear",
+         "label": "Négocier"
+        }
+       ],
+       "budget_note": "Environ 1,4 Md€ par an : le déficit augmente."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_gel_pensions",
+       "choice": "a",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Geler au-dessus de 1 260 €.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_gel_pensions",
+       "choice": "b",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Geler seulement au-dessus de 1 500 €.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_gel_pensions",
+       "choice": "c",
+       "text": "Pour les pensions au-dessus de 1 260 €, vous aviez choisi : Augmenter toutes les pensions comme les prix.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    },
+    {
+     "id": "n27_arrets_maladie",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "sante",
+     "title": "Les arrêts maladie coûtent un milliard de plus chaque année",
+     "simple": "La durée moyenne des arrêts de travail a augmenté de 30 jours en dix ans. La dépense progresse d'un milliard par an. Le gouvernement veut économiser 2 milliards. Comment ?",
+     "expert": "Indemnités journalières : limitation de la durée des prescriptions, alignement de la CSG sur celle des salaires (9,2 %), imposition partielle de certaines indemnités, négociation avec les partenaires sociaux.",
+     "context": "Certains arrêts sont abusifs, mais beaucoup reflètent des métiers usants, le vieillissement des salariés et le manque de médecins. Couper trop fort peut pénaliser de vrais malades.",
+     "real": {
+      "date": "Projet de budget de la Sécurité sociale pour 2027",
+      "place": "France entière",
+      "fact": "Le gouvernement vise 2 milliards d'euros d'économies sur les arrêts de travail, dont 1 milliard à négocier avec les syndicats et le patronat.",
+      "figures": "+30 jours de durée moyenne en dix ans ; +1 Md€ de dépense par an.",
+      "sources": [
+       {
+        "label": "LCP : arrêts maladie, comment le gouvernement veut faire 2 milliards d'euros d'économies",
+        "url": "https://lcp.fr/actualites/arrets-maladie-comment-le-gouvernement-veut-faire-2-milliards-d-euros-d-economies-en"
+       },
+       {
+        "label": "Sénat, l'essentiel du PLFSS 2027",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "cabinet_medical",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "+1 Md€/an"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Trois jours sans indemnité pour tous",
+       "label_expert": "Jours de carence non compensés généralisés",
+       "plus": "Moins d'arrêts courts.",
+       "minus": "Malades modestes pénalisés.",
+       "budget": 1.5,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 1,5 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Contrôler mieux et lutter contre la fraude",
+       "label_expert": "Contrôles ciblés des arrêts et des plateformes",
+       "plus": "Vise les abus.",
+       "minus": "Gain incertain.",
+       "budget": 0.5,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "loupe",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,5 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Agir sur les causes : prévention au travail",
+       "label_expert": "Plan de prévention de l'usure professionnelle",
+       "plus": "Moins de malades à terme.",
+       "minus": "Coûte avant de rapporter.",
+       "budget": -0.3,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 1,
+        "emploi": 1
+       },
+       "fx": [
+        {
+         "obj": "cabinet_medical",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 0,3 Md€ par an au début : le déficit augmente."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_secu",
+       "choice": "a",
+       "text": "Pour le déficit de la Sécurité sociale, vous aviez choisi : Adopter tout le plan de 15 milliards.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_secu",
+       "choice": "b",
+       "text": "Pour le déficit de la Sécurité sociale, vous aviez choisi : Augmenter plutôt la CSG d'un point.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_secu",
+       "choice": "c",
+       "text": "Pour le déficit de la Sécurité sociale, vous aviez choisi : Renoncer aux économies sur les soins.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 44,
+   "season": "printemps",
+   "title": "Santé, emploi & salaires et école",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Un pesticide interdit a contaminé les Antilles », « Des barrages contre le prix des courses », « Des étudiants font la queue pour manger » et « Deux ans d'attente pour être jugé aux prud'hommes ».",
+   "intro": "Au programme : « Un pesticide interdit a contaminé les Antilles », « Des barrages contre le prix des courses » et « Des étudiants font la queue pour manger ».",
    "offer": [
     "secu_100",
     "fin_35_heures",
@@ -25659,139 +29001,13 @@ const GAME = {
        "budget_note": "Droits d'inscription plus élevés (estimation du jeu, non vérifiée) : recette, le déficit baisse."
       }
      ]
-    },
-    {
-     "id": "v41_prudhommes",
-     "kind": "banal",
-     "region": "ile_de_france",
-     "sector": "securite",
-     "title": "Deux ans d'attente pour être jugé aux prud'hommes",
-     "simple": "Un salarié licencié peut attendre deux ans un jugement aux prud'hommes, cinq ans avec l'appel. La justice manque de greffiers et de juges. Que faire ?",
-     "expert": "Engorgement des juridictions civiles et prud'homales : délais de jugement excessifs, manque de greffiers, recours à la médiation et au numérique.",
-     "context": "Recruter coûte ; simplifier les procédures peut réduire les droits des justiciables.",
-     "real": {
-      "date": "Plan d'action de la Chancellerie, circulaire du 31 décembre 2025",
-      "place": "Créteil et Île-de-France",
-      "fact": "Au conseil de prud'hommes de Créteil, une affaire prend environ deux ans en première instance et jusqu'à cinq ans avec l'appel.",
-      "figures": "Environ 100 000 affaires par an pour 211 conseils de prud'hommes.",
-      "sources": [
-       {
-        "label": "Assemblée nationale : question sur les délais aux prud'hommes",
-        "url": "https://questions.assemblee-nationale.fr/q17/17-10575QE.htm"
-       },
-       {
-        "label": "Ministère de la Justice : circulaire sur les délais prud'homaux",
-        "url": "https://www.justice.gouv.fr/node/19467"
-       }
-      ]
-     },
-     "camera": {
-      "region": "ile_de_france",
-      "x": 52,
-      "y": 24,
-      "zoom": 2
-     },
-     "fx": [
-      {
-       "obj": "tribunal",
-       "x": 52,
-       "y": 24,
-       "anim": "pulse"
-      },
-      {
-       "obj": "file_attente",
-       "x": 55,
-       "y": 25.5,
-       "anim": "pulse",
-       "delay": 0.3
-      },
-      {
-       "obj": "personnage",
-       "x": 49,
-       "y": 25,
-       "anim": "pulse",
-       "delay": 0.6
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Recruter greffiers et juges",
-       "label_expert": "Recrutement massif de greffiers et de magistrats",
-       "plus": "Délais réduits.",
-       "minus": "Coût durable.",
-       "budget": -0.3,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "services": 2
-       },
-       "fx": [
-        {
-         "obj": "personnage",
-         "x": 50,
-         "y": 22.5,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "Médiation obligatoire avant le procès",
-       "label_expert": "Tentative de médiation préalable obligatoire",
-       "plus": "Désengorge vite.",
-       "minus": "Pression sur les salariés.",
-       "budget": 0,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "services": 1,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "bulle",
-         "x": 52,
-         "y": 22.5,
-         "anim": "appear",
-         "label": "Médiation"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Audiences et dossiers numériques",
-       "label_expert": "Dématérialisation des procédures judiciaires",
-       "plus": "Gain de temps.",
-       "minus": "Fracture numérique.",
-       "budget": -0.1,
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "antenne",
-         "x": 54,
-         "y": 22.5,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Coût d'environ 0.1 Md€ par an : le déficit augmente."
-      }
-     ]
     }
    ]
   },
   {
-   "day": 36,
+   "day": 45,
    "season": "printemps",
-   "title": "Énergie, numérique & services et agriculture",
+   "title": "Énergie, numérique & services et école",
    "mood": "tendu",
    "weather": "soleil",
    "intro": "Au programme : « Le grand froid fait exploser la consommation d'électricité », « Payer sans passer par des entreprises américaines » et « Les téléphones rangés dans des casiers au collège ».",
@@ -26407,7 +29623,7 @@ const GAME = {
    ]
   },
   {
-   "day": 37,
+   "day": 46,
    "season": "ete",
    "title": "Transports, santé et agriculture",
    "mood": "tendu",
@@ -27299,7 +30515,7 @@ const GAME = {
    ]
   },
   {
-   "day": 38,
+   "day": 47,
    "season": "ete",
    "title": "Fiscalité & budget, santé et emploi & salaires",
    "mood": "tendu",
@@ -27731,12 +30947,435 @@ const GAME = {
    ]
   },
   {
-   "day": 39,
+   "day": 48,
    "season": "ete",
-   "title": "Sécurité, emploi & salaires et santé",
+   "title": "Santé, logement et fiscalité & budget",
+   "mood": "tendu",
+   "weather": "vent",
+   "intro": "Au programme : « Les sodas plus chers à cause de la taxe sucre », « Communes et départements doivent participer à l'effort » et « La dette qui se nourrit d'elle-même ».",
+   "offer": [
+    "investissements_verts_hors_deficit",
+    "cotisation_revenus_financiers",
+    "bombardiers_eau",
+    "avantages_nature_cotisations",
+    "privatiser_audiovisuel",
+    "temps_travail_fonction_publique"
+   ],
+   "events": [
+    {
+     "id": "v38_sodas",
+     "kind": "banal",
+     "region": "national",
+     "sector": "sante",
+     "title": "Les sodas plus chers à cause de la taxe sucre",
+     "simple": "La taxe sur les boissons sucrées a augmenté : les sodas coûtent plus cher en rayon. Bonne mesure de santé ou impôt de plus ?",
+     "expert": "Relèvement de la taxe sur les boissons sucrées, répercutée sur les prix des sodas en grande surface.",
+     "context": "Moins de sucre, c'est moins d'obésité et de diabète ; mais la taxe pèse sur les petits budgets et les industriels réduisent parfois juste les quantités.",
+     "real": {
+      "date": "2025",
+      "place": "Supermarchés de toute la France",
+      "fact": "La hausse de la taxe sur les boissons sucrées a entraîné une hausse sensible des prix des sodas en rayon.",
+      "figures": "Hausse des prix nettement supérieure à l'inflation alimentaire moyenne.",
+      "sources": [
+       {
+        "label": "LSA : la taxe sur les boissons sucrées fait monter les prix",
+        "url": "https://www.lsa-conso.fr/cafe-chocolat-ces-produits-qui-tirent-les-prix-de-l-alimentaire-a-la-hausse-en-aout-barometre-exclusif,461848"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "supermarche",
+       "x": 52,
+       "y": 45,
+       "anim": "pulse"
+      },
+      {
+       "obj": "etiquette",
+       "x": 54.2,
+       "y": 42.4,
+       "anim": "appear",
+       "label": "Soda +",
+       "delay": 0.3
+      },
+      {
+       "obj": "personnage",
+       "x": 50,
+       "y": 46,
+       "anim": "appear",
+       "delay": 0.5
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Augmenter encore la taxe",
+       "label_expert": "Nouveau relèvement de la taxe sur les boissons sucrées",
+       "plus": "Moins de sucre consommé.",
+       "minus": "Pèse sur les petits budgets.",
+       "budget": 0.2,
+       "axes": {
+        "soc": 1,
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": -1,
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 54.1,
+         "y": 42.7,
+         "anim": "grow",
+         "label": "Soda +"
+        }
+       ],
+       "budget_note": "Taxe en plus : recettes, le déficit baisse un peu."
+      },
+      {
+       "id": "b",
+       "label": "Garder la taxe telle quelle",
+       "label_expert": "Maintien du niveau actuel de la taxe",
+       "plus": "Stabilité pour tous.",
+       "minus": "Effet santé limité.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "cohesion": 0,
+        "services": 0
+       },
+       "fx": [
+        {
+         "obj": "supermarche",
+         "x": 52,
+         "y": 45,
+         "anim": "blink"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Supprimer la taxe, miser sur l'éducation",
+       "label_expert": "Suppression de la taxe et campagnes d'éducation nutritionnelle",
+       "plus": "Prix plus bas en rayon.",
+       "minus": "Moins de recettes, effet santé incertain.",
+       "budget": -0.3,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 52,
+         "y": 45,
+         "anim": "flow",
+         "to": {
+          "x": 47.5,
+          "y": 47.2
+         }
+        }
+       ],
+       "budget_note": "Recette supprimée : le déficit augmente."
+      }
+     ]
+    },
+    {
+     "id": "n27_collectivites",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "logement",
+     "title": "Communes et départements doivent participer à l'effort",
+     "simple": "L'État demande 2,5 milliards d'euros d'effort aux communes, intercommunalités et départements. Les maires craignent de devoir fermer des services ou augmenter les impôts locaux. Que décider ?",
+     "expert": "Contribution progressive de 2,5 Md€ de certaines collectivités au redressement des comptes publics ; leurs ressources augmenteraient tout de même de 5 Md€ (+1,7 %).",
+     "context": "Les collectivités financent écoles, routes, aides sociales et transports. Elles n'ont pas le droit d'emprunter pour leurs dépenses courantes, mais leurs dépenses comptent dans le déficit public.",
+     "real": {
+      "date": "Projet de loi de finances pour 2027",
+      "place": "France entière",
+      "fact": "Le gouvernement demande une contribution progressive de 2,5 milliards d'euros à une partie des collectivités.",
+      "figures": "Effort : 2,5 Md€. Ressources des collectivités : +5 Md€ (+1,7 %).",
+      "sources": [
+       {
+        "label": "La finance pour tous : le budget 2027 sous haute tension",
+        "url": "https://www.lafinancepourtous.com/2026/10/08/projet-de-loi-de-finances-le-budget-2027-sous-haute-tension/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "mairie",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "2,5 Md€"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Doubler l'effort à 5 milliards",
+       "label_expert": "Contribution portée à 5 Md€",
+       "plus": "Déficit public réduit.",
+       "minus": "Services locaux coupés.",
+       "budget": 2.5,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -2
+       },
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 50,
+         "y": 43.5,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Environ 2,5 Md€ de plus par an : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Garder 2,5 milliards",
+       "label_expert": "Maintien de la contribution à 2,5 Md€",
+       "plus": "Effort partagé.",
+       "minus": "Maires mécontents.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "mairie",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Supprimer cet effort",
+       "label_expert": "Retrait de la contribution",
+       "plus": "Services locaux préservés.",
+       "minus": "2,5 milliards à trouver ailleurs.",
+       "budget": -2.5,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Non"
+        }
+       ],
+       "budget_note": "Environ 2,5 Md€ de déficit en plus par an : le déficit augmente."
+      }
+     ]
+    },
+    {
+     "id": "n27_boule_neige",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "La dette qui se nourrit d'elle-même",
+     "simple": "Quand les intérêts sont plus élevés que la croissance, la dette grossit toute seule, même sans nouvelle dépense : c'est l'« effet boule de neige ». La France y entre. Que faire pour l'arrêter ?",
+     "expert": "Écart entre taux d'intérêt apparent et croissance nominale devenu défavorable ; pour stabiliser la dette, il faut un solde primaire (hors intérêts) proche de l'équilibre, alors que la France est en déficit primaire.",
+     "context": "Un pays très endetté devient fragile face aux chocs : une crise ou une hausse brutale des taux peut l'obliger à des coupes massives, comme la Grèce il y a quinze ans. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
+     "real": {
+      "date": "Rapport du Sénat sur le budget 2026 ; projet de budget pour 2027",
+      "place": "France entière",
+      "fact": "Le Sénat constate que la dette se nourrit d'elle-même : une part croissante des nouveaux emprunts sert à payer les intérêts des anciens. La dette atteindrait près de 122 % de la richesse produite.",
+      "figures": "Dette : 121,7 % du PIB prévue. Intérêts : environ 91 Md€ par an.",
+      "sources": [
+       {
+        "label": "Sénat, PLF 2026 : la dette se nourrit d'elle-même",
+        "url": "https://www.senat.fr/fileadmin/cru-1762483659/Commissions/Finances/2024-2025/Actualites/Rapport_provisoire_PLF_2026_Tome_1.pdf"
+       },
+       {
+        "label": "La finance pour tous : le budget 2027 sous haute tension",
+        "url": "https://www.lafinancepourtous.com/2026/10/08/projet-de-loi-de-finances-le-budget-2027-sous-haute-tension/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "pieces",
+       "x": 52,
+       "y": 45,
+       "anim": "rise"
+      },
+      {
+       "obj": "fleche",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "122 %"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Inscrire un plafond de dette dans la Constitution",
+       "label_expert": "Règle d'or constitutionnelle de désendettement",
+       "plus": "Engagement durable.",
+       "minus": "Moins de marge en cas de crise.",
+       "budget": 2,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "souverainete": 1,
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Discipline accrue : environ 2 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Mettre à contribution les très hauts patrimoines",
+       "label_expert": "Impôt plancher de 2 % au-delà de 100 M€ de patrimoine",
+       "plus": "Les plus fortunés contribuent.",
+       "minus": "Risque d'exil, débat juridique.",
+       "budget": 5,
+       "axes": {
+        "eco": -2
+       },
+       "ind": {
+        "cohesion": 2,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 43.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Rendement très débattu, de quelques milliards à 15-25 Md€ selon les études : 5 Md€ retenus (estimation prudente du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Miser sur la croissance pour diluer la dette",
+       "label_expert": "Stratégie de croissance et d'inflation modérée",
+       "plus": "Pas d'austérité.",
+       "minus": "Pari risqué si la croissance manque.",
+       "budget": 0,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": 1
+       },
+       "followup": "La croissance reste faible : la dette continue de grossir et les intérêts aussi.",
+       "followup_in": 2,
+       "followup_budget": -1,
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Pas de coût immédiat, mais un risque sur les taux d'intérêt."
+      }
+     ],
+     "recall": [
+      {
+       "event": "n27_charge_dette",
+       "choice": "a",
+       "text": "Face aux intérêts de la dette, vous aviez choisi : Viser un budget hors intérêts à l'équilibre.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_charge_dette",
+       "choice": "b",
+       "text": "Face aux intérêts de la dette, vous aviez choisi : Emprunter plus longtemps pour figer les taux.",
+       "ind": {},
+       "budget": 0
+      },
+      {
+       "event": "n27_charge_dette",
+       "choice": "c",
+       "text": "Face aux intérêts de la dette, vous aviez choisi : Continuer à emprunter pour investir.",
+       "ind": {},
+       "budget": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 49,
+   "season": "ete",
+   "title": "Sécurité et emploi & salaires",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Juger plus vite et plus durement les mineurs ? », « Des mineurs recrutés sur les messageries par les trafiquants », « Le paquet de café a pris un quart en plus » et « Les sodas plus chers à cause de la taxe sucre ».",
+   "intro": "Au programme : « Juger plus vite et plus durement les mineurs », « Des mineurs recrutés sur les messageries par les trafiquants » et « Le paquet de café a pris un quart en plus ».",
    "offer": [
     "interdire_jets_prives",
     "quotas_etudiants",
@@ -28178,145 +31817,16 @@ const GAME = {
        "budget_note": "Moins de TVA encaissée : le déficit augmente."
       }
      ]
-    },
-    {
-     "id": "v38_sodas",
-     "kind": "banal",
-     "region": "national",
-     "sector": "sante",
-     "title": "Les sodas plus chers à cause de la taxe sucre",
-     "simple": "La taxe sur les boissons sucrées a augmenté : les sodas coûtent plus cher en rayon. Bonne mesure de santé ou impôt de plus ?",
-     "expert": "Relèvement de la taxe sur les boissons sucrées, répercutée sur les prix des sodas en grande surface.",
-     "context": "Moins de sucre, c'est moins d'obésité et de diabète ; mais la taxe pèse sur les petits budgets et les industriels réduisent parfois juste les quantités.",
-     "real": {
-      "date": "2025",
-      "place": "Supermarchés de toute la France",
-      "fact": "La hausse de la taxe sur les boissons sucrées a entraîné une hausse sensible des prix des sodas en rayon.",
-      "figures": "Hausse des prix nettement supérieure à l'inflation alimentaire moyenne.",
-      "sources": [
-       {
-        "label": "LSA : la taxe sur les boissons sucrées fait monter les prix",
-        "url": "https://www.lsa-conso.fr/cafe-chocolat-ces-produits-qui-tirent-les-prix-de-l-alimentaire-a-la-hausse-en-aout-barometre-exclusif,461848"
-       }
-      ]
-     },
-     "camera": {
-      "region": "national",
-      "x": 52,
-      "y": 45,
-      "zoom": 1.2
-     },
-     "fx": [
-      {
-       "obj": "supermarche",
-       "x": 52,
-       "y": 45,
-       "anim": "pulse"
-      },
-      {
-       "obj": "etiquette",
-       "x": 54.2,
-       "y": 42.4,
-       "anim": "appear",
-       "label": "Soda +",
-       "delay": 0.3
-      },
-      {
-       "obj": "personnage",
-       "x": 50,
-       "y": 46,
-       "anim": "appear",
-       "delay": 0.5
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Augmenter encore la taxe",
-       "label_expert": "Nouveau relèvement de la taxe sur les boissons sucrées",
-       "plus": "Moins de sucre consommé.",
-       "minus": "Pèse sur les petits budgets.",
-       "budget": 0.2,
-       "axes": {
-        "soc": 1,
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": -1,
-        "services": 1
-       },
-       "fx": [
-        {
-         "obj": "etiquette",
-         "x": 54.1,
-         "y": 42.7,
-         "anim": "grow",
-         "label": "Soda +"
-        }
-       ],
-       "budget_note": "Taxe en plus : recettes, le déficit baisse un peu."
-      },
-      {
-       "id": "b",
-       "label": "Garder la taxe telle quelle",
-       "label_expert": "Maintien du niveau actuel de la taxe",
-       "plus": "Stabilité pour tous.",
-       "minus": "Effet santé limité.",
-       "budget": 0,
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "cohesion": 0,
-        "services": 0
-       },
-       "fx": [
-        {
-         "obj": "supermarche",
-         "x": 52,
-         "y": 45,
-         "anim": "blink"
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Supprimer la taxe, miser sur l'éducation",
-       "label_expert": "Suppression de la taxe et campagnes d'éducation nutritionnelle",
-       "plus": "Prix plus bas en rayon.",
-       "minus": "Moins de recettes, effet santé incertain.",
-       "budget": -0.3,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "pouvoir_achat": 1
-       },
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 52,
-         "y": 45,
-         "anim": "flow",
-         "to": {
-          "x": 47.5,
-          "y": 47.2
-         }
-        }
-       ],
-       "budget_note": "Recette supprimée : le déficit augmente."
-      }
-     ]
     }
    ]
   },
   {
-   "day": 40,
+   "day": 50,
    "season": "ete",
    "title": "Sécurité et santé",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Des fusillades liées au trafic de drogue dans une ville du Sud », « L'aide à mourir devient légale » et « Un « État de Nouvelle-Calédonie » dans la République ? ».",
+   "intro": "Au programme : « Des fusillades liées au trafic de drogue dans une ville du Sud », « L'aide à mourir devient légale » et « Un « État de Nouvelle-Calédonie » dans la République ».",
    "offer": [
     "immigration_selon_chomage",
     "encadrement_loyers",
@@ -37431,6 +40941,240 @@ const GAME = {
      }
     ]
    }
+  },
+  {
+   "id": "pfu_bareme",
+   "label": "Supprimer la flat tax : revenus de l'épargne au barème de l'impôt",
+   "term": "Suppression du prélèvement forfaitaire unique",
+   "sector": "fiscalite",
+   "origin": "Proposition présente dans plusieurs programmes",
+   "simple": "Les dividendes, intérêts et plus-values ne seraient plus taxés à 31,4 % pour tous, mais selon le barème de l'impôt sur le revenu, comme les salaires.",
+   "expert": "Fin du prélèvement forfaitaire unique de 12,8 % ; imposition des revenus du capital au barème progressif, en plus des prélèvements sociaux de 18,6 %.",
+   "budget": 2,
+   "once": 0,
+   "budget_note": "Recette d'environ 2 Md€ par an selon les hypothèses du jeu : les plus gros revenus du capital paieraient jusqu'à 45 % d'impôt.",
+   "axes": {
+    "eco": -2
+   },
+   "ind": {
+    "cohesion": 2,
+    "emploi": -1
+   },
+   "why_cost": "Les épargnants modestes, souvent taxés à moins de 12,8 %, paieraient parfois moins qu'aujourd'hui.",
+   "why_gain": "Les gros revenus du capital, aujourd'hui taxés à 31,4 %, le seraient jusqu'à plus de 60 % : la recette augmente.",
+   "benefits": [
+    "Le travail et le capital sont taxés de la même façon.",
+    "Plus de recettes pour réduire le déficit.",
+    "Les épargnants modestes peuvent y gagner."
+   ],
+   "problems": [
+    "Risque de départ d'épargne et d'entrepreneurs.",
+    "Moins d'investissement dans les entreprises.",
+    "Retour à une fiscalité plus complexe."
+   ],
+   "later": [
+    {
+     "in": 2,
+     "text": "Des contribuables aisés déplacent une partie de leur épargne vers l'assurance-vie ou l'étranger.",
+     "budget": -0.3,
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Présentation en Conseil des ministres",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote à l'Assemblée",
+     "weeks": 1,
+     "block": true
+    },
+    {
+     "label": "Examen au Sénat puis décrets d'application",
+     "weeks": 1
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Les députés s'opposent sur le niveau de taxation de l'épargne : aucune majorité ne se dégage.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retirer la mesure du projet de loi",
+      "outcome": "abandon",
+      "plus": "Épargnants rassurés, pas de conflit.",
+      "minus": "Aucune recette nouvelle pour le budget.",
+      "ind": {
+       "cohesion": -1
+      },
+      "axes": {
+       "eco": 1
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : flat tax portée à 35 %",
+      "label_expert": "Amendement : relèvement du prélèvement forfaitaire",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Une majorité se forme, la mesure passe.",
+      "minus": "Recette réduite de moitié par rapport au plan.",
+      "ind": {},
+      "axes": {}
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Engager la responsabilité du gouvernement (article 49.3)",
+      "outcome": "pass",
+      "plus": "La réforme passe entièrement et vite.",
+      "minus": "Débat écourté, colère et risque de censure.",
+      "ind": {
+       "cohesion": -3
+      },
+      "axes": {
+       "soc": 1
+      }
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Service public : le prélèvement forfaitaire unique passe à 31,4 %",
+     "url": "https://entreprendre.service-public.gouv.fr/actualites/A18796"
+    },
+    {
+     "label": "Public Sénat : le Sénat écarte l'impôt plancher sur les très hauts patrimoines",
+     "url": "https://www.publicsenat.fr/actualites/economie/budget-2027-le-senat-ecarte-a-nouveau-la-taxe-zucman-et-le-retablissement-de-lisf"
+    }
+   ]
+  },
+  {
+   "id": "regle_desendettement",
+   "label": "Consacrer toute recette imprévue au remboursement de la dette",
+   "term": "Règle d'affectation des surplus au désendettement",
+   "sector": "fiscalite",
+   "origin": "Proposition présente dans plusieurs programmes",
+   "simple": "Chaque fois que les impôts rapportent plus que prévu, ou que l'État vend une participation, l'argent irait directement à la réduction de la dette, et non à de nouvelles dépenses.",
+   "expert": "Règle organique d'affectation des plus-values fiscales et des produits de cession au désendettement, sur le modèle de pays d'Europe du Nord.",
+   "budget": 1,
+   "once": 0,
+   "budget_note": "Environ 1 Md€ par an de dépenses nouvelles évitées (estimation du jeu) : le déficit baisse.",
+   "axes": {
+    "eco": 2
+   },
+   "ind": {
+    "souverainete": 1,
+    "services": -1
+   },
+   "why_cost": "Les bonnes surprises ne servent plus à financer des projets ou des baisses d'impôts.",
+   "why_gain": "La dette baisse plus vite, donc la charge des intérêts aussi : les prêteurs font davantage confiance.",
+   "benefits": [
+    "La charge des intérêts recule à terme.",
+    "Signal de sérieux envoyé aux prêteurs."
+   ],
+   "problems": [
+    "Moins de souplesse quand l'économie va bien.",
+    "Investissements utiles parfois reportés."
+   ],
+   "later": [
+    {
+     "in": 3,
+     "text": "Les prêteurs saluent la règle : l'écart de taux avec l'Allemagne se réduit un peu.",
+     "budget": 0.5,
+     "ind": {
+      "souverainete": 1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Projet de loi organique",
+     "weeks": 1
+    },
+    {
+     "label": "Vote au Parlement et avis du Conseil constitutionnel",
+     "weeks": 2
+    }
+   ],
+   "sources": [
+    {
+     "label": "Public Sénat : la charge de la dette explique la moitié du déficit (Cour des comptes)",
+     "url": "https://www.publicsenat.fr/actualites/economie/budget-2027-contraint-par-le-cout-croissant-de-la-dette-et-des-armees-bercy-met-a-la-diete-lessentiel-des-ministeres"
+    },
+    {
+     "label": "Assemblée nationale, rapport général sur le PLF 2027 : la charge de la dette, premier poste du budget",
+     "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3291-tI.raw"
+    }
+   ]
+  },
+  {
+   "id": "loi_integrale_vss",
+   "label": "Financer pleinement la loi contre les violences sexuelles (3 Md€ par an)",
+   "term": "Financement intégral de la loi-cadre contre les violences sexistes et sexuelles",
+   "sector": "securite",
+   "origin": "Proposition présente dans plusieurs programmes",
+   "simple": "Doubler les moyens contre les violences sexistes et sexuelles : enquêteurs spécialisés, places d'hébergement, accompagnement des victimes, prévention à l'école.",
+   "expert": "Porter les crédits de lutte contre les violences sexistes et sexuelles d'environ 1,5 à 3 Md€ par an, conformément à l'estimation basse des associations.",
+   "budget": -1.5,
+   "once": 0,
+   "budget_note": "Environ 1,5 Md€ de dépenses en plus par an : le déficit augmente.",
+   "axes": {
+    "soc": -1
+   },
+   "ind": {
+    "cohesion": 2,
+    "services": 1
+   },
+   "why_cost": "Recruter des enquêteurs, ouvrir des places d'hébergement et former des professionnels coûte environ 1,5 milliard de plus par an.",
+   "why_gain": "Les violences ont un coût élevé (soins, arrêts de travail, justice) : les réduire en évite une partie.",
+   "benefits": [
+    "Plaintes traitées plus vite.",
+    "Plus de places pour mettre les victimes à l'abri.",
+    "Prévention dès l'école."
+   ],
+   "problems": [
+    "Dépense nouvelle en pleine crise budgétaire.",
+    "Difficile de recruter vite des enquêteurs formés.",
+    "Effets visibles seulement après plusieurs années."
+   ],
+   "later": [
+    {
+     "in": 2,
+     "text": "Les premiers enquêteurs spécialisés arrivent : les délais de traitement des plaintes baissent.",
+     "ind": {
+      "cohesion": 1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Présentation en Conseil des ministres",
+     "weeks": 1
+    },
+    {
+     "label": "Débat et vote à l'Assemblée",
+     "weeks": 1
+    },
+    {
+     "label": "Examen au Sénat puis décrets d'application",
+     "weeks": 1
+    }
+   ],
+   "sources": [
+    {
+     "label": "Public Sénat : les 1,5 milliard annoncés contre les violences sexuelles sont-ils à la hauteur ?",
+     "url": "https://www.publicsenat.fr/actualites/politique/loi-integrale-les-15-milliard-deuros-annonces-par-le-gouvernement-sont-ils-a-la-hauteur-des-besoins-revendiques-par-les-associations"
+    },
+    {
+     "label": "LCP : loi intégrale, les associations déçues par les moyens",
+     "url": "https://lcp.fr/actualites/loi-integrale-contre-les-violences-sexuelles-les-associations-decues-par-les-moyens"
+    }
+   ]
   }
  ]
 };

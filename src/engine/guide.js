@@ -100,7 +100,7 @@ var PIC_TIPS = {
   12: ['Le budget', 'Chaque décision coûte ou rapporte. Surveillez le déficit et la dette en haut de l\'écran.'],
   17: ['Les candidats', 'Dans « Mon orientation », vous pouvez comparer vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
   24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : partie rapide ou plus de détails.'],
-  32: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
+  44: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
 };
 /* Cap prend la parole pour une nouveauté : titre, texte, boutons [{l, brass, go}] */
 function capSay(title, text, btns, pose){
