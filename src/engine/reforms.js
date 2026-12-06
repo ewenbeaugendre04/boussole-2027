@@ -155,6 +155,7 @@ function applyProgram(id, card){
     if(lft) setTimeout(function(){ toast('<b>' + esc(nPossible(lft)) + '</b>&nbsp;encore cette semaine.', 2400); }, 5200);
   } else {
     S.reforms[id] = { status:'done', step:0, left:0, factor:1, start:S.dayIdx, doneDay:S.dayIdx };
+    if(typeof growFromReform === 'function') try{ growFromReform(p); }catch(e){}
     changed = applyEffects(p, 1); scheduleResult(p, 1);
     var imp = logImpact({ kind:'prog', id:id, title:p.label, label:'Réforme appliquée', ind:changed, budget:num(p.budget), once:num(p.once), later:arr(p.later).length > 0 });
     setTimeout(function(){ announce('Réforme appliquée', p.label, imp); }, 650);
@@ -176,7 +177,7 @@ function advanceReforms(){
     r.left--;
     if(r.left > 0) return;
     r.step++;
-    if(r.step >= steps.length){ r.status = 'done'; r.doneDay = S.dayIdx; scheduleResult(p, r.factor); var c = applyEffects(p, r.factor); Object.keys(c).forEach(function(k){ changed[k] = (changed[k] || 0) + c[k]; });
+    if(r.step >= steps.length){ r.status = 'done'; r.doneDay = S.dayIdx; if(typeof growFromReform === 'function') try{ growFromReform(p); }catch(e){} scheduleResult(p, r.factor); var c = applyEffects(p, r.factor); Object.keys(c).forEach(function(k){ changed[k] = (changed[k] || 0) + c[k]; });
       logImpact({ kind:'prog', id:id, title:p.label, label:'Réforme adoptée', ind:c, budget:num(p.budget) * r.factor, once:num(p.once) * r.factor });
       finished.push({ label:p.label, ind:c, budget:num(p.budget) * r.factor, once:num(p.once) * r.factor }); return; }
     r.left = Math.max(1, num(steps[r.step].weeks, 1));
