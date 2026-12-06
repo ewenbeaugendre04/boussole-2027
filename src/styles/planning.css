@@ -47,3 +47,27 @@
 @keyframes pawnHop{0%{transform:translateX(-40px) translateY(0)}45%{transform:translateX(-20px) translateY(-16px)}100%{transform:none}}
 @keyframes plPulse{50%{transform:scale(1.11)}}
 @media (prefers-reduced-motion:reduce){.pl-w.cur,.dt-cal .pawn{animation:none}}
+/* Découverte du plateau et invitation à commencer la semaine */
+body.await-week:not(.touring) #mainBtn{position:relative;animation:awaitPulse 1.6s ease-in-out infinite}
+body.await-week:not(.touring) #mainBtn::before{content:"Quand vous êtes prêt";position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:800;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:4px 10px;box-shadow:0 3px 0 var(--tranche);pointer-events:none}
+@keyframes awaitPulse{50%{transform:translateY(-3px) scale(1.04);box-shadow:0 0 0 6px color-mix(in srgb,var(--brass) 35%,transparent)}}
+.tour-hl{z-index:31!important;border-radius:18px;box-shadow:0 0 0 4px var(--roof),0 0 0 9px color-mix(in srgb,var(--roof) 35%,transparent)!important;animation:tourHl 1.4s ease-in-out infinite}
+@keyframes tourHl{50%{box-shadow:0 0 0 4px var(--roof),0 0 0 14px color-mix(in srgb,var(--roof) 10%,transparent)}}
+@media (prefers-reduced-motion:reduce){.tour-hl,body.await-week #mainBtn{animation:none!important}}
+.pl-tour{position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;white-space:nowrap;font-style:normal;font-size:10.5px;font-weight:800;color:#fff;background:var(--ink);border-radius:8px;padding:1px 6px 1px 4px}
+.pl-w.tour:not(.done):not(.cur){background:var(--house);border-color:var(--ink-2);box-shadow:0 4px 0 var(--ink-2);color:var(--ink)}
+.pl-legend svg{vertical-align:-2px}
+.dt-cal .dc.tr:not(.past):not(.now){border-color:var(--ink);background:var(--house)}
+/* mois réels (5 à 7 semaines) : une ligne de 7 cases par mois */
+.pl-row{grid-template-columns:38px 1fr;gap:4px}
+.pl-rows{gap:14px}
+.pl-grid{grid-template-columns:repeat(7,1fr);gap:5px}
+.pl-w{height:50px;border-radius:10px;box-shadow:0 3px 0 var(--tranche)}
+.pl-w.done{box-shadow:0 3px 0 #4C9A3D}.pl-w.next{box-shadow:0 3px 0 var(--field-c)}.pl-w.cur{box-shadow:0 3px 0 var(--roof-d)}
+.pl-w b{font-size:15px}
+.pl-secs svg{width:11px;height:11px}.pl-secs svg:nth-child(3){display:none}
+.pl-ic svg{width:12px;height:12px}
+.pl-now{font-size:10px}
+.pl-star{top:-8px;right:-4px;font-size:12px}
+.pl-mon{font-size:12px}
+.pl-tour{font-size:9px;padding:1px 4px;bottom:-10px}.pl-tour svg{width:10px;height:10px}

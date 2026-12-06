@@ -5,7 +5,9 @@
      (seulement les thèmes des deux prochaines, sans rien dévoiler). */
 var PL_LOCK = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 var PL_CHECK = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-function plIsBilan(w){ return w % 4 === 0 || w === DAYS.length; }
+function plIsBilan(w){ return monthEndAt(w - 1); }
+function plTour(w){ return w === DAYS.length ? 2 : w === DAYS.length - 1 ? 1 : 0; }
+var PL_URNE = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v9H4z"/><path d="M9 11V4h6v7M8 15h8"/></svg>';
 function plChoiceLabels(ev){
   var v = S.decided[ev.id]; if(!v) return [];
   return String(v).split('+').map(function(id){ var c = (ev.choices || []).find(function(x){ return x.id === id; }); return c ? c.label : ''; }).filter(Boolean);
@@ -18,22 +20,22 @@ function plTile(w){
   else if(st === 'cur'){ var n = evs.filter(function(e){ return S.decided[e.id]; }).length; inner = '<span class="pl-now">' + n + '/' + evs.length + '</span>'; }
   else if(st === 'next') inner = '<span class="pl-secs">' + evs.slice(0, 3).map(function(e){ return '<svg viewBox="-2.6 -2.6 5.2 5.2">' + iconSvg(e.sector) + '</svg>'; }).join('') + '</span>';
   else inner = '<span class="pl-ic">' + PL_LOCK + '</span>';
-  return '<button class="pl-w pressable ' + st + (plIsBilan(w) ? ' bilan' : '') + '" data-w="' + w + '" aria-label="Semaine ' + w + (st === 'done' ? ', terminée' : st === 'cur' ? ', en cours' : ', à venir') + '"><b>' + w + '</b>' + inner + (plIsBilan(w) ? '<i class="pl-star" aria-hidden="true">★</i>' : '') + '</button>';
+  return '<button class="pl-w pressable ' + st + (plIsBilan(w) ? ' bilan' : '') + (plTour(w) ? ' tour' : '') + '" data-w="' + w + '" aria-label="Semaine ' + w + (st === 'done' ? ', terminée' : st === 'cur' ? ', en cours' : ', à venir') + '"><b>' + w + '</b>' + inner + (plTour(w) ? '<i class="pl-tour">' + PL_URNE + (plTour(w) === 1 ? '1er tour' : '2d tour') + '</i>' : plIsBilan(w) ? '<i class="pl-star" aria-hidden="true">★</i>' : '') + '</button>';
 }
 function openPlanning(){
   if(!S) return;
   var cur = S.dayIdx + 1, total = DAYS.length, ndec = Object.keys(S.decided).length;
   var pc = Math.round(100 * Math.min(S.dayIdx, total) / total);
-  var html = '<h2 class="ctitle" style="margin-top:2px">Votre année</h2>' +
-    '<p class="pl-sub">' + (S.finished ? 'Partie terminée' : 'Semaine ' + cur + ' sur ' + total) + ', ' + ndec + ' décision' + (ndec > 1 ? 's' : '') + ' prise' + (ndec > 1 ? 's' : '') + '</p>' +
+  var html = '<h2 class="ctitle" style="margin-top:2px">Votre calendrier</h2>' +
+    '<p class="pl-sub">Jusqu\'au second tour de l\'élection présidentielle, le 2 mai 2027.<br>' + (S.finished ? 'Partie terminée' : 'Semaine ' + cur + ' sur ' + total) + ', ' + ndec + ' décision' + (ndec > 1 ? 's' : '') + ' prise' + (ndec > 1 ? 's' : '') + '</p>' +
     '<div class="lprog" style="margin:4px 0 12px;max-width:none"><div class="lprog-b"><i style="width:' + pc + '%"></i></div></div>';
-  /* une ligne = un mois de jeu (4 semaines), terminée par son bilan */
-  var rows = '';
-  for(var m = 0; m * 4 < total; m++){
-    var ws = []; for(var w = m * 4 + 1; w <= Math.min(total, m * 4 + 4); w++) ws.push(w);
-    var mi = (START_MONTH - 1 + m) % 12;
-    rows += '<div class="pl-row"><span class="pl-mon">' + MONTHS_S[mi] + '</span><div class="pl-grid">' + ws.map(plTile).join('') + '</div></div>';
-  }
+  /* une ligne = un mois du calendrier réel, terminée par son bilan ; la dernière est celle du second tour */
+  var rows = '', groups = [];
+  DAYS.forEach(function(d, i){ var k = weekMonth(i), g = groups[groups.length - 1]; if(!g || g.k !== k){ g = { k:k, ws:[], i:i }; groups.push(g); } g.ws.push(i + 1); });
+  groups.forEach(function(g){
+    var d0 = DAYS[g.i], mi = d0 && d0.date ? +String(d0.date).slice(5, 7) - 1 : (START_MONTH - 1 + Math.floor(g.i / 4)) % 12;
+    rows += '<div class="pl-row"><span class="pl-mon">' + MONTHS_S[mi] + '</span><div class="pl-grid">' + g.ws.map(plTile).join('') + '</div></div>';
+  });
   html += '<div class="pl-rows">' + rows + '</div>';
   html += '<div class="pl-legend"><span><i class="lg done"></i>Revoir</span><span><i class="lg cur"></i>En cours</span><span><i class="lg next"></i>Thèmes à venir</span><span>★ Bilan du mois</span></div>' +
     '<div class="pl-info" id="plInfo" aria-live="polite">Touchez une semaine passée pour revoir vos situations et vos choix.</div>';
@@ -46,7 +48,7 @@ function openPlanning(){
     if(st === 'cur'){ closeCard(true); if(!RUN.busy) showDayIntro(0, true); return; }
     if(st === 'next'){ var secs = []; (d.events || []).forEach(function(ev){ var l = plSecLabel(ev.sector); if(secs.indexOf(l) < 0) secs.push(l); });
       info.innerHTML = '<b>Semaine ' + w + '</b> : thèmes ' + esc(secs.join(', ').toLowerCase()) + '. Les situations se découvrent le moment venu.'; return; }
-    info.innerHTML = '<b>Semaine ' + w + '</b> : à découvrir plus tard.' + (plIsBilan(w) ? ' Un bilan du mois vous attend.' : '');
+    info.innerHTML = '<b>Semaine ' + w + '</b> : ' + (plTour(w) === 1 ? 'la semaine du premier tour, le 18 avril 2027.' : plTour(w) === 2 ? 'la semaine du second tour, le 2 mai 2027. Fin de la partie et bilan.' : 'à découvrir plus tard.' + (plIsBilan(w) ? ' Un bilan du mois vous attend.' : ''));
   });
 }
 function openPlanWeek(w){
@@ -75,7 +77,7 @@ function openPlanEvent(ev){
 /* Frise de début de semaine : le pion saute de la case précédente à la nouvelle. */
 function plStripHtml(){
   var cur = S.dayIdx + 1, a = Math.max(1, Math.min(cur - 3, DAYS.length - 6)), cells = '';
-  for(var w = a; w < a + 7 && w <= DAYS.length; w++) cells += '<span class="dc ' + (w < cur ? 'past' : w === cur ? 'now' : '') + (plIsBilan(w) ? ' bil' : '') + '">' + (w === cur ? '<i class="pawn" aria-hidden="true"></i>' : '') + '<b>' + w + '</b></span>';
+  for(var w = a; w < a + 7 && w <= DAYS.length; w++) cells += '<span class="dc ' + (w < cur ? 'past' : w === cur ? 'now' : '') + (plIsBilan(w) ? ' bil' : '') + (plTour(w) ? ' tr' : '') + '">' + (w === cur ? '<i class="pawn" aria-hidden="true"></i>' : '') + '<b>' + w + '</b></span>';
   return '<div class="dt-cal" aria-hidden="true">' + cells + '</div>';
 }
 (function(){
@@ -85,6 +87,7 @@ function plStripHtml(){
     var q = $('dtQ'); if(!q) return;
     var old = document.querySelector('#dayTitle .dt-cal'); if(old) old.remove();
     if(S.dayIdx > 0) q.insertAdjacentHTML('beforebegin', plStripHtml());
+    var tr = plTour(S.dayIdx + 1); if(tr) $('dtK').textContent = tr === 1 ? 'Premier tour de la présidentielle dimanche' : 'Dernière semaine : second tour dimanche';
   };
   var _menu = openMenu;
   openMenu = function(){

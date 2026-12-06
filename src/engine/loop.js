@@ -7,9 +7,9 @@ function enterGame(isNew){
   delete S._preview;
   shown = { def:null, debt:null, solde:null };
   if(S.finished || S.dayIdx >= DAYS.length){ S.finished = true; startDayView(false); setTimeout(showEnd, 300); return; }
-  startDayView(true);
+  startDayView(true, isNew ? 'new' : 'resume');
 }
-function startDayView(intro){
+function startDayView(intro, entry){
   var d = today();
   if(d && (!S.wk || S.wk.day !== S.dayIdx)){ S.wk = weekSnapshot(); save(); }
   var fresh = revealNotes(); revealEchos();
@@ -25,6 +25,8 @@ function startDayView(intro){
     var rn = arr(S.reformNews); S.reformNews = [];
     rn.forEach(function(x, i){ setTimeout(function(){ if(typeof x === 'string') toast('<b>Réforme adoptée :</b>&nbsp;' + esc(x), 3200); else announce('Réforme adoptée', x.label, x, 4400); }, 200 + i * 4700); });
     save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900);
+    /* à l'ouverture de l'appli, rien ne démarre seul : découverte du plateau (nouvelle partie), puis invitation à lancer la semaine */
+    if(entry && !S.started[S.dayIdx]){ if(entry === 'new' && S.dayIdx === 0 && !S.tourDone && typeof boardTour === 'function') boardTour(awaitWeek); else awaitWeek(); return; }
     if(!tip && !rn.length && !RUN.busy && nextInQueue()) setTimeout(playNext, 250); });
 }
 function revealNotes(){
@@ -135,7 +137,7 @@ function showEnd(){
 
 /* ---------- Boutons ---------- */
 $('reforms').addEventListener('click', function(e){ var b = e.target.closest('.rf-chip'); if(b && !RUN.busy){ snd('tap'); openReform(b.getAttribute('data-pid')); } });
-$('mainBtn').addEventListener('click', function(){
+$('mainBtn').addEventListener('click', function(){ document.body.classList.remove('await-week');
   if(!S || S._preview) return;
   snd('tap');
   if(S.finished || !today()){ showEnd(); return; }
@@ -144,7 +146,8 @@ $('mainBtn').addEventListener('click', function(){
 });
 $('deckBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); $('deckBtn').classList.remove('hint'); openDeck(); } });
 $('ann').addEventListener('click', function(){ clearTimeout(ANN_T); hideAnn(); });
-$('launch').addEventListener('click', function(){ snd('tap'); vibe(10); playNext(); });
+$('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playNext(); });
+function awaitWeek(){ document.body.classList.add('await-week'); renderDock(); }
 $('orientBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openOrientation(); } });
 $('menuBtn').addEventListener('click', function(){ snd('tap'); openMenu(); });
 $('plate').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openBudget(); } });

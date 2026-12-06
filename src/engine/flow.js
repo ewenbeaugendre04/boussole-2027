@@ -158,7 +158,10 @@ function playNote(n){
     return wait(450);
   }).then(function(){ openNote(n); });
 }
-function isMonthEnd(){ return (S.dayIdx + 1) % 4 === 0 || S.dayIdx >= DAYS.length - 1; }
+/* les semaines sont calées sur le calendrier réel (day.date) : le bilan tombe à chaque fin de mois */
+function weekMonth(i){ var d = DAYS[i]; return d && d.date ? String(d.date).slice(0, 7) : Math.floor(i / 4); }
+function monthEndAt(i){ return i >= DAYS.length - 1 || weekMonth(i) !== weekMonth(i + 1); }
+function isMonthEnd(){ return monthEndAt(S.dayIdx); }
 function dayDone(){
   renderDock(); renderQuests();
   if(today() && !remaining().length && !S.finished){

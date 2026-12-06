@@ -223,3 +223,8 @@
 - Estimations n27 précisées (`scripts/fix_estimations_n27.js`) : CSG (1 point ≈ 15 Md€, choix passé à un demi-point net 3,4), carence (0,5), abattement retraités (calculs détaillés), charge de la dette (solde primaire nul en dix ans), récession (règle 0,5 point), taux unique sur le capital (1,3 Md€ à sa création). Incohérence corrigée : la notation (S28) ne parle plus de récession avant l'événement récession (S38).
 - Objets Recraft : livret, crypto, notation (assets/sprites, OBJ_SPR, SPR_W, OBJS des tests). Grossis et détourés de blanc (da.css) pour ressortir. 12 crédits.
 - Idées : afficher dans le planning l'effet budgétaire cumulé par semaine ; « valider la semaine » avec une petite récompense visuelle.
+
+## 6/12/2026 (soir) : découverte du plateau, calendrier jusqu'au second tour
+- Ouverture de l'appli : plus aucune situation ne démarre seule (`startDayView(intro, entry)` dans loop.js). Nouvelle partie : découverte du plateau par Cap (`src/engine/tour.js`, 6 bulles, caméra qui survole, HUD et bouton semaine mis en évidence, « Passer » possible ; `S.tourDone`). Puis le bouton « Lancer la semaine » pulse avec « Quand vous êtes prêt » (`body.await-week`). Reprise de partie : seulement l'invitation.
+- Calendrier réel (`scripts/calendrier_presidentielle.js`) : `day.date`, semaine 1 = 1er septembre 2026, semaine 49 = premier tour (18 avril 2027), semaine 50 = second tour (2 mai 2027, source service-public.gouv.fr). Saisons recalculées. Bilan du mois = vraie fin de mois (`weekMonth`, `monthEndAt` dans flow.js). Planning : une ligne par mois réel (7 cases max), dernière ligne « mai » = second tour ; badges « 1er tour / 2d tour » ; titre de semaine adapté en S49 et S50.
+- Bouton #launch : textes passés au vouvoiement (il reste masqué).

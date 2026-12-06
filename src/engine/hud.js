@@ -65,6 +65,7 @@ function renderRibbon(){
 }
 function renderDock(){
   var rem = remaining().length, mb = $('mainBtn');
+  if(S.started && S.started[S.dayIdx]) document.body.classList.remove('await-week');
   mb.classList.remove('go');
   if(S.finished || !today()){ $('mainT').textContent = 'Voir le bilan'; $('mainS').textContent = 'fin de la partie'; mb.classList.add('go'); }
   else if(RUN.busy){ var evs = todayEvents(), i = RUN.ev ? evs.indexOf(RUN.ev) + 1 : 0; $('mainT').textContent = 'En cours'; $('mainS').textContent = i ? 'événement ' + i + ' sur ' + evs.length : 'à lire'; }
@@ -79,7 +80,7 @@ function renderLaunch(){
   var l = $('launch'); if(!l) return;
   var show = S && !S._preview && !S.finished && today() && !RUN.busy && !(S.started && S.started[S.dayIdx]) && remaining().length > 0;
   l.classList.toggle('on', !!show);
-  if(show) l.innerHTML = '<span class="ln-k">Prêt quand tu veux</span><b>Lancer la semaine ' + (S.dayIdx + 1) + '</b><small>' + remaining().length + ' événements à suivre, la caméra te guide</small>';
+  if(show) l.innerHTML = '<span class="ln-k">Quand vous êtes prêt</span><b>Commencer la semaine ' + (S.dayIdx + 1) + '</b><small>' + remaining().length + ' situations à découvrir</small>';
 }
 function unlockDay(){ for(var i = 0; i < DAYS.length; i++){ if(DAYS[i] && DAYS[i].unlock) return i; } return -1; }
 function maybeUnlock(){

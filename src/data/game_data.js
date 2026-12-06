@@ -1392,7 +1392,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-01"
   },
   {
    "day": 2,
@@ -2314,7 +2315,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-05"
   },
   {
    "day": 3,
@@ -2779,7 +2781,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-10"
   },
   {
    "day": 4,
@@ -3669,7 +3672,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-15"
   },
   {
    "day": 5,
@@ -4383,7 +4387,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-20"
   },
   {
    "day": 6,
@@ -5314,7 +5319,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-24"
   },
   {
    "day": 7,
@@ -6118,7 +6124,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-09-29"
   },
   {
    "day": 8,
@@ -6625,7 +6632,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-04"
   },
   {
    "day": 9,
@@ -7242,7 +7250,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-09"
   },
   {
    "day": 10,
@@ -8092,7 +8101,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-13"
   },
   {
    "day": 11,
@@ -8850,7 +8860,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-18"
   },
   {
    "day": 12,
@@ -9589,7 +9600,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-23"
   },
   {
    "day": 13,
@@ -10125,7 +10137,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-10-28"
   },
   {
    "day": 14,
@@ -10724,7 +10737,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-02"
   },
   {
    "day": 15,
@@ -11431,11 +11445,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-06"
   },
   {
    "day": 16,
-   "season": "hiver",
+   "season": "automne",
    "title": "École, santé et transports",
    "mood": "tendu",
    "weather": "pluie",
@@ -12226,11 +12241,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-11"
   },
   {
    "day": 17,
-   "season": "hiver",
+   "season": "automne",
    "title": "Immigration, santé et énergie",
    "mood": "tendu",
    "weather": "vent",
@@ -12889,11 +12905,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-16"
   },
   {
    "day": 18,
-   "season": "hiver",
+   "season": "automne",
    "title": "Transports, retraites et sécurité",
    "mood": "tendu",
    "weather": "vent",
@@ -13320,11 +13337,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-21"
   },
   {
    "day": 19,
-   "season": "hiver",
+   "season": "automne",
    "title": "Énergie, retraites et agriculture",
    "mood": "tendu",
    "weather": "neige",
@@ -14052,11 +14070,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-25"
   },
   {
    "day": 20,
-   "season": "hiver",
+   "season": "automne",
    "title": "Sécurité, logement et fiscalité & budget",
    "mood": "tendu",
    "weather": "pluie",
@@ -14812,7 +14831,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-11-30"
   },
   {
    "day": 21,
@@ -15463,7 +15483,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-05"
   },
   {
    "day": 22,
@@ -16135,7 +16156,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-10"
   },
   {
    "day": 23,
@@ -16627,7 +16649,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-14"
   },
   {
    "day": 24,
@@ -17124,7 +17147,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-19"
   },
   {
    "day": 25,
@@ -17763,7 +17787,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-24"
   },
   {
    "day": 26,
@@ -18360,7 +18385,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2026-12-29"
   },
   {
    "day": 27,
@@ -19341,7 +19367,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-03"
   },
   {
    "day": 28,
@@ -19834,7 +19861,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-07"
   },
   {
    "day": 29,
@@ -20448,7 +20476,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-12"
   },
   {
    "day": 30,
@@ -20952,7 +20981,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-17"
   },
   {
    "day": 31,
@@ -21683,11 +21713,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-22"
   },
   {
    "day": 32,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Sécurité et énergie",
    "mood": "tendu",
    "weather": "soleil",
@@ -22304,11 +22335,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-26"
   },
   {
    "day": 33,
-   "season": "printemps",
+   "season": "hiver",
    "title": "École et santé",
    "mood": "tendu",
    "weather": "soleil",
@@ -22720,11 +22752,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-01-31"
   },
   {
    "day": 34,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Immigration, défense et agriculture",
    "mood": "tendu",
    "weather": "soleil",
@@ -23284,11 +23317,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-02-05"
   },
   {
    "day": 35,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Logement, transports et santé",
    "mood": "tendu",
    "weather": "pluie",
@@ -23857,11 +23891,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-02-10"
   },
   {
    "day": 36,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Numérique & services, emploi & salaires et logement",
    "mood": "tendu",
    "weather": "soleil",
@@ -24466,11 +24501,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-02-14"
   },
   {
    "day": 37,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Sécurité, fiscalité & budget et énergie",
    "mood": "tendu",
    "weather": "soleil",
@@ -25059,11 +25095,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-02-19"
   },
   {
    "day": 38,
-   "season": "printemps",
+   "season": "hiver",
    "title": "Emploi & salaires et retraites",
    "mood": "tendu",
    "weather": "soleil",
@@ -25495,7 +25532,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-02-24"
   },
   {
    "day": 39,
@@ -25932,7 +25970,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-01"
   },
   {
    "day": 40,
@@ -26624,7 +26663,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-06"
   },
   {
    "day": 41,
@@ -27333,7 +27373,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-10"
   },
   {
    "day": 42,
@@ -27860,7 +27901,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-15"
   },
   {
    "day": 43,
@@ -28317,7 +28359,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-20"
   },
   {
    "day": 44,
@@ -29002,7 +29045,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-25"
   },
   {
    "day": 45,
@@ -29620,11 +29664,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-03-29"
   },
   {
    "day": 46,
-   "season": "ete",
+   "season": "printemps",
    "title": "Transports, santé et agriculture",
    "mood": "tendu",
    "weather": "soleil",
@@ -30512,11 +30557,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-04-03"
   },
   {
    "day": 47,
-   "season": "ete",
+   "season": "printemps",
    "title": "Fiscalité & budget, santé et emploi & salaires",
    "mood": "tendu",
    "weather": "vent",
@@ -30944,11 +30990,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-04-08"
   },
   {
    "day": 48,
-   "season": "ete",
+   "season": "printemps",
    "title": "Santé, logement et fiscalité & budget",
    "mood": "tendu",
    "weather": "vent",
@@ -31367,11 +31414,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-04-13"
   },
   {
    "day": 49,
-   "season": "ete",
+   "season": "printemps",
    "title": "Sécurité et emploi & salaires",
    "mood": "tendu",
    "weather": "soleil",
@@ -31818,11 +31866,12 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-04-18"
   },
   {
    "day": 50,
-   "season": "ete",
+   "season": "printemps",
    "title": "Sécurité et santé",
    "mood": "tendu",
    "weather": "soleil",
@@ -32334,7 +32383,8 @@ const GAME = {
       }
      ]
     }
-   ]
+   ],
+   "date": "2027-05-02"
   }
  ],
  "programs": [
@@ -41176,5 +41226,10 @@ const GAME = {
     }
    ]
   }
- ]
+ ],
+ "election": {
+  "tour1": "2027-04-18",
+  "tour2": "2027-05-02",
+  "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+ }
 };
