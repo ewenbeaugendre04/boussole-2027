@@ -232,3 +232,8 @@
 ## 6/12/2026 (soir, suite) : la carte se personnalise
 - `src/engine/mapgrow.js` : après une décision, un objet reste sur la carte (S.stays, clé `grow:`) selon le choix : aider les agriculteurs → champs (troupeaux pour l'élevage, ferme pour les poulaillers) ; santé → centre de santé ; école → école ; logement → logements ; sécurité → commissariat ; énergie → centrale, éoliennes, solaire ou ligne selon le texte ; industrie → usine (usine à l'arrêt si on la laisse fermer). Règles : verbe d'action positif en début de libellé (GROW_POS), pas de verbe négatif (GROW_NEG), mots-clés par secteur. ≈ 64 choix concernés. Petit message « Sur votre carte : … ».
 - Réforme appliquée → 2 objets du secteur posés dans des régions types (GROW_SPOTS, clé `rf:`). Maximum 60 objets ajoutés (les plus anciens s'effacent). Rien à changer dans les données.
+
+## 6/12/2026 (nuit) : découverte guidée, ambulance, fin des contours blancs
+- Découverte (tour.js) : chaque bulle montre ce dont elle parle avec un anneau lumineux qui suit sa cible (#tourRing, léger voile autour) : la vraie pastille la plus centrale (elle sautille), un champ et une école qui poussent en exemple puis disparaissent, le budget (#plate), les jauges (#gauges, agrandies de 7 %), le bouton semaine, le bouton « Lancer la semaine ».
+- Ambulance : toit et capot (blancs, effacés au détourage) remis. Contrôle automatique des trous dans les sprites fait : rien d'autre de cassé (enfant_1 et enfant_3 légèrement coupés à droite).
+- Plus aucun contour blanc autour des objets (personnes, transports, symboles) : aura très légère + petite ombre + contraste légèrement relevé (da.css). Préférence d'Ewen : jamais de liseré blanc « détouré ».

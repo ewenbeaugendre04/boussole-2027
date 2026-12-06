@@ -132,12 +132,12 @@ body.cinema .nuage{opacity:0!important}
 body.cinema .avion-vol{opacity:0!important}
 
 /* contour clair semi-transparent : personnages, véhicules et foules ressortent sur les bâtiments et les champs */
-.fx[data-cat=personnes] .fxb.fxspr img{filter:drop-shadow(1.2px 0 0 rgba(255,255,255,.92)) drop-shadow(-1.2px 0 0 rgba(255,255,255,.92)) drop-shadow(0 1.2px 0 rgba(255,255,255,.92)) drop-shadow(0 -1.2px 0 rgba(255,255,255,.92)) drop-shadow(0 2px 2px rgba(10,60,70,.25))}
-.fx[data-cat=transports] .fxb.fxspr img{filter:drop-shadow(1px 0 0 rgba(255,255,255,.85)) drop-shadow(-1px 0 0 rgba(255,255,255,.85)) drop-shadow(0 1px 0 rgba(255,255,255,.85)) drop-shadow(0 -1px 0 rgba(255,255,255,.85)) drop-shadow(0 2px 2px rgba(10,60,70,.22))}
-[data-theme="dark"] .fx[data-cat=personnes] .fxb.fxspr img,[data-theme="dark"] .fx[data-cat=transports] .fxb.fxspr img,.is-night .fx[data-cat=personnes] .fxb.fxspr img,.is-night .fx[data-cat=transports] .fxb.fxspr img{filter:drop-shadow(1px 0 0 rgba(255,255,255,.6)) drop-shadow(-1px 0 0 rgba(255,255,255,.6)) drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 -1px 0 rgba(255,255,255,.6))}
+.fx[data-cat=personnes] .fxb.fxspr img{filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}
+.fx[data-cat=transports] .fxb.fxspr img{filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}
+[data-theme="dark"] .fx[data-cat=personnes] .fxb.fxspr img,[data-theme="dark"] .fx[data-cat=transports] .fxb.fxspr img,.is-night .fx[data-cat=personnes] .fxb.fxspr img,.is-night .fx[data-cat=transports] .fxb.fxspr img{filter:contrast(1.06) drop-shadow(0 0 3px rgba(255,250,235,.3))}
 /* animations plus sobres : moins de dépassement à l'apparition et à la pulsation (les éléments ne « grossissent » plus) */
 @keyframes fxIn{0%{transform:translate3d(0,-30%,0) scale(.7);opacity:0}50%{transform:translate3d(0,0,0) scale(1.03,.95);opacity:1}75%{transform:scale(.99,1.02)}100%{transform:none;opacity:1}}
 @keyframes fxPulse{0%,100%{transform:scale(1)}50%{transform:translate3d(0,-2%,0) scale(1.03,1.04)}}
 @keyframes fxGrow{0%{transform:scaleY(0) scaleX(.6);opacity:.4}75%{transform:scaleY(1.03) scaleX(1)}100%{transform:none;opacity:1}}
-/* Symboles budgétaires (Livret A, crypto, note de la dette) : plus gros et détourés pour ressortir sur la carte */
-.fx.o-livret .fxb.fxspr img,.fx.o-crypto .fxb.fxspr img,.fx.o-notation .fxb.fxspr img{transform:scale(1.9);transform-origin:50% 100%;filter:drop-shadow(1.2px 0 0 #fff) drop-shadow(-1.2px 0 0 #fff) drop-shadow(0 1.2px 0 #fff) drop-shadow(0 -1.2px 0 #fff) drop-shadow(0 3px 3px rgba(10,60,70,.3))}
+/* Symboles budgétaires (Livret A, crypto, note de la dette) : plus gros, avec une aura très légère et une petite ombre pour ressortir sur la carte */
+.fx.o-livret .fxb.fxspr img,.fx.o-crypto .fxb.fxspr img,.fx.o-notation .fxb.fxspr img{transform:scale(1.9);transform-origin:50% 100%;filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}

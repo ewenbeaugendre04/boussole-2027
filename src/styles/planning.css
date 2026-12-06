@@ -51,9 +51,7 @@
 body.await-week:not(.touring) #mainBtn{position:relative;animation:awaitPulse 1.6s ease-in-out infinite}
 body.await-week:not(.touring) #mainBtn::before{content:"Quand vous êtes prêt";position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:800;color:var(--ink);background:var(--paper);border:2px solid var(--line);border-radius:12px;padding:4px 10px;box-shadow:0 3px 0 var(--tranche);pointer-events:none}
 @keyframes awaitPulse{50%{transform:translateY(-3px) scale(1.04);box-shadow:0 0 0 6px color-mix(in srgb,var(--brass) 35%,transparent)}}
-.tour-hl{z-index:31!important;border-radius:18px;box-shadow:0 0 0 4px var(--roof),0 0 0 9px color-mix(in srgb,var(--roof) 35%,transparent)!important;animation:tourHl 1.4s ease-in-out infinite}
-@keyframes tourHl{50%{box-shadow:0 0 0 4px var(--roof),0 0 0 14px color-mix(in srgb,var(--roof) 10%,transparent)}}
-@media (prefers-reduced-motion:reduce){.tour-hl,body.await-week #mainBtn{animation:none!important}}
+@media (prefers-reduced-motion:reduce){#tourRing,.tour-pin,body.await-week #mainBtn{animation:none!important}}
 .pl-tour{position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;white-space:nowrap;font-style:normal;font-size:10.5px;font-weight:800;color:#fff;background:var(--ink);border-radius:8px;padding:1px 6px 1px 4px}
 .pl-w.tour:not(.done):not(.cur){background:var(--house);border-color:var(--ink-2);box-shadow:0 4px 0 var(--ink-2);color:var(--ink)}
 .pl-legend svg{vertical-align:-2px}
@@ -71,3 +69,11 @@ body.await-week:not(.touring) #mainBtn::before{content:"Quand vous êtes prêt";
 .pl-star{top:-8px;right:-4px;font-size:12px}
 .pl-mon{font-size:12px}
 .pl-tour{font-size:9px;padding:1px 4px;bottom:-10px}.pl-tour svg{width:10px;height:10px}
+/* anneau lumineux de la découverte : il entoure ce dont Cap parle */
+#tourRing{position:fixed;z-index:29;pointer-events:none;border-radius:18px;box-shadow:0 0 0 4px var(--roof),0 0 0 9px color-mix(in srgb,var(--roof) 35%,transparent),0 0 0 2000px rgba(20,40,50,.18);opacity:0;transition:opacity .3s;animation:tourHl 1.4s ease-in-out infinite}
+#tourRing.on{opacity:1}
+@keyframes tourHl{50%{box-shadow:0 0 0 4px var(--roof),0 0 0 15px color-mix(in srgb,var(--roof) 10%,transparent),0 0 0 2000px rgba(20,40,50,.18)}}
+.tour-zoom{transform:scale(var(--tz,1));transition:transform .35s cubic-bezier(.3,1.4,.5,1);position:relative;z-index:31}
+#hud .tour-zoom{transform-origin:50% 0}
+.pin.tour-pin{animation:tourPin .9s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes tourPin{50%{transform:translateY(-6px) scale(1.15)}}
