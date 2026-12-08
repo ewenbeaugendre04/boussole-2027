@@ -10,10 +10,14 @@ function defiStreak(o){
   while(o.days[dKey(dShift(i))]){ n++; i--; }
   return n;
 }
-function defiQ(key){
-  if(!DAILY.length) return null;
-  var day = Math.floor(new Date(key + 'T12:00:00').getTime() / 864e5), q = DAILY[((day % DAILY.length) + DAILY.length) % DAILY.length];
-  var r = rng(hash(key)), order = q.a.map(function(_, i){ return i; });
+var DEFI_N = 5;
+function defiSet(key){ /* 5 questions différentes par jour, mêmes pour tout le monde ce jour-là */
+  var r = rng(hash('set' + key)), idx = DAILY.map(function(_, i){ return i; });
+  for(var i = idx.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+  return idx.slice(0, Math.min(DEFI_N, idx.length));
+}
+function defiQ(key, qi){
+  var q = DAILY[qi], r = rng(hash(key + ':' + qi)), order = q.a.map(function(_, i){ return i; });
   for(var i = order.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), t = order[i]; order[i] = order[j]; order[j] = t; }
   return { q:q, order:order };
 }
@@ -35,28 +39,38 @@ function defiCalendar(o, days){
 }
 function openDefi(){
   var tq = document.querySelector('#toasts'); if(tq && /Défi du jour/.test(tq.textContent)){ var tb = tq.querySelector('button'); if(tb) tb.click(); }
-  var o = defiData(), key = dKey(), got = o.days[key], dq = defiQ(key); if(!dq) return;
-  var q = dq.q, n = defiStreak(o), ev = EVMAP[q.ev] && EVMAP[q.ev].ev;
-  var head = '<div class="defi-head"><span class="defi-flame' + (n ? '' : ' out') + '">' + FLAME + '</span><div><b class="defi-n">' + n + ' jour' + (n > 1 ? 's' : '') + '</b><small>' + (got ? 'Revenez demain pour garder la flamme' : n ? 'Répondez aujourd\'hui pour garder la flamme' : 'Répondez pour allumer la flamme') + '</small></div></div>';
-  var body = '<h2 class="ctitle defi-q">' + esc(q.q) + '</h2><div class="defi-a">' + dq.order.map(function(i){
-    var cls = got ? (i === q.ok ? ' ok' : i === got.pick ? ' ko' : ' off') : '';
-    return '<button class="defi-b pressable' + cls + '" data-i="' + i + '"' + (got ? ' disabled' : '') + '>' + esc(q.a[i]) + '</button>'; }).join('') + '</div>' +
-    '<div class="defi-ex' + (got ? ' on' : '') + '" id="defiEx">' + (got ? defiExplain(q, ev, got.pick === q.ok) : '') + '</div>';
-  var card = openCard('<div class="defi-k">Défi du jour</div>' + head + body + '<div class="defi-cal"><b>Vos flammes</b>' + defiCalendar(o) + '</div>', { label:'Défi du jour', cls:'defi-card' });
-  if(got) return;
-  card.addEventListener('click', function(e){
-    var b = e.target.closest('.defi-b'); if(!b || b.disabled) return;
-    var pick = +b.getAttribute('data-i'), win = pick === q.ok;
-    o = defiData(); o.days[key] = { pick:pick, ok:win }; store(DEFI_KEY, o);
-    card.querySelectorAll('.defi-b').forEach(function(x){ var i = +x.getAttribute('data-i'); x.disabled = true; x.classList.add(i === q.ok ? 'ok' : i === pick ? 'ko' : 'off'); });
-    snd(win ? 'win' : 'note'); vibe(win ? 20 : [15, 40, 15]);
-    var ex = card.querySelector('#defiEx'); ex.innerHTML = defiExplain(q, ev, win); ex.classList.add('on');
-    var nn = defiStreak(o), fl = card.querySelector('.defi-flame'); fl.classList.remove('out'); fl.classList.add('pop');
-    card.querySelector('.defi-n').textContent = nn + ' jour' + (nn > 1 ? 's' : '');
-    card.querySelector('.defi-head small').textContent = 'Flamme gardée ! Revenez demain';
-    card.querySelector('.fcal').outerHTML = defiCalendar(o);
-    renderFlame();
-  });
+  if(!DAILY.length) return;
+  var o = defiData(), key = dKey(), set = defiSet(key);
+  if(!o.cur || o.cur.key !== key) o.cur = { key:key, picks:[] };
+  var card = openCard('<div class="defi-k">Défi du jour</div><div id="defiBody"></div>', { label:'Défi du jour', cls:'defi-card' });
+  var body = card.querySelector('#defiBody');
+  function head(){ var n = defiStreak(o), got = o.days[key];
+    return '<div class="defi-head"><span class="defi-flame' + (n ? '' : ' out') + '">' + FLAME + '</span><div><b class="defi-n">' + n + ' jour' + (n > 1 ? 's' : '') + '</b><small>' + (got ? 'Flamme gardée ! Revenez demain' : n ? 'Finissez les ' + set.length + ' questions pour garder la flamme' : 'Finissez les ' + set.length + ' questions pour allumer la flamme') + '</small></div></div>'; }
+  function dots(){ return '<div class="defi-dots">' + set.map(function(qi, i){ var p = o.cur.picks[i]; return '<i class="' + (p == null ? (i === o.cur.picks.length ? 'cur' : '') : (p === DAILY[qi].ok ? 'ok' : 'ko')) + '"></i>'; }).join('') + '</div>'; }
+  function end(){
+    var got = o.days[key], sc = got ? got.score : 0;
+    body.innerHTML = head() + '<div class="defi-end"><b>' + sc + ' / ' + set.length + '</b><span>' + (sc === set.length ? 'Sans faute !' : sc >= 3 ? 'Bien joué.' : 'Chaque jour, on apprend.') + '</span></div>' + dots() +
+      '<div class="defi-cal"><b>Vos flammes</b>' + defiCalendar(o) + '</div><button class="btn wide brass pressable" data-close style="margin-top:12px">Fermer</button>';
+  }
+  function show(){
+    var i = o.cur.picks.length; if(i >= set.length) return end();
+    var dq = defiQ(key, set[i]), q = dq.q, ev = EVMAP[q.ev] && EVMAP[q.ev].ev;
+    body.innerHTML = head() + dots() + '<div class="defi-step">Question ' + (i + 1) + ' sur ' + set.length + '</div><h2 class="ctitle defi-q">' + esc(q.q) + '</h2><div class="defi-a">' +
+      dq.order.map(function(k){ return '<button class="defi-b pressable" data-i="' + k + '">' + esc(q.a[k]) + '</button>'; }).join('') + '</div><div class="defi-ex" id="defiEx"></div>';
+    body.querySelector('.defi-a').addEventListener('click', function(e){
+      var b = e.target.closest('.defi-b'); if(!b || b.disabled) return;
+      var pick = +b.getAttribute('data-i'), win = pick === q.ok;
+      body.querySelectorAll('.defi-b').forEach(function(x){ var k = +x.getAttribute('data-i'); x.disabled = true; x.classList.add(k === q.ok ? 'ok' : k === pick ? 'ko' : 'off'); });
+      o.cur.picks.push(pick); snd(win ? 'win' : 'note'); vibe(win ? 20 : [15, 40, 15]);
+      var last = o.cur.picks.length >= set.length;
+      if(last){ var sc = o.cur.picks.filter(function(p, j){ return p === DAILY[set[j]].ok; }).length; o.days[key] = { score:sc, n:set.length }; }
+      store(DEFI_KEY, o); renderFlame();
+      var ex = body.querySelector('#defiEx'); ex.innerHTML = defiExplain(q, ev, win).replace('Raté, mais la flamme est gardée.', 'Raté.') + '<button class="btn wide brass pressable defi-next" style="margin-top:10px">' + (last ? 'Voir mon score' : 'Question suivante') + '</button>'; ex.classList.add('on');
+      var dd = body.querySelector('.defi-dots'); if(dd) dd.outerHTML = dots();
+      ex.querySelector('.defi-next').addEventListener('click', function(){ snd('tap'); show(); if(last){ var fl = body.querySelector('.defi-flame'); if(fl) fl.classList.add('pop'); } });
+    });
+  }
+  show();
 }
 function defiExplain(q, ev, win){
   var src = ev && ev.real && arr(ev.real.sources)[0];
@@ -79,6 +93,6 @@ function defiExplain(q, ev, win){
     renderFlame();
     var o = defiData(), k = dKey();
     if(S && !o.days[k] && o.nudged !== k && !document.body.classList.contains('touring')){ o.nudged = k; store(DEFI_KEY, o);
-      toast('<b>Défi du jour</b> : une question, dix secondes. Touchez la flamme en haut à gauche.'); }
+      toast('<b>Défi du jour</b> : 5 questions, une minute. Touchez la flamme en haut à gauche.'); }
   }, 6000);
 })();
