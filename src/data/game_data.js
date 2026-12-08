@@ -12648,27 +12648,27 @@ const GAME = {
      "kind": "majeur",
      "region": "national",
      "sector": "energie",
-     "title": "Six réacteurs commandés, huit en option : on continue ?",
-     "simple": "La feuille de route de l'énergie prévoit six nouveaux réacteurs et en laisse huit autres en option. Le prix est énorme et le calendrier dépend de Bruxelles. Que décider ?",
-     "expert": "Programmation pluriannuelle de l'énergie : six EPR2 (Penly, Gravelines, Bugey) et huit en option ; coût estimé à environ 72,8 Md€ en euros constants, soit 100 Md€ en euros courants hors financement ; procédure d'aides d'État ouverte par la Commission.",
+     "title": "Huit réacteurs de plus annoncés : on suit ?",
+     "simple": "Le chef de l'État a annoncé huit réacteurs nucléaires de plus, sur quatre sites, en plus des six déjà prévus. Bruxelles a donné un accord de principe pour aider les six premiers. Le prix reste énorme. Que décider ?",
+     "expert": "Huit EPR2 supplémentaires annoncés en Conseil de politique nucléaire (Chinon, Nogent-sur-Seine, Le Blayais, Creys-Mépieu) ; lettre de confort de la Commission sur une aide d'environ 70 Md€ aux six premiers, décision formelle attendue plus tard.",
      "context": "Les partisans y voient une électricité décarbonée et indépendante. Les opposants soulignent le coût, les retards des chantiers précédents et préfèrent renouvelables et économies d'énergie.",
      "real": {
-      "date": "Programmation publiée le 12 février 2026",
-      "place": "France",
-      "fact": "La programmation de l'énergie confirme six EPR2, avec huit en option. Les premières mises en service sont attendues dans une douzaine d'années ; la Commission européenne examine l'aide publique.",
-      "figures": "72,8 Md€ en euros constants pour six réacteurs, soit 100 Md€ en euros courants.",
+      "date": "Conseil de politique nucléaire du 8 décembre 2026 ; lettre de la Commission européenne du 7 décembre 2026",
+      "place": "Élysée, Paris",
+      "fact": "Huit réacteurs EPR2 s'ajoutent aux six programmés. EDF doit en étudier jusqu'à six autres. La Commission européenne a envoyé un accord de principe sur l'aide publique aux six premiers ; sa décision formelle reste attendue, comme la décision finale d'investissement d'EDF. Les travaux ont commencé à Penly.",
+      "figures": "Six premiers réacteurs : 72,8 Md€ en euros constants (100 Md€ courants), aide publique d'environ 70 Md€. Huit suivants : Chinon, Nogent-sur-Seine, Le Blayais, Creys-Mépieu.",
       "sources": [
+       {
+        "label": "Public Sénat : huit EPR2 supplémentaires, feu vert de principe de Bruxelles",
+        "url": "https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bruxelles-donne-son-feu-vert-le-financement-des-six-premiers"
+       },
+       {
+        "label": "Ouest-France : la Commission valide 70 milliards d'aides aux six premiers réacteurs",
+        "url": "https://www.ouest-france.fr/environnement/nucleaire/nucleaire-la-commission-europeenne-valide-70-milliards-daides-aux-six-premiers-reacteurs-epr-2-emmanuel-macron-en-annonce-huit-de-plus-eaf1b268-f2e5-11f1-9da8-b471bf7a4477"
+       },
        {
         "label": "Gouvernement : PPE 3, la nouvelle feuille de route énergétique",
         "url": "https://www.info.gouv.fr/public/index.php/actualite/ppe-3-la-nouvelle-feuille-de-route-energetique-de-la-france"
-       },
-       {
-        "label": "Connaissance des énergies : lancer le programme EPR2 sous réserve de Bruxelles",
-        "url": "https://www.connaissancedesenergies.org/afp/macron-va-lancer-le-nouveau-programme-nucleaire-francais-soumis-au-feu-vert-de-bruxelles-261202"
-       },
-       {
-        "label": "Pilotable : pourquoi Bruxelles retarde le financement des six EPR2",
-        "url": "https://pilotable.fr/aides-etat-nucleaire-edf-bruxelles/"
        }
       ]
      },
@@ -12705,8 +12705,8 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Lancer les six et décider des huit plus tard",
-       "label_expert": "Engagement ferme de six EPR2, option sur huit",
+       "label": "S'en tenir aux six premiers pour l'instant",
+       "label_expert": "Six EPR2 engagés, les huit suivants seulement étudiés",
        "plus": "Un programme réaliste, décidé par étapes.",
        "minus": "Le calendrier peut encore glisser.",
        "budget": -2,
@@ -12732,8 +12732,8 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Commander les quatorze maintenant",
-       "label_expert": "Commande immédiate de quatorze EPR2",
+       "label": "Confirmer les quatorze réacteurs",
+       "label_expert": "Programme de quatorze EPR2 confirmé dès maintenant",
        "plus": "Un grand programme industriel et plus d'électricité décarbonée.",
        "minus": "Coût et risque de retard très élevés.",
        "budget": -4,
@@ -16403,7 +16403,7 @@ const GAME = {
      "real": {
       "date": "Projet de budget pour 2027 ; grève du 29 septembre 2026",
       "place": "France entière",
-      "fact": "Le gouvernement a confirmé le gel du point d'indice et proposé à la place de relever les plus bas salaires. Les syndicats de la fonction publique ont appelé à la grève.",
+      "fact": "Le gouvernement a confirmé le gel du point d'indice et proposé à la place de relever les plus bas salaires. Les syndicats de la fonction publique ont appelé à la grève. Le Smic a ensuite été relevé de 1,6 %, et plusieurs journées de grève public-privé ont suivi, de moins en moins suivies.",
       "figures": "Gel : environ 2 Md€ d'économies. Hausse de 1 % : 2,4 Md€. 400 000 agents au niveau du SMIC.",
       "sources": [
        {
@@ -16417,6 +16417,10 @@ const GAME = {
        {
         "label": "LCP : relever l'indice minimum des agents publics",
         "url": "https://lcp.fr/index%2ephp/actualites/salaire-des-fonctionnaires-le-ministre-david-amiel-propose-aux-syndicats-de-relever-l"
+       },
+       {
+        "label": "AFP (DH) : public et privé dans la rue pour de meilleurs salaires",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/public-et-prive-dans-la-rue-pour-de-meilleurs-salaires-YVY3GECPTBGVHMYHCX474DVYQA/"
        }
       ]
      },
@@ -17784,6 +17788,135 @@ const GAME = {
          "anim": "pulse"
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "n27_loi_speciale",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Pas de budget voté avant la fin de l'année ?",
+     "simple": "Les députés ont rejeté le budget à l'unanimité. Sans vote avant la fin de l'année, l'État vit sur une « loi spéciale » : il paie ses dépenses courantes, mais les nouvelles mesures attendent. Que faire ?",
+     "expert": "Rejet de la première partie du projet de loi de finances (458 voix contre, 0 pour) ; examen au Sénat ; alternatives : article 49.3, loi spéciale (article 45 de la loi organique), ou compromis en commission mixte paritaire.",
+     "context": "Une loi spéciale permet de lever l'impôt et de payer fonctionnaires et retraites, mais pas de lancer de mesures nouvelles. Les économies et les hausses d'impôts prévues sont repoussées, et les marchés regardent de près.",
+     "real": {
+      "date": "Rejet à l'Assemblée le 4 novembre 2026 ; vote du Sénat le 9 décembre 2026",
+      "place": "Assemblée nationale et Sénat",
+      "fact": "Les députés ont rejeté la partie recettes du budget par 458 voix contre 0. Le Sénat a adopté la sienne. Le gouvernement vise un déficit de 5 % ; l'hypothèse d'une loi spéciale, déjà utilisée l'hiver précédent, revient.",
+      "figures": "Vote de l'Assemblée : 458 contre, 0 pour. Déficit visé : 5,0 % (contre 5,4 %).",
+      "sources": [
+       {
+        "label": "LCP : budget 2027 rejeté, les prochaines étapes",
+        "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753"
+       },
+       {
+        "label": "Legiwatch : projet de loi de finances pour 2027, état d'avancement",
+        "url": "https://www.legiwatch.fr/loi/plf-2027/"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "parlement",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "pieces",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "rise",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "458 contre"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Faire passer le budget sans vote (49.3)",
+       "label_expert": "Engagement de responsabilité du gouvernement sur le budget",
+       "plus": "Économies appliquées tout de suite.",
+       "minus": "Risque de censure, débat écourté.",
+       "budget": 3,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "cohesion": -2
+       },
+       "fx": [
+        {
+         "obj": "parlement",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Les mesures prévues s'appliquent tout de suite : environ 3 Md€ de plus que sans budget (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "b",
+       "label": "Voter une loi spéciale et reprendre plus tard",
+       "label_expert": "Loi spéciale puis nouvelle lecture du budget",
+       "plus": "Pas de passage en force.",
+       "minus": "Économies et impôts repoussés, marchés inquiets.",
+       "budget": -3,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "etiquette",
+         "x": 52,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Loi spéciale"
+        }
+       ],
+       "budget_note": "Plusieurs semaines sans les mesures prévues : environ 3 Md€ de déficit en plus (estimation du jeu) : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Négocier un compromis avec les oppositions",
+       "label_expert": "Compromis parlementaire en commission mixte paritaire",
+       "plus": "Budget voté, plus solide.",
+       "minus": "Concessions coûteuses.",
+       "budget": -1,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": 2
+       },
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Accord"
+        }
+       ],
+       "budget_note": "Concessions accordées aux oppositions : environ 1 Md€ de déficit en plus (estimation du jeu) : le déficit augmente."
       }
      ]
     }
@@ -19725,7 +19858,7 @@ const GAME = {
       "date": "Taux de 1,5 % au 1er février 2026, puis 1,7 % au 1er août 2026",
       "place": "France entière",
       "fact": "Le taux du Livret A a baissé à 1,5 % puis remonté à 1,7 %. Celui du livret d'épargne populaire est resté à 2,5 %.",
-      "figures": "Livret A : 1,7 %. LEP : 2,5 %. Plafond du LEP : 10 000 €.",
+      "figures": "Livret A : 1,7 %. LEP : 2,5 %. Plafond du LEP : 10 000 €. Avec l'inflation récente (2,9 %), la formule donnerait environ 2,5 % au prochain changement de taux (projection).",
       "sources": [
        {
         "label": "Info.gouv : le taux du Livret A passe à 1,7 %",
@@ -19734,6 +19867,10 @@ const GAME = {
        {
         "label": "Ministère de l'Économie : nouveaux taux du Livret A et du LEP",
         "url": "https://www.economie.gouv.fr/actualites/epargne-reglementee-de-nouveaux-taux-pour-le-livret-et-le-lep-au-1er-fevrier-2026"
+       },
+       {
+        "label": "Selectra : inflation de novembre 2026 et taux du Livret A en février",
+        "url": "https://selectra.info/finance/actualites/marche/inflation-novembre-2026-livret-a-lep-fevrier"
        }
       ]
      },
@@ -20471,6 +20608,129 @@ const GAME = {
          "x": 68,
          "y": 59,
          "anim": "grow"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "n27_veto_maires",
+     "kind": "banal",
+     "region": "national",
+     "sector": "logement",
+     "title": "Un droit de veto des maires sur les logements sociaux ?",
+     "simple": "La loi pour relancer le logement bloque sur un point : laisser les maires refuser, une fois et en motivant, l'attribution d'un logement social. Certains y voient plus de pouvoir local, d'autres un risque d'injustice. Que décider ?",
+     "expert": "Article 10 du projet de loi relance et décentralisation du logement : droit d'opposition motivé du maire en commission d'attribution ; échec de la commission mixte paritaire ; le gouvernement propose de retirer la mesure.",
+     "context": "Aujourd'hui, une commission où siègent bailleur, mairie et État attribue les logements sociaux selon des critères. Le projet vise 400 000 logements par an, dont environ 125 000 sociaux.",
+     "real": {
+      "date": "Commission mixte paritaire du 2 décembre 2026",
+      "place": "Parlement",
+      "fact": "Députés et sénateurs ne se sont pas accordés, surtout à cause du droit de veto des maires. Le ministre du Logement a proposé de retirer cette mesure pour faire adopter le reste du texte.",
+      "figures": "Objectif : 400 000 logements par an, dont environ 125 000 sociaux. Un refus motivé, une seule fois par logement.",
+      "sources": [
+       {
+        "label": "Banque des Territoires : échec parlementaire pour le projet de loi logement",
+        "url": "https://www.banquedesterritoires.fr/echec-parlementaire-pour-le-projet-de-loi-logement-cest-incomprehensible"
+       },
+       {
+        "label": "Moneyvox : le gouvernement propose de retirer le droit de veto des maires",
+        "url": "https://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 52,
+      "y": 45,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "immeuble",
+       "x": 52,
+       "y": 45,
+       "anim": "appear"
+      },
+      {
+       "obj": "mairie",
+       "x": 58.6,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 45.4,
+       "y": 47.2,
+       "anim": "appear",
+       "delay": 0.6,
+       "label": "400 000 / an"
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Donner ce droit de veto aux maires",
+       "label_expert": "Droit d'opposition motivé du maire sur les attributions",
+       "plus": "Les maires pèsent plus.",
+       "minus": "Risque d'inégalités entre demandeurs.",
+       "budget": 0,
+       "axes": {
+        "soc": 1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "mairie",
+         "x": 50,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Retirer le veto pour faire voter la loi",
+       "label_expert": "Retrait de l'article 10 pour adopter le texte",
+       "plus": "La relance du logement avance.",
+       "minus": "Les maires se sentent ignorés.",
+       "budget": 0,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "immeuble",
+         "x": 52,
+         "y": 43.5,
+         "anim": "grow"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Construire d'abord, l'attribution plus tard",
+       "label_expert": "Priorité aux mesures de construction, attribution inchangée",
+       "plus": "Plus de logements à terme.",
+       "minus": "Le débat sur l'attribution reste ouvert.",
+       "budget": 0,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
         }
        ]
       }
@@ -25126,7 +25386,7 @@ const GAME = {
      "real": {
       "date": "Octobre 2026",
       "place": "Assemblée nationale",
-      "fact": "Les députés ont adopté à l'unanimité un texte pérennisant l'usage des titres-restaurant pour les courses alimentaires, avec dématérialisation.",
+      "fact": "Les députés ont adopté à l'unanimité un texte pérennisant l'usage des titres-restaurant pour les courses alimentaires, avec dématérialisation. Députés et sénateurs se sont ensuite accordés pour pérenniser le dispositif.",
       "figures": "Plus de cinq millions de salariés utilisent des titres-restaurant.",
       "sources": [
        {
@@ -25136,6 +25396,10 @@ const GAME = {
        {
         "label": "Europe 1 : la réforme des titres-restaurant",
         "url": "https://www.europe1.fr/node/761104"
+       },
+       {
+        "label": "LCP : tickets-resto, députés et sénateurs actent la pérennisation",
+        "url": "https://lcp.fr/actualites"
        }
       ]
      },
@@ -28220,7 +28484,7 @@ const GAME = {
      "real": {
       "date": "Projet de budget de la Sécurité sociale pour 2027",
       "place": "France entière",
-      "fact": "Le gouvernement vise 2 milliards d'euros d'économies sur les arrêts de travail, dont 1 milliard à négocier avec les syndicats et le patronat.",
+      "fact": "Le gouvernement vise 2 milliards d'euros d'économies sur les arrêts de travail, dont 1 milliard à négocier avec les syndicats et le patronat. Au Sénat, un amendement a porté à trois jours le délai de carence dans la fonction publique.",
       "figures": "+30 jours de durée moyenne en dix ans ; +1 Md€ de dépense par an.",
       "sources": [
        {
@@ -28230,6 +28494,10 @@ const GAME = {
        {
         "label": "Sénat, l'essentiel du PLFSS 2027",
         "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       },
+       {
+        "label": "Public Sénat : le Sénat allonge à trois jours le délai de carence des fonctionnaires",
+        "url": "https://www.publicsenat.fr/actualites"
        }
       ]
      },
