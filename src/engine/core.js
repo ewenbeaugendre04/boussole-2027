@@ -107,6 +107,8 @@ function snd(kind){
     else if(kind === 'stamp'){ tone(160, 0, .14, 'sine', .12); }
     else if(kind === 'day'){ tone(523, 0, .4, 'sine', .05); tone(659, .15, .4, 'sine', .05); tone(784, .3, .6, 'sine', .05); }
     else if(kind === 'note'){ tone(880, 0, .15, 'sine', .05); tone(660, .12, .2, 'sine', .04); }
+    else if(kind === 'alert'){ tone(392, 0, .18, 'sawtooth', .03); tone(311, .2, .3, 'sawtooth', .03); }
+    else if(kind === 'win'){ tone(659, 0, .12, 'triangle', .05); tone(880, .1, .14, 'triangle', .05); tone(1175, .22, .3, 'triangle', .05); }
   }catch(e){}
 }
 function vibe(p){ if(!PREF.vib) return; try{ if(navigator.vibrate) navigator.vibrate(p); }catch(e){} }

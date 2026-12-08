@@ -1139,25 +1139,25 @@ const GAME = {
      "fx": [
       {
        "obj": "batiment_ue",
-       "x": 63,
-       "y": 3,
+       "x": 57,
+       "y": 13,
        "anim": "appear"
       },
       {
        "obj": "drapeau_ue",
-       "x": 66,
-       "y": 2,
+       "x": 60,
+       "y": 12,
        "anim": "pulse",
        "delay": 0.3
       },
       {
-       "obj": "cargo",
-       "x": 2,
-       "y": 60,
+       "obj": "camion",
+       "x": 40,
+       "y": 33,
        "anim": "move",
        "to": {
-        "x": 15,
-        "y": 52
+        "x": 53,
+        "y": 25
        },
        "label": "Viande importée",
        "delay": 0.6
@@ -1732,8 +1732,8 @@ const GAME = {
       },
       {
        "obj": "panneau",
-       "x": 84,
-       "y": 73,
+       "x": 56,
+       "y": 28,
        "anim": "appear",
        "label": "Ligne fermée",
        "delay": 0.5
@@ -3330,14 +3330,14 @@ const GAME = {
      "fx": [
       {
        "obj": "missile",
-       "x": 18,
-       "y": 31,
+       "x": 44,
+       "y": 28,
        "anim": "rise"
       },
       {
        "obj": "drapeau_ue",
-       "x": 62,
-       "y": 8,
+       "x": 58,
+       "y": 20,
        "anim": "appear",
        "delay": 0.3
       },
@@ -4449,13 +4449,13 @@ const GAME = {
        "delay": 0.4
       },
       {
-       "obj": "cargo",
-       "x": 99,
-       "y": 80,
+       "obj": "camion",
+       "x": 70,
+       "y": 46,
        "anim": "move",
        "to": {
-        "x": 78,
-        "y": 86
+        "x": 49,
+        "y": 52
        },
        "label": "Médicaments importés",
        "delay": 0.8
@@ -8922,13 +8922,13 @@ const GAME = {
        "delay": 0.4
       },
       {
-       "obj": "cargo",
-       "x": 32,
-       "y": 7,
+       "obj": "camion",
+       "x": 64,
+       "y": 22,
        "anim": "move",
        "to": {
-        "x": 40,
-        "y": 7
+        "x": 72,
+        "y": 22
        },
        "label": "Acier importé",
        "delay": 0.8
@@ -9238,13 +9238,13 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "cargo",
-       "x": 6,
-       "y": 55,
+       "obj": "camion",
+       "x": 63,
+       "y": 42,
        "anim": "move",
        "to": {
-        "x": 12,
-        "y": 47
+        "x": 69,
+        "y": 34
        },
        "label": "Graines du Canada",
        "delay": 0.6
@@ -10481,18 +10481,18 @@ const GAME = {
      "fx": [
       {
        "obj": "avion",
-       "x": 30,
-       "y": 95,
+       "x": 46,
+       "y": 62,
        "anim": "move",
        "to": {
-        "x": 45,
-        "y": 60
+        "x": 61,
+        "y": 27
        }
       },
       {
        "obj": "drapeau_ue",
-       "x": 63,
-       "y": 4,
+       "x": 54,
+       "y": 50,
        "anim": "blink",
        "delay": 0.3
       },
@@ -16706,12 +16706,12 @@ const GAME = {
      "fx": [
       {
        "obj": "avion",
-       "x": 35,
-       "y": 55,
+       "x": 40,
+       "y": 45,
        "anim": "move",
        "to": {
-        "x": 25,
-        "y": 45
+        "x": 30,
+        "y": 35
        }
       },
       {
@@ -16724,8 +16724,8 @@ const GAME = {
       },
       {
        "obj": "drapeau_ue",
-       "x": 63,
-       "y": 4,
+       "x": 54,
+       "y": 36,
        "anim": "blink",
        "delay": 0.6
       }
@@ -26448,19 +26448,19 @@ const GAME = {
      "fx": [
       {
        "obj": "centrale_gaz",
-       "x": 97,
-       "y": 13,
+       "x": 66,
+       "y": 26,
        "anim": "smoke",
        "label": "Gaz importé"
       },
       {
        "obj": "euro_flux",
-       "x": 97,
-       "y": 13,
+       "x": 64,
+       "y": 30,
        "anim": "flow",
        "to": {
-        "x": 75,
-        "y": 22
+        "x": 42,
+        "y": 39
        },
        "delay": 0.3
       },
@@ -29380,12 +29380,12 @@ const GAME = {
       },
       {
        "obj": "fleche",
-       "x": 88,
-       "y": 16,
+       "x": 62,
+       "y": 28,
        "anim": "flow",
        "to": {
-        "x": 74,
-        "y": 24
+        "x": 48,
+        "y": 36
        },
        "delay": 0.7
       },
@@ -41499,5 +41499,923 @@ const GAME = {
   "tour1": "2027-04-18",
   "tour2": "2027-05-02",
   "source": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
- }
+ },
+ "consequences": [
+  {
+   "id": "c_tempete_noir",
+   "tone": "neg",
+   "from": {
+    "event": "v27_ciaran",
+    "choices": [
+     "b",
+     "d"
+    ]
+   },
+   "after": [
+    3,
+    6
+   ],
+   "chance": 0.55,
+   "region": "bretagne",
+   "x": 13,
+   "y": 30,
+   "fx": [
+    {
+     "obj": "tempete",
+     "x": 13,
+     "y": 27,
+     "anim": "appear"
+    },
+    {
+     "obj": "pylone",
+     "x": 15,
+     "y": 31,
+     "anim": "shake"
+    },
+    {
+     "obj": "maison",
+     "x": 11,
+     "y": 32,
+     "anim": "fade"
+    }
+   ],
+   "title": "Nouvelle tempête, et le noir encore",
+   "text": "Les lignes aériennes n'ont pas été renforcées : un coup de vent suffit, des villages entiers restent sans courant plusieurs jours.",
+   "ind": {
+    "services": -3,
+    "cohesion": -1
+   },
+   "once": -0.4
+  },
+  {
+   "id": "c_tempete_lumiere",
+   "tone": "pos",
+   "from": {
+    "event": "v27_ciaran",
+    "choices": [
+     "c"
+    ]
+   },
+   "after": [
+    4,
+    7
+   ],
+   "chance": 0.6,
+   "region": "bretagne",
+   "x": 13,
+   "y": 30,
+   "fx": [
+    {
+     "obj": "tempete",
+     "x": 13,
+     "y": 27,
+     "anim": "appear"
+    },
+    {
+     "obj": "maison",
+     "x": 11,
+     "y": 32,
+     "anim": "pulse"
+    },
+    {
+     "obj": "pylone",
+     "x": 15,
+     "y": 31,
+     "anim": "pulse"
+    }
+   ],
+   "title": "La tempête passe, la lumière reste",
+   "text": "Les lignes enterrées tiennent bon : malgré les rafales, presque tous les foyers gardent le courant.",
+   "ind": {
+    "services": 3,
+    "cohesion": 1
+   },
+   "once": 0
+  },
+  {
+   "id": "c_immeuble_evacue",
+   "tone": "neg",
+   "from": {
+    "event": "v27_rue_aubagne",
+    "choices": [
+     "d",
+     "e"
+    ]
+   },
+   "after": [
+    4,
+    7
+   ],
+   "chance": 0.5,
+   "region": "hauts_de_france",
+   "x": 57,
+   "y": 12,
+   "fx": [
+    {
+     "obj": "immeuble",
+     "x": 57,
+     "y": 12,
+     "anim": "shake"
+    },
+    {
+     "obj": "foule",
+     "x": 60,
+     "y": 14,
+     "anim": "appear"
+    },
+    {
+     "obj": "policiers",
+     "x": 54,
+     "y": 14,
+     "anim": "appear"
+    }
+   ],
+   "title": "Un immeuble vétuste évacué en pleine nuit",
+   "text": "Des fissures géantes, des familles dehors avec leurs valises. Sans grand plan de rénovation, les quartiers anciens restent fragiles.",
+   "ind": {
+    "cohesion": -2,
+    "services": -2
+   },
+   "once": -0.2
+  },
+  {
+   "id": "c_quartier_renove",
+   "tone": "pos",
+   "from": {
+    "event": "v27_rue_aubagne",
+    "choices": [
+     "a",
+     "c"
+    ]
+   },
+   "after": [
+    5,
+    8
+   ],
+   "chance": 0.55,
+   "region": "paca",
+   "x": 72,
+   "y": 81,
+   "fx": [
+    {
+     "obj": "chantier_grue",
+     "x": 70,
+     "y": 80,
+     "anim": "appear"
+    },
+    {
+     "obj": "immeuble",
+     "x": 73,
+     "y": 82,
+     "anim": "grow"
+    },
+    {
+     "obj": "personnage",
+     "x": 75,
+     "y": 83,
+     "anim": "appear"
+    }
+   ],
+   "title": "Un quartier ancien renaît",
+   "text": "Façades refaites, logements sûrs, commerces rouverts : les habitants reviennent dans le centre.",
+   "ind": {
+    "cohesion": 2,
+    "pouvoir_achat": 1
+   },
+   "once": 0
+  },
+  {
+   "id": "c_hopital_pirate",
+   "tone": "neg",
+   "from": {
+    "event": "v27_cyber_hopital",
+    "choices": [
+     "b",
+     "c"
+    ]
+   },
+   "after": [
+    3,
+    5
+   ],
+   "chance": 0.6,
+   "region": "hauts_de_france",
+   "x": 58,
+   "y": 13,
+   "fx": [
+    {
+     "obj": "hopital",
+     "x": 58,
+     "y": 13,
+     "anim": "appear"
+    },
+    {
+     "obj": "cyberattaque",
+     "x": 61,
+     "y": 11,
+     "anim": "blink"
+    },
+    {
+     "obj": "ambulance",
+     "x": 55,
+     "y": 15,
+     "anim": "move"
+    }
+   ],
+   "title": "Un deuxième hôpital paralysé",
+   "text": "Écrans noirs, urgences fermées, ambulances déroutées : les pirates frappent un autre hôpital mal protégé.",
+   "real": {
+    "date": "Nuit du 10 au 11 février 2024",
+    "fact": "L'hôpital d'Armentières, attaqué par un rançongiciel, a dû fermer ses urgences.",
+    "source": {
+     "label": "Le Quotidien du médecin : l'hôpital d'Armentières visé par une cyberattaque",
+     "url": "https://www.lequotidiendumedecin.fr/hopital/lhopital-darmentieres-vise-par-une-cyberattaque-les-urgences-impactees"
+    }
+   },
+   "ind": {
+    "services": -3,
+    "souverainete": -1
+   },
+   "once": -0.2
+  },
+  {
+   "id": "c_attaque_dejouee",
+   "tone": "pos",
+   "from": {
+    "event": "v27_cyber_hopital",
+    "choices": [
+     "a",
+     "d",
+     "e"
+    ]
+   },
+   "after": [
+    3,
+    6
+   ],
+   "chance": 0.6,
+   "region": "ile_de_france",
+   "x": 51,
+   "y": 26,
+   "fx": [
+    {
+     "obj": "hopital",
+     "x": 51,
+     "y": 26,
+     "anim": "appear"
+    },
+    {
+     "obj": "cadenas",
+     "x": 54,
+     "y": 24,
+     "anim": "pulse"
+    },
+    {
+     "obj": "cyberattaque",
+     "x": 48,
+     "y": 24,
+     "anim": "fade"
+    }
+   ],
+   "title": "Attaque déjouée en pleine nuit",
+   "text": "Les nouvelles protections repèrent les pirates avant qu'ils ne bloquent quoi que ce soit : l'hôpital continue de soigner.",
+   "ind": {
+    "services": 2,
+    "souverainete": 2
+   },
+   "once": 0
+  },
+  {
+   "id": "c_trains_arretes",
+   "tone": "neg",
+   "from": {
+    "event": "v28_sabotage_tgv",
+    "choices": [
+     "c",
+     "d"
+    ]
+   },
+   "after": [
+    3,
+    6
+   ],
+   "chance": 0.5,
+   "region": "national",
+   "x": 50,
+   "y": 32,
+   "fx": [
+    {
+     "obj": "tgv",
+     "x": 50,
+     "y": 32,
+     "anim": "shake"
+    },
+    {
+     "obj": "incendie",
+     "x": 53,
+     "y": 30,
+     "anim": "appear"
+    },
+    {
+     "obj": "file_attente",
+     "x": 47,
+     "y": 34,
+     "anim": "appear"
+    }
+   ],
+   "title": "Nouveau sabotage, gares bondées",
+   "text": "Des câbles brûlés une nuit de départs en vacances : des centaines de milliers de voyageurs bloqués sur les quais.",
+   "ind": {
+    "cohesion": -2,
+    "emploi": -1
+   },
+   "once": -0.1
+  },
+  {
+   "id": "c_canicule_moins",
+   "tone": "pos",
+   "from": {
+    "event": "v22_canicule_2003",
+    "choices": [
+     "a",
+     "c",
+     "d"
+    ]
+   },
+   "after": [
+    6,
+    10
+   ],
+   "chance": 0.65,
+   "region": "ile_de_france",
+   "x": 52,
+   "y": 26,
+   "fx": [
+    {
+     "obj": "canicule",
+     "x": 52,
+     "y": 23,
+     "anim": "appear"
+    },
+    {
+     "obj": "soignants",
+     "x": 50,
+     "y": 27,
+     "anim": "appear"
+    },
+    {
+     "obj": "hopital",
+     "x": 55,
+     "y": 27,
+     "anim": "pulse"
+    }
+   ],
+   "title": "La canicule suivante fait dix fois moins de victimes",
+   "text": "Alerte, appels aux personnes fragiles, pièces fraîches : la nouvelle vague de chaleur est beaucoup mieux encaissée.",
+   "real": {
+    "date": "Été 2019",
+    "fact": "Deux canicules ont causé 1 435 décès en excès, environ dix fois moins qu'en 2003, grâce notamment au plan canicule.",
+    "source": {
+     "label": "Vie publique : bilan de la canicule 2019",
+     "url": "https://www.vie-publique.fr/en-bref/270623-bilan-de-la-canicule-2019-1-500-deces-enregistres-cet-ete"
+    }
+   },
+   "ind": {
+    "services": 2,
+    "cohesion": 2
+   },
+   "once": 0
+  },
+  {
+   "id": "c_medecins_arrivent",
+   "tone": "pos",
+   "from": {
+    "event": "v25_medecins",
+    "choices": [
+     "d",
+     "e"
+    ]
+   },
+   "after": [
+    8,
+    12
+   ],
+   "chance": 0.6,
+   "region": "centre_val_de_loire",
+   "x": 46,
+   "y": 42,
+   "fx": [
+    {
+     "obj": "cabinet_medical",
+     "x": 46,
+     "y": 42,
+     "anim": "grow"
+    },
+    {
+     "obj": "personnage",
+     "x": 49,
+     "y": 44,
+     "anim": "appear"
+    },
+    {
+     "obj": "file_attente",
+     "x": 43,
+     "y": 44,
+     "anim": "fade"
+    }
+   ],
+   "title": "De nouveaux médecins s'installent",
+   "text": "Les premiers jeunes médecins formés ou salariés ouvrent leur cabinet : la file d'attente fond dans les villages.",
+   "ind": {
+    "services": 3,
+    "cohesion": 1
+   },
+   "once": 0
+  },
+  {
+   "id": "c_froid_sans_coupure",
+   "tone": "pos",
+   "from": {
+    "event": "v26_grand_froid",
+    "choices": [
+     "c",
+     "e"
+    ]
+   },
+   "after": [
+    2,
+    4
+   ],
+   "chance": 0.6,
+   "region": "national",
+   "x": 52,
+   "y": 45,
+   "fx": [
+    {
+     "obj": "neige",
+     "x": 52,
+     "y": 42,
+     "anim": "appear"
+    },
+    {
+     "obj": "centrale_gaz",
+     "x": 55,
+     "y": 46,
+     "anim": "smoke"
+    },
+    {
+     "obj": "maison",
+     "x": 49,
+     "y": 47,
+     "anim": "pulse"
+    }
+   ],
+   "title": "Pic de froid passé sans coupure",
+   "text": "Les réserves prévues tiennent le choc : le pays traverse la vague de froid sans une seule coupure tournante.",
+   "ind": {
+    "services": 2,
+    "souverainete": 1
+   },
+   "once": 0
+  },
+  {
+   "id": "c_taux_montent",
+   "tone": "neg",
+   "from": {
+    "event": "n27_effort_43",
+    "choices": [
+     "d"
+    ]
+   },
+   "after": [
+    3,
+    6
+   ],
+   "chance": 0.6,
+   "region": "national",
+   "x": 52,
+   "y": 45,
+   "fx": [
+    {
+     "obj": "notation",
+     "x": 52,
+     "y": 43,
+     "anim": "shake"
+    },
+    {
+     "obj": "fleche",
+     "x": 55,
+     "y": 45,
+     "anim": "appear"
+    },
+    {
+     "obj": "pieces",
+     "x": 49,
+     "y": 46,
+     "anim": "rise"
+    }
+   ],
+   "title": "Les prêteurs s'inquiètent, les taux grimpent",
+   "text": "L'effort repoussé inquiète les marchés : la France emprunte plus cher, et chaque point d'intérêt coûte des milliards.",
+   "ind": {
+    "emploi": -1,
+    "souverainete": -1
+   },
+   "once": -1.5
+  },
+  {
+   "id": "c_taux_baissent",
+   "tone": "pos",
+   "from": {
+    "event": "n27_effort_43",
+    "choices": [
+     "a",
+     "b",
+     "c"
+    ]
+   },
+   "after": [
+    4,
+    7
+   ],
+   "chance": 0.5,
+   "region": "national",
+   "x": 52,
+   "y": 45,
+   "fx": [
+    {
+     "obj": "notation",
+     "x": 52,
+     "y": 43,
+     "anim": "pulse"
+    },
+    {
+     "obj": "pieces",
+     "x": 55,
+     "y": 46,
+     "anim": "appear"
+    }
+   ],
+   "title": "Les marchés se détendent un peu",
+   "text": "Le plan d'économies rassure : les taux reculent légèrement, et la facture des intérêts aussi.",
+   "ind": {
+    "souverainete": 1
+   },
+   "once": 1
+  }
+ ],
+ "daily": [
+  {
+   "q": "À combien s'élève la dette publique de la France (fin du 2e trimestre 2026) ?",
+   "a": [
+    "Environ 1 600 Md€",
+    "Environ 3 600 Md€",
+    "Environ 6 000 Md€"
+   ],
+   "ok": 1,
+   "ex": "3 595,5 milliards d'euros, soit 119 % de la richesse produite en un an (Insee).",
+   "ev": "n27_effort_43"
+  },
+  {
+   "q": "Combien l'État devrait-il payer d'intérêts sur sa dette en 2027 ?",
+   "a": [
+    "Environ 9 Md€",
+    "Environ 91 Md€",
+    "Environ 300 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 91 milliards, contre 79 l'année précédente.",
+   "ev": "n27_charge_dette"
+  },
+  {
+   "q": "Quel déficit public le projet de budget 2027 vise-t-il ?",
+   "a": [
+    "3 % du PIB",
+    "5 % du PIB",
+    "8 % du PIB"
+   ],
+   "ok": 1,
+   "ex": "5 % de la richesse produite, contre 5,4 % attendus pour 2026.",
+   "ev": "n27_effort_43"
+  },
+  {
+   "q": "Quel est le taux du Livret A depuis le 1er août 2026 ?",
+   "a": [
+    "0,5 %",
+    "1,7 %",
+    "3 %"
+   ],
+   "ok": 1,
+   "ex": "1,7 %. Avec l'inflation récente, la formule pourrait le faire monter au prochain changement.",
+   "ev": "n27_livret_taux"
+  },
+  {
+   "q": "Quel est le plafond actuel du Livret A ?",
+   "a": [
+    "10 000 €",
+    "22 950 €",
+    "100 000 €"
+   ],
+   "ok": 1,
+   "ex": "22 950 €. Relever ce plafond fait débat.",
+   "ev": "n27_livret_plafond"
+  },
+  {
+   "q": "Combien coûtent chaque année les niches fiscales (réductions et exonérations d'impôts) ?",
+   "a": [
+    "Environ 9 Md€",
+    "Plus de 91 Md€",
+    "Environ 500 Md€"
+   ],
+   "ok": 1,
+   "ex": "Plus de 91 milliards par an ; 15 niches font plus de la moitié du coût.",
+   "ev": "n27_niches"
+  },
+  {
+   "q": "Combien d'agents publics sont payés selon le « point d'indice » ?",
+   "a": [
+    "570 000",
+    "5,7 millions",
+    "57 millions"
+   ],
+   "ok": 1,
+   "ex": "Environ 5,7 millions. Augmenter le point de 1 % coûte environ 2,4 milliards.",
+   "ev": "n27_point_indice"
+  },
+  {
+   "q": "Combien d'élèves en moins sont attendus à la prochaine rentrée ?",
+   "a": [
+    "18 000",
+    "180 000",
+    "1,8 million"
+   ],
+   "ok": 1,
+   "ex": "Environ 180 000, à cause de la baisse des naissances.",
+   "ev": "n27_ecole_postes"
+  },
+  {
+   "q": "Combien coûteraient les six premiers réacteurs nucléaires EPR2 (euros constants) ?",
+   "a": [
+    "7,3 Md€",
+    "72,8 Md€",
+    "728 Md€"
+   ],
+   "ok": 1,
+   "ex": "72,8 milliards, soit environ 100 milliards en euros courants.",
+   "ev": "v44_huit_epr"
+  },
+  {
+   "q": "Combien de réacteurs EPR2 le programme nucléaire compte-t-il désormais ?",
+   "a": [
+    "6",
+    "14",
+    "40"
+   ],
+   "ok": 1,
+   "ex": "Six programmés et huit de plus annoncés, sur quatre sites.",
+   "ev": "v44_huit_epr"
+  },
+  {
+   "q": "Combien a coûté la construction du réacteur de Flamanville selon la Cour des comptes ?",
+   "a": [
+    "Environ 3,3 Md€",
+    "Environ 23,7 Md€",
+    "Environ 237 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 23,7 milliards, bien plus que prévu au départ.",
+   "ev": "v28_epr_flamanville"
+  },
+  {
+   "q": "Combien de personnes sont mortes de la canicule de 2003 (décès en excès) ?",
+   "a": [
+    "Environ 1 500",
+    "Environ 14 800",
+    "Environ 150 000"
+   ],
+   "ok": 1,
+   "ex": "Environ 14 800 décès en excès. En 2019, grâce au plan canicule, c'était environ dix fois moins.",
+   "ev": "v22_canicule_2003"
+  },
+  {
+   "q": "Quel record de chaleur la France a-t-elle connu en 2019 ?",
+   "a": [
+    "40,1 °C",
+    "46,0 °C",
+    "52,3 °C"
+   ],
+   "ok": 1,
+   "ex": "46,0 °C à Vérargues, dans l'Hérault.",
+   "ev": "v27_canicule_2019"
+  },
+  {
+   "q": "Combien de foyers la tempête Ciarán a-t-elle privés d'électricité ?",
+   "a": [
+    "12 000",
+    "Environ 1,2 million",
+    "12 millions"
+   ],
+   "ok": 1,
+   "ex": "Environ 1,2 million, surtout en Bretagne ; rafale de 207 km/h à la pointe du Raz.",
+   "ev": "v27_ciaran"
+  },
+  {
+   "q": "Quelle part des paiements par carte en zone euro passe par Visa et Mastercard ?",
+   "a": [
+    "Environ 19 %",
+    "Environ 69 %",
+    "Presque 100 %"
+   ],
+   "ok": 1,
+   "ex": "69 % selon la Banque de France : d'où l'idée d'un paiement européen.",
+   "ev": "v31_cartes"
+  },
+  {
+   "q": "Quelle taxe s'applique aux gains sur les cryptomonnaies ?",
+   "a": [
+    "10 %",
+    "31,4 %",
+    "60 %"
+   ],
+   "ok": 1,
+   "ex": "31,4 %, avec une vente sans impôt jusqu'à 305 € par an.",
+   "ev": "n27_crypto"
+  },
+  {
+   "q": "Combien coûte chaque année l'abattement de 10 % sur les pensions des retraités ?",
+   "a": [
+    "Environ 0,5 Md€",
+    "Environ 5,6 Md€",
+    "Environ 56 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 5,6 milliards par an.",
+   "ev": "n27_abattement"
+  },
+  {
+   "q": "Combien ont coûté les boucliers sur l'électricité et le gaz (coût net, deux ans) ?",
+   "a": [
+    "Environ 2 Md€",
+    "Environ 20,4 Md€",
+    "Environ 204 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 20,4 milliards nets.",
+   "ev": "v22_bouclier"
+  },
+  {
+   "q": "Quel déficit public la crise du Covid a-t-elle provoqué en un an ?",
+   "a": [
+    "Environ 25 Md€",
+    "Environ 250 Md€",
+    "Environ 2 500 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 250 milliards d'euros.",
+   "ev": "v22_covid"
+  },
+  {
+   "q": "Combien de personnes ont été évacuées à Marseille après l'effondrement de la rue d'Aubagne ?",
+   "a": [
+    "Environ 300",
+    "Plus de 3 000",
+    "Plus de 30 000"
+   ],
+   "ok": 1,
+   "ex": "Plus de 3 000 personnes dans les mois suivants ; 8 morts.",
+   "ev": "v27_rue_aubagne"
+  },
+  {
+   "q": "Combien d'hectares a brûlé le grand incendie de l'Aude ?",
+   "a": [
+    "Environ 160",
+    "Au moins 16 000",
+    "Environ 1,6 million"
+   ],
+   "ok": 1,
+   "ex": "Au moins 16 000 hectares, le plus grand incendie depuis plus de 70 ans.",
+   "ev": "v22_aude"
+  },
+  {
+   "q": "Combien de candidats se sont inscrits lors de la première session de Parcoursup ?",
+   "a": [
+    "Environ 81 000",
+    "Environ 810 000",
+    "Environ 8 millions"
+   ],
+   "ok": 1,
+   "ex": "Environ 810 000 candidats.",
+   "ev": "v27_parcoursup"
+  },
+  {
+   "q": "Combien de patients sont concernés par les 151 territoires en manque de médecins ?",
+   "a": [
+    "Environ 25 000",
+    "Plus de 2,5 millions",
+    "Plus de 25 millions"
+   ],
+   "ok": 1,
+   "ex": "Plus de 2,5 millions de patients.",
+   "ev": "v25_medecins"
+  },
+  {
+   "q": "Quel est le coût estimé du cyclone Chido à Mayotte ?",
+   "a": [
+    "Environ 20 M€",
+    "Environ 2 Md€",
+    "Environ 200 Md€"
+   ],
+   "ok": 1,
+   "ex": "Environ 2 milliards ; 39 morts et 4 466 blessés.",
+   "ev": "v22_chido"
+  },
+  {
+   "q": "Combien d'avions de chasse la France vise-t-elle (armée de l'air et marine) ?",
+   "a": [
+    "25",
+    "225",
+    "2 250"
+   ],
+   "ok": 1,
+   "ex": "225 avions de chasse.",
+   "ev": "v41_rafale"
+  },
+  {
+   "q": "Combien de pays reconnaissent l'État de Palestine à l'ONU ?",
+   "a": [
+    "Environ 50",
+    "Environ 150",
+    "Les 193"
+   ],
+   "ok": 1,
+   "ex": "Environ 150 des 193 États membres.",
+   "ev": "v35_palestine"
+  },
+  {
+   "q": "Combien de voyageurs ont été touchés par les sabotages des lignes à grande vitesse ?",
+   "a": [
+    "8 000",
+    "Environ 800 000",
+    "8 millions"
+   ],
+   "ok": 1,
+   "ex": "Environ 800 000 voyageurs.",
+   "ev": "v28_sabotage_tgv"
+  },
+  {
+   "q": "Combien d'agents publics sont au niveau du Smic ?",
+   "a": [
+    "4 000",
+    "400 000",
+    "4 millions"
+   ],
+   "ok": 1,
+   "ex": "Environ 400 000 agents.",
+   "ev": "n27_point_indice"
+  },
+  {
+   "q": "Comment les députés ont-ils voté la partie recettes du budget 2027 ?",
+   "a": [
+    "Adoptée de justesse",
+    "Rejetée par 458 voix contre 0",
+    "Adoptée à l'unanimité"
+   ],
+   "ok": 1,
+   "ex": "Rejetée à l'unanimité : 458 contre, aucune voix pour.",
+   "ev": "n27_loi_speciale"
+  },
+  {
+   "q": "Quand aura lieu le second tour de l'élection présidentielle ?",
+   "a": [
+    "Le 18 avril 2027",
+    "Le 2 mai 2027",
+    "Le 14 juillet 2027"
+   ],
+   "ok": 1,
+   "ex": "Le dimanche 2 mai 2027 ; le premier tour a lieu le 18 avril.",
+   "ev": "n27_loi_speciale"
+  },
+  {
+   "q": "Quelle note l'agence Moody's donne-t-elle à la dette française ?",
+   "a": [
+    "AAA",
+    "Aa3, perspective négative",
+    "B, perspective stable"
+   ],
+   "ok": 1,
+   "ex": "Aa3 avec perspective négative ; S&P et Fitch notent A+.",
+   "ev": "n27_notation"
+  },
+  {
+   "q": "Combien d'échantillons d'œufs dépassaient la norme européenne sur les PFAS dans l'étude citée ?",
+   "a": [
+    "Environ 8 %",
+    "Environ 85 %",
+    "100 %"
+   ],
+   "ok": 1,
+   "ex": "85 % pour au moins un PFAS, ces « polluants éternels ».",
+   "ev": "v25_pfas"
+  }
+ ]
 };

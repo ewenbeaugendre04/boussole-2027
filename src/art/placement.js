@@ -110,7 +110,7 @@ function fxDuration(fx, n, ds){
   return d + t;
 }
 /* taille : les objets restent lisibles quel que soit le zoom de la caméra */
-function fxK(){ return VBK * 1.2 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }
+function fxK(){ return VBK * 1.34 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }
 function labPx(){ return F(13.5 / (CAM.z || 1)); }
 /* zone visible et libre de l'écran, en coordonnées du calque monde */
 function safeRect(){
@@ -217,6 +217,11 @@ function spawnFx(fx, layer, opts){
   var to = opts.toPx || (fx.to ? U2P(RP(fx.to.x, fx.to.y)[0], RP(fx.to.x, fx.to.y)[1]) : null);
   var rule = planche ? null : placeRule(fx), probe = rule ? objEl(fx.obj, k, null, false) : null, valid = validFor(rule, probe);
   if(valid){ p0 = nearestValid(p0[0], p0[1], valid); if(to && fx.anim === 'move') to = nearestValid(to[0], to[1], valid); }
+  if(to && fx.anim === 'move' && def.veh && !planche && !window.NO_DIAG){
+    var L0 = Math.hypot(to[0] - p0[0], to[1] - p0[1]), sx0 = to[0] - p0[0] >= 0 ? 1 : -1;
+    p0 = [to[0] - sx0 * L0 * .894, to[1] - L0 * .447]; /* le dessin regarde vers le bas : on garde l'arrivée et on part d'en haut, à gauche ou à droite */
+    if(valid) p0 = nearestValid(p0[0], p0[1], valid);
+  }
   if(opts.still && a !== 'closed' && to && fx.anim === 'move'){ p0 = to; to = null; }
   var moving = a === 'move' && to;
   var dx = to ? to[0] - p0[0] : 0, dy = to ? to[1] - p0[1] : 0, dist = Math.hypot(dx, dy) || 1;
@@ -254,7 +259,13 @@ function spawnFx(fx, layer, opts){
     el._rc = rc; el._pos = [x, y]; el._valid = valid; el._rule = rule;
     el.style.left = F(x) + 'px'; el.style.top = F(y) + 'px'; el.style.zIndex = 1000 + Math.round(y);
     /* garde-fou : un sprite terrestre jamais en mer ni chez un voisin ; un sprite marin jamais sur terre */
-    if(!planche && !inInset(fx) && OBJ_SPR[fx.obj] && SPR_AR[OBJ_SPR[fx.obj]]){ var tt = terrainPx(x, y), mar = !!SPR_MARINE[OBJ_SPR[fx.obj]]; if(mar ? tt !== 0 : tt !== 1) el.style.display = 'none'; }
+    if(!planche && !inInset(fx) && OBJ_SPR[fx.obj] && SPR_AR[OBJ_SPR[fx.obj]]){ var tt = terrainPx(x, y), mar = !!SPR_MARINE[OBJ_SPR[fx.obj]]; if(mar ? tt !== 0 : tt !== 1){
+      /* plutôt que de cacher l'objet (carte vide), on le rapproche du bon terrain le plus proche */
+      var want = mar ? 0 : 1, fnd = null;
+      for(var rr = 4 * VBK; rr <= 40 * VBK && !fnd; rr += 3 * VBK) for(var ag = 0; ag < 16 && !fnd; ag++){ var qx = x + Math.cos(ag * Math.PI / 8) * rr, qy = y + Math.sin(ag * Math.PI / 8) * rr * .6; if(terrainPx(qx, qy) === want) fnd = [qx, qy]; }
+      if(fnd){ var mx = fnd[0] - x, my = fnd[1] - y; x = fnd[0]; y = fnd[1]; el.style.left = F(x) + 'px'; el.style.top = F(y) + 'px'; el.style.zIndex = 1000 + Math.round(y); el._pos = [x, y]; if(rc){ rc.l += mx; rc.r += mx; rc.t += my; rc.b += my; } }
+      else el.style.display = 'none';
+    } }
     if(fx.stay){ el.setAttribute('data-stay', '1'); if(!opts.still) el.classList.add('fresh'); }
     layer.appendChild(el);
     var b = el.firstChild, dl = delay + (moving ? i * .3 : (a === 'rise' || a === 'grow' || a === 'appear') ? i * .14 : 0);

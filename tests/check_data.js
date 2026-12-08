@@ -430,6 +430,17 @@ const secProg = {}; GAME.programs.forEach(p => secProg[p.sector] = (secProg[p.se
 console.log('Propositions par secteur :', JSON.stringify(secProg));
 console.log('Écart moyen de longueur plus/moins :', (lenGap.reduce((a, b) => a + b, 0) / lenGap.length).toFixed(1), 'caractères');
 warns.forEach(w => console.log('AVERTISSEMENT :', w));
+
+// Retours de bâton
+(GAME.consequences || []).forEach(c => {
+  const ev = GAME.days.flatMap(d => d.events).find(e => e.id === c.from.event);
+  if(!ev) err(`retour ${c.id} : événement ${c.from.event} inconnu`);
+  else c.from.choices.forEach(x => { if(!ev.choices.some(ch => ch.id === x)) err(`retour ${c.id} : choix ${x} inconnu`); });
+  if(!['pos','neg'].includes(c.tone)) err(`retour ${c.id} : tone`);
+  (c.fx || []).forEach(f => { if(!OBJS.has(f.obj)) err(`retour ${c.id} : objet ${f.obj}`); });
+  if(c.real && !/^https:\/\//.test(c.real.source.url)) err(`retour ${c.id} : source`);
+});
+
 errors.forEach(e => console.log('ERREUR :', e));
 console.log(errors.length ? `${errors.length} erreur(s).` : 'OK : aucune erreur.');
 process.exit(errors.length ? 1 : 0);

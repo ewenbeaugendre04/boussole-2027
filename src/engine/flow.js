@@ -12,7 +12,7 @@ function fmtDate(d){
 function showCaption(ev){
   var c = $('caption'), r = ev.real;
   if(!r){ c.classList.remove('on'); return; }
-  c.innerHTML = '<span class="cap-k">Inspiré d\'un fait réel</span><span class="cap-v"><span class="cv">' + esc(r.place || '') + '</span></span>';
+  c.innerHTML = '<span class="cap-k">' + (ev.kind === 'majeur' ? 'Événement majeur' : 'Situation') + ' · ' + esc(r.place || 'France') + '</span><span class="cap-v"><span class="cv cap-title">' + esc(ev.title) + '</span></span>';
   c.classList.remove('on'); void c.offsetWidth; c.classList.add('on');
 }
 function hideCaption(){ $('caption').classList.remove('on'); }
@@ -48,6 +48,14 @@ function playEvent(ev){
   showCaption(ev);
   snd('flip');
   c.zoom = eventZoom(ev, c.zoom);
+  /* cadrage sur les objets eux-mêmes : la carte ne paraît plus vide (surtout pour les situations nationales) */
+  var pts = arr(ev.fx).filter(function(f){ return !/etiquette|bulle/.test(f.obj) && !inInset(f); });
+  if(pts.length){
+    var xs = pts.map(function(f){ return num(f.x, c.x); }), ys = pts.map(function(f){ return num(f.y, c.y); });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+    var fit = Math.min(68 / (x1 - x0 + 10), 80 / (y1 - y0 + 12));
+    if(fit >= 1.5){ c.x = (x0 + x1) / 2; c.y = (y0 + y1) / 2 + 1.5; c.zoom = clamp(Math.max(c.zoom, Math.min(fit, 2.7)), 1.7, 2.9); } /* objets très éloignés : on garde la vue large */
+  }
   camTo(c.x, c.y, c.zoom, 850);
   beginScene();
   var tEv = playFxList(ev.fx, 'ev:' + ev.id, true, { delayScale:.5 });

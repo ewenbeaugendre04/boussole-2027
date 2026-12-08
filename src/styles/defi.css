@@ -1,0 +1,36 @@
+/* Défi du jour : flamme près du bouton de la semaine, carte de question, calendrier des flammes */
+#flameBtn{position:absolute;left:38px;top:-5px;z-index:3;display:flex;align-items:center;gap:1px;height:22px;padding:0 6px 0 2px;border-radius:999px;border:2px solid var(--line);background:var(--paper);box-shadow:0 2px 0 var(--tranche);font:inherit;font-weight:800;font-size:12.5px;color:var(--ink);cursor:pointer}
+#flameBtn svg{width:16px;height:16px}
+.hud-row{position:relative}
+#flameBtn.out svg{filter:grayscale(1);opacity:.55}
+#flameBtn.todo{animation:flameNudge 2.4s ease-in-out infinite}
+@keyframes flameNudge{0%,70%,100%{transform:none}80%{transform:rotate(-8deg) scale(1.1)}90%{transform:rotate(6deg) scale(1.1)}}
+.defi-k{font-size:13px;font-weight:800;color:#D9661A}
+.defi-head{display:flex;align-items:center;gap:10px;margin:4px 0 8px}
+.defi-flame{width:46px;height:46px;flex:none}.defi-flame svg{width:100%;height:100%}
+.defi-flame.out svg{filter:grayscale(1);opacity:.5}
+.defi-flame.pop{animation:flamePop .7s cubic-bezier(.3,1.7,.5,1)}
+@keyframes flamePop{0%{transform:scale(.6)}60%{transform:scale(1.35)}100%{transform:none}}
+.defi-head b{display:block;font-family:var(--f-display);font-size:20px}.defi-head small{color:var(--ink-2);font-size:13px}
+.defi-q{font-size:19px}
+.defi-a{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.defi-b{text-align:left;font:inherit;font-weight:700;font-size:15px;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--paper);box-shadow:0 3px 0 var(--tranche);color:var(--ink);cursor:pointer}
+.defi-b.ok{background:#DDF3D8;border-color:#3F8F3A;box-shadow:0 3px 0 #3F8F3A}
+.defi-b.ko{background:#F9DCD6;border-color:#C9432F;box-shadow:0 3px 0 #C9432F}
+.defi-b.off{opacity:.5}
+.defi-ex{display:none;font-size:14px;background:var(--paper-2);border-radius:12px;padding:10px 12px}.defi-ex.on{display:block}
+.defi-ex .yes{color:#2F7A2B}.defi-ex .no{color:#B23A28}.defi-ex a{color:inherit}
+.defi-cal{margin-top:14px}.defi-cal>b{font-size:13px;color:var(--ink-2)}
+.fcal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:6px}
+.fc{display:flex;flex-direction:column;align-items:center;justify-content:center;height:38px;border-radius:9px;background:var(--paper-2)}
+.fc svg{width:18px;height:18px}.fc i{width:8px;height:8px;border-radius:50%;background:var(--paper-3);border:1.5px solid var(--line);margin:5px 0}
+.fc small{font-size:9.5px;color:var(--ink-3);line-height:1}
+.fc.on{background:#FFF0DC}.fc.today{outline:2px solid #FF8A1E;outline-offset:-2px}
+.pl-defi{margin-top:14px;background:var(--paper-2);border-radius:14px;padding:10px}
+.pl-defi-h{display:flex;align-items:center;gap:6px}.pl-defi-h span svg{width:20px;height:20px}.pl-defi-h b{flex:1;font-size:14px}
+.pl-defi-h .btn{padding:6px 12px;font-size:13px}
+@media (prefers-reduced-motion:reduce){#flameBtn.todo,.defi-flame.pop{animation:none}}
+/* étoiles des jauges */
+.gstar{display:inline-block;margin-left:3px;color:#E9A812;text-shadow:0 1px 0 rgba(0,0,0,.15);animation:starIn .6s cubic-bezier(.3,1.7,.5,1)}
+@keyframes starIn{0%{transform:scale(0) rotate(-90deg)}100%{transform:none}}
+.star-t{color:#E9A812;font-size:16px}

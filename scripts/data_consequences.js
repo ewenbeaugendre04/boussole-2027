@@ -1,0 +1,60 @@
+/* Retours de bâton : un choix passé revient, en bien ou en mal, quelques semaines plus tard.
+   Rare (au plus un toutes les deux semaines), court, très visuel. Ajout dans GAME.consequences. Relançable (remplace). */
+const fs = require('fs'), P = 'src/data/game_data.js';
+const G = new Function(fs.readFileSync(P, 'utf8') + ';return GAME')();
+const C = [
+ { id:'c_tempete_noir', tone:'neg', from:{ event:'v27_ciaran', choices:['b','d'] }, after:[3,6], chance:.55, region:'bretagne', x:13, y:30,
+   fx:[{ obj:'tempete', x:13, y:27 }, { obj:'pylone', x:15, y:31, anim:'shake' }, { obj:'maison', x:11, y:32, anim:'fade' }],
+   title:'Nouvelle tempête, et le noir encore', text:'Les lignes aériennes n\'ont pas été renforcées : un coup de vent suffit, des villages entiers restent sans courant plusieurs jours.',
+   ind:{ services:-3, cohesion:-1 }, once:-.4 },
+ { id:'c_tempete_lumiere', tone:'pos', from:{ event:'v27_ciaran', choices:['c'] }, after:[4,7], chance:.6, region:'bretagne', x:13, y:30,
+   fx:[{ obj:'tempete', x:13, y:27 }, { obj:'maison', x:11, y:32, anim:'pulse' }, { obj:'pylone', x:15, y:31, anim:'pulse' }],
+   title:'La tempête passe, la lumière reste', text:'Les lignes enterrées tiennent bon : malgré les rafales, presque tous les foyers gardent le courant.',
+   ind:{ services:3, cohesion:1 }, once:0 },
+ { id:'c_immeuble_evacue', tone:'neg', from:{ event:'v27_rue_aubagne', choices:['d','e'] }, after:[4,7], chance:.5, region:'hauts_de_france', x:57, y:12,
+   fx:[{ obj:'immeuble', x:57, y:12, anim:'shake' }, { obj:'foule', x:60, y:14 }, { obj:'policiers', x:54, y:14 }],
+   title:'Un immeuble vétuste évacué en pleine nuit', text:'Des fissures géantes, des familles dehors avec leurs valises. Sans grand plan de rénovation, les quartiers anciens restent fragiles.',
+   ind:{ cohesion:-2, services:-2 }, once:-.2 },
+ { id:'c_quartier_renove', tone:'pos', from:{ event:'v27_rue_aubagne', choices:['a','c'] }, after:[5,8], chance:.55, region:'paca', x:72, y:81,
+   fx:[{ obj:'chantier_grue', x:70, y:80 }, { obj:'immeuble', x:73, y:82, anim:'grow' }, { obj:'personnage', x:75, y:83 }],
+   title:'Un quartier ancien renaît', text:'Façades refaites, logements sûrs, commerces rouverts : les habitants reviennent dans le centre.',
+   ind:{ cohesion:2, pouvoir_achat:1 }, once:0 },
+ { id:'c_hopital_pirate', tone:'neg', from:{ event:'v27_cyber_hopital', choices:['b','c'] }, after:[3,5], chance:.6, region:'hauts_de_france', x:58, y:13,
+   fx:[{ obj:'hopital', x:58, y:13 }, { obj:'cyberattaque', x:61, y:11, anim:'blink' }, { obj:'ambulance', x:55, y:15, anim:'move' }],
+   title:'Un deuxième hôpital paralysé', text:'Écrans noirs, urgences fermées, ambulances déroutées : les pirates frappent un autre hôpital mal protégé.',
+   real:{ date:'Nuit du 10 au 11 février 2024', fact:'L\'hôpital d\'Armentières, attaqué par un rançongiciel, a dû fermer ses urgences.', source:{ label:'Le Quotidien du médecin : l\'hôpital d\'Armentières visé par une cyberattaque', url:'https://www.lequotidiendumedecin.fr/hopital/lhopital-darmentieres-vise-par-une-cyberattaque-les-urgences-impactees' } },
+   ind:{ services:-3, souverainete:-1 }, once:-.2 },
+ { id:'c_attaque_dejouee', tone:'pos', from:{ event:'v27_cyber_hopital', choices:['a','d','e'] }, after:[3,6], chance:.6, region:'ile_de_france', x:51, y:26,
+   fx:[{ obj:'hopital', x:51, y:26 }, { obj:'cadenas', x:54, y:24, anim:'pulse' }, { obj:'cyberattaque', x:48, y:24, anim:'fade' }],
+   title:'Attaque déjouée en pleine nuit', text:'Les nouvelles protections repèrent les pirates avant qu\'ils ne bloquent quoi que ce soit : l\'hôpital continue de soigner.',
+   ind:{ services:2, souverainete:2 }, once:0 },
+ { id:'c_trains_arretes', tone:'neg', from:{ event:'v28_sabotage_tgv', choices:['c','d'] }, after:[3,6], chance:.5, region:'national', x:50, y:32,
+   fx:[{ obj:'tgv', x:50, y:32, anim:'shake' }, { obj:'incendie', x:53, y:30 }, { obj:'file_attente', x:47, y:34 }],
+   title:'Nouveau sabotage, gares bondées', text:'Des câbles brûlés une nuit de départs en vacances : des centaines de milliers de voyageurs bloqués sur les quais.',
+   ind:{ cohesion:-2, emploi:-1 }, once:-.1 },
+ { id:'c_canicule_moins', tone:'pos', from:{ event:'v22_canicule_2003', choices:['a','c','d'] }, after:[6,10], chance:.65, region:'ile_de_france', x:52, y:26,
+   fx:[{ obj:'canicule', x:52, y:23 }, { obj:'soignants', x:50, y:27 }, { obj:'hopital', x:55, y:27, anim:'pulse' }],
+   title:'La canicule suivante fait dix fois moins de victimes', text:'Alerte, appels aux personnes fragiles, pièces fraîches : la nouvelle vague de chaleur est beaucoup mieux encaissée.',
+   real:{ date:'Été 2019', fact:'Deux canicules ont causé 1 435 décès en excès, environ dix fois moins qu\'en 2003, grâce notamment au plan canicule.', source:{ label:'Vie publique : bilan de la canicule 2019', url:'https://www.vie-publique.fr/en-bref/270623-bilan-de-la-canicule-2019-1-500-deces-enregistres-cet-ete' } },
+   ind:{ services:2, cohesion:2 }, once:0 },
+ { id:'c_medecins_arrivent', tone:'pos', from:{ event:'v25_medecins', choices:['d','e'] }, after:[8,12], chance:.6, region:'centre_val_de_loire', x:46, y:42,
+   fx:[{ obj:'cabinet_medical', x:46, y:42, anim:'grow' }, { obj:'personnage', x:49, y:44 }, { obj:'file_attente', x:43, y:44, anim:'fade' }],
+   title:'De nouveaux médecins s\'installent', text:'Les premiers jeunes médecins formés ou salariés ouvrent leur cabinet : la file d\'attente fond dans les villages.',
+   ind:{ services:3, cohesion:1 }, once:0 },
+ { id:'c_froid_sans_coupure', tone:'pos', from:{ event:'v26_grand_froid', choices:['c','e'] }, after:[2,4], chance:.6, region:'national', x:52, y:45,
+   fx:[{ obj:'neige', x:52, y:42 }, { obj:'centrale_gaz', x:55, y:46, anim:'smoke' }, { obj:'maison', x:49, y:47, anim:'pulse' }],
+   title:'Pic de froid passé sans coupure', text:'Les réserves prévues tiennent le choc : le pays traverse la vague de froid sans une seule coupure tournante.',
+   ind:{ services:2, souverainete:1 }, once:0 },
+ { id:'c_taux_montent', tone:'neg', from:{ event:'n27_effort_43', choices:['d'] }, after:[3,6], chance:.6, region:'national', x:52, y:45,
+   fx:[{ obj:'notation', x:52, y:43, anim:'shake' }, { obj:'fleche', x:55, y:45 }, { obj:'pieces', x:49, y:46, anim:'rise' }],
+   title:'Les prêteurs s\'inquiètent, les taux grimpent', text:'L\'effort repoussé inquiète les marchés : la France emprunte plus cher, et chaque point d\'intérêt coûte des milliards.',
+   ind:{ emploi:-1, souverainete:-1 }, once:-1.5 },
+ { id:'c_taux_baissent', tone:'pos', from:{ event:'n27_effort_43', choices:['a','b','c'] }, after:[4,7], chance:.5, region:'national', x:52, y:45,
+   fx:[{ obj:'notation', x:52, y:43, anim:'pulse' }, { obj:'pieces', x:55, y:46, anim:'appear' }],
+   title:'Les marchés se détendent un peu', text:'Le plan d\'économies rassure : les taux reculent légèrement, et la facture des intérêts aussi.',
+   ind:{ souverainete:1 }, once:1 }
+];
+C.forEach(c => c.fx.forEach(f => { f.anim = f.anim || 'appear'; }));
+G.consequences = C;
+fs.writeFileSync(P, 'const GAME = ' + JSON.stringify(G, null, 1) + ';\n');
+console.log(C.length, 'retours de bâton,', C.filter(c => c.tone === 'pos').length, 'positifs');

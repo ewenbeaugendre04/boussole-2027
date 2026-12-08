@@ -248,3 +248,16 @@
 - Mis à jour : v44_huit_epr (8 EPR2 de plus annoncés le 8/12 à Chinon, Nogent, Le Blayais, Creys-Mépieu ; accord de principe de Bruxelles ≈ 70 Md€) ; carence 3 jours votée au Sénat (n27_arrets_maladie) ; projection Livret A ≈ 2,5 % en février (n27_livret_taux) ; Smic +1,6 % et grèves (n27_point_indice) ; titres-restaurant pérennisés (v33_titres).
 - Nouveau : n27_loi_speciale (S25, budget rejeté 458-0, 49.3 / loi spéciale / compromis) ; n27_veto_maires (S29, loi logement, veto des maires sur les HLM).
 - À suivre : dette T3 (18/12), vote du budget ou loi spéciale, décision formelle de Bruxelles sur les EPR2, taux du Livret A au 1/2/2027, décision de cassation attendue début janvier sur une candidate (ne pas nommer).
+
+## 8/12/2026 (soir) : retours de bâton, défi du jour, étoiles, scènes plus lisibles
+- Retours de bâton (`src/engine/retours.js`, `styles/retours.css`, données `GAME.consequences`, script `scripts/data_consequences.js`) : 12 (7 positifs, 5 négatifs), liés à un choix passé, 2 à 12 semaines après, tirage une fois par choix, au plus un toutes les deux semaines, joué en tête de semaine : flash rouge ou doré, caméra, objets, carte courte (« Il y a N semaines, vous aviez choisi… », effets, fait réel sourcé si dispo).
+- Défi du jour (`src/engine/defi.js`, `styles/defi.css`, `GAME.daily` 32 questions via `scripts/data_defi.js`) : flamme sur le bouton semaine (série en jours, s'éteint si un jour sans réponse), carte question + explication + source, calendrier des flammes (28 jours) et frise 14 jours dans le planning ; petit message une fois par jour. Clé locale séparée `boussole27_defi`.
+- Étoiles/badges (`src/engine/etoiles.js`) : étoile sur une jauge ≥ 75 ; badges « Gardien du budget » (déficit −15 Md€), « Sous les 3 % », « Équilibriste » (toutes ≥ 60). À valider par Ewen.
+- Scènes : bandeau avec le titre de la situation pendant la scène ; caméra cadrée sur les objets (zoom 1,7 à 2,9, sauf objets très éloignés) ; objets ×1,12 ; véhicules qui avancent dans le sens où ils regardent (diagonale vers le bas, arrivée conservée) ; un objet hors terrain est rapproché du bon terrain au lieu d'être caché ; 10 situations aux objets éparpillés resserrées (`scripts/fix_fx_etales.js`).
+
+### À faire demain
+1. Mode Flash (niveau minimum) : même format, plus visuel (chips d'effets sur les choix, texte réduit, « Tu savais ? », barre de progression), à faire tester.
+2. Notifications : impossibles en web 100 % local sans serveur ; à prévoir avec l'appli store (notifications locales) ; en attendant, bandeau « Nouveautés » à la mise à jour des données.
+3. Vérifier en jouant : véhicules sur les maisons (pas de routes dans le décor : piste = trajet court ou petite trace de route), revoir les captures de toutes les scènes (`tests/audit_scenes.py`), retour de bâton et défi en vrai sur iPhone.
+4. Garder l'idée du partage (image « Votre France ») pour plus tard.
+5. Dette T3 (Insee 18/12), budget voté ou loi spéciale, Livret A 1/2.

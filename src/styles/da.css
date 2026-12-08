@@ -158,3 +158,5 @@ body.cinema .avion-vol{opacity:0!important}
 .fx.o-orage .fxb::after,.fx.o-tempete .fxb::after{content:"";position:absolute;left:-90%;top:-60%;width:280%;height:260%;pointer-events:none;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,235,.95),rgba(255,250,210,.4) 35%,transparent 65%);opacity:0;animation:stormFlash 3.4s linear infinite}
 @keyframes stormFlash{0%,84%,88%,92%,100%{opacity:0}85%,90%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.fx.o-canicule .fxb::before,.fx.o-orage .fxb::before,.fx.o-tempete .fxb::before,.fx.o-orage .fxb::after,.fx.o-tempete .fxb::after,#board[data-weather] #tint{animation:none}}
+/* bandeau de la situation pendant la scène : titre lisible avant « Répondre » */
+#caption .cap-title{display:block;font-size:16px;line-height:1.25;max-width:min(78vw,420px);white-space:normal}
