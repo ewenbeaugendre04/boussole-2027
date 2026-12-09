@@ -275,3 +275,12 @@
 - La carte de la situation s'ouvre seule après la scène (1,7 s en Flash, 2,8 s sinon, barre de remplissage sur « Répondre ») ; toucher la carte met en pause.
 - `src/engine/calme.js` : messages un par un, jamais par-dessus une carte, une scène ou le titre de semaine ; toasts fermés seuls après 6,5 s ; bulle de Cap masquée derrière une carte.
 - Inspirations : cartes courtes à choix (façon Reigns), séances courtes et série quotidienne (façon Duolingo), effets visibles avant de choisir (jeux de gestion).
+
+## 9/12/2026 (soir) : guide de jeu, Noël, textes clairs
+- **Guide d'accueil plein écran** (`engine/intro.js`, `styles/intro.css`) : 4 écrans façon jeu vidéo (une partie = une année, une semaine = 3 à 5 situations, chaque décision a un prix, neutre et sourcé). Toucher ou glisser pour avancer.
+- **Mode Culture proposé une seule fois** après 4 semaines (`offerCulture` dans `flash.js`, `S.cultureAsked`) ; les situations sont identiques d'un mode à l'autre.
+- **Bug « ça grandit à l'écran »** : en revenant au plateau, les pastilles réapparaissaient pendant le dézoom (en géant puis en rétrécissant). `camSet` ne retire plus `zoomed` qu'à l'arrivée de la caméra.
+- **Textes clairs** (`scripts/textes_clairs_n27.js`) : 12 situations budgétaires réécrites avec des comparaisons (crédit, bulletin de notes…), dont « La France paie plus d'intérêts que l'Italie » ; étiquettes sur sa scène. `shortText` (Flash) garde 2 phrases si la première est courte.
+- **Images par thème** : `SECT_EMO` (core.js) remplace les pictogrammes partout (pastilles, calendrier, bilan) : 🏥 💶 🚓 🚜 🚆 💼 🎒 🪖 💻 ⚡ 🛂 🏠 🇪🇺 👵.
+- **Noël automatique** du 1er décembre au 6 janvier sur index (script en tête de `index.html`), réglage « Décor de Noël » dans le menu (`boussole27_noel`). Terre légèrement enneigée (plaques de neige `neigePat` dans board.js, palette noel.css moins blanche), marchés, sapins, patinoires, bonshommes et cadeaux (nouveau dessin Recraft `assets/noel/cadeaux.webp`) placés à des endroits libres vérifiés ; deux passages du traîneau lumineux (toutes les 50 s).
+- À faire : vérifier sur iPhone l'affichage des emojis ; données à mettre à jour (dette T3 le 18/12, issue du budget, Livret A le 1/2) ; véhicules qui traversent des maisons ; partage plus tard.

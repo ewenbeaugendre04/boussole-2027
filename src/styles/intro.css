@@ -1,5 +1,5 @@
 /* Guide de départ plein écran, façon jeu */
-#introO{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));background:radial-gradient(120% 80% at 50% 35%,rgba(19,74,92,.55),rgba(8,30,40,.92));color:#fff;animation:ioIn .35s ease-out;cursor:pointer}
+#introO{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));background:radial-gradient(120% 80% at 50% 35%,rgba(19,74,92,.72),rgba(8,30,40,.97));color:#fff;animation:ioIn .35s ease-out;cursor:pointer}
 #introO.out{opacity:0;transform:scale(1.03);transition:.25s}
 @keyframes ioIn{from{opacity:0}}
 .io-top{display:flex;justify-content:space-between;align-items:center}
