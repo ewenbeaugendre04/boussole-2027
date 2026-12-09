@@ -26,3 +26,19 @@ function uiBusy(){
     if(pic) pic.classList.toggle('hold', busy && !document.body.classList.contains('touring'));
   }, 500);
 })();
+/* Une seule chose à la fois : tant qu'une présentation (découverte du plateau, guide, carte) est à l'écran,
+   les touches en dehors d'elle ne lancent rien (ni semaine, ni situation, ni menu). */
+(function(){
+  function garde(e){
+    var t = e.target, b = document.body, o;
+    if((o = document.getElementById('introO') || document.getElementById('guideO')) && !o.contains(t)){ e.stopPropagation(); e.preventDefault(); return; }
+    if(b.classList.contains('touring') && !(t.closest && t.closest('#pic'))){
+      e.stopPropagation(); e.preventDefault();
+      /* dernière étape (« Touchez Lancer la semaine ») : on termine la découverte, puis on lance */
+      var mb = t.closest && t.closest('#mainBtn'), ok = mb && mb.classList.contains('tour-zoom') && document.querySelector('#pic .brass, #pic button:last-child');
+      if(ok){ ok.click(); setTimeout(function(){ if(!b.classList.contains('touring') && !uiBusy()) mb.click(); }, 900); }
+      return; }
+    if(document.querySelector('#layer.on') && t.closest && t.closest('#mainBtn,#launch,#dock,#pinl,#quests,#hud')){ e.stopPropagation(); e.preventDefault(); }
+  }
+  document.addEventListener('click', garde, true);
+})();
