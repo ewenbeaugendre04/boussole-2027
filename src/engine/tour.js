@@ -11,13 +11,10 @@ function tourPin(){
 function boardTour(done){
   var demo = [], ring = null, raf = 0, target = null, i = 0;
   var steps = [
-    { cam:[50, 44, 1.2], t:'Bienvenue sur votre plateau', p:'Voici la France. Chaque semaine, des situations tirées de faits réels apparaissent sur la carte. Vous pouvez la déplacer et zoomer du doigt.' },
-    { pin:true, t:'Les pastilles', p:'Cette pastille est une situation de la semaine. En la touchant, vous découvrez ce qui se passe et vous choisissez quoi faire.' },
-    { demo:true, t:'Une carte qui vous ressemble', p:'Vos choix restent sur la carte. Par exemple, si vous aidez les agriculteurs, un champ comme celui-ci apparaît ; si vous investissez dans l\'éducation, une école. Centres de santé, usines, logements : pareil.' },
-    { hl:'#plate', zoom:1.18, t:'Le budget', p:'Le déficit et la dette de l\'État. Chaque décision coûte ou rapporte : les chiffres bougent aussitôt.' },
-    { hl:'#gauges', zoom:1.07, t:'Les six jauges', p:'Pouvoir d\'achat, emploi, climat, cohésion sociale, souveraineté, services publics : vos choix les font monter ou descendre.' },
-    { hl:'#dayToken', zoom:1.12, t:'Votre planning', p:'Ce bouton ouvre le planning : une case par semaine jusqu\'au second tour de l\'élection présidentielle. Vous pourrez y revoir vos choix.' },
-    { hl:'#mainBtn', zoom:1.04, t:'À vous de jouer', p:'Rien ne démarre sans vous. Explorez la carte si vous voulez, puis touchez « Lancer la semaine » quand vous êtes prêt.' }
+    { pin:true, t:'Les pastilles', p:'Chaque pastille est une situation réelle. Touchez-la, puis choisissez.' },
+    { demo:true, t:'Une carte qui change', p:'Vos choix restent sur la carte : aider les agriculteurs fait pousser des champs.' },
+    { hl:'#hud', zoom:1, t:'Budget et jauges', p:'Chaque choix coûte ou rapporte, et fait bouger ces six jauges.' },
+    { hl:'#mainBtn', zoom:1.04, t:'À vous !', p:'Touchez « Lancer la semaine ». La flamme en haut, c\'est le défi du jour.' }
   ];
   document.body.classList.add('touring');
   ring = document.createElement('div'); ring.id = 'tourRing'; ring.setAttribute('aria-hidden', 'true'); document.body.appendChild(ring);
@@ -44,7 +41,7 @@ function boardTour(done){
   }
   function show(s, last){
     var btns = last ? [{ l:'Compris', brass:true, go:end }] : [{ l:'Passer', go:end }, { l:'Suivant', brass:true, go:function(){ i++; step(); } }];
-    if(!capSay(s.t, s.p, btns, [1, 2, 0, 3, 1, 2, 2][i])){ i++; step(); }
+    if(!capSay(s.t, s.p, btns, [1, 2, 0, 3][i])){ i++; step(); }
   }
   function step(){
     unmark();

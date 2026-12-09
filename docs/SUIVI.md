@@ -267,3 +267,11 @@
 3. Partage « Votre France » (idée gardée).
 4. Plus de questions pour le défi (62 : elles reviennent en ~12 jours à 5 par jour).
 5. Dette T3 (Insee 18/12), budget voté ou loi spéciale, Livret A au 1/2.
+
+## 9/12/2026 (suite) : fluidité, mode Flash présenté, messages rangés
+- Accueil allégé : guide de départ 2 bulles (au lieu de 6), découverte du plateau 4 bulles courtes, bulles de Cap en partie réduites à 4 (S3, S6, S17, S44), titre de semaine qui s'efface seul (2,6 s).
+- Choix du mode au départ (écran de niveau) : Flash / Normal / Culture en grandes cartes (Flash par défaut) → `S.depth` 0/1/2.
+- Toutes les situations : barre de progression de la semaine, effets visibles sur chaque choix (pastilles), « Le saviez-vous ? » en Flash et Normal ; en Normal le fait réel complet passe dans un menu déroulant ; en Flash, « Ce qu'il faut savoir » est retiré.
+- La carte de la situation s'ouvre seule après la scène (1,7 s en Flash, 2,8 s sinon, barre de remplissage sur « Répondre ») ; toucher la carte met en pause.
+- `src/engine/calme.js` : messages un par un, jamais par-dessus une carte, une scène ou le titre de semaine ; toasts fermés seuls après 6,5 s ; bulle de Cap masquée derrière une carte.
+- Inspirations : cartes courtes à choix (façon Reigns), séances courtes et série quotidienne (façon Duolingo), effets visibles avant de choisir (jeux de gestion).

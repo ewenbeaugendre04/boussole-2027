@@ -6,14 +6,10 @@
    ========================================================= */
 var GUIDE_KEY = 'boussole27_guide_vu2';
 var GUIDE = [
-  ['Bienvenue dans 2027 : jeu politique', 'Gouvernez une année, tranchez de vraies questions. Ici, tout est neutre, sourcé et mis à jour avec l\'actualité. Résultat : de la culture générale, et une idée claire de vos priorités.'],
-  ['Bonjour, je suis Cap !', 'Chaque semaine, des situations inspirées de faits réels arrivent sur la carte. À vous de décider : je vous guide, et je repasse de temps en temps.'],
-  ['Vos décisions ont des effets', 'Budget, dette, emploi, pouvoir d\'achat, climat… Chaque choix fait bouger les jauges. Les vrais résultats arrivent parfois quelques semaines plus tard, comme dans la réalité.'],
-  ['Découvrir vos orientations', 'Au fil des semaines, « Mon orientation » montre vos tendances, secteur par secteur. Le but : mieux comprendre les enjeux, pas vous dire pour qui voter.'],
-  ['Contre l\'ingérence et les fausses informations', 'Aucun parti, aucun candidat, aucune publicité politique ne peut influencer le contenu. Chaque chiffre est sourcé, vérifié, et corrigé s\'il est faux. Toutes les propositions sont traitées de la même façon.'],
-  ['Vos données restent chez vous', 'Pas de compte, pas de profil. Vos réponses ne quittent jamais votre appareil : elles ne sont ni envoyées, ni vendues, ni utilisées pour cibler qui que ce soit.']
+  ['Bienvenue dans 2027 : jeu politique', 'Gouvernez la France jusqu\'à la présidentielle : de vraies situations, vos décisions, leurs effets. Neutre et sourcé.'],
+  ['Bonjour, je suis Cap !', 'Aucun compte, rien n\'est envoyé : vos réponses restent sur ce téléphone. On y va ?']
 ];
-var GUIDE_POSE = [null, 0, 3, 2, 1, 0];
+var GUIDE_POSE = [null, 0];
 function guideSeen(){ try{ return localStorage.getItem(GUIDE_KEY) === '1'; }catch(e){ return true; } }
 /* Cap : 4 poses (sourire/salut, parle, yeux fermés, aile basse) enchaînées en douceur ; reste en place, seule la bulle change */
 /* Cap : 4 poses fixes (0 salut, 1 parle, 2 yeux fermés, 3 aile basse) ; une pose par bulle, aucune animation */
@@ -94,13 +90,10 @@ function openLegal(k, after){
 
 /* ---------- Cap repasse de temps en temps (une astuce par semaine choisie, une seule fois) ---------- */
 var PIC_TIPS = {
-  3: ['Une ancienne décision revient', 'Certaines situations rappellent un choix passé : ses effets se font sentir avec le temps, comme dans la réalité.'],
-  4: ['Touchez les repères', 'Chaque pastille sur la carte est une situation. Touchez-la pour la lire, puis choisissez une réponse.'],
-  5: ['Votre orientation', 'Le bouton « Mon orientation » résume vos tendances, secteur par secteur. C\'est un repère, pas une consigne de vote.'],
-  12: ['Le budget', 'Chaque décision coûte ou rapporte. Surveillez le déficit et la dette en haut de l\'écran.'],
-  17: ['Les candidats', 'Dans « Mon orientation », vous pouvez comparer vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
-  24: ['Plus de culture ?', 'Dans les réglages, le curseur « Culture » règle la quantité d\'explications : partie rapide ou plus de détails.'],
-  44: ['Bientôt le bilan', 'La fin de l\'année approche. Votre bilan montrera ce que vos choix ont changé, sans jugement.']
+  3: ['Une ancienne décision revient', 'Vos choix passés peuvent revenir : leurs effets se font sentir plus tard.'],
+  6: ['Votre orientation', '« Mon orientation » résume vos tendances par secteur.'],
+  17: ['Les candidats', 'Comparez vos choix aux positions publiées des candidats, avec le même calcul pour tous.'],
+  44: ['Bientôt le bilan', 'Votre bilan montrera ce que vos choix ont changé, sans jugement.']
 };
 /* Cap prend la parole pour une nouveauté : titre, texte, boutons [{l, brass, go}] */
 function capSay(title, text, btns, pose){

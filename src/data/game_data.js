@@ -42812,6 +42812,16 @@ const GAME = {
  ],
  "updates": [
   {
+   "id": "2026-12-09b",
+   "title": "Plus simple, plus rapide",
+   "items": [
+    "Nouveau mode Flash : 3 minutes par semaine, les effets de chaque choix en un coup d'œil (Réglages pour changer).",
+    "Moins de textes d'accueil, la semaine démarre seule.",
+    "La situation s'ouvre toute seule après la courte scène.",
+    "Les messages ne s'affichent plus par-dessus une page."
+   ]
+  },
+  {
    "id": "2026-12-09",
    "title": "Ce qui change cette semaine",
    "items": [

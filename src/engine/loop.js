@@ -54,6 +54,7 @@ function showDayTitle(nNotes, cb){
   snd('day');
   var done = false;
   function fin(){ if(done) return; done = true; document.body.classList.remove('dt-on'); el.onclick = null; el.onkeydown = null; el.classList.add('out'); setTimeout(function(){ el.classList.remove('on', 'out'); cb && cb(); }, reduceMotion ? 0 : 300); }
+  setTimeout(fin, reduceMotion ? 1200 : 2600); /* plus besoin de toucher : la semaine démarre seule après un court instant */
   el.onclick = fin; el.onkeydown = function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); fin(); } };
   el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Semaine ' + (S.dayIdx + 1) + ' : cliquer pour commencer'); try{ el.focus({ preventScroll:true }); }catch(e){}
 }

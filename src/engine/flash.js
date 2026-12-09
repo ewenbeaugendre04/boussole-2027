@@ -21,13 +21,17 @@ function flashFact(ev){
   var _open = openEvent;
   openEvent = function(ev){
     _open.apply(this, arguments);
-    if(!isFast() || S.decided[ev.id]) return;
+    if(S.decided[ev.id]) return;
     var card = document.querySelector('.card.evcard'); if(!card) return;
-    card.classList.add('flash');
+    var d = depthOf(), fast = d === 0;
+    card.classList.add(fast ? 'flash' : 'lite');
+    /* mode normal : le fait réel complet passe dans un menu déroulant, un chiffre clé reste visible */
+    if(d === 1){ var rl = card.querySelector('aside.real'); if(rl){ var dd = document.createElement('details'); dd.className = 'ctx realdd'; dd.innerHTML = '<summary>La situation réelle et les sources</summary>'; rl.parentNode.insertBefore(dd, rl); dd.appendChild(rl); } }
+    if(fast){ var cx = card.querySelectorAll('details.ctx:not(.realdd)'); cx.forEach(function(x){ x.remove(); }); }
     var evs = DAYS[S.dayIdx] ? DAYS[S.dayIdx].events : [], done = evs.filter(function(e){ return S.decided[e.id]; }).length, i = Math.min(done + 1, evs.length);
     var head = card.querySelector('.chead');
     if(head) head.insertAdjacentHTML('beforebegin', '<div class="fl-prog" aria-label="Situation ' + i + ' sur ' + evs.length + '">' + evs.map(function(e, k){ return '<i class="' + (S.decided[e.id] ? 'ok' : e.id === ev.id ? 'cur' : '') + '"></i>'; }).join('') + '<span>' + i + '/' + evs.length + '</span></div>');
-    var tx = card.querySelector('.ctext'); if(tx) tx.insertAdjacentHTML('afterend', flashFact(ev));
+    var tx = card.querySelector('.ctext'); if(tx && d < 2) tx.insertAdjacentHTML('afterend', flashFact(ev));
     var vis = visibleChoices(ev);
     card.querySelectorAll('.choice').forEach(function(btn){
       var ch = vis.filter(function(c){ return c.id === btn.getAttribute('data-cid'); })[0]; if(!ch) return;

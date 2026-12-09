@@ -36,11 +36,16 @@ function showLevel(){
   var opts = [[1, 'Facile', 'Expliquez-moi simplement.'], [2, 'Normal', 'Je suis l\'actu de temps en temps.'], [3, 'Difficile', 'Les détails et les vrais termes.']];
   var html = '<div class="pic-intro">' + capImg('pic-cap', 2) + '<div class="g-bulle"><b>Quel est votre niveau en politique ?</b><p>On adapte les textes du jeu. Modifiable à tout moment dans les réglages.</p></div></div>' +
     '<div class="lvls">' + opts.map(function(o){ return '<button class="lvl pressable" data-lvl="' + o[0] + '" aria-pressed="false"><span class="dots" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="' + (k <= o[0] ? 'f' : '') + '" style="height:' + (8 + k * 6) + 'px"></i>'; }).join('') + '</span><span><b>' + o[1] + '</b><span>' + o[2] + '</span></span></button>'; }).join('') + '</div>' +
-    '<div class="depth"><label for="depthR"><b>Envie d\'en savoir plus ?</b></label><input type="range" id="depthR" min="0" max="2" step="1" value="1" aria-describedby="depthT"><div class="depth-l" aria-hidden="true"><span>Partie rapide</span><span>Normal</span><span>Plus de culture</span></div><small id="depthT"></small></div>' +
+    '<div class="modes" role="radiogroup" aria-label="Façon de jouer"><b class="modes-h">Comment voulez-vous jouer ?</b>' +
+      '<button class="mode pressable" data-d="0" role="radio" aria-checked="true"><span class="mode-i">⚡</span><span><b>Flash</b><span>3 minutes par semaine, peu de texte, les effets en un coup d\'œil.</span></span></button>' +
+      '<button class="mode pressable" data-d="1" role="radio" aria-checked="false"><span class="mode-i">◎</span><span><b>Normal</b><span>Les faits essentiels, le détail à un toucher.</span></span></button>' +
+      '<button class="mode pressable" data-d="2" role="radio" aria-checked="false"><span class="mode-i">▤</span><span><b>Culture</b><span>Tout le contexte, les chiffres et les sources.</span></span></button>' +
+    '<input type="hidden" id="depthR" value="0"></div>' +
     '<button class="btn brass pressable" id="btnGo" hidden>Commencer</button>';
   var s = screen(html, 'level'); s.classList.add('lvlscr');
-  var DT = ['Textes très courts ; la situation réelle reste dans un menu déroulant.', 'Textes complets avec les informations essentielles.', 'Tout est détaillé : contexte, faits réels, chiffres et sources.'], dr = s.querySelector('#depthR'), dt = s.querySelector('#depthT'), lvl = 0, go = s.querySelector('#btnGo');
-  function dUp(){ dt.textContent = DT[+dr.value]; dr.style.setProperty('--p', (dr.value * 50) + '%'); } dr.addEventListener('input', dUp); dUp();
+  var dr = s.querySelector('#depthR'), lvl = 0, go = s.querySelector('#btnGo');
+  s.querySelectorAll('.mode').forEach(function(m){ m.addEventListener('click', function(){ snd('tap'); vibe(6); dr.value = m.getAttribute('data-d');
+    s.querySelectorAll('.mode').forEach(function(x){ x.setAttribute('aria-checked', String(x === m)); }); }); });
   s.querySelectorAll('.lvl').forEach(function(b){ b.addEventListener('click', function(){
     snd('tap'); vibe(8); lvl = +b.getAttribute('data-lvl');
     s.querySelectorAll('.lvl').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });

@@ -62,8 +62,17 @@ function playEvent(ev){
   setTimeout(settleScene, Math.min(3200, tEv * 1000 + 250)); setTimeout(keepLabelsOnScreen, 120); setTimeout(keepLabelsOnScreen, 1300);
   RUN.pending = ev; document.body.classList.add('cinema');
   clearTimeout(OPEN_T);
-  OPEN_T = setTimeout(function(){ if(RUN.pending === ev) showAnswerBtn(true); }, reduceMotion ? 200 : 900);
+  OPEN_T = setTimeout(function(){ if(RUN.pending === ev){ showAnswerBtn(true); autoOpen(ev); } }, reduceMotion ? 200 : 900);
 }
+/* la carte de la situation s'ouvre seule après la courte scène (barre qui se remplit sur le bouton) ;
+   toucher la carte pour explorer met l'ouverture automatique en pause */
+var AUTO_T = 0;
+function autoOpen(ev){
+  clearTimeout(AUTO_T); var b = $('answerBtn'), ms = isFast() ? 1700 : 2800;
+  if(b){ b.style.setProperty('--auto', ms + 'ms'); b.classList.remove('auto'); void b.offsetWidth; b.classList.add('auto'); }
+  AUTO_T = setTimeout(function(){ if(RUN.pending === ev) openPending(); }, ms);
+}
+board.addEventListener('pointerdown', function(){ if(AUTO_T){ clearTimeout(AUTO_T); AUTO_T = 0; var b = $('answerBtn'); if(b) b.classList.remove('auto'); } }, true);
 function showAnswerBtn(on){
   document.body.classList.toggle('cinema', !!on || !!RUN.pending);
   var b = $('answerBtn');
