@@ -238,7 +238,7 @@ function sprBig(list, nuit){
     if(it.pied || !BIG_SPR.test(it.id)) return feu + '<img src="' + src + '" alt="" decoding="async" style="left:' + F(q[0] - w / 2) + 'px;top:' + F(q[1] - h * .86) + 'px;width:' + F(w) + 'px;height:' + F(h) + 'px;' + (it.f ? 'transform:scaleX(-1)' : '') + '">'; /* sapins du pied : devant le massif */
     var mp = /^mt2_/.test(it.id) && MT2_PIED[it.id.slice(4)]; if(mp){ var pw = w * (1 + 2 * mp[0]), ph = h * (1 + 2 * mp[1]); var ombre = ''; /* les ombres mt2_*_pied.png n'existent pas : l'ancien appel provoquait 6 erreurs 404 à chaque lancement */ } else /* liseré vert qui suit la forme du massif */
     var ombre = /^chaine/.test(it.id) ? '' : '<i class="relief-pied" style="left:' + F(q[0] - w * .4) + 'px;top:' + F(q[1] - h * .2) + 'px;width:' + F(w * .8) + 'px;height:' + F(h * .26) + 'px"></i>'; /* embase verte (pas sous les Pyrénées, posées sur la côte) */ /* embase verte */
-    return ombre + '<img src="' + src + '" alt="" decoding="async"' + (/^mt2_/.test(it.id) ? '' : '') + ' style="left:' + F(q[0] - w / 2) + 'px;top:' + F(q[1] - h * .86) + 'px;width:' + F(w) + 'px;height:' + F(h) + 'px;transform-origin:50% 86%;transform:' + (it.r ? 'rotate(' + it.r + 'deg) ' : '') + (it.f ? 'scaleX(-1)' : 'none') + '">';
+    return ombre + '<img src="' + src + '" alt="" decoding="async"' + (/^mt2_/.test(it.id) ? ' class="mt2"' : '') + ' style="left:' + F(q[0] - w / 2) + 'px;top:' + F(q[1] - h * .86) + 'px;width:' + F(w) + 'px;height:' + F(h) + 'px;transform-origin:50% 86%;transform:' + (it.r ? 'rotate(' + it.r + 'deg) ' : '') + (it.f ? 'scaleX(-1)' : 'none') + '">';
   }).join('') + decorSmoke();
 }
 /* Fumée vivante des centrales et usines du décor (le décor est cuit en image, la fumée reste animée par-dessus) */
@@ -290,7 +290,7 @@ function buildBirds(){
 }
 function buildAvion(){ /* un avion de ligne traverse la France de temps en temps, haut dans le ciel */
   var ml = $('movers'); if(!ml || typeof U2P !== 'function') return;
-  (XMAS ? [[[-5, 50.6], [9.5, 43.2], 8], [[9.8, 49.6], [-4.5, 44.2], 31]] : [[[-5, 50.6], [9.5, 43.2], 8]]).forEach(function(v){ /* Noël : deux passages du traîneau */
+  (XMAS ? [[[-5, 50.6], [9.5, 43.2], 8], [[9.8, 49.6], [-4.5, 44.2], 85]] : [[[-5, 50.6], [9.5, 43.2], 8]]).forEach(function(v){ /* Noël : deux passages du traîneau */
     var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), s = VBK * 3.6, ang = Math.atan2(qb[1] - qa[1], qb[0] - qa[0]) * 180 / Math.PI;
     var el = document.createElement('div'); el.className = 'avion-vol';
     el.style.setProperty('--x0', F(qa[0]) + 'px'); el.style.setProperty('--y0', F(qa[1]) + 'px'); el.style.setProperty('--x1', F(qb[0]) + 'px'); el.style.setProperty('--y1', F(qb[1]) + 'px');

@@ -62,7 +62,10 @@ function buildBoard(){
   h.push('<rect class="grain-land" x="-10" y="-10" width="130" height="120" fill="url(#grain)" pointer-events="none"/>');
   if(window.SEASON_BUILD === 'noel'){ /* Noël : plaques de neige légères, l'herbe reste visible */
     h.push('<pattern id="neigePat" width="19" height="14" patternUnits="userSpaceOnUse"><g fill="#fff"><ellipse cx="6.2" cy="2.1" rx="1.74" ry="0.68" opacity="0.66"/><ellipse cx="6.9" cy="0.8" rx="1.46" ry="0.56" opacity="0.63"/><ellipse cx="1.3" cy="1.3" rx="1.31" ry="0.63" opacity="0.54"/><ellipse cx="4.2" cy="8.8" rx="2.30" ry="1.03" opacity="0.62"/><ellipse cx="18.5" cy="0.7" rx="2.13" ry="0.88" opacity="0.54"/><ellipse cx="2.2" cy="4.3" rx="2.05" ry="0.82" opacity="0.67"/><ellipse cx="12.1" cy="5.2" rx="1.54" ry="0.60" opacity="0.52"/><ellipse cx="3.9" cy="9.5" rx="1.31" ry="0.55" opacity="0.68"/><ellipse cx="8.6" cy="4.2" rx="2.01" ry="0.93" opacity="0.57"/><ellipse cx="10.9" cy="7.4" rx="2.16" ry="1.01" opacity="0.59"/><ellipse cx="18.6" cy="1.7" rx="1.29" ry="0.61" opacity="0.55"/><ellipse cx="9.3" cy="0.5" rx="1.77" ry="0.83" opacity="0.67"/><ellipse cx="16.6" cy="4.4" rx="1.82" ry="0.82" opacity="0.67"/><ellipse cx="8.7" cy="11.8" rx="2.29" ry="1.00" opacity="0.70"/></g></pattern>');
-    h.push('<rect x="-10" y="-10" width="130" height="120" fill="url(#neigePat)" pointer-events="none"/>');
+    var yN = P(2, 46.3)[1], yS = P(2, 43.6)[1]; /* moins de neige dans le sud (côte méditerranéenne, Aquitaine, Corse) */
+    h.push('<linearGradient id="neigeFade" gradientUnits="userSpaceOnUse" x1="0" y1="' + F(yN) + '" x2="0" y2="' + F(yS) + '"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient><mask id="neigeMask" maskUnits="userSpaceOnUse" x="-10" y="-10" width="130" height="120"><rect x="-10" y="-10" width="130" height="120" fill="url(#neigeFade)"/></mask>');
+    h.push('<linearGradient id="chaudFade" gradientUnits="userSpaceOnUse" x1="0" y1="' + F(yN) + '" x2="0" y2="' + F(yS) + '"><stop offset="0" stop-color="#8CCB63" stop-opacity="0"/><stop offset="1" stop-color="#8CCB63" stop-opacity=".7"/></linearGradient><rect x="-10" y="-10" width="130" height="120" fill="url(#chaudFade)" pointer-events="none"/>');
+    h.push('<rect x="-10" y="-10" width="130" height="120" fill="url(#neigePat)" mask="url(#neigeMask)" pointer-events="none"/>');
   }
   // champs
   var fields = [[1.5,48.3,9],[2.6,49.7,8],[4.2,48.9,7],[0.4,46.5,6],[-0.5,47.8,5],[1.2,44.0,5],[3.5,47.3,4],[-1.2,46.5,4]];
@@ -174,7 +177,7 @@ function insetSvg(){
       var ds = t.slice(3).map(function(pts){ return smooth(pts.map(function(q){ return [cx + q[0], cy + q[1]]; }), true); }); /* une seule île même en plusieurs morceaux : bords sous les terres */
       ds.forEach(function(d){ o += '<path d="' + d + '" transform="translate(0,.5)" fill="var(--cliff)"/>'; });
       ds.forEach(function(d){ o += '<path d="' + d + '" class="plage-om" stroke-width=".55"/>'; });
-      ds.forEach(function(d){ o += '<path d="' + d + '" fill="var(--land)"/>'; });
+      ds.forEach(function(d){ o += '<path d="' + d + '" fill="var(--land-om,var(--land))"/>'; });
       if(t[0] === 'Guadeloupe') o += relief(cx - 1.1, cy + .3, .7, 1) + palm(cx + 1.0, cy - .7, .7) + palm(cx - 1.5, cy + 1.0, .6);
       if(t[0] === 'Martinique') o += relief(cx - .1, cy - .2, .75, 1) + palm(cx + .5, cy + 1.0, .6);
       if(t[0] === 'Guyane') o += '<circle cx="' + F(cx - .6) + '" cy="' + F(cy + .2) + '" r=".55" fill="#1F7A3E"/><circle cx="' + F(cx + .3) + '" cy="' + F(cy + .7) + '" r=".6" fill="#23864A"/><circle cx="' + F(cx + .4) + '" cy="' + F(cy - .4) + '" r=".5" fill="#1F7A3E"/><circle cx="' + F(cx - .2) + '" cy="' + F(cy + 1.3) + '" r=".45" fill="#2A9455"/><path d="M' + F(cx + 1.2) + ',' + F(cy - .6) + 'l.12,-.9 .12,.9z" fill="#fff" stroke="#9AA" stroke-width=".05"/>'; /* forêt et fusée de Kourou */
