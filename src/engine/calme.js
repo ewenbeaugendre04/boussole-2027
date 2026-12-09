@@ -3,7 +3,7 @@
    - Les bulles de Cap attendent aussi (sauf pendant la découverte du plateau) et se cachent si une carte s'ouvre. */
 function uiBusy(){
   return !!(document.querySelector('#layer.on') || document.body.classList.contains('dt-on') || (typeof RUN !== 'undefined' && RUN.busy) ||
-    document.querySelector('section.screen:not(.hide)') || document.getElementById('guideO'));
+    document.querySelector('section.screen:not(.hide)') || document.getElementById('guideO') || document.getElementById('introO'));
 }
 (function(){
   var _show = toastShow, timer = 0;

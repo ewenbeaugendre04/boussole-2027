@@ -39,3 +39,16 @@ function flashFact(ev){
     });
   };
 })();
+/* Au début de la semaine 5, une seule fois : proposer plus de culture (Normal ou Culture) à qui joue en Flash ou en Normal */
+function offerCulture(){
+  if(!S || S.cultureAsked || S.dayIdx < 4 || depthOf() >= 2 || S.finished) return;
+  if(uiBusy()){ setTimeout(offerCulture, 1500); return; }
+  S.cultureAsked = true; save();
+  var d = depthOf(), opts = (d === 0 ? [[1, 'Passer en Normal', 'Les faits essentiels, le détail à un toucher.']] : []).concat([[2, 'Passer en Culture', 'Tout le contexte, les chiffres et les sources.']]);
+  var html = '<div class="defi-k">Quatre semaines déjà</div><h2 class="ctitle">Envie d\'en savoir un peu plus ?</h2><p class="ctext">Les situations restent les mêmes : seules les explications changent. Vous pourrez revenir en arrière dans les réglages.</p><div class="modes">' +
+    opts.map(function(o){ return '<button class="mode pressable" data-d="' + o[0] + '"><span class="mode-i">' + (o[0] === 2 ? '▤' : '◎') + '</span><span><b>' + o[1] + '</b><span>' + o[2] + '</span></span></button>'; }).join('') +
+    '<button class="btn wide pressable" data-close>Rester en ' + (d === 0 ? 'Flash' : 'Normal') + '</button></div>';
+  var card = openCard(html, { label:'Plus de culture' });
+  card.querySelectorAll('.mode').forEach(function(b){ b.addEventListener('click', function(){ S.depth = +b.getAttribute('data-d'); save(); snd('tap'); closeCard(); toast('Mode ' + (S.depth === 2 ? 'Culture' : 'Normal') + ' activé.'); }); });
+}
+(function(){ var _dt = showDayTitle; showDayTitle = function(){ _dt.apply(this, arguments); if(S && S.dayIdx >= 4 && !S.cultureAsked) setTimeout(offerCulture, 3500); }; })();

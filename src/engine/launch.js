@@ -37,7 +37,7 @@ function showLevel(){
   var html = '<div class="pic-intro">' + capImg('pic-cap', 2) + '<div class="g-bulle"><b>Quel est votre niveau en politique ?</b><p>On adapte les textes du jeu. Modifiable à tout moment dans les réglages.</p></div></div>' +
     '<div class="lvls">' + opts.map(function(o){ return '<button class="lvl pressable" data-lvl="' + o[0] + '" aria-pressed="false"><span class="dots" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="' + (k <= o[0] ? 'f' : '') + '" style="height:' + (8 + k * 6) + 'px"></i>'; }).join('') + '</span><span><b>' + o[1] + '</b><span>' + o[2] + '</span></span></button>'; }).join('') + '</div>' +
     '<div class="modes" role="radiogroup" aria-label="Façon de jouer"><b class="modes-h">Comment voulez-vous jouer ?</b>' +
-      '<button class="mode pressable" data-d="0" role="radio" aria-checked="true"><span class="mode-i">⚡</span><span><b>Flash</b><span>3 minutes par semaine, peu de texte, les effets en un coup d\'œil.</span></span></button>' +
+      '<button class="mode pressable" data-d="0" role="radio" aria-checked="true"><span class="mode-i">⚡</span><span><b>Flash</b><span>Peu de texte, les effets en un coup d\'œil. Une semaine de jeu (3 à 5 situations) ≈ 3 minutes.</span></span></button>' +
       '<button class="mode pressable" data-d="1" role="radio" aria-checked="false"><span class="mode-i">◎</span><span><b>Normal</b><span>Les faits essentiels, le détail à un toucher.</span></span></button>' +
       '<button class="mode pressable" data-d="2" role="radio" aria-checked="false"><span class="mode-i">▤</span><span><b>Culture</b><span>Tout le contexte, les chiffres et les sources.</span></span></button>' +
     '<input type="hidden" id="depthR" value="0"></div>' +

@@ -10,9 +10,10 @@ function camSet(z, tx, ty, dur){
   world.style.willChange = 'transform'; world.style.backfaceVisibility = '';
   world.style.transition = dur ? 'transform ' + dur + 'ms cubic-bezier(.6,.04,.24,1)' : 'none';
   world.style.transform = 'translate3d(' + F(tx) + 'px,' + F(ty) + 'px,0) scale(' + F(z) + ')';
-  board.classList.toggle('zoomed', z > 1.05);
+  /* en dézoomant, pastilles et étiquettes ne reviennent qu'une fois la caméra arrivée (sinon elles apparaissent en géant puis rétrécissent) */
+  if(z > 1.05) board.classList.add('zoomed'); else if(!dur) board.classList.remove('zoomed');
   clearTimeout(camTimer);
-  return new Promise(function(res){ camTimer = setTimeout(function(){ world.style.willChange = 'auto'; camNet(); try{ keepLabelsOnScreen(); }catch(e){} res(); }, (dur || 0) + 40); });
+  return new Promise(function(res){ camTimer = setTimeout(function(){ world.style.willChange = 'auto'; if(CAM.z <= 1.05) board.classList.remove('zoomed'); camNet(); try{ keepLabelsOnScreen(); }catch(e){} res(); }, (dur || 0) + 40); });
 }
 /* Netteté : caméra arrêtée → transformation 2D simple (sans calque 3D), le navigateur (Safari surtout) redessine la carte à la taille du zoom au lieu d'étirer une image */
 var camNetT = null;
