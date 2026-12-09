@@ -16,8 +16,20 @@ function defiSet(key){ /* 5 questions différentes par jour, mêmes pour tout le
   for(var i = idx.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
   return idx.slice(0, Math.min(DEFI_N, idx.length));
 }
+/* difficulté selon le niveau choisi au départ : 1 = 3 réponses bien distinctes, 2 = 3 réponses, 3 = 4 réponses proches */
+function defiOptions(q, r){
+  var lv = S ? num(S.level, 2) : 2, all = q.a.map(function(_, i){ return i; });
+  if(lv >= 3 || q.a.length <= 3) return all;
+  var others = all.filter(function(i){ return i !== q.ok; });
+  if(lv <= 1){ /* facile : les deux réponses les plus éloignées, de part et d'autre si possible */
+    var lo = others.filter(function(i){ return i < q.ok; }), hi = others.filter(function(i){ return i > q.ok; });
+    var pick = lo.length && hi.length ? [lo[0], hi[hi.length - 1]] : (lo.length ? lo.slice(0, 2) : hi.slice(-2));
+    return [q.ok].concat(pick); }
+  var near = others.filter(function(i){ return Math.abs(i - q.ok) === 1; }), drop = near[Math.floor(r() * near.length)];
+  return [q.ok].concat(others.filter(function(i){ return i !== drop; }).slice(0, 2));
+}
 function defiQ(key, qi){
-  var q = DAILY[qi], r = rng(hash(key + ':' + qi)), order = q.a.map(function(_, i){ return i; });
+  var q = DAILY[qi], r = rng(hash(key + ':' + qi)), order = defiOptions(q, r);
   for(var i = order.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), t = order[i]; order[i] = order[j]; order[j] = t; }
   return { q:q, order:order };
 }
@@ -90,9 +102,15 @@ function defiExplain(q, ev, win){
     var b = document.getElementById('plDefi'); if(b) b.addEventListener('click', function(){ closeCard(true); openDefi(); });
   };
   setTimeout(function(){
+    var tries = 0;
+  (function nudge(){
     renderFlame();
     var o = defiData(), k = dKey();
-    if(S && !o.days[k] && o.nudged !== k && !document.body.classList.contains('touring')){ o.nudged = k; store(DEFI_KEY, o);
-      toast('<b>Défi du jour</b> : 5 questions, une minute. Touchez la flamme en haut à gauche.'); }
+    if(!S || o.days[k] || o.nudged === k) return;
+    var nw = fetchStore('boussole27_news'), up = arr(G.updates)[0];
+    if((up && (!nw || nw.id !== up.id)) || document.querySelector('.card') || document.body.classList.contains('touring') || RUN.busy){ if(++tries < 12) setTimeout(nudge, 8000); return; } /* jamais par-dessus une carte */
+    o.nudged = k; store(DEFI_KEY, o);
+    toast('<b>Défi du jour</b> : 5 questions, une minute. Touchez la flamme en haut à gauche.');
+  }).call(null);
   }, 6000);
 })();

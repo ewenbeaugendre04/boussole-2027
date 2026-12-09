@@ -1,0 +1,15 @@
+/* Mode Flash : progression, effets en un coup d'œil, un seul chiffre réel */
+.evcard.flash .fl-prog{display:flex;align-items:center;gap:5px;margin:0 0 8px}
+.evcard.flash .fl-prog i{flex:1;height:6px;border-radius:3px;background:var(--paper-3);border:1px solid var(--line)}
+.evcard.flash .fl-prog i.ok{background:var(--brass);border-color:var(--brass-d)}.evcard.flash .fl-prog i.cur{background:#FFD9A8;border-color:#E39A3B}
+.evcard.flash .fl-prog span{font-size:12px;font-weight:800;color:var(--ink-3);min-width:26px;text-align:right}
+.evcard.flash .ctitle{font-size:21px;line-height:1.2}
+.evcard.flash .ctext{font-size:15.5px}
+.evcard.flash .fl-fact{margin:8px 0 4px;padding:8px 10px;border-radius:12px;background:#FFF3DA;font-size:13.5px;line-height:1.35}
+.evcard.flash .fl-fact b{color:#B5651D}
+.evcard.flash .choice{padding-top:12px;padding-bottom:12px}
+.evcard.flash .choice .cl{font-size:15.5px;font-weight:800}
+.fes{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.fe{display:inline-flex;align-items:center;gap:1px;font-size:11.5px;font-weight:800;padding:2px 6px;border-radius:999px;line-height:1.3}
+.fe.up{background:#DDF3D8;color:#2F7A2B}.fe.down{background:#F9DCD6;color:#B23A28}
+.news-l{margin:8px 0 14px;padding-left:20px;font-size:15px;line-height:1.45}.news-l li{margin:4px 0}

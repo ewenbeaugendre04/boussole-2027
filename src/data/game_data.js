@@ -42448,6 +42448,379 @@ const GAME = {
    "ok": 2,
    "ex": "85 % pour au moins un PFAS, ces « polluants éternels ».",
    "ev": "v25_pfas"
+  },
+  {
+   "q": "Combien l'État prévoit-il d'emprunter sur les marchés en 2027 ?",
+   "a": [
+    "Environ 180 Md€",
+    "Environ 260 Md€",
+    "Environ 340 Md€",
+    "Environ 450 Md€"
+   ],
+   "ok": 2,
+   "ex": "Environ 340 milliards d'euros d'emprunts prévus.",
+   "ev": "n27_oat_italie"
+  },
+  {
+   "q": "Combien de temps a duré le vol des bijoux au Louvre ?",
+   "a": [
+    "Moins de 7 minutes",
+    "Environ 20 minutes",
+    "Environ 45 minutes",
+    "Plus d'une heure"
+   ],
+   "ok": 0,
+   "ex": "Moins de 7 minutes, pour un préjudice estimé à 88 M€.",
+   "ev": "v22_louvre"
+  },
+  {
+   "q": "Combien de dons Notre-Dame de Paris a-t-elle reçus pour sa reconstruction ?",
+   "a": [
+    "Environ 320 M€",
+    "Environ 560 M€",
+    "Environ 846 M€",
+    "Environ 1,4 Md€"
+   ],
+   "ok": 2,
+   "ex": "846 M€ de dons, venus d'environ 340 000 donateurs de 150 pays.",
+   "ev": "v25_notre_dame"
+  },
+  {
+   "q": "Combien de personnes la fuite de données de France Travail a-t-elle pu toucher ?",
+   "a": [
+    "Jusqu'à 4 millions",
+    "Jusqu'à 12 millions",
+    "Jusqu'à 25 millions",
+    "Jusqu'à 43 millions"
+   ],
+   "ok": 3,
+   "ex": "Jusqu'à 43 millions de personnes potentiellement concernées.",
+   "ev": "v28_france_travail_cyber"
+  },
+  {
+   "q": "Quel prix garanti est prévu pour l'électricité des six premiers EPR2 ?",
+   "a": [
+    "Au plus 60 €/MWh",
+    "Au plus 80 €/MWh",
+    "Au plus 100 €/MWh",
+    "Au plus 140 €/MWh"
+   ],
+   "ok": 2,
+   "ex": "Un prix plafonné à 100 €/MWh sur 40 ans.",
+   "ev": "v43_epr2_bruxelles"
+  },
+  {
+   "q": "Combien d'Ukrainiens sont arrivés en France après l'invasion russe ?",
+   "a": [
+    "Environ 40 000",
+    "Environ 75 000",
+    "Environ 115 000",
+    "Environ 300 000"
+   ],
+   "ok": 2,
+   "ex": "Environ 115 000 personnes, surtout des femmes et des enfants.",
+   "ev": "v26_ukraine"
+  },
+  {
+   "q": "Combien de signalements de ruptures de médicaments en un an ?",
+   "a": [
+    "Environ 1 200",
+    "Environ 2 900",
+    "Environ 4 900",
+    "Environ 9 800"
+   ],
+   "ok": 2,
+   "ex": "4 925 signalements, 30 % de plus que l'année précédente.",
+   "ev": "v22_medicaments"
+  },
+  {
+   "q": "Que comprend la « flat tax » de 31,4 % sur les revenus du capital ?",
+   "a": [
+    "31,4 % d'impôt seulement",
+    "12,8 % d'impôt + 18,6 % de prélèvements sociaux",
+    "20 % d'impôt + 11,4 % de prélèvements sociaux",
+    "18,6 % d'impôt + 12,8 % de prélèvements sociaux"
+   ],
+   "ok": 1,
+   "ex": "12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux.",
+   "ev": "v41_flat_tax"
+  },
+  {
+   "q": "Combien ont coûté aux assureurs les émeutes qui ont suivi la mort d'un adolescent à Nanterre ?",
+   "a": [
+    "Environ 120 M€",
+    "Environ 300 M€",
+    "Environ 650 M€",
+    "Environ 1,9 Md€"
+   ],
+   "ok": 2,
+   "ex": "Environ 650 M€, pour 11 300 sinistres.",
+   "ev": "v22_emeutes"
+  },
+  {
+   "q": "Combien de militaires compte l'opération Sentinelle en temps normal ?",
+   "a": [
+    "Environ 800",
+    "Environ 3 000",
+    "Environ 10 000",
+    "Environ 25 000"
+   ],
+   "ok": 1,
+   "ex": "Environ 3 000 militaires en temps normal.",
+   "ev": "v26_vigipirate"
+  },
+  {
+   "q": "Combien de boîtes de lait infantile ont été rappelées dans l'affaire Lactalis ?",
+   "a": [
+    "Environ 800 000",
+    "Environ 3 millions",
+    "Plus de 12 millions",
+    "Plus de 40 millions"
+   ],
+   "ok": 2,
+   "ex": "Plus de 12 millions de boîtes, dans plus de 80 pays.",
+   "ev": "v27_lactalis"
+  },
+  {
+   "q": "À combien est valorisée l'entreprise française d'intelligence artificielle Mistral ?",
+   "a": [
+    "Plus de 3 Md€",
+    "Plus de 9 Md€",
+    "Plus de 21 Md€",
+    "Plus de 60 Md€"
+   ],
+   "ok": 2,
+   "ex": "Plus de 21 milliards d'euros.",
+   "ev": "v41_mistral"
+  },
+  {
+   "q": "D'où venaient environ 80 % des graines de moutarde utilisées en France ?",
+   "a": [
+    "De l'Inde",
+    "Du Canada",
+    "De l'Ukraine",
+    "Des États-Unis"
+   ],
+   "ok": 1,
+   "ex": "Du Canada, où une sécheresse a divisé la récolte par deux.",
+   "ev": "v27_moutarde"
+  },
+  {
+   "q": "Combien coûtent aujourd'hui les frais d'inscription en licence à l'université ?",
+   "a": [
+    "78 €",
+    "178 €",
+    "378 €",
+    "900 €"
+   ],
+   "ok": 1,
+   "ex": "178 € par an ; une proposition parlait de 900 €.",
+   "ev": "v32_universite"
+  },
+  {
+   "q": "Combien de tonnes d'or la Banque de France détient-elle ?",
+   "a": [
+    "Environ 600 t",
+    "Environ 1 200 t",
+    "Environ 2 400 t",
+    "Environ 8 100 t"
+   ],
+   "ok": 2,
+   "ex": "Environ 2 400 tonnes.",
+   "ev": "v41_or_bitcoin"
+  },
+  {
+   "q": "Combien de morts la tempête Xynthia a-t-elle causés en France ?",
+   "a": [
+    "12",
+    "29",
+    "47",
+    "112"
+   ],
+   "ok": 2,
+   "ex": "47 morts, dont 29 à La Faute-sur-Mer.",
+   "ev": "v22_xynthia"
+  },
+  {
+   "q": "Quelle part des départs de feu de forêt est d'origine humaine ?",
+   "a": [
+    "Un sur quatre",
+    "Un sur deux",
+    "Trois sur quatre",
+    "Neuf sur dix"
+   ],
+   "ok": 3,
+   "ex": "Neuf départs de feu sur dix sont d'origine humaine.",
+   "ev": "v38_incendies"
+  },
+  {
+   "q": "Combien de mètres carrés de bureaux sont vides en Île-de-France ?",
+   "a": [
+    "Environ 0,8 million",
+    "Environ 2 millions",
+    "Environ 4,5 millions",
+    "Environ 11 millions"
+   ],
+   "ok": 2,
+   "ex": "4,5 millions de m² de bureaux vacants.",
+   "ev": "v41_bureaux"
+  },
+  {
+   "q": "Combien de niches fiscales existe-t-il à peu près ?",
+   "a": [
+    "Environ 90",
+    "Environ 200",
+    "Près de 470",
+    "Plus de 1 500"
+   ],
+   "ok": 2,
+   "ex": "Près de 470 niches fiscales.",
+   "ev": "n27_tv_tva"
+  },
+  {
+   "q": "Combien de manifestants le premier jour de la grande grève contre la réforme des retraites (selon le ministère) ?",
+   "a": [
+    "Environ 250 000",
+    "Environ 500 000",
+    "Plus de 800 000",
+    "Plus de 2 millions"
+   ],
+   "ok": 2,
+   "ex": "Plus de 800 000 selon le ministère de l'Intérieur.",
+   "ev": "v27_greve_retraites"
+  },
+  {
+   "q": "Combien a coûté la crise de 2024 en Nouvelle-Calédonie selon le gouvernement local ?",
+   "a": [
+    "Environ 400 M€",
+    "Environ 1 Md€",
+    "Environ 2,2 Md€",
+    "Environ 6 Md€"
+   ],
+   "ok": 2,
+   "ex": "Environ 2,2 milliards ; 700 entreprises touchées.",
+   "ev": "v22_caledonie"
+  },
+  {
+   "q": "Combien d'ingénieurs sont partis à l'étranger après leurs études en dix ans ?",
+   "a": [
+    "Environ 8 000",
+    "Environ 18 000",
+    "Environ 40 000",
+    "Environ 120 000"
+   ],
+   "ok": 2,
+   "ex": "Environ 40 000 ingénieurs.",
+   "ev": "v41_cerveaux"
+  },
+  {
+   "q": "Combien de chats et de chiens abandonnés en plus en un an selon l'étude citée ?",
+   "a": [
+    "+5 %",
+    "+11 %",
+    "+20,8 %",
+    "+42 %"
+   ],
+   "ok": 2,
+   "ex": "+20,8 % en un an.",
+   "ev": "v37_animaux"
+  },
+  {
+   "q": "Quel est le budget de la Défense (hors pensions) ?",
+   "a": [
+    "Environ 32 Md€",
+    "Environ 44 Md€",
+    "Environ 57 Md€",
+    "Environ 80 Md€"
+   ],
+   "ok": 2,
+   "ex": "57,1 milliards d'euros hors pensions.",
+   "ev": "v36_rearmement"
+  },
+  {
+   "q": "Combien de traversées réussies de la Manche en petit bateau sur un an ?",
+   "a": [
+    "Environ 9 000",
+    "Environ 22 000",
+    "Environ 41 000",
+    "Environ 90 000"
+   ],
+   "ok": 2,
+   "ex": "41 472 traversées ; au moins 29 morts en mer.",
+   "ev": "v29_manche"
+  },
+  {
+   "q": "Combien d'IVG ont lieu chaque année en France ?",
+   "a": [
+    "Environ 90 000",
+    "Environ 160 000",
+    "Environ 250 000",
+    "Environ 410 000"
+   ],
+   "ok": 2,
+   "ex": "Environ 250 000 par an.",
+   "ev": "v41_ivg"
+  },
+  {
+   "q": "Quelle part des actifs travaille le dimanche ?",
+   "a": [
+    "Environ 8 %",
+    "Environ 15 %",
+    "Environ 23,5 %",
+    "Environ 38 %"
+   ],
+   "ok": 2,
+   "ex": "23,5 % des actifs.",
+   "ev": "v33_dimanche"
+  },
+  {
+   "q": "Combien de refus d'obtempérer par jour en moyenne ?",
+   "a": [
+    "Environ 12",
+    "Environ 35",
+    "Environ 77",
+    "Environ 190"
+   ],
+   "ok": 2,
+   "ex": "Environ 77 par jour, dont 22 % aggravés.",
+   "ev": "v41_obtemperer"
+  },
+  {
+   "q": "Combien la France exporte-t-elle de vin vers les États-Unis chaque année ?",
+   "a": [
+    "Environ 0,6 Md€",
+    "Environ 1,3 Md€",
+    "Environ 2,4 Md€",
+    "Environ 5 Md€"
+   ],
+   "ok": 2,
+   "ex": "Environ 2,4 milliards de vin et 1,5 milliard de spiritueux.",
+   "ev": "v34_douanes"
+  },
+  {
+   "q": "Combien de ménages ont été expulsés avec la force publique en un an ?",
+   "a": [
+    "Environ 6 000",
+    "Environ 14 000",
+    "Environ 30 500",
+    "Environ 80 000"
+   ],
+   "ok": 2,
+   "ex": "Environ 30 500 ménages.",
+   "ev": "v38_expulsions"
+  }
+ ],
+ "updates": [
+  {
+   "id": "2026-12-09",
+   "title": "Ce qui change cette semaine",
+   "items": [
+    "Actualité : huit réacteurs nucléaires de plus annoncés, budget rejeté à l'Assemblée, droit de veto des maires sur les HLM.",
+    "Retours de bâton : vos choix passés peuvent revenir, en bien ou en mal.",
+    "Défi du jour : 5 questions par jour et une flamme à garder.",
+    "Étoiles sur les jauges et badges budget.",
+    "Mode Flash : en lecture rapide, les effets de chaque choix se voient d'un coup d'œil."
+   ]
   }
  ]
 };

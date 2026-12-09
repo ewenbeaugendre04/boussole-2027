@@ -255,9 +255,15 @@
 - Étoiles/badges (`src/engine/etoiles.js`) : étoile sur une jauge ≥ 75 ; badges « Gardien du budget » (déficit −15 Md€), « Sous les 3 % », « Équilibriste » (toutes ≥ 60). À valider par Ewen.
 - Scènes : bandeau avec le titre de la situation pendant la scène ; caméra cadrée sur les objets (zoom 1,7 à 2,9, sauf objets très éloignés) ; objets ×1,12 ; véhicules qui avancent dans le sens où ils regardent (diagonale vers le bas, arrivée conservée) ; un objet hors terrain est rapproché du bon terrain au lieu d'être caché ; 10 situations aux objets éparpillés resserrées (`scripts/fix_fx_etales.js`).
 
-### À faire demain
-1. Mode Flash (niveau minimum) : même format, plus visuel (chips d'effets sur les choix, texte réduit, « Tu savais ? », barre de progression), à faire tester.
-2. Notifications : impossibles en web 100 % local sans serveur ; à prévoir avec l'appli store (notifications locales) ; en attendant, bandeau « Nouveautés » à la mise à jour des données.
-3. Vérifier en jouant : véhicules sur les maisons (pas de routes dans le décor : piste = trajet court ou petite trace de route), revoir les captures de toutes les scènes (`tests/audit_scenes.py`), retour de bâton et défi en vrai sur iPhone.
-4. Garder l'idée du partage (image « Votre France ») pour plus tard.
-5. Dette T3 (Insee 18/12), budget voté ou loi spéciale, Livret A 1/2.
+### 9/12/2026 : fait
+- Défi du jour : difficulté selon le niveau choisi au départ (1 = 3 réponses, les plus éloignées ; 2 = 3 réponses ; 3 = 4 réponses proches) ; 62 questions (`scripts/data_defi_plus.js`).
+- Mode Flash (`src/engine/flash.js`, `styles/flash.css`) : en lecture rapide (curseur au minimum, `isFast()`), même carte avec barre de progression de la semaine, effets de chaque choix visibles sur le bouton (pastilles vertes/rouges), « Le saviez-vous ? » en une ligne.
+- Nouveautés (`src/engine/news.js`, données `GAME.updates`) : petite carte à la première ouverture après une mise à jour (jamais au premier lancement). Le message du défi attend que la carte des nouveautés soit passée et ne s'affiche jamais par-dessus une carte. Ajouter une entrée en tête de `GAME.updates` (id = date) à chaque mise à jour.
+- Outre-mer : les objets d'une même île se rangent en petite couronne (moins d'empilement).
+
+### Reste à faire
+1. Notifications quotidiennes : seulement avec l'appli store (notifications locales) ; rien de possible en web 100 % local.
+2. Véhicules sur les maisons (pas de routes dans le décor) ; chevauchements restants surtout en outre-mer (audit : 164, presque tous sur les îles).
+3. Partage « Votre France » (idée gardée).
+4. Plus de questions pour le défi (62 : elles reviennent en ~12 jours à 5 par jour).
+5. Dette T3 (Insee 18/12), budget voté ou loi spéciale, Livret A au 1/2.

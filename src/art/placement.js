@@ -213,6 +213,10 @@ function spawnFx(fx, layer, opts){
   var ds = opts.delayScale == null ? 1 : opts.delayScale;
   var a = opts.still ? (fx.anim === 'close' ? 'closed' : 'still') : (fx.anim || 'appear');
   var planche = !!opts.px;
+  if(om && !/etiquette|bulle/.test(fx.obj)){ /* îles miniatures : les objets se rangent en petite couronne au lieu de s'empiler */
+    var jn = layer ? layer.querySelectorAll('.fx.om').length : 0;
+    if(jn){ var ang = jn * 2.4, rad = Math.min(.45 + .3 * jn, 1.4); fx = Object.assign({}, fx, { x:num(fx.x, 50) + Math.cos(ang) * rad, y:num(fx.y, 50) + Math.sin(ang) * rad * .7 }); }
+  }
   var u0 = planche ? null : RP(fx.x, fx.y), p0 = opts.px || U2P(u0[0], u0[1]);
   var to = opts.toPx || (fx.to ? U2P(RP(fx.to.x, fx.to.y)[0], RP(fx.to.x, fx.to.y)[1]) : null);
   var rule = planche ? null : placeRule(fx), probe = rule ? objEl(fx.obj, k, null, false) : null, valid = validFor(rule, probe);
@@ -231,6 +235,7 @@ function spawnFx(fx, layer, opts){
   var els = [], delay = num(fx.delay) * ds, groupOff = null;
   for(var i = 0; i < n; i++){
     var el = objEl(fx.obj, k, i === 0 ? fx.label : null, moving && def.veh && (VEH_LEFT[fx.obj] ? dx > 0 : dx < 0)); /* le véhicule regarde toujours vers où il roule */
+    if(om) el.classList.add('om');
     var x, y, rc = null;
     if(moving){
       /* convoi compact : rangées de 3 au plus (une longue file finissait poussée le long des côtes) */
