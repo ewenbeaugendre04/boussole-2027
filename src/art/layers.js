@@ -24,7 +24,10 @@ function buildMovers(){
     var pts = [], seg = L(r); for(var k = 0; k < seg.length - 1; k++) for(var u = 0; u <= 10; u++) pts.push([seg[k][0] + (seg[k + 1][0] - seg[k][0]) * u / 10, seg[k][1] + (seg[k + 1][1] - seg[k][1]) * u / 10]);
     var enMer = pts.every(function(p){ return [[0, 0], [1.5, 0], [-1.5, 0], [0, 1], [0, -1.2], [-1.2, -1], [1.2, -1]].every(function(o){ return typeof terrainU !== 'function' || terrainU(p[0] + o[0], p[1] + o[1]) === 0; }) && ILOTS.every(function(c){ return Math.hypot(p[0] - c[0], p[1] - c[1]) > 4.5; }); });
     var loin = ok.every(function(q){ return pts.every(function(p){ return q.every(function(o){ return Math.hypot(p[0] - o[0], p[1] - o[1]) > 4.5; }); }); });
-    if(enMer && loin){ ok.push(pts); kept.push(r); keptK.push([kinds[i], tailles[i], sens[i]]); }
+    /* les bateaux ne passent ni sur ni derrière les objets en mer (éoliennes, ports, phares) : ils les contournent */
+    var MER_OBJ = typeof sprList === 'function' ? sprList().filter(function(o){ return /eolien|port|phare|fregate|base_navale|grue|conteneur|plateforme|mont_saint|ilot/.test(o[0]); }).map(function(o){ return P(o[1], o[2]).concat([o[3] || 2]); }).filter(function(q){ return typeof terrainU === 'function' && terrainU(q[0], q[1]) === 0; }) : [];
+    var libre = pts.every(function(p){ return MER_OBJ.every(function(q){ return Math.abs(p[0] - q[0]) > q[2] * .6 + 2.2 || p[1] > q[1] + 1 || p[1] < q[1] - q[2] * 1.8 - 3; }); }); /* derrière un objet = au-dessus de son pied sur l'écran : interdit ; devant, c'est juste */
+    if(enMer && loin && libre){ ok.push(pts); kept.push(r); keptK.push([kinds[i], tailles[i], sens[i]]); }
   });
   routes = kept; tailles = keptK.map(function(k){ return k[1]; }); sens = keptK.map(function(k){ return k[2]; }); kinds = keptK.map(function(k){ return k[0]; });
 

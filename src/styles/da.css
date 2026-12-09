@@ -50,8 +50,8 @@ body{font-weight:600}
 .real{background:#F1F8F6!important;border:0!important}
 .real-st{border-color:var(--brass-d)!important;color:var(--brass-d)}
 /* trains : bien opaques */
-.mv.tgv{opacity:1!important;filter:drop-shadow(0 1.5px 1px rgba(10,50,60,.45)) saturate(1.1)}
-.fxb.fxspr img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block;filter:drop-shadow(0 2px 2px rgba(10,60,70,.18))}
+.mv.tgv{opacity:1!important}
+.fxb.fxspr img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block;position:relative}
 .fxb.fxspr img.flip{transform:scaleX(-1)}
 /* doublon de « Lancer la semaine » : le bouton du dock suffit */
 #launch,#launch.on{display:none!important}
@@ -132,22 +132,22 @@ body.cinema .nuage{opacity:0!important}
 body.cinema .avion-vol{opacity:0!important}
 
 /* contour clair semi-transparent : personnages, véhicules et foules ressortent sur les bâtiments et les champs */
-.fx[data-cat=personnes] .fxb.fxspr img{filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}
-.fx[data-cat=transports] .fxb.fxspr img{filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}
-[data-theme="dark"] .fx[data-cat=personnes] .fxb.fxspr img,[data-theme="dark"] .fx[data-cat=transports] .fxb.fxspr img,.is-night .fx[data-cat=personnes] .fxb.fxspr img,.is-night .fx[data-cat=transports] .fxb.fxspr img{filter:contrast(1.06) drop-shadow(0 0 3px rgba(255,250,235,.3))}
+.fx[data-cat=personnes] .fxb.fxspr img{filter:none}
+.fx[data-cat=transports] .fxb.fxspr img{filter:none}
+[data-theme="dark"] .fx[data-cat=personnes] .fxb.fxspr img,[data-theme="dark"] .fx[data-cat=transports] .fxb.fxspr img,.is-night .fx[data-cat=personnes] .fxb.fxspr img,.is-night .fx[data-cat=transports] .fxb.fxspr img{filter:none}
 /* animations plus sobres : moins de dépassement à l'apparition et à la pulsation (les éléments ne « grossissent » plus) */
 @keyframes fxIn{0%{transform:translate3d(0,-30%,0) scale(.7);opacity:0}50%{transform:translate3d(0,0,0) scale(1.03,.95);opacity:1}75%{transform:scale(.99,1.02)}100%{transform:none;opacity:1}}
 @keyframes fxPulse{0%,100%{transform:scale(1)}50%{transform:translate3d(0,-2%,0) scale(1.03,1.04)}}
 @keyframes fxGrow{0%{transform:scaleY(0) scaleX(.6);opacity:.4}75%{transform:scaleY(1.03) scaleX(1)}100%{transform:none;opacity:1}}
 /* Symboles budgétaires (Livret A, crypto, note de la dette) : plus gros, avec une aura très légère et une petite ombre pour ressortir sur la carte */
-.fx.o-livret .fxb.fxspr img,.fx.o-crypto .fxb.fxspr img,.fx.o-notation .fxb.fxspr img{transform:scale(1.9);transform-origin:50% 100%;filter:contrast(1.06) saturate(1.08) drop-shadow(0 0 2.5px rgba(255,250,235,.45)) drop-shadow(0 2px 2px rgba(10,50,60,.2))}
+.fx.o-livret .fxb.fxspr img,.fx.o-crypto .fxb.fxspr img,.fx.o-notation .fxb.fxspr img{transform:scale(1.9);transform-origin:50% 100%;filter:none}
 /* Météo qui se ressent : chaleur pesante (aura rouge-orangé qui respire), pluie sombre avec éclairs */
 #board[data-weather="canicule"] #tint{background:radial-gradient(110% 75% at 82% 0%,rgba(255,120,40,.38),rgba(240,100,40,.16) 55%,rgba(200,80,30,.08) 80%,transparent);animation:heatTint 5s ease-in-out infinite}
 @keyframes heatTint{50%{opacity:.72}}
 #board[data-weather="pluie"] #tint{background:linear-gradient(rgba(60,70,95,.26),rgba(60,70,95,.14));animation:rainFlash 9s linear infinite}
 @keyframes rainFlash{0%,90.5%,93%,95.5%,100%{background-color:transparent}91%,94%{background-color:rgba(255,255,240,.32)}}
 /* objet « canicule » : soleil plus grand, plus haut, avec un halo brûlant */
-.fx.o-canicule .fxb img{transform:scale(1.2) translateY(-45%);filter:drop-shadow(0 0 5px rgba(255,140,40,.85))}
+.fx.o-canicule .fxb img{transform:scale(1.2) translateY(-45%)}
 .fx.o-canicule .fxb::before{content:"";position:absolute;left:-150%;top:-215%;width:400%;height:400%;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(circle,rgba(255,170,60,.7) 0,rgba(245,100,35,.42) 30%,rgba(215,60,25,.2) 52%,transparent 70%);animation:heatPulse 2.6s ease-in-out infinite}
 @keyframes heatPulse{50%{transform:scale(1.14);opacity:.78}}
 /* objets « orage » et « tempête » : zone sombre, pluie qui tombe et éclairs */
@@ -161,5 +161,4 @@ body.cinema .avion-vol{opacity:0!important}
 /* bandeau de la situation pendant la scène : titre lisible avant « Répondre » */
 #caption .cap-title{display:block;font-size:16px;line-height:1.25;max-width:min(78vw,420px);white-space:normal}
 /* Safari coupe l'ombre/aura d'une image animée au bord de sa boîte : on agrandit la boîte sans changer la taille de l'image */
-.fxb.fxspr img{box-sizing:content-box;padding:5px;margin:-5px}
-.mv img{box-sizing:content-box;padding:4px;margin:-4px}
+.fxb.fxspr::before{content:"";position:absolute;left:14%;right:14%;bottom:-3%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(10,50,60,.28),rgba(10,50,60,0))} /* petite ombre au sol, sans filtre */
