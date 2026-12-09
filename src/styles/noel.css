@@ -1,8 +1,8 @@
 /* V2 « Noël » : ambiance neige. Actif seulement quand <html data-season="noel"> (page noel.html). */
-html[data-season=noel][data-theme=light]{--sea:#7FA9B5;--sea-deep:#6A97A5;--sea-hi:#A9C6CE;--wave:#F6F8F8;--land:#F8F7F4;--land-2:#EEECE8;--field-a:#F0EEE9;--field-b:#E6E6E1;--field-c:#F2F0EC;--sand:#F1EEE8;--sand-wide:#F1EEE8}
+html[data-season=noel][data-theme=light]{--sea:#4CB4D3;--sea-deep:#33A0C6;--sea-hi:#8FD8EA;--wave:#F2FBFF;--land:#D9EBCF;--land-2:#CDE3C1;--field-a:#EFE5C6;--field-b:#D3E9C4;--field-c:#E8DBB8;--sand:#F3EEE2;--sand-wide:#F3EEE2}
 html[data-season=noel] .snowx{opacity:1}
 html[data-season=noel] #board #tint{background:linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,.10))}
-html[data-season=noel] .land-top{stroke:#E0DDD6;stroke-width:.2}
+html[data-season=noel] .land-top{stroke:#C4DABA;stroke-width:.2}
 html[data-season=noel][data-theme=light] .plage,html[data-season=noel][data-theme=light] .sable-bord{stroke:#F1EEE8;fill:#F1EEE8}
 /* guirlande lumineuse en haut de l'écran */
 html[data-season=noel] body::after{content:"";position:fixed;left:0;right:0;top:0;height:11px;z-index:60;pointer-events:none;
@@ -10,3 +10,8 @@ html[data-season=noel] body::after{content:"";position:fixed;left:0;right:0;top:
   filter:drop-shadow(0 0 3px rgba(255,230,150,.8));animation:noelLum 2.4s ease-in-out infinite}
 @keyframes noelLum{50%{opacity:.55}}
 @media (prefers-reduced-motion:reduce){html[data-season=noel] body::after{animation:none}}
+/* le traîneau passe plus souvent, avec une traînée d'étoiles */
+html[data-season=noel] .avion-vol{animation-duration:50s}
+.traineau-vol img{filter:drop-shadow(0 0 6px rgba(255,236,170,.9)) drop-shadow(0 6px 4px rgba(0,0,0,.18))}
+.traineau-vol::after{content:"";position:absolute;top:55%;right:92%;width:120%;height:6px;background:radial-gradient(circle,#FFE38A 0 1.4px,transparent 2px) 0 0/12px 6px;opacity:.9;-webkit-mask:linear-gradient(to left,#000,transparent);mask:linear-gradient(to left,#000,transparent)}
+.traineau-vol.rtl::after{right:auto;left:92%;-webkit-mask:linear-gradient(to right,#000,transparent);mask:linear-gradient(to right,#000,transparent)}

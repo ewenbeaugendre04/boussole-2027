@@ -235,3 +235,4 @@
 @media (prefers-reduced-motion:reduce){#dayTitle .dt-tap{animation:none;opacity:1}}
 #dayTitle:focus{outline:none}
 body.dt-on #hud,body.dt-on #dock,body.dt-on #ribbon,body.dt-on #launch,body.dt-on #quests,body.dt-on #reforms,body.dt-on #caption{opacity:0;pointer-events:none}
+.emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;pointer-events:none}

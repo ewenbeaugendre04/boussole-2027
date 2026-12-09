@@ -695,8 +695,8 @@ const GAME = {
      "kind": "majeur",
      "region": "national",
      "sector": "fiscalite",
-     "title": "La France emprunte plus cher que l'Italie",
-     "simple": "Pour la première fois, les prêteurs demandent plus d'intérêts à la France qu'à l'Italie pour lui prêter sur dix ans. Le taux dépasse même 5 % quelques jours. Que faire ?",
+     "title": "La France paie plus d'intérêts que l'Italie",
+     "simple": "Les prêteurs demandent désormais plus d'intérêts à la France qu'à l'Italie, longtemps vue comme le mauvais élève. Comme une famille jugée moins fiable par sa banque, l'État paie son crédit plus cher : autant d'argent en moins pour les écoles, les hôpitaux ou les baisses d'impôts. Que faire ?",
      "expert": "Le rendement de l'obligation française à dix ans (OAT) dépasse celui de l'Italie ; l'écart avec l'Allemagne (« spread ») atteint 130 à 150 points de base, un niveau inédit depuis la crise des dettes européennes.",
      "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. L'État doit emprunter un record de 340 milliards d'euros l'an prochain : chaque point de taux en plus finit par coûter des milliards par an.",
      "real": {
@@ -734,14 +734,16 @@ const GAME = {
        "obj": "pieces",
        "x": 52,
        "y": 45,
-       "anim": "rise"
+       "anim": "rise",
+       "label": "Intérêts à payer"
       },
       {
        "obj": "fleche",
        "x": 58.6,
        "y": 48.3,
        "anim": "pulse",
-       "delay": 0.3
+       "delay": 0.3,
+       "label": "Taux en hausse"
       },
       {
        "obj": "notation",
@@ -749,7 +751,7 @@ const GAME = {
        "y": 47.2,
        "anim": "appear",
        "delay": 0.6,
-       "label": "5 %"
+       "label": "Plus cher que l'Italie"
       }
      ],
      "choices": [
@@ -2474,7 +2476,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "43 milliards à trouver avant la présidentielle",
-     "simple": "Le projet de budget prévoit 43 milliards d'euros d'efforts pour ramener le déficit de 5,4 % à 5 % de la richesse produite. Où les trouver ?",
+     "simple": "L'État dépense chaque année bien plus qu'il ne gagne. Pour réduire un peu cet écart, le budget cherche 43 milliards d'euros, soit environ 630 € par habitant, en économies ou en impôts. Où les trouver ?",
      "expert": "Projet de loi de finances et projet de loi de financement de la Sécurité sociale : 43 Md€ de mesures nouvelles (54 Md€ avec la montée en charge de mesures passées) ; sans elles, le déficit se creuserait d'environ 1 point de PIB.",
      "context": "La dette passerait de 115,7 % de la richesse produite à 121,7 % en deux ans. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
      "real": {
@@ -6347,7 +6349,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "Les intérêts de la dette, premier budget de l'État",
-     "simple": "L'État dépense désormais plus pour payer les intérêts de sa dette que pour l'école ou l'armée. Comment arrêter cette spirale ?",
+     "simple": "Rembourser les seuls intérêts de la dette coûte maintenant à l'État plus cher que l'école ou l'armée. C'est comme un crédit dont les intérêts mangent une grosse part du salaire chaque mois. Comment sortir de là ?",
      "expert": "La charge de la dette devient le premier poste du budget général de l'État ; selon la Cour des comptes, elle explique la moitié du déficit public, et son poids dans la richesse nationale a doublé en six ans.",
      "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. Cet argent ne finance aucun service : il rémunère ceux qui ont prêté.",
      "real": {
@@ -9843,7 +9845,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "470 avantages fiscaux qui coûtent plus de 90 milliards",
-     "simple": "Crédits d'impôt, réductions, exonérations : près de 470 « niches fiscales » réduisent les impôts de certains. Elles coûtent plus de 90 milliards d'euros par an. Faut-il tailler dedans ?",
+     "simple": "Environ 470 « niches fiscales » permettent de payer moins d'impôts : pour un emploi à domicile, des travaux, un don… Au total, elles coûtent plus de 90 milliards par an à l'État. Faut-il en réduire ?",
      "expert": "Dépenses fiscales : plus de 91 Md€ dans le projet de budget, 105,6 Md€ à périmètre constant selon la Cour des comptes. Les deux premières : crédit d'impôt recherche (7,4 Md€) et crédit d'impôt pour l'emploi à domicile (7,1 Md€).",
      "context": "Chaque niche a ses défenseurs : chercheurs, familles qui emploient une aide à domicile, agriculteurs, outre-mer… Les supprimer rapporte gros, mais revient à augmenter les impôts de ceux qui en profitent.",
      "real": {
@@ -16397,7 +16399,7 @@ const GAME = {
      "region": "national",
      "sector": "salaires",
      "title": "Quatrième année sans hausse pour les fonctionnaires",
-     "simple": "Le point d'indice, qui sert à calculer le salaire de base de 5,7 millions d'agents publics, reste gelé. Les syndicats ont fait grève. Augmenter de 1 % coûterait 2,4 milliards. Que décider ?",
+     "simple": "Le salaire de base des 5,7 millions d'agents publics (enseignants, soignants, policiers…) n'a pas bougé depuis quatre ans, alors que les prix montent. Les augmenter de 1 % coûterait 2,4 milliards. Que décider ?",
      "expert": "Gel de la valeur du point d'indice de la fonction publique pour la quatrième année consécutive ; relèvement de l'indice minimum pour que 400 000 agents gagnent plus que le SMIC.",
      "context": "Infirmières, enseignants, policiers, agents des mairies : tous sont concernés. Le gel économise environ 2 milliards par an, mais les métiers publics attirent moins de candidats.",
      "real": {
@@ -17797,7 +17799,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "Pas de budget voté avant la fin de l'année ?",
-     "simple": "Les députés ont rejeté le budget à l'unanimité. Sans vote avant la fin de l'année, l'État vit sur une « loi spéciale » : il paie ses dépenses courantes, mais les nouvelles mesures attendent. Que faire ?",
+     "simple": "Les députés ont rejeté le budget. Sans vote d'ici la fin de l'année, l'État fonctionne « au minimum » : il paie les salaires et les dépenses habituelles, mais aucune nouvelle mesure ne démarre. Que faire ?",
      "expert": "Rejet de la première partie du projet de loi de finances (458 voix contre, 0 pour) ; examen au Sénat ; alternatives : article 49.3, loi spéciale (article 45 de la loi organique), ou compromis en commission mixte paritaire.",
      "context": "Une loi spéciale permet de lever l'impôt et de payer fonctionnaires et retraites, mais pas de lancer de mesures nouvelles. Les économies et les hausses d'impôts prévues sont repoussées, et les marchés regardent de près.",
      "real": {
@@ -19386,7 +19388,7 @@ const GAME = {
      "region": "national",
      "sector": "salaires",
      "title": "Les grosses indemnités de départ moins avantagées",
-     "simple": "Quand un salarié quitte son entreprise avec une indemnité, une partie échappe aux cotisations. Le budget veut réduire cet avantage pour les 5 % d'indemnités les plus élevées. Bonne idée ?",
+     "simple": "Quand un salarié quitte son entreprise avec un gros chèque de départ, une partie n'est presque pas taxée. Le budget veut réduire cet avantage, seulement pour les chèques les plus élevés. Bonne idée ?",
      "expert": "Réduction de la niche sociale sur les indemnités de rupture du contrat de travail (licenciements, ruptures conventionnelles) pour les plus hauts montants.",
      "context": "La mesure vise les cadres très bien payés. Mais elle peut rendre les départs négociés plus coûteux pour les entreprises.",
      "real": {
@@ -19681,7 +19683,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "Les agences de notation menacent la France",
-     "simple": "Les trois grandes agences qui notent la qualité de la dette française l'ont toutes placée « sous surveillance négative ». La croissance est presque à l'arrêt. Une nouvelle mauvaise note ferait monter les taux. Que faire ?",
+     "simple": "Des agences donnent une « note » à la France, comme un bulletin scolaire pour emprunteurs. Les trois plus connues menacent de la baisser. Une moins bonne note, et les prêteurs demandent plus d'intérêts. Que faire ?",
      "expert": "Perspectives négatives chez S&P (A+), Fitch (A+) et Moody's (Aa3) ; S&P prévoit un déficit de 5,3 % contre 5 % visés. Une dégradation exclut la dette de certains fonds et renchérit le coût d'emprunt.",
      "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. Les taux des crédits immobiliers des ménages suivent aussi ceux de l'État.",
      "real": {
@@ -22742,7 +22744,7 @@ const GAME = {
      "region": "national",
      "sector": "sante",
      "title": "Le trou de la Sécurité sociale à moitié rebouché ?",
-     "simple": "La Sécurité sociale perd environ 22 milliards d'euros par an. Le plan prévoit 15 milliards de mesures : médicaments moins chers, franchises, prestations gelées. Qu'en penser ?",
+     "simple": "La Sécurité sociale (soins, retraites, allocations) dépense environ 22 milliards de plus qu'elle ne reçoit chaque année. Le plan propose 15 milliards d'économies : médicaments, reste à payer chez le médecin, allocations gelées. Qu'en penser ?",
      "expert": "Projet de loi de financement de la Sécurité sociale : environ 15 Md€ de mesures (9 Md€ de dépenses, 6 Md€ de recettes), objectif de dépenses d'assurance maladie fixé à 278,7 Md€, déficit ramené à 12,7 Md€.",
      "context": "La dette de la Sécurité sociale est financée à court terme : chaque hausse des taux pèse vite sur ses comptes. Ne pas agir, c'est laisser la facture aux générations suivantes.",
      "real": {
@@ -25513,7 +25515,7 @@ const GAME = {
      "region": "national",
      "sector": "salaires",
      "title": "La France entre en récession",
-     "simple": "La production recule deux trimestres de suite : c'est une récession. Moins d'activité, c'est moins d'impôts qui rentrent et plus de chômage. Relancer coûte cher, quand la dette est déjà haute. Que faire ?",
+     "simple": "Le pays produit moins pendant six mois d'affilée : c'est une récession. Les entreprises vendent moins, embauchent moins, et l'État encaisse moins d'impôts. Relancer coûte cher alors que la dette est déjà haute. Que faire ?",
      "expert": "Recul du PIB de 0,2 % au troisième trimestre après un deuxième trimestre négatif (récession technique) ; les recettes fiscales ralentissent, le déficit risque de dépasser l'objectif.",
      "context": "En récession, couper trop vite les dépenses peut aggraver la crise ; dépenser plus peut inquiéter les prêteurs. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
      "real": {
@@ -25646,7 +25648,7 @@ const GAME = {
      "region": "national",
      "sector": "retraites",
      "title": "L'avantage fiscal des retraités plafonné ?",
-     "simple": "Les retraités déduisent 10 % de leur pension de leurs revenus imposables. Cet avantage coûte 5,6 milliards par an. Le budget voulait le limiter à 3 000 € par foyer, mais l'Assemblée a refusé. Que décider ?",
+     "simple": "Les retraités paient l'impôt sur 90 % seulement de leur pension : 10 % sont retirés d'office. Cet avantage coûte 5,6 milliards par an. Le limiter a déjà été refusé une fois par les députés. Que décider ?",
      "expert": "Abattement de 10 % sur les pensions pour frais professionnels, alors que les retraités n'en ont plus ; plafond actuel d'environ 4 500 € par foyer, que le projet voulait ramener à 3 000 €.",
      "context": "Cet avantage profite surtout aux retraités aisés, qui paient l'impôt sur le revenu. Le supprimer rapporte, mais touche aussi des retraités moyens.",
      "real": {
@@ -31534,7 +31536,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "La dette qui se nourrit d'elle-même",
-     "simple": "Quand les intérêts sont plus élevés que la croissance, la dette grossit toute seule, même sans nouvelle dépense : c'est l'« effet boule de neige ». La France y entre. Que faire pour l'arrêter ?",
+     "simple": "Imaginez un crédit dont les intérêts grossissent plus vite que votre salaire : même sans rien acheter, vous vous endettez un peu plus chaque année. C'est ce qui commence à arriver à la France. Que faire pour l'arrêter ?",
      "expert": "Écart entre taux d'intérêt apparent et croissance nominale devenu défavorable ; pour stabiliser la dette, il faut un solde primaire (hors intérêts) proche de l'équilibre, alors que la France est en déficit primaire.",
      "context": "Un pays très endetté devient fragile face aux chocs : une crise ou une hausse brutale des taux peut l'obliger à des coupes massives, comme la Grèce il y a quinze ans. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
      "real": {

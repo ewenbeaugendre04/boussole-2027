@@ -4,6 +4,7 @@
    ========================================================= */
 function regionPoint(id){ var r = REG[id] || REG[nationalRegion()]; return r ? RP(r.x, r.y) : RP(50, 45); }
 var PIN_SCALE = 1.35;
+function pinIco(sector, fs){ return SECT_EMO[sector] ? emoSvg(SECT_EMO[sector], fs) : iconSvg(sector); }
 var SLOTS = [[0,0],[8,1.8],[-8,1.8],[0,7.5],[8,-6],[-8,-6],[16,.4],[-16,.4],[8,9.5],[-8,9.5]];
 var pinsG = null;
 function renderPins(popIds){
@@ -81,10 +82,10 @@ function pinHtml(kind, id, type, p, obj){
   if(kind === 'major'){
     o += '<ellipse class="ring" cx="0" cy="0" rx="2.4" ry="1.1"/><ellipse class="ring" cx="0" cy="0" rx="2.4" ry="1.1" style="animation-delay:-1.1s"/>';
     o += '<ellipse cx="0" cy=".1" rx="2.2" ry=".7" fill="var(--shadow)" opacity=".22"/>';
-    o += '<g class="bob"><path d="M0,0V-6.2" stroke="var(--line)" stroke-width=".5"/><path class="tok" d="M-3.2,-10.6h6.4a.8.8 0 0 1 .8.8v4.2a.8.8 0 0 1-.8.8h-2.4L0,-3.4-.8,-4.8h-2.4a.8.8 0 0 1-.8-.8v-4.2a.8.8 0 0 1 .8-.8z"/><g transform="translate(0,-7.7) scale(.78)">' + iconSvg(obj.sector) + '</g>' +
+    o += '<g class="bob"><path d="M0,0V-6.2" stroke="var(--line)" stroke-width=".5"/><path class="tok" d="M-3.2,-10.6h6.4a.8.8 0 0 1 .8.8v4.2a.8.8 0 0 1-.8.8h-2.4L0,-3.4-.8,-4.8h-2.4a.8.8 0 0 1-.8-.8v-4.2a.8.8 0 0 1 .8-.8z"/><g transform="translate(0,-7.9)">' + pinIco(obj.sector, 4) + '</g>' +
          '<circle cx="3.6" cy="-10.6" r="1.25" fill="var(--paper)" stroke="var(--line)" stroke-width=".35"/><text class="pt" x="3.6" y="-9.65" font-size="2.1" style="fill:var(--ink)">!</text></g>';
   } else if(kind === 'banal'){
-    o += '<ellipse cx="0" cy=".1" rx="1.8" ry=".6" fill="var(--shadow)" opacity=".2"/><g class="bob"><circle class="tok" cx="0" cy="-3.8" r="2.7"/><g transform="translate(0,-3.8) scale(.68)">' + iconSvg(obj.sector) + '</g></g>';
+    o += '<ellipse cx="0" cy=".1" rx="1.8" ry=".6" fill="var(--shadow)" opacity=".2"/><g class="bob"><circle class="tok" cx="0" cy="-3.8" r="2.7"/><g transform="translate(0,-3.8)">' + pinIco(obj.sector, 3.3) + '</g></g>';
   } else if(kind === 'note'){
     o += '<ellipse cx="0" cy=".1" rx="1.8" ry=".6" fill="var(--shadow)" opacity=".2"/><g class="bob" style="animation-duration:3.2s"><path class="tok" d="M-2.8,-6.4h5.6v4.1h-5.6z"/><path d="M-2.8,-6.4 0,-4.2 2.8,-6.4" fill="none" stroke="var(--line)" stroke-width=".4" stroke-linejoin="round"/><circle cx="2.8" cy="-6.6" r=".9" fill="var(--brass)" stroke="var(--line)" stroke-width=".3"/></g>';
   } else {

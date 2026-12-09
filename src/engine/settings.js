@@ -9,6 +9,7 @@ function openMenu(){
     '<div class="mrow"><b>Ambiance</b><div class="seg" data-k="theme"><button aria-pressed="' + (PREF.theme !== 'dark') + '" data-v="light">Jour</button><button aria-pressed="' + (PREF.theme === 'dark') + '" data-v="dark" id="themeDark">Nuit</button></div></div>' +
     '<div class="mrow"><b>Textes</b><div class="seg" data-k="level" style="grid-template-columns:1fr 1fr 1fr"><button aria-pressed="' + (lv === 1) + '" data-v="1">Facile</button><button aria-pressed="' + (lv === 2) + '" data-v="2">Normal</button><button aria-pressed="' + (lv === 3) + '" data-v="3">Difficile</button></div></div>' +
     '<div class="mrow"><b>Culture</b><div class="seg" data-k="depth">' + [['0','Partie rapide'],['1','Normal'],['2','Plus de culture']].map(function(o){ return '<button aria-pressed="' + (depthOf() === +o[0]) + '" data-v="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div></div>' +
+    '<div class="mrow"><b>Décor de Noël</b><div class="seg" data-k="noel"><button aria-pressed="' + (window.SEASON_BUILD !== 'noel') + '" data-v="0">Non</button><button aria-pressed="' + (window.SEASON_BUILD === 'noel') + '" data-v="1">Oui</button></div></div>' +
     '<div class="mrow"><b>Taille du texte</b><div class="seg" data-k="font"><button aria-pressed="' + (PREF.font !== 'big') + '" data-v="normal">Normal</button><button aria-pressed="' + (PREF.font === 'big') + '" data-v="big">Grand</button></div></div>' +
     '<div class="mrow"><b>Sons</b><div class="seg" data-k="sound"><button aria-pressed="' + !PREF.sound + '" data-v="0">Coupés</button><button aria-pressed="' + !!PREF.sound + '" data-v="1">Activés</button></div></div>' +
     '<div class="mrow"><b>Vibrations</b><div class="seg" data-k="vib"><button aria-pressed="' + !PREF.vib + '" data-v="0">Coupées</button><button aria-pressed="' + !!PREF.vib + '" data-v="1">Activées</button></div></div>' +
@@ -24,6 +25,7 @@ function openMenu(){
       if(k === 'font'){ PREF.font = v; applyFont(); }
       if(k === 'sound'){ PREF.sound = v === '1'; snd('tap'); }
       if(k === 'vib'){ PREF.vib = v === '1'; vibe(20); }
+      if(k === 'noel' && (v === '1') !== (window.SEASON_BUILD === 'noel')){ try{ localStorage.setItem('boussole27_noel', v); }catch(err){} setTimeout(function(){ location.reload(); }, 250); return; } /* la carte est redessinée avec ou sans neige */
       if(k === 'level' && S){ S.level = +v; save(); }
       if(k === 'depth' && S){ S.depth = +v; save(); }
       savePrefs(); return;

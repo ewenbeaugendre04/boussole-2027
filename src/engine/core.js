@@ -67,7 +67,7 @@ function regionLabel(id){ return (REG[id] && REG[id].label) || ''; }
 function depthOf(){ return !S ? 1 : (S.depth != null ? +S.depth : (S.fast ? 0 : 1)); }
 function isFast(){ return depthOf() === 0; }
 /* mode rapide : une seule phrase courte, sans perdre l'information de base */
-function shortText(t){ t = String(t || ''); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t; if(s.length > 150) s = s.slice(0, 147).replace(/\s+\S*$/, '') + '…'; return s; }
+function shortText(t){ t = String(t || ''); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t; var m2 = m && s.length < 100 && t.slice(s.length).match(/^\s*[^.!?]+[.!?]/); if(m2 && !/\?\s*$/.test(m2[0]) && s.length + m2[0].length <= 200) s += m2[0]; if(s.length > 200) s = s.slice(0, 197).replace(/\s+\S*$/, '') + '…'; return s; } /* une phrase, ou deux si la première est courte (sinon on perd le sens) */
 function levelMode(){ var m = G.levels && (G.levels[S.level] || G.levels[String(S.level)]); return m || (S.level >= 3 ? 'expert' : 'simple'); }
 function evText(ev){ return levelMode() === 'expert' ? (ev.expert || ev.simple || ev.text || '') : (ev.simple || ev.expert || ev.text || ''); }
 function choiceLabel(ch){ if(ch && ch.parts) return ch.parts.map(choiceLabel).join(' + '); var m = levelMode(); return (m === 'expert' ? (ch.label_expert || ch.label) : (ch.label_simple || ch.label)) || ''; }
@@ -244,7 +244,11 @@ function iconKey(id, label){
   for(var i = 0; i < rules.length; i++){ if(rules[i][1].test(s)) return rules[i][0]; }
   return null;
 }
+/* une image simple par thème, plus parlante qu'un pictogramme (demande d'Ewen) */
+var SECT_EMO = { sante:'🏥', fiscalite:'💶', securite:'🚓', agriculture:'🚜', transports:'🚆', salaires:'💼', ecole:'🎒', defense:'🪖', numerique:'💻', energie:'⚡', immigration:'🛂', logement:'🏠', europe:'🇪🇺', retraites:'👵' };
+function emoSvg(e, fs){ return '<text class="emo" x="0" y="' + (fs * .36).toFixed(2) + '" font-size="' + fs + '" text-anchor="middle">' + e + '</text>'; }
 function iconSvg(sector, label){
+  if(SECT_EMO[sector] && !label) return emoSvg(SECT_EMO[sector], 3.7);
   var k = iconKey(sector, label || sectorLabel(sector));
   if(k) return ICON[k];
   var l = esc((sectorLabel(sector) || '?').charAt(0).toUpperCase());
