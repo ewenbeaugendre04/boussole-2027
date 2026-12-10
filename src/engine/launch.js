@@ -100,10 +100,14 @@ function cloudReveal(under, after){
 function showNews(after){ if(after) after(); }
 
 
-/* Appli iPhone : l'écran de lancement natif se termine en fondu sur ces nuages déjà fermés (même boussole, sans texte),
-   puis l'appli appelle boussoleOuvrir() et les nuages s'écartent, comme à l'entrée en partie. */
+/* Fin de l'écran de lancement : des nuages fermés (avec la seule boussole) attendent sous l'écran blanc,
+   puis s'écartent sur le jeu, comme à l'entrée en partie.
+   - Appli iPhone : l'écran de lancement est natif ; à sa fin l'appli appelle boussoleOuvrir().
+   - Site : l'écran de lancement est #lanceO (index.html, animations CSS) ; on enchaîne quand il est fini
+     et que la page est chargée. */
 (function(){
-  if(!window.BOUSSOLE_APP) return;
+  var lance = document.getElementById('lanceO');
+  if(!window.BOUSSOLE_APP && !lance) return;
   var o = cloudSky('2027', 'Boussole France'), fait = false;
   o.classList.add('app', 'in');
   document.body.appendChild(o);
@@ -112,5 +116,14 @@ function showNews(after){ if(after) after(); }
     o.classList.add('open');
     setTimeout(function(){ o.remove(); }, 2800);
   };
-  setTimeout(window.boussoleOuvrir, 9000);   /* au cas où l'appli ne l'appellerait pas */
+  if(window.BOUSSOLE_APP){ setTimeout(window.boussoleOuvrir, 9000); return; }   /* secours si l'appli ne l'appelle pas */
+  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var reste = Math.max(0, (rm ? 900 : 4100) - (Date.now() - (window.LANCE_T0 || Date.now())));
+  function finir(){
+    lance.classList.add('fin');                                   /* le blanc s'efface sur les nuages */
+    setTimeout(function(){ lance.remove(); window.boussoleOuvrir(); }, 450);
+  }
+  setTimeout(function(){
+    if(document.readyState === 'complete') finir(); else window.addEventListener('load', finir, { once:true });
+  }, reste);
 })();
