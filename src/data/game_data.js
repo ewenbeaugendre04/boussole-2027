@@ -1594,6 +1594,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Plus cher que l'Italie"
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 49.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -1975,6 +1982,13 @@ const GAME = {
        "y": 40,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "foule",
+       "x": 30,
+       "y": 42.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -2105,6 +2119,17 @@ const GAME = {
         "y": 55.9
        },
        "delay": 0.6
+      },
+      {
+       "obj": "tracteur",
+       "x": 71.2,
+       "y": 59.4,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 67.7,
+        "y": 60.4
+       }
       }
      ],
      "choices": [
@@ -2573,6 +2598,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "43 Md€"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -2760,6 +2792,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "8 M€"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -3396,6 +3435,13 @@ const GAME = {
        "y": 24,
        "anim": "pulse",
        "delay": 0.5
+      },
+      {
+       "obj": "char",
+       "x": 46.1,
+       "y": 23,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -3819,6 +3865,13 @@ const GAME = {
        "y": 22.3,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "satellite",
+       "x": 54.4,
+       "y": 22.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -3979,6 +4032,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Aides d'État"
+      },
+      {
+       "obj": "pylone",
+       "x": 50.4,
+       "y": 8.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -4111,6 +4171,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.8,
        "label": "Délais d'attente"
+      },
+      {
+       "obj": "ambulance",
+       "x": 46.5,
+       "y": 41.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 50,
+        "y": 42.8
+       }
       }
      ],
      "choices": [
@@ -5476,6 +5547,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "31,4 %"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -5925,6 +6003,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.8,
        "label": "Débat"
+      },
+      {
+       "obj": "voiture_police",
+       "x": 46.5,
+       "y": 40.5,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 50,
+        "y": 41.5
+       }
       }
      ],
      "choices": [
@@ -6053,6 +6142,13 @@ const GAME = {
        "y": 25,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "foule",
+       "x": 52,
+       "y": 27.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -6403,6 +6499,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "91 Md€"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -6564,6 +6667,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "22 950 €"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -7044,6 +7154,13 @@ const GAME = {
        "y": 23,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "eolienne",
+       "x": 75,
+       "y": 26,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -7177,6 +7294,13 @@ const GAME = {
        "y": 81,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "char",
+       "x": 50,
+       "y": 83.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -8203,6 +8327,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Démantèlement"
+      },
+      {
+       "obj": "pylone",
+       "x": 84.5,
+       "y": 34.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -8608,6 +8739,17 @@ const GAME = {
        "y": 55.6,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "camion",
+       "x": 24,
+       "y": 53.5,
+       "anim": "move",
+       "to": {
+        "x": 21,
+        "y": 54.2
+       },
+       "delay": 1.2
       }
      ],
      "recall": [
@@ -8838,6 +8980,17 @@ const GAME = {
        "anim": "appear",
        "label": "Après-midi : ateliers",
        "delay": 0.5
+      },
+      {
+       "obj": "bus",
+       "x": 42.8,
+       "y": 40.1,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 46.3,
+        "y": 41.1
+       }
       }
      ],
      "choices": [
@@ -8966,6 +9119,13 @@ const GAME = {
        "y": 25,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "satellite",
+       "x": 52,
+       "y": 28,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -9780,6 +9940,186 @@ const GAME = {
        "budget": 0
       }
      ]
+    },
+    {
+     "id": "n27_achats_publics",
+     "kind": "majeur",
+     "region": "national",
+     "sector": "fiscalite",
+     "title": "Payer 160 € une machine à café de 60 €",
+     "simple": "Une enquête de presse a comparé les prix payés par des mairies et ceux du magasin : une machine à café à 160 € au lieu de 60 €, un fauteuil de bureau à 260 € au lieu de 90 €. La principale centrale d'achat publique, l'Ugap, répond qu'elle reste en moyenne moins chère que le privé. Que faire ?",
+     "expert": "L'Ugap, centrale d'achat publique, gère 6,88 Md€ d'achats pour plus de 20 000 administrations. Sa marge est d'environ 4 % ; elle affirme être 29 % moins chère que le privé sur les fournitures de bureau. La commande publique pèse environ 233 Md€ par an. Une « alerte prix » oblige désormais la centrale à s'aligner quand un acheteur trouve moins cher.",
+     "context": "Une centrale d'achat fait les appels d'offres à la place des mairies, hôpitaux ou ministères. Ils gagnent du temps (une procédure dure en moyenne trois mois) et sont protégés juridiquement. Mais le prix payé inclut la procédure, la livraison, la garantie et la marge : il peut dépasser celui d'une promotion en magasin.",
+     "real": {
+      "date": "Fin 2025 à juin 2026",
+      "place": "France",
+      "fact": "Une enquête de presse a relevé de gros écarts de prix sur des fournitures courantes. Le gouvernement a créé une « alerte prix » qui oblige la centrale à s'aligner sur un prix moins cher trouvé ailleurs, et prépare un observatoire des prix.",
+      "figures": "Machine à café 160 € contre 60 € ; fauteuil 260 € contre 90 €. Marge de la centrale : environ 4 %. Commande publique : environ 233 Md€ par an.",
+      "sources": [
+       {
+        "label": "Acteurs publics : après les polémiques sur les prix, la centrale d'achat joue la transparence",
+        "url": "https://acteurspublics.fr/articles/commande-publique-apres-les-polemiques-sur-les-prix-lugap-joue-la-carte-de-la-transparence/"
+       },
+       {
+        "label": "Économie Matin : les écarts de prix relevés par l'enquête de presse",
+        "url": "https://www.economiematin.fr/commande-publique-achats-collectivites-gaspillage-prix-gonfles-ouest-france"
+       },
+       {
+        "label": "Assemblée nationale : question écrite n° 11531 et réponse du gouvernement",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-11531QE.htm"
+       },
+       {
+        "label": "Sénat : rapport sur les achats publics des universités (marges des centrales)",
+        "url": "https://senat.fr/rap/r23-726/r23-726-syn.pdf"
+       }
+      ]
+     },
+     "camera": {
+      "region": "national",
+      "x": 51,
+      "y": 24,
+      "zoom": 1.2
+     },
+     "fx": [
+      {
+       "obj": "achats_publics",
+       "x": 51,
+       "y": 23,
+       "anim": "grow"
+      },
+      {
+       "obj": "etiquette",
+       "x": 54,
+       "y": 20.5,
+       "anim": "appear",
+       "delay": 0.5,
+       "label": "160 € au lieu de 60 €"
+      },
+      {
+       "obj": "mairie",
+       "x": 47.5,
+       "y": 25.5,
+       "anim": "appear",
+       "delay": 0.8
+      },
+      {
+       "obj": "camion",
+       "x": 48,
+       "y": 23,
+       "anim": "move",
+       "to": {
+        "x": 50,
+        "y": 24.5
+       },
+       "delay": 1
+      },
+      {
+       "obj": "loupe",
+       "x": 54.5,
+       "y": 25,
+       "anim": "pulse",
+       "delay": 1.3
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Publier tous les prix et généraliser l'alerte",
+       "label_expert": "Observatoire public des prix et alerte prix pour toutes les centrales",
+       "plus": "Chacun peut comparer, les prix aberrants sont vite repérés.",
+       "minus": "Lourd à tenir à jour, et juridiquement fragile pour les marchés en cours.",
+       "budget": 0.3,
+       "once": 0,
+       "budget_note": "Quelques pour cent d'économies sur les fournitures courantes : environ 0,3 Md€ par an (estimation du jeu).",
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "loupe",
+         "x": 51,
+         "y": 21,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Laisser les mairies acheter en magasin",
+       "label_expert": "Relèvement du seuil d'achat sans mise en concurrence formelle",
+       "plus": "Les petites communes profitent des promotions et des commerces locaux.",
+       "minus": "Moins de contrôle, risque de favoritisme et de prix mal négociés.",
+       "budget": 0.2,
+       "once": 0,
+       "budget_note": "Achats moins chers sur les petites commandes : environ 0,2 Md€ par an (estimation du jeu).",
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "pouvoir_achat": 1
+       },
+       "fx": [
+        {
+         "obj": "commerce",
+         "x": 49,
+         "y": 24,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Regrouper encore plus les achats de l'État",
+       "label_expert": "Achats groupés obligatoires pour les ministères et leurs établissements publics",
+       "plus": "Des volumes plus gros, donc des prix mieux négociés.",
+       "minus": "Les petites entreprises locales ont plus de mal à gagner des marchés.",
+       "budget": 0.5,
+       "once": 0,
+       "budget_note": "Économies d'échelle sur les achats de l'État : environ 0,5 Md€ par an (estimation du jeu).",
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "entrepot",
+         "x": 52,
+         "y": 22,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Garder le système et contrôler davantage",
+       "label_expert": "Contrôles renforcés des prix par la Cour des comptes et les préfets",
+       "plus": "Pas de bouleversement des procédures en place.",
+       "minus": "Les écarts de prix risquent de durer.",
+       "budget": 0.1,
+       "once": 0,
+       "budget_note": "Quelques économies grâce aux contrôles : environ 0,1 Md€ par an (estimation du jeu).",
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "tribunal",
+         "x": 51,
+         "y": 22,
+         "anim": "appear"
+        }
+       ]
+      }
+     ]
     }
    ],
    "date": "2026-10-23"
@@ -10070,6 +10410,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "91 Md€"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -10243,6 +10590,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "31,4 %"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -10684,6 +11038,13 @@ const GAME = {
        "anim": "appear",
        "label": "Afrique",
        "delay": 0.5
+      },
+      {
+       "obj": "char",
+       "x": 45.7,
+       "y": 70.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -10845,6 +11206,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Bitcoin ?"
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 49.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -11551,6 +11919,17 @@ const GAME = {
        "y": 77,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 73.8,
+       "y": 78.1,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 77.3,
+        "y": 79.1
+       }
       }
      ],
      "choices": [
@@ -12350,6 +12729,13 @@ const GAME = {
        "y": 25,
        "anim": "grow",
        "delay": 0.6
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 28,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -12496,6 +12882,13 @@ const GAME = {
        "y": 94.9,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "douane",
+       "x": 6.8,
+       "y": 94.6,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -12881,6 +13274,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.8,
        "label": "6 + 8 réacteurs"
+      },
+      {
+       "obj": "pylone",
+       "x": 41.5,
+       "y": 17.1,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -13013,6 +13413,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "TVA"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -13153,6 +13560,17 @@ const GAME = {
        "anim": "appear",
        "label": "Vols suspendus",
        "delay": 0.5
+      },
+      {
+       "obj": "train",
+       "x": 65.7,
+       "y": 54.1,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 62.2,
+        "y": 55.1
+       }
       }
      ],
      "choices": [
@@ -13280,6 +13698,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "1 260 €"
+      },
+      {
+       "obj": "file_attente",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -13441,6 +13866,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "1,5 Md€ ?"
+      },
+      {
+       "obj": "voiture_police",
+       "x": 52,
+       "y": 49.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.5,
+        "y": 50.8
+       }
       }
      ],
      "choices": [
@@ -13588,6 +14024,13 @@ const GAME = {
        "y": 6.3,
        "anim": "pulse",
        "delay": 0.5
+      },
+      {
+       "obj": "pylone",
+       "x": 48.4,
+       "y": 10.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -14940,6 +15383,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Budget"
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 27.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -15337,6 +15787,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Rappel"
+      },
+      {
+       "obj": "train",
+       "x": 52,
+       "y": 49.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.5,
+        "y": 50.8
+       }
       }
      ],
      "choices": [
@@ -15466,6 +15927,13 @@ const GAME = {
        "y": 47.2,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "satellite",
+       "x": 52,
+       "y": 49.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -15589,6 +16057,13 @@ const GAME = {
        "anim": "appear",
        "label": "Sanctions ?",
        "delay": 0.6
+      },
+      {
+       "obj": "char",
+       "x": 49.9,
+       "y": 29.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -16026,6 +16501,13 @@ const GAME = {
         "y": 6
        },
        "delay": 0.7
+      },
+      {
+       "obj": "foule",
+       "x": 45.4,
+       "y": 10.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "recall": [
@@ -16257,6 +16739,13 @@ const GAME = {
        "y": 61,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "eleves",
+       "x": 67,
+       "y": 64,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -16575,6 +17064,13 @@ const GAME = {
         "y": 32.1
        },
        "delay": 0.6
+      },
+      {
+       "obj": "foule",
+       "x": 51,
+       "y": 34.6,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "recall": [
@@ -16796,6 +17292,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Gel"
+      },
+      {
+       "obj": "foule",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -16924,6 +17427,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "-13 %"
+      },
+      {
+       "obj": "troupeau",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -17073,6 +17583,13 @@ const GAME = {
        "y": 40.1,
        "anim": "blink",
        "delay": 0.6
+      },
+      {
+       "obj": "batiment_ue",
+       "x": 44.7,
+       "y": 45.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -17421,6 +17938,17 @@ const GAME = {
        "anim": "appear",
        "label": "Refuge complet",
        "delay": 0.6
+      },
+      {
+       "obj": "tracteur",
+       "x": 55.2,
+       "y": 77.7,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 51.7,
+        "y": 78.7
+       }
       }
      ],
      "choices": [
@@ -18033,6 +18561,13 @@ const GAME = {
        "anim": "appear",
        "label": "Aide",
        "delay": 0.6
+      },
+      {
+       "obj": "char",
+       "x": 64.4,
+       "y": 57.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -18192,6 +18727,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "458 contre"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -18343,6 +18885,13 @@ const GAME = {
        "anim": "appear",
        "label": "Cessez-le-feu",
        "delay": 0.5
+      },
+      {
+       "obj": "char",
+       "x": 58.3,
+       "y": 15,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -18533,6 +19082,13 @@ const GAME = {
        "y": 10,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "eleves",
+       "x": 56,
+       "y": 12.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -18665,6 +19221,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Danger"
+      },
+      {
+       "obj": "soignants",
+       "x": 56,
+       "y": 12.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -18793,6 +19356,13 @@ const GAME = {
        "y": 10,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "satellite",
+       "x": 56,
+       "y": 13,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -19521,6 +20091,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Livret A"
+      },
+      {
+       "obj": "pylone",
+       "x": 41.5,
+       "y": 17.1,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -19650,6 +20227,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.7,
        "label": "Budget en suspens"
+      },
+      {
+       "obj": "personnage",
+       "x": 44.8,
+       "y": 21.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -19777,6 +20361,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Top 5 %"
+      },
+      {
+       "obj": "foule",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -19923,6 +20514,13 @@ const GAME = {
        "y": 24.1,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "satellite",
+       "x": 78.5,
+       "y": 22.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -20080,6 +20678,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "A+"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -20250,6 +20855,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "1,7 %"
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -20690,6 +21302,13 @@ const GAME = {
        "y": 24,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "douane",
+       "x": 81.1,
+       "y": 20.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -20888,6 +21507,13 @@ const GAME = {
        "anim": "appear",
        "label": "CSE",
        "delay": 0.5
+      },
+      {
+       "obj": "foule",
+       "x": 69.5,
+       "y": 55.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -21014,6 +21640,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "400 000 / an"
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -21353,6 +21986,13 @@ const GAME = {
        "y": 26,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "batiment_ue",
+       "x": 54.9,
+       "y": 37.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -21511,6 +22151,17 @@ const GAME = {
        "anim": "appear",
        "label": "Tunnel fermé",
        "delay": 0.5
+      },
+      {
+       "obj": "train",
+       "x": 46.3,
+       "y": 22,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 49.8,
+        "y": 23
+       }
       }
      ],
      "choices": [
@@ -21886,6 +22537,13 @@ const GAME = {
        "y": 79,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "satellite",
+       "x": 53,
+       "y": 80.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -22015,6 +22673,13 @@ const GAME = {
        "y": 61,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "pylone",
+       "x": 67,
+       "y": 63.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -22654,6 +23319,13 @@ const GAME = {
        "y": 13.9,
        "anim": "fade",
        "delay": 0.6
+      },
+      {
+       "obj": "eolienne",
+       "x": 29,
+       "y": 13.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "recall": [
@@ -22866,6 +23538,13 @@ const GAME = {
        "y": 78,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "policiers",
+       "x": 79,
+       "y": 80.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -23011,6 +23690,17 @@ const GAME = {
        "anim": "appear",
        "label": "En attente",
        "delay": 0.5
+      },
+      {
+       "obj": "bus",
+       "x": 48.8,
+       "y": 42.1,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 52.3,
+        "y": 43.1
+       }
       }
      ],
      "choices": [
@@ -23137,6 +23827,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "-22 Md€"
+      },
+      {
+       "obj": "ambulance",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.8,
+        "y": 50.7
+       }
       }
      ],
      "choices": [
@@ -23287,6 +23988,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "-180 000"
+      },
+      {
+       "obj": "bus",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.8,
+        "y": 50.7
+       }
       }
      ],
      "choices": [
@@ -23846,6 +24558,17 @@ const GAME = {
        "anim": "appear",
        "label": "Œufs +",
        "delay": 0.5
+      },
+      {
+       "obj": "tracteur",
+       "x": 19.2,
+       "y": 31.1,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 15.7,
+        "y": 32.1
+       }
       }
      ],
      "choices": [
@@ -24427,6 +25150,17 @@ const GAME = {
        "y": 81,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "ambulance",
+       "x": 50,
+       "y": 84,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 46.5,
+        "y": 85
+       }
       }
      ],
      "choices": [
@@ -24758,6 +25492,13 @@ const GAME = {
        "anim": "appear",
        "label": "Fermé",
        "delay": 0.6
+      },
+      {
+       "obj": "foule",
+       "x": 12.8,
+       "y": 32.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -24887,6 +25628,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Fermé"
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 14.9,
+       "y": 33.9,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -25036,6 +25784,17 @@ const GAME = {
        "y": 21.9,
        "anim": "blink",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 56.5,
+       "y": 23.3,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 53,
+        "y": 24.3
+       }
       }
      ],
      "choices": [
@@ -25180,6 +25939,17 @@ const GAME = {
        "y": 25,
        "anim": "shake",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 52,
+       "y": 27.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.5,
+        "y": 28.8
+       }
       }
      ],
      "choices": [
@@ -25370,6 +26140,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Holding"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -25497,6 +26274,13 @@ const GAME = {
        "y": 61,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "eolienne",
+       "x": 67,
+       "y": 64,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -25626,6 +26410,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.8,
        "label": "Débat"
+      },
+      {
+       "obj": "douane",
+       "x": 48.7,
+       "y": 35.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -25782,6 +26573,13 @@ const GAME = {
         "y": 42.5
        },
        "delay": 0.5
+      },
+      {
+       "obj": "foule",
+       "x": 56.6,
+       "y": 47.3,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -25908,6 +26706,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "-0,2 %"
+      },
+      {
+       "obj": "foule",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -26041,6 +26846,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "10 %"
+      },
+      {
+       "obj": "file_attente",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -26219,6 +27031,13 @@ const GAME = {
        "y": 63,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "char",
+       "x": 35,
+       "y": 65.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -26381,6 +27200,13 @@ const GAME = {
        "anim": "appear",
        "label": "+2 €",
        "delay": 0.5
+      },
+      {
+       "obj": "foule",
+       "x": 48.4,
+       "y": 21.6,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -26509,6 +27335,17 @@ const GAME = {
        "anim": "appear",
        "label": "Rupture",
        "delay": 0.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 49.2,
+       "y": 35.7,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 45.7,
+        "y": 36.7
+       }
       }
      ],
      "choices": [
@@ -26654,6 +27491,13 @@ const GAME = {
        "y": 20,
        "anim": "shake",
        "delay": 0.7
+      },
+      {
+       "obj": "batiment_ue",
+       "x": 50.1,
+       "y": 14.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -27161,6 +28005,17 @@ const GAME = {
        "y": 27,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "train",
+       "x": 82.4,
+       "y": 26.3,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 78.9,
+        "y": 27.3
+       }
       }
      ],
      "choices": [
@@ -27778,6 +28633,17 @@ const GAME = {
        "anim": "appear",
        "label": "Attente : 8 mois",
        "delay": 0.6
+      },
+      {
+       "obj": "train",
+       "x": 60.6,
+       "y": 10,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 57.1,
+        "y": 11
+       }
       }
      ],
      "choices": [
@@ -27907,6 +28773,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Avantage en nature"
+      },
+      {
+       "obj": "foule",
+       "x": 52.2,
+       "y": 19.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -28056,6 +28929,13 @@ const GAME = {
        "y": 23,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 74,
+       "y": 25.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -28223,6 +29103,13 @@ const GAME = {
        "y": 47.2,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 49.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -28584,6 +29471,17 @@ const GAME = {
        "y": 25,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 52,
+       "y": 27.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.5,
+        "y": 28.8
+       }
       }
      ],
      "choices": [
@@ -28715,6 +29613,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "64 ans ?"
+      },
+      {
+       "obj": "file_attente",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -28877,6 +29782,17 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "+1 Md€/an"
+      },
+      {
+       "obj": "ambulance",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.8,
+        "y": 50.7
+       }
       }
      ],
      "choices": [
@@ -29262,6 +30178,13 @@ const GAME = {
        "y": 85.8,
        "anim": "rise",
        "delay": 0.6
+      },
+      {
+       "obj": "foule",
+       "x": 7,
+       "y": 86.4,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "recall": [
@@ -30204,6 +31127,17 @@ const GAME = {
        "y": 38,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "bus",
+       "x": 35.5,
+       "y": 39,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 32,
+        "y": 40
+       }
       }
      ],
      "choices": [
@@ -30579,6 +31513,13 @@ const GAME = {
         "y": 86.4
        },
        "delay": 0.6
+      },
+      {
+       "obj": "soignants",
+       "x": 15.2,
+       "y": 86.2,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -30789,6 +31730,13 @@ const GAME = {
        "y": 31.6,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "troupeau",
+       "x": 51.5,
+       "y": 37.5,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -31249,6 +32197,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "Exil ?"
+      },
+      {
+       "obj": "personnage",
+       "x": 52,
+       "y": 49.8,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -31398,6 +32353,17 @@ const GAME = {
        "y": 79,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "ambulance",
+       "x": 82.2,
+       "y": 80,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 78.7,
+        "y": 81
+       }
       }
      ],
      "choices": [
@@ -31528,6 +32494,13 @@ const GAME = {
        "y": 47.1,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "foule",
+       "x": 49,
+       "y": 42.9,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -31674,6 +32647,17 @@ const GAME = {
        "y": 46,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 48.9,
+       "y": 42.3,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 52.4,
+        "y": 43.3
+       }
       }
      ],
      "choices": [
@@ -31803,6 +32787,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "2,5 Md€"
+      },
+      {
+       "obj": "chantier_grue",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -31929,6 +32920,13 @@ const GAME = {
        "anim": "appear",
        "delay": 0.6,
        "label": "122 %"
+      },
+      {
+       "obj": "personnage",
+       "x": 52.3,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -32101,6 +33099,17 @@ const GAME = {
        "y": 81,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 50,
+       "y": 84,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 46.5,
+        "y": 85
+       }
       }
      ],
      "choices": [
@@ -32279,6 +33288,17 @@ const GAME = {
        "y": 78,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 79,
+       "y": 80.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 75.5,
+        "y": 81.8
+       }
       }
      ],
      "choices": [
@@ -32406,6 +33426,13 @@ const GAME = {
        "y": 47.1,
        "anim": "appear",
        "delay": 0.5
+      },
+      {
+       "obj": "foule",
+       "x": 49,
+       "y": 43.4,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -32557,6 +33584,13 @@ const GAME = {
        "y": 78.9,
        "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "policiers",
+       "x": 78.6,
+       "y": 79,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -32732,6 +33766,17 @@ const GAME = {
        "y": 47.2,
        "anim": "pulse",
        "delay": 0.6
+      },
+      {
+       "obj": "ambulance",
+       "x": 52,
+       "y": 49.8,
+       "anim": "move",
+       "delay": 1.2,
+       "to": {
+        "x": 48.5,
+        "y": 50.8
+       }
       }
      ],
      "choices": [
