@@ -5,3 +5,4 @@ node_modules/
 .DS_Store
 !assets/icons/*.png
 !assets/sprites/mascotte*.png
+ios/Boussole2027.swiftpm/web/

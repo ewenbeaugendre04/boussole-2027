@@ -41,7 +41,8 @@ src/
 assets/
   library/              sources Recraft : svg/ (originaux C2PA), svg_final/ (couleurs retouchées), manifest.json, recolor.json
   sprites/ icons/ fonts/  fichiers servis par le jeu (générés par scripts/sprites.py)
-scripts/                build.py (dist/), sprites.py, gen_candidats.js
+scripts/                build.py (dist/), build_ios.py (appli iPhone / iPad), sprites.py ; historique/ = scripts de contenu déjà appliqués
+ios/                    Boussole2027.swiftpm : appli SwiftUI pour Swift Playgrounds / Xcode (embarque dist/)
 tests/                  check_data.js (contenu), smoke.py (Playwright, 2 tailles d'écran)
 ```
 

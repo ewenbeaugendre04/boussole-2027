@@ -1,0 +1,44 @@
+import SwiftUI
+import WebKit
+
+/// Le jeu est une page web embarquée dans l'appli (dossier « web »), servie par une adresse interne
+/// « jeu://local/… » : ainsi tout fonctionne hors ligne, la sauvegarde (localStorage) est conservée
+/// et le jeu peut charger ses images comme sur le site.
+struct JeuView: UIViewRepresentable {
+    func makeCoordinator() -> Liens { Liens() }
+
+    func makeUIView(context: Context) -> WKWebView {
+        let config = WKWebViewConfiguration()
+        config.setURLSchemeHandler(FichiersDuJeu(), forURLScheme: FichiersDuJeu.schema)
+        config.allowsInlineMediaPlayback = true
+        config.mediaTypesRequiringUserActionForPlayback = []
+        config.websiteDataStore = .default()          // sauvegarde persistante entre deux lancements
+
+        let web = WKWebView(frame: .zero, configuration: config)
+        web.navigationDelegate = context.coordinator
+        web.isOpaque = false
+        web.backgroundColor = UIColor(red: 0.27, green: 0.66, blue: 0.80, alpha: 1)   // couleur de la mer pendant le chargement
+        web.scrollView.backgroundColor = web.backgroundColor
+        web.scrollView.bounces = false
+        web.scrollView.contentInsetAdjustmentBehavior = .never
+        web.allowsBackForwardNavigationGestures = false
+        if #available(iOS 16.4, *) { web.isInspectable = true }   // inspection depuis Safari sur Mac (pour corriger les bugs)
+        web.load(URLRequest(url: URL(string: "\(FichiersDuJeu.schema)://local/index.html")!))
+        return web
+    }
+
+    func updateUIView(_ web: WKWebView, context: Context) {}
+
+    /// Les liens vers l'extérieur (sources, articles) s'ouvrent dans Safari, pas dans le jeu.
+    final class Liens: NSObject, WKNavigationDelegate {
+        func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
+                     decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+            if let url = action.request.url, let s = url.scheme, s == "http" || s == "https" || s == "mailto" {
+                UIApplication.shared.open(url)
+                decisionHandler(.cancel)
+                return
+            }
+            decisionHandler(.allow)
+        }
+    }
+}

@@ -1,6 +1,7 @@
 # Consignes pour les sessions de travail sur ce dépôt
 
 - **Lire d'abord `docs/SUIVI.md`** (vision, décisions, préférences d'Ewen, prochaines étapes) et le mettre à jour en fin de session.
+- Architecture : `docs/ARCHITECTURE.md`. Appli iPhone / iPad : `ios/Boussole2027.swiftpm` (`python3 scripts/build_ios.py` après `build.py`). Scripts de contenu déjà appliqués : `scripts/historique/` (ne pas relancer).
 
 - Économiser les tokens : ne jamais lire un fichier en entier. Utiliser `grep -n` puis lire de petites plages. Le contenu (`src/data/game_data.js`, JSON) se lit et se modifie avec de petits scripts `node`.
 - Où modifier quoi :

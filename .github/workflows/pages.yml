@@ -21,6 +21,8 @@ jobs:
         run: node tests/check_data.js
       - name: Assemblage
         run: python3 scripts/build.py
+      - name: Appli iPhone / iPad (zip pour Swift Playgrounds)
+        run: python3 scripts/build_ios.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
