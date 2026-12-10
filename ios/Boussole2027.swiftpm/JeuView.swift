@@ -36,7 +36,11 @@ struct JeuView: UIViewRepresentable {
     /// Les liens vers l'extérieur (sources, articles) s'ouvrent dans Safari, pas dans le jeu.
     final class Liens: NSObject, WKNavigationDelegate {
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-            Task { @MainActor in if Pont.demande { Pont.ouvrirNuages() } }
+            Task { @MainActor in
+                Pont.charge = true                                                    // le jeu est prêt
+                NotificationCenter.default.post(name: Pont.jeuCharge, object: nil)    // l'écran de lancement s'arrête
+                if Pont.demande { Pont.ouvrirNuages() }
+            }
         }
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
@@ -59,6 +63,8 @@ struct JeuView: UIViewRepresentable {
 @MainActor
 enum Pont {
     static weak var web: WKWebView?
+    static var charge = false
+    static let jeuCharge = Notification.Name("jeuCharge")
     static var demande = false   // si la page n'était pas encore prête, on rouvre à la fin de son chargement
     /// Fin de l'écran de lancement : le jeu (qui attend avec les nuages fermés) les écarte.
     static func ouvrirNuages() {

@@ -1,4 +1,4 @@
-/* Écran de lancement du site (le même que dans l'appli iPhone, qui a sa version native) :
+/* Écran de lancement du site, affiché juste le temps du chargement (le même que dans l'appli iPhone, qui a sa version native) :
    fond blanc ; quatre mots « tombent » l'un après l'autre, chacun à sa place, et restent ;
    le logo (boussole) arrive au milieu ; puis tout s'efface sur les nuages, qui s'écartent sur le jeu.
    Uniquement des animations CSS de transform/opacity : elles restent fluides pendant que le jeu se charge. */
@@ -11,9 +11,9 @@
 #lanceO .w4{bottom:15%;right:6%;transform:rotate(-3deg)}
 #lanceO .la-m{display:block;font:900 clamp(26px,8.5vw,46px)/1.05 var(--f-display);letter-spacing:-.02em;color:#fff;-webkit-text-stroke:6px #17566b;paint-order:stroke fill;white-space:nowrap;opacity:0;animation:laMot .5s cubic-bezier(.2,.9,.3,1) both}
 #lanceO .la-o{position:absolute;width:180px;height:180px;border:3px solid rgba(23,86,107,.3);border-radius:50%;opacity:0;animation:laOnde .55s ease-out both}
-#lanceO .w1 *{animation-delay:.2s}#lanceO .w2 *{animation-delay:.8s}#lanceO .w3 *{animation-delay:1.4s}#lanceO .w4 *{animation-delay:2s}
-#lanceO .la-b{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;opacity:0;animation:laLogo .5s cubic-bezier(.3,1.5,.5,1) 2.7s both}
-#lanceO .la-b .ai{transform-origin:33px 33px;animation:laAig 1.3s cubic-bezier(.2,1.6,.4,1) 2.7s both}
+#lanceO .w1 *{animation-delay:.1s}#lanceO .w2 *{animation-delay:.5s}#lanceO .w3 *{animation-delay:.9s}#lanceO .w4 *{animation-delay:1.3s}
+#lanceO .la-b{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;opacity:0;animation:laLogo .5s cubic-bezier(.3,1.5,.5,1) 1.75s both}
+#lanceO .la-b .ai{transform-origin:33px 33px;animation:laAig 1.3s cubic-bezier(.2,1.6,.4,1) 1.75s both}
 @keyframes laMot{0%{opacity:0;transform:scale(2.2)}35%{opacity:1;transform:scale(.97) translateX(6px)}50%{transform:scale(1) translateX(-4px)}65%{transform:translateX(2px)}100%{opacity:1;transform:none}}
 @keyframes laOnde{0%{opacity:0;transform:scale(.3)}25%{opacity:.9;transform:scale(.45)}100%{opacity:0;transform:scale(2.2)}}
 @keyframes laLogo{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
