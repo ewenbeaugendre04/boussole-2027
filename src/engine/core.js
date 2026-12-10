@@ -68,7 +68,7 @@ function depthOf(){ return !S ? 1 : (S.depth != null ? +S.depth : (S.fast ? 0 : 
 function isFast(){ return depthOf() === 0; }
 /* mode rapide : une seule phrase courte, sans perdre l'information de base */
 /* met en gras les nombres et leur unité (« 14 800 décès », « 35 °C », « 43 milliards ») : l'œil les trouve tout de suite */
-function boldNums(h){ return String(h).split(/(&#?\w+;|<[^>]+>)/).map(function(part, i){ return i % 2 ? part : part.replace(/(\b\d[\d\s\u202f\u00a0,.]*\d?\s?(?:%|°C|°|€|milliards?|millions?|Md€|M€|ans|jours|semaines|mois|heures|km|morts|décès|personnes|euros)?)/g, function(m){ return /\d/.test(m) && m.trim().length > 1 ? '<strong>' + m.trim() + '</strong>' + (/\s$/.test(m) ? ' ' : '') : m; }); }).join(''); }
+function boldNums(h){ return String(h).split(/(&#?\w+;|<[^>]+>)/).map(function(part, i){ return i % 2 ? part : part.replace(/(\b\d[\d\s\u202f\u00a0,.]*\d?\s?(?:%|°C|°|€|milliards?|millions?|Md€|M€|ans|jours|semaines|mois|heures|km|morts|décès|personnes|euros)?)/g, function(m){ return /\d/.test(m) && m.trim().length > 1 ? '<strong>' + m.trim().replace(/\s/g, '\u00a0') + '</strong>' + (/\s$/.test(m) ? ' ' : '') : m; }); }).join(''); }
 function shortText(t){ /* mode Flash : une phrase entière (deux si la première est courte), jamais coupée au milieu par « … » */
   t = String(t || '').trim(); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t;
   var m2 = m && s.length < 100 && t.slice(s.length).match(/^\s*[^.!?]+[.!?]/); if(m2 && !/\?\s*$/.test(m2[0]) && s.length + m2[0].length <= 200) s += m2[0];

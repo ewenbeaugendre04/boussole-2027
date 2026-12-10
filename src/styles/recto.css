@@ -69,12 +69,17 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .cu-pm i::before{position:absolute;left:2px;font-weight:900}
 .cu-pm i.p::before{content:"+";color:#1F7A4F}.cu-pm i.m::before{content:"−";color:#B23A2E}
 .choice[aria-expanded=true] .cu-pm{display:none}
-/* Variante à essayer : police de livre pour la lecture des situations (?police=serif) */
-html[data-font=serif] .ctext,html[data-font=serif] .frise p,html[data-font=serif] .vs-ctx p,html[data-font=serif] .cu-box p,html[data-font=serif] .su-card p{font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:400;font-size:17.5px;line-height:1.6}
-html[data-font=serif] .vs-t,html[data-font=serif] .ctitle{font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:700}
-html[data-font=serif] .ctext strong,html[data-font=serif] .frise strong,html[data-font=serif] .vs-ctx strong,html[data-font=serif] .cu-box strong{font-weight:700}
-/* Variante 100 % police de livre (?police=livre) : toute l'appli */
-html[data-font=livre]{--f-body:"Iowan Old Style","Charter","Georgia",serif;--f-display:"Iowan Old Style","Charter","Georgia",serif}
-html[data-font=livre] body,html[data-font=livre] button,html[data-font=livre] input{font-family:var(--f-body)}
-html[data-font=livre] .ctext,html[data-font=livre] .frise p,html[data-font=livre] .vs-ctx p,html[data-font=livre] .cu-box p{font-weight:400;font-size:17.5px;line-height:1.6}
-html[data-font=livre] .su-card p,html[data-font=livre] .su-desc,html[data-font=livre] .cu-pm i{font-weight:400}
+/* Polices de lecture à comparer (?police=a ou ?police=b ; ?police=normal pour revenir) */
+@font-face{font-family:"Bricolage Grotesque";src:url("../assets/fonts/bricolage-latin.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../assets/fonts/figtree-latin.woff2") format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Lexend";src:url("../assets/fonts/lexend-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+/* A : titres Bricolage Grotesque (caractère), textes Figtree (net et doux) */
+html[data-font=a] .ctitle,html[data-font=a] .vs-t,html[data-font=a] .su-card .su-t,html[data-font=a] .kpi.big b{font-family:"Bricolage Grotesque",var(--f-display);font-weight:800;letter-spacing:-.015em}
+html[data-font=a] .ctitle{font-size:25px;line-height:1.12}
+html[data-font=a] .ctext,html[data-font=a] .frise p,html[data-font=a] .vs-ctx p,html[data-font=a] .cu-box p,html[data-font=a] .su-card p,html[data-font=a] .cu-pm i,html[data-font=a] .vs-fig,html[data-font=a] .vs-notes li{font-family:"Figtree",var(--f-body);font-weight:450;line-height:1.55}
+html[data-font=a] .ctext{font-size:17.5px}
+html[data-font=a] .ctext strong,html[data-font=a] .frise strong,html[data-font=a] .vs-ctx strong,html[data-font=a] .cu-box strong,html[data-font=a] .su-card strong{font-weight:800}
+/* B : textes Lexend (conçue pour la facilité de lecture), titres inchangés */
+html[data-font=b] .ctext,html[data-font=b] .frise p,html[data-font=b] .vs-ctx p,html[data-font=b] .cu-box p,html[data-font=b] .su-card p,html[data-font=b] .cu-pm i,html[data-font=b] .vs-fig,html[data-font=b] .vs-notes li{font-family:"Lexend",var(--f-body);font-weight:350;line-height:1.6;letter-spacing:-.005em}
+html[data-font=b] .ctext{font-size:17px}
+html[data-font=b] .ctext strong,html[data-font=b] .frise strong,html[data-font=b] .vs-ctx strong,html[data-font=b] .cu-box strong,html[data-font=b] .su-card strong{font-weight:700}

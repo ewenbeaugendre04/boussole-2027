@@ -302,5 +302,6 @@
 - Écran de départ refait (`showLevel`) : « Votre partie, en deux touches », 3 tuiles niveau (🌱 Découverte, 🔎 Curieux, 🎓 Expert) et 3 tuiles lecture (⚡ Flash ≈ 30 s, 📖 Normal ≈ 1 min, 🏛️ Culture ≈ 3 min), présélection Curieux + Normal, aperçu en direct de la carte de situation.
 - Une seule police partout (Nunito, celle de l'appli) : plus de police de livre. `boldNums()` met les chiffres en gras (texte de situation, frise, contexte), sans toucher aux entités HTML.
 - Normal et Culture vraiment différents : Culture ajoute au recto le chiffre complet, un encadré « Pour comprendre » (texte expert, pour les niveaux Découverte et Curieux) et les + / − de chaque réponse visibles sans toucher ; au verso « Et ensuite » et ce que chaque réponse a donné en vrai (Normal : frise, chiffres, sources). L'aperçu de l'écran de départ le montre.
-- Variante à essayer : `?police=serif` (mémorisée dans `boussole27_police`, `?police=normal` pour revenir) met les textes des situations en police de livre (Iowan Old Style sur iPhone).
-- Variante 100 % police de livre : `?police=livre` (toute l'appli).
+
+
+- Polices de lecture à comparer (police de l'appli inchangée) : `?police=a` = titres Bricolage Grotesque + textes Figtree ; `?police=b` = textes Lexend ; `?police=normal` pour revenir (`boussole27_police`). Les chiffres en gras ne se coupent plus en fin de ligne.
