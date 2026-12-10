@@ -691,35 +691,27 @@ const GAME = {
      }
     },
     {
-     "id": "n27_oat_italie",
+     "id": "v22_gilets_jaunes",
      "kind": "majeur",
      "region": "national",
      "sector": "fiscalite",
-     "title": "La France paie plus d'intérêts que l'Italie",
-     "simple": "Les prêteurs demandent désormais plus d'intérêts à la France qu'à l'Italie, longtemps vue comme le mauvais élève. Comme une famille jugée moins fiable par sa banque, l'État paie son crédit plus cher : autant d'argent en moins pour les écoles, les hôpitaux ou les baisses d'impôts. Que faire ?",
-     "expert": "Le rendement de l'obligation française à dix ans (OAT) dépasse celui de l'Italie ; l'écart avec l'Allemagne (« spread ») atteint 130 à 150 points de base, un niveau inédit depuis la crise des dettes européennes.",
-     "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. L'État doit emprunter un record de 340 milliards d'euros l'an prochain : chaque point de taux en plus finit par coûter des milliards par an.",
+     "title": "Les gilets jaunes occupent les ronds-points",
+     "simple": "Une nouvelle hausse des taxes sur l'essence et le diesel est prévue. Des milliers de personnes enfilent un gilet jaune et bloquent les ronds-points. Beaucoup vivent loin et dépendent de leur voiture.",
+     "expert": "Mouvement social né contre la hausse de la composante carbone des taxes sur les carburants : revendications de pouvoir d'achat, de justice fiscale et de démocratie directe ; manifestations et violences à Paris.",
+     "context": "La taxe carbone est vue par beaucoup d'économistes comme un outil efficace contre le CO₂, mais elle pèse plus sur les ménages modestes et ruraux si elle n'est pas compensée.",
      "real": {
-      "date": "Août à octobre 2026",
-      "place": "France entière",
-      "fact": "La France a emprunté à dix ans un peu plus cher que l'Italie, puis son taux a dépassé 5 %, au plus haut depuis plus de vingt ans. L'État prévoit d'emprunter 340 milliards d'euros l'an prochain, un record.",
-      "figures": "Taux à dix ans : 4,117 % pour la France contre 4,113 % pour l'Italie ; plus de 5 % ensuite. Emprunts prévus : 340 Md€.",
+      "date": "17 novembre 2018 (premier samedi) ; 10 décembre 2018 (annonces)",
+      "place": "Ronds-points de toute la France, Paris",
+      "fact": "Face au mouvement, le gouvernement a annulé les hausses de taxe carbone et de taxes sur les carburants prévues, puis annoncé des mesures de pouvoir d'achat.",
+      "figures": "Annulation des hausses de taxes : environ 4 Md€ de recettes en moins ; mesures annoncées ensuite (prime d'activité, heures supplémentaires, CSG des retraités) : environ 6 Md€ ; environ 10 Md€ au total.",
       "sources": [
        {
-        "label": "France Épargne : la France emprunte à 4,12 % sur dix ans, plus cher que l'Italie",
-        "url": "https://www.france-epargne.fr/news/dette-souveraine-la-france-emprunte-a-412-sur-dix-ans-plus-cher-que-litalie"
+        "label": "Public Sénat : un discours à un milliard d'euros la minute",
+        "url": "https://www.publicsenat.fr/article/politique/annonces-de-macron-vu-du-senat-un-discours-a-un-milliard-d-euros-la-minute-136267"
        },
        {
-        "label": "Trading Economics : le taux à 10 ans français a dépassé 5 %",
-        "url": "https://tradingeconomics.com/france/government-bond-yield/news/589851"
-       },
-       {
-        "label": "Fondation iFRAP : peur sur la dette négociable française ? (écart avec l'Allemagne)",
-        "url": "https://www.ifrap.org/budget-et-fiscalite/peur-sur-la-dette-negociable-francaise"
-       },
-       {
-        "label": "Econostrum : la France s'apprête à emprunter 340 milliards d'euros",
-        "url": "https://econostrum.info/dette-france-emprunte-340-milliards-deuros-en-2027/"
+        "label": "Public Sénat : l'exécutif annule les hausses de taxe",
+        "url": "https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117"
        }
       ]
      },
@@ -731,128 +723,247 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "pieces",
-       "x": 52,
+       "obj": "manifestants",
+       "x": 40,
        "y": 45,
-       "anim": "rise",
-       "label": "Intérêts à payer"
-      },
-      {
-       "obj": "fleche",
-       "x": 58.6,
-       "y": 48.3,
-       "anim": "pulse",
-       "delay": 0.3,
-       "label": "Taux en hausse"
-      },
-      {
-       "obj": "notation",
-       "x": 45.4,
-       "y": 47.2,
        "anim": "appear",
-       "delay": 0.6,
-       "label": "Plus cher que l'Italie"
+       "count": 3,
+       "label": "Gilets jaunes"
+      },
+      {
+       "obj": "manifestants",
+       "x": 48.4,
+       "y": 48.3,
+       "anim": "appear",
+       "delay": 0.3
+      },
+      {
+       "obj": "voiture",
+       "x": 43.8,
+       "y": 47.5,
+       "anim": "shake",
+       "count": 4,
+       "delay": 0.6
+      },
+      {
+       "obj": "station_service",
+       "x": 47.4,
+       "y": 39.9,
+       "anim": "blink",
+       "delay": 0.9
+      },
+      {
+       "obj": "bulle",
+       "x": 45.6,
+       "y": 38,
+       "anim": "appear",
+       "label": "On ne peut plus faire le plein",
+       "delay": 1.2
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Annoncer tout de suite 10 milliards d'économies",
-       "label_expert": "Plan d'économies immédiat sur les dépenses de l'État",
-       "plus": "Les prêteurs sont rassurés.",
-       "minus": "Services publics réduits.",
-       "budget": 10,
+       "label": "Annuler la hausse des taxes sur les carburants",
+       "label_expert": "Geler la hausse de la composante carbone de la TICPE",
+       "plus": "Le plein ne coûte pas plus cher, la colère retombe.",
+       "minus": "Environ 4 milliards de recettes en moins, plus de CO₂.",
+       "budget": -4,
        "axes": {
-        "eco": 2
+        "env": 2,
+        "eco": -1
        },
        "ind": {
-        "services": -2,
+        "pouvoir_achat": 2,
+        "co2": 2,
+        "cohesion": 2
+       },
+       "real_note": "Choix fait : les hausses prévues ont été annulées (environ 4 Md€).",
+       "fx": [
+        {
+         "obj": "station_service",
+         "x": 50,
+         "y": 40,
+         "anim": "pulse"
+        },
+        {
+         "obj": "manifestants",
+         "x": 42,
+         "y": 44,
+         "anim": "fade"
+        },
+        {
+         "obj": "euro_flux",
+         "x": 51.1,
+         "y": 31.1,
+         "anim": "flow",
+         "to": {
+          "x": 44.1,
+          "y": 55.1
+         }
+        }
+       ],
+       "budget_note": "Taxe sur les carburants qui ne rentre pas : le déficit augmente."
+      },
+      {
+       "id": "b",
+       "label": "Annoncer des mesures de pouvoir d'achat",
+       "label_expert": "Loi d'urgence : prime d'activité relevée, heures supplémentaires défiscalisées",
+       "plus": "Les salariés modestes gagnent plus chaque mois.",
+       "minus": "Environ 6 milliards par an à financer.",
+       "budget": -10,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "pouvoir_achat": 3,
+        "cohesion": 1
+       },
+       "real_note": "Choix fait ensuite : prime d'activité, heures supplémentaires défiscalisées, CSG réduite pour une partie des retraités (environ 6 Md€).",
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 45,
+         "y": 48,
+         "anim": "rise",
+         "count": 3
+        },
+        {
+         "obj": "maison",
+         "x": 40,
+         "y": 50,
+         "anim": "pulse",
+         "count": 3
+        },
+        {
+         "obj": "manifestants",
+         "x": 53.5,
+         "y": 51,
+         "anim": "fade"
+        }
+       ],
+       "budget_note": "Primes et exonérations versées chaque année : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Garder la taxe et la reverser en chèque aux ménages modestes",
+       "label_expert": "Maintenir la taxe carbone avec redistribution forfaitaire ciblée",
+       "term": "Taxe carbone redistribuée",
+       "plus": "Moins de CO₂, et les modestes ne perdent pas.",
+       "minus": "Difficile à expliquer, la méfiance reste.",
+       "budget": 0,
+       "axes": {
+        "env": -2,
+        "eco": -1
+       },
+       "ind": {
+        "co2": -2,
+        "pouvoir_achat": 1,
         "cohesion": -1
        },
        "fx": [
         {
-         "obj": "pieces",
-         "x": 50,
-         "y": 43.5,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Environ 10 Md€ d'économies par an (estimation du jeu) : le déficit baisse nettement."
-      },
-      {
-       "id": "b",
-       "label": "Taxer davantage les plus riches et les grandes entreprises",
-       "label_expert": "Hausse ciblée des prélèvements sur les hauts revenus et les grands groupes",
-       "plus": "Recettes sans couper de services.",
-       "minus": "Risque de départs et moins d'investissement.",
-       "budget": 6,
-       "axes": {
-        "eco": -2
-       },
-       "ind": {
-        "cohesion": 1,
-        "emploi": -1
-       },
-       "fx": [
-        {
          "obj": "euro_flux",
-         "x": 52,
-         "y": 43.5,
-         "anim": "pulse"
-        }
-       ],
-       "budget_note": "Environ 6 Md€ de recettes par an (estimation du jeu) : le déficit baisse."
-      },
-      {
-       "id": "c",
-       "label": "Moitié économies, moitié recettes",
-       "label_expert": "Ajustement mixte dépenses et prélèvements",
-       "plus": "Effort partagé entre tous.",
-       "minus": "Mécontente tout le monde un peu.",
-       "budget": 7,
-       "axes": {
-        "eco": 0
-       },
-       "ind": {
-        "services": -1
-       },
-       "fx": [
+         "x": 50,
+         "y": 40,
+         "anim": "flow",
+         "to": {
+          "x": 40,
+          "y": 50
+         }
+        },
         {
-         "obj": "parlement",
-         "x": 54,
-         "y": 43.5,
+         "obj": "maison",
+         "x": 43.6,
+         "y": 46.4,
+         "anim": "pulse",
+         "count": 2
+        },
+        {
+         "obj": "station_service",
+         "x": 50,
+         "y": 40,
          "anim": "appear"
         }
-       ],
-       "budget_note": "Environ 7 Md€ par an (estimation du jeu) : le déficit baisse."
+       ]
       },
       {
        "id": "d",
-       "label": "Ne rien changer et attendre la croissance",
-       "label_expert": "Maintien du budget sans mesure nouvelle",
-       "plus": "Aucun effort demandé.",
-       "minus": "Les taux peuvent encore monter.",
-       "budget": 0,
+       "label": "Maintenir la hausse sans compensation",
+       "label_expert": "Maintenir la trajectoire carbone sans mesure compensatoire",
+       "plus": "Recettes gardées et moins de CO₂.",
+       "minus": "Colère accrue, blocages prolongés.",
+       "budget": 4,
        "axes": {
-        "eco": 0
+        "env": -2,
+        "eco": 1
        },
-       "ind": {},
-       "followup": "Les marchés doutent : la France emprunte encore plus cher et les intérêts de la dette augmentent.",
-       "followup_in": 2,
-       "followup_ind": {
-        "souverainete": -1
+       "ind": {
+        "co2": -2,
+        "pouvoir_achat": -2,
+        "cohesion": -4
        },
-       "followup_budget": -2,
        "fx": [
         {
-         "obj": "bulle",
-         "x": 56,
-         "y": 43.5,
+         "obj": "manifestants",
+         "x": 52,
+         "y": 25,
          "anim": "appear",
-         "label": "Attendre"
+         "count": 3
+        },
+        {
+         "obj": "pieces",
+         "x": 50.8,
+         "y": 33.9,
+         "anim": "rise"
+        },
+        {
+         "obj": "voiture",
+         "x": 49.4,
+         "y": 33.6,
+         "anim": "shake",
+         "count": 3
         }
        ],
-       "budget_note": "Pas de coût immédiat, mais un risque sur les taux d'intérêt."
+       "budget_note": "Hausse de taxe encaissée en entier : le déficit baisse."
+      },
+      {
+       "id": "e",
+       "label": "Organiser un grand débat national",
+       "label_expert": "Grand débat national et cahiers de doléances en mairie",
+       "plus": "Chacun peut s'exprimer, des idées remontent.",
+       "minus": "Des mois de débats, des attentes déçues.",
+       "budget": -0.01,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "fx": [
+        {
+         "obj": "mairie",
+         "x": 45,
+         "y": 45,
+         "anim": "grow",
+         "count": 3
+        },
+        {
+         "obj": "personnage",
+         "x": 46,
+         "y": 46,
+         "anim": "appear",
+         "count": 3
+        },
+        {
+         "obj": "bulle",
+         "x": 46,
+         "y": 42,
+         "anim": "appear",
+         "label": "Cahiers de doléances"
+        }
+       ],
+       "budget_note": "Coût d'organisation des débats : le déficit augmente très peu."
       }
      ]
     },
@@ -1418,27 +1529,35 @@ const GAME = {
    ],
    "events": [
     {
-     "id": "v22_gilets_jaunes",
+     "id": "n27_oat_italie",
      "kind": "majeur",
      "region": "national",
      "sector": "fiscalite",
-     "title": "Les gilets jaunes occupent les ronds-points",
-     "simple": "Une nouvelle hausse des taxes sur l'essence et le diesel est prévue. Des milliers de personnes enfilent un gilet jaune et bloquent les ronds-points. Beaucoup vivent loin et dépendent de leur voiture.",
-     "expert": "Mouvement social né contre la hausse de la composante carbone des taxes sur les carburants : revendications de pouvoir d'achat, de justice fiscale et de démocratie directe ; manifestations et violences à Paris.",
-     "context": "La taxe carbone est vue par beaucoup d'économistes comme un outil efficace contre le CO₂, mais elle pèse plus sur les ménages modestes et ruraux si elle n'est pas compensée.",
+     "title": "La France paie plus d'intérêts que l'Italie",
+     "simple": "Les prêteurs demandent désormais plus d'intérêts à la France qu'à l'Italie, longtemps vue comme le mauvais élève. Comme une famille jugée moins fiable par sa banque, l'État paie son crédit plus cher : autant d'argent en moins pour les écoles, les hôpitaux ou les baisses d'impôts. Que faire ?",
+     "expert": "Le rendement de l'obligation française à dix ans (OAT) dépasse celui de l'Italie ; l'écart avec l'Allemagne (« spread ») atteint 130 à 150 points de base, un niveau inédit depuis la crise des dettes européennes.",
+     "context": "Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts. L'État doit emprunter un record de 340 milliards d'euros l'an prochain : chaque point de taux en plus finit par coûter des milliards par an.",
      "real": {
-      "date": "17 novembre 2018 (premier samedi) ; 10 décembre 2018 (annonces)",
-      "place": "Ronds-points de toute la France, Paris",
-      "fact": "Face au mouvement, le gouvernement a annulé les hausses de taxe carbone et de taxes sur les carburants prévues, puis annoncé des mesures de pouvoir d'achat.",
-      "figures": "Annulation des hausses de taxes : environ 4 Md€ de recettes en moins ; mesures annoncées ensuite (prime d'activité, heures supplémentaires, CSG des retraités) : environ 6 Md€ ; environ 10 Md€ au total.",
+      "date": "Août à octobre 2026",
+      "place": "France entière",
+      "fact": "La France a emprunté à dix ans un peu plus cher que l'Italie, puis son taux a dépassé 5 %, au plus haut depuis plus de vingt ans. L'État prévoit d'emprunter 340 milliards d'euros l'an prochain, un record.",
+      "figures": "Taux à dix ans : 4,117 % pour la France contre 4,113 % pour l'Italie ; plus de 5 % ensuite. Emprunts prévus : 340 Md€.",
       "sources": [
        {
-        "label": "Public Sénat : un discours à un milliard d'euros la minute",
-        "url": "https://www.publicsenat.fr/article/politique/annonces-de-macron-vu-du-senat-un-discours-a-un-milliard-d-euros-la-minute-136267"
+        "label": "France Épargne : la France emprunte à 4,12 % sur dix ans, plus cher que l'Italie",
+        "url": "https://www.france-epargne.fr/news/dette-souveraine-la-france-emprunte-a-412-sur-dix-ans-plus-cher-que-litalie"
        },
        {
-        "label": "Public Sénat : l'exécutif annule les hausses de taxe",
-        "url": "https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117"
+        "label": "Trading Economics : le taux à 10 ans français a dépassé 5 %",
+        "url": "https://tradingeconomics.com/france/government-bond-yield/news/589851"
+       },
+       {
+        "label": "Fondation iFRAP : peur sur la dette négociable française ? (écart avec l'Allemagne)",
+        "url": "https://www.ifrap.org/budget-et-fiscalite/peur-sur-la-dette-negociable-francaise"
+       },
+       {
+        "label": "Econostrum : la France s'apprête à emprunter 340 milliards d'euros",
+        "url": "https://econostrum.info/dette-france-emprunte-340-milliards-deuros-en-2027/"
        }
       ]
      },
@@ -1450,501 +1569,354 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "manifestants",
-       "x": 40,
+       "obj": "pieces",
+       "x": 52,
        "y": 45,
-       "anim": "appear",
-       "count": 3,
-       "label": "Gilets jaunes"
+       "anim": "rise",
+       "label": "Intérêts à payer"
       },
       {
-       "obj": "manifestants",
-       "x": 48.4,
+       "obj": "fleche",
+       "x": 58.6,
        "y": 48.3,
+       "anim": "pulse",
+       "delay": 0.3,
+       "label": "Taux en hausse"
+      },
+      {
+       "obj": "notation",
+       "x": 45.4,
+       "y": 47.2,
        "anim": "appear",
-       "delay": 0.3
-      },
-      {
-       "obj": "voiture",
-       "x": 43.8,
-       "y": 47.5,
-       "anim": "shake",
-       "count": 4,
-       "delay": 0.6
-      },
-      {
-       "obj": "station_service",
-       "x": 47.4,
-       "y": 39.9,
-       "anim": "blink",
-       "delay": 0.9
-      },
-      {
-       "obj": "bulle",
-       "x": 45.6,
-       "y": 38,
-       "anim": "appear",
-       "label": "On ne peut plus faire le plein",
-       "delay": 1.2
+       "delay": 0.6,
+       "label": "Plus cher que l'Italie"
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Annuler la hausse des taxes sur les carburants",
-       "label_expert": "Geler la hausse de la composante carbone de la TICPE",
-       "plus": "Le plein ne coûte pas plus cher, la colère retombe.",
-       "minus": "Environ 4 milliards de recettes en moins, plus de CO₂.",
-       "budget": -4,
+       "label": "Annoncer tout de suite 10 milliards d'économies",
+       "label_expert": "Plan d'économies immédiat sur les dépenses de l'État",
+       "plus": "Les prêteurs sont rassurés.",
+       "minus": "Services publics réduits.",
+       "budget": 10,
        "axes": {
-        "env": 2,
-        "eco": -1
+        "eco": 2
        },
        "ind": {
-        "pouvoir_achat": 2,
-        "co2": 2,
-        "cohesion": 2
-       },
-       "real_note": "Choix fait : les hausses prévues ont été annulées (environ 4 Md€).",
-       "fx": [
-        {
-         "obj": "station_service",
-         "x": 50,
-         "y": 40,
-         "anim": "pulse"
-        },
-        {
-         "obj": "manifestants",
-         "x": 42,
-         "y": 44,
-         "anim": "fade"
-        },
-        {
-         "obj": "euro_flux",
-         "x": 51.1,
-         "y": 31.1,
-         "anim": "flow",
-         "to": {
-          "x": 44.1,
-          "y": 55.1
-         }
-        }
-       ],
-       "budget_note": "Taxe sur les carburants qui ne rentre pas : le déficit augmente."
-      },
-      {
-       "id": "b",
-       "label": "Annoncer des mesures de pouvoir d'achat",
-       "label_expert": "Loi d'urgence : prime d'activité relevée, heures supplémentaires défiscalisées",
-       "plus": "Les salariés modestes gagnent plus chaque mois.",
-       "minus": "Environ 6 milliards par an à financer.",
-       "budget": -10,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "pouvoir_achat": 3,
-        "cohesion": 1
-       },
-       "real_note": "Choix fait ensuite : prime d'activité, heures supplémentaires défiscalisées, CSG réduite pour une partie des retraités (environ 6 Md€).",
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 45,
-         "y": 48,
-         "anim": "rise",
-         "count": 3
-        },
-        {
-         "obj": "maison",
-         "x": 40,
-         "y": 50,
-         "anim": "pulse",
-         "count": 3
-        },
-        {
-         "obj": "manifestants",
-         "x": 53.5,
-         "y": 51,
-         "anim": "fade"
-        }
-       ],
-       "budget_note": "Primes et exonérations versées chaque année : le déficit augmente."
-      },
-      {
-       "id": "c",
-       "label": "Garder la taxe et la reverser en chèque aux ménages modestes",
-       "label_expert": "Maintenir la taxe carbone avec redistribution forfaitaire ciblée",
-       "term": "Taxe carbone redistribuée",
-       "plus": "Moins de CO₂, et les modestes ne perdent pas.",
-       "minus": "Difficile à expliquer, la méfiance reste.",
-       "budget": 0,
-       "axes": {
-        "env": -2,
-        "eco": -1
-       },
-       "ind": {
-        "co2": -2,
-        "pouvoir_achat": 1,
+        "services": -2,
         "cohesion": -1
        },
        "fx": [
         {
-         "obj": "euro_flux",
-         "x": 50,
-         "y": 40,
-         "anim": "flow",
-         "to": {
-          "x": 40,
-          "y": 50
-         }
-        },
-        {
-         "obj": "maison",
-         "x": 43.6,
-         "y": 46.4,
-         "anim": "pulse",
-         "count": 2
-        },
-        {
-         "obj": "station_service",
-         "x": 50,
-         "y": 40,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Maintenir la hausse sans compensation",
-       "label_expert": "Maintenir la trajectoire carbone sans mesure compensatoire",
-       "plus": "Recettes gardées et moins de CO₂.",
-       "minus": "Colère accrue, blocages prolongés.",
-       "budget": 4,
-       "axes": {
-        "env": -2,
-        "eco": 1
-       },
-       "ind": {
-        "co2": -2,
-        "pouvoir_achat": -2,
-        "cohesion": -4
-       },
-       "fx": [
-        {
-         "obj": "manifestants",
-         "x": 52,
-         "y": 25,
-         "anim": "appear",
-         "count": 3
-        },
-        {
          "obj": "pieces",
-         "x": 50.8,
-         "y": 33.9,
+         "x": 50,
+         "y": 43.5,
          "anim": "rise"
-        },
-        {
-         "obj": "voiture",
-         "x": 49.4,
-         "y": 33.6,
-         "anim": "shake",
-         "count": 3
         }
        ],
-       "budget_note": "Hausse de taxe encaissée en entier : le déficit baisse."
-      },
-      {
-       "id": "e",
-       "label": "Organiser un grand débat national",
-       "label_expert": "Grand débat national et cahiers de doléances en mairie",
-       "plus": "Chacun peut s'exprimer, des idées remontent.",
-       "minus": "Des mois de débats, des attentes déçues.",
-       "budget": -0.01,
-       "axes": {
-        "soc": -1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "mairie",
-         "x": 45,
-         "y": 45,
-         "anim": "grow",
-         "count": 3
-        },
-        {
-         "obj": "personnage",
-         "x": 46,
-         "y": 46,
-         "anim": "appear",
-         "count": 3
-        },
-        {
-         "obj": "bulle",
-         "x": 46,
-         "y": 42,
-         "anim": "appear",
-         "label": "Cahiers de doléances"
-        }
-       ],
-       "budget_note": "Coût d'organisation des débats : le déficit augmente très peu."
-      }
-     ]
-    },
-    {
-     "id": "v25_train_nuit",
-     "kind": "banal",
-     "region": "paca",
-     "sector": "transports",
-     "title": "Le train de nuit pour Nice peut-il revenir ?",
-     "simple": "Le train de nuit entre Paris et Nice a été arrêté parce qu'il perdait de l'argent. On montait le soir, on se réveillait au bord de la mer. Des voyageurs demandent son retour.",
-     "expert": "Ligne de nuit Paris-Austerlitz – Nice supprimée faute de rentabilité, puis relancée sous convention de l'État, financée dans un plan de relance ferroviaire. Débat sur le coût par voyageur et sur l'ouverture à la concurrence.",
-     "context": "Un train de nuit roule lentement, avec peu de places par voiture, et coûte cher à faire tourner. Mais il remplace des trajets en avion ou en voiture et dessert des villes moyennes.",
-     "real": {
-      "date": "Décembre 2017 (arrêt) ; 20 mai 2021 (retour)",
-      "place": "Paris-Austerlitz – Nice",
-      "fact": "Le train de nuit Paris-Nice, arrêté faute de rentabilité, a été relancé avec le financement de l'État, plus de trois ans plus tard.",
-      "figures": "100 M€ prévus pour les trains de nuit dans un plan de relance ferroviaire de 5,3 Md€. Environ 12 heures de trajet. Deux lignes de nuit en service au moment de la relance, une dizaine visée à terme.",
-      "sources": [
-       {
-        "label": "Euronews : la France relance le train de nuit Paris-Nice",
-        "url": "https://www.euronews.com/2021/05/20/france-restarts-paris-nice-night-train-service-3-years-after-cancellation-over-low-profita"
-       }
-      ]
-     },
-     "camera": {
-      "region": "paca",
-      "x": 64.1,
-      "y": 45.1,
-      "zoom": 1.8
-     },
-     "fx": [
-      {
-       "obj": "train",
-       "x": 49.9,
-       "y": 23.2,
-       "anim": "move",
-       "to": {
-        "x": 84,
-        "y": 76
-       }
-      },
-      {
-       "obj": "panneau",
-       "x": 56,
-       "y": 28,
-       "anim": "appear",
-       "label": "Ligne fermée",
-       "delay": 0.5
-      },
-      {
-       "obj": "avion",
-       "x": 54.2,
-       "y": 25,
-       "anim": "move",
-       "to": {
-        "x": 84,
-        "y": 76
-       },
-       "delay": 0.8
-      },
-      {
-       "obj": "etiquette",
-       "x": 52.6,
-       "y": 28.6,
-       "anim": "appear",
-       "label": "12 h de trajet",
-       "delay": 1.1
-      }
-     ],
-     "choices": [
-      {
-       "id": "a",
-       "label": "Subventionner le train de nuit pour le relancer",
-       "label_expert": "Train d'équilibre du territoire, l'État autorité organisatrice",
-       "plus": "On voyage en dormant, sans prendre l'avion.",
-       "minus": "Chaque billet est en partie payé par l'État.",
-       "budget": -0.03,
-       "axes": {
-        "env": -1,
-        "eco": -1
-       },
-       "ind": {
-        "services": 1
-       },
-       "real_note": "C'est ce qui a été fait : l'État finance la ligne dans le cadre d'un plan de relance du train.",
-       "followup": "Le train de nuit pour Nice affiche complet pendant les vacances.",
-       "followup_in": 1,
-       "followup_ind": {
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "train",
-         "x": 51.4,
-         "y": 23.8,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 76
-         }
-        },
-        {
-         "obj": "euro_flux",
-         "x": 52,
-         "y": 30,
-         "anim": "flow",
-         "to": {
-          "x": 70,
-          "y": 60
-         }
-        }
-       ],
-       "budget_note": "Chaque billet en partie payé par l'État : le déficit augmente un peu."
+       "budget_note": "Environ 10 Md€ d'économies par an (estimation du jeu) : le déficit baisse nettement."
       },
       {
        "id": "b",
-       "label": "Laisser la ligne fermée, elle n'est pas rentable",
-       "label_expert": "Maintenir la fermeture de la ligne déficitaire",
-       "plus": "L'argent va aux lignes les plus utilisées.",
-       "minus": "Des voyageurs reprennent l'avion ou la route.",
-       "budget": 0.02,
+       "label": "Taxer davantage les plus riches et les grandes entreprises",
+       "label_expert": "Hausse ciblée des prélèvements sur les hauts revenus et les grands groupes",
+       "plus": "Recettes sans couper de services.",
+       "minus": "Risque de départs et moins d'investissement.",
+       "budget": 6,
        "axes": {
-        "eco": 1,
-        "env": 1
+        "eco": -2
+       },
+       "ind": {
+        "cohesion": 1,
+        "emploi": -1
+       },
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 52,
+         "y": 43.5,
+         "anim": "pulse"
+        }
+       ],
+       "budget_note": "Environ 6 Md€ de recettes par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "c",
+       "label": "Moitié économies, moitié recettes",
+       "label_expert": "Ajustement mixte dépenses et prélèvements",
+       "plus": "Effort partagé entre tous.",
+       "minus": "Mécontente tout le monde un peu.",
+       "budget": 7,
+       "axes": {
+        "eco": 0
        },
        "ind": {
         "services": -1
        },
        "fx": [
         {
-         "obj": "avion",
-         "x": 52.6,
-         "y": 24.3,
+         "obj": "parlement",
+         "x": 54,
+         "y": 43.5,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Environ 7 Md€ par an (estimation du jeu) : le déficit baisse."
+      },
+      {
+       "id": "d",
+       "label": "Ne rien changer et attendre la croissance",
+       "label_expert": "Maintien du budget sans mesure nouvelle",
+       "plus": "Aucun effort demandé.",
+       "minus": "Les taux peuvent encore monter.",
+       "budget": 0,
+       "axes": {
+        "eco": 0
+       },
+       "ind": {},
+       "followup": "Les marchés doutent : la France emprunte encore plus cher et les intérêts de la dette augmentent.",
+       "followup_in": 2,
+       "followup_ind": {
+        "souverainete": -1
+       },
+       "followup_budget": -2,
+       "fx": [
+        {
+         "obj": "bulle",
+         "x": 56,
+         "y": 43.5,
+         "anim": "appear",
+         "label": "Attendre"
+        }
+       ],
+       "budget_note": "Pas de coût immédiat, mais un risque sur les taux d'intérêt."
+      }
+     ]
+    },
+    {
+     "id": "v25_notre_dame",
+     "kind": "banal",
+     "region": "ile_de_france",
+     "sector": "fiscalite",
+     "title": "Notre-Dame rouvre : faut-il payer pour entrer ?",
+     "simple": "Après l'incendie et plus de cinq ans de travaux, la cathédrale Notre-Dame de Paris rouvre ses portes. Elle a été réparée grâce aux dons de centaines de milliers de personnes. Des millions de visiteurs sont attendus.",
+     "expert": "Réouverture au culte et à la visite après une restauration financée par une souscription nationale. Les dons ont ouvert droit à des réductions d'impôt. Débat sur un droit d'entrée pour les touristes afin de financer le patrimoine religieux.",
+     "context": "En France, les grandes cathédrales appartiennent à l'État et l'entrée y est gratuite. Beaucoup d'églises de village ont besoin de travaux que les communes ne peuvent pas payer.",
+     "real": {
+      "date": "15 avril 2019 (incendie) ; 7 décembre 2024 (réouverture)",
+      "place": "Notre-Dame de Paris",
+      "fact": "Après l'incendie, la cathédrale a été restaurée grâce aux dons de particuliers et d'entreprises, et a rouvert au public après plus de cinq ans de fermeture.",
+      "figures": "846 M€ de dons, environ 340 000 donateurs de 150 pays ; 2 063 jours de fermeture.",
+      "sources": [
+       {
+        "label": "Adnkronos : Notre-Dame, la restauration en chiffres",
+        "url": "https://english.adnkronos.com/2024/11/29/france-notre-dame-towards-reopening-the-restoration-in-figures/"
+       },
+       {
+        "label": "Ministère de la Culture : dossier Notre-Dame de Paris",
+        "url": "https://www.culture.gouv.fr/dossiers/notre-dame-de-paris-renaissance-d-un-symbole"
+       }
+      ]
+     },
+     "camera": {
+      "region": "ile_de_france",
+      "x": 52,
+      "y": 25,
+      "zoom": 2.6
+     },
+     "fx": [
+      {
+       "obj": "chantier_grue",
+       "x": 53,
+       "y": 24,
+       "anim": "fade"
+      },
+      {
+       "obj": "foule",
+       "x": 49.8,
+       "y": 26.1,
+       "anim": "appear",
+       "delay": 0.4
+      },
+      {
+       "obj": "etiquette",
+       "x": 50.2,
+       "y": 20.2,
+       "anim": "appear",
+       "label": "846 M€ de dons",
+       "delay": 0.8
+      },
+      {
+       "obj": "pieces",
+       "x": 54,
+       "y": 25,
+       "anim": "rise",
+       "delay": 1.1
+      }
+     ],
+     "choices": [
+      {
+       "id": "a",
+       "label": "Garder l'entrée gratuite pour tous",
+       "label_expert": "Maintenir la gratuité, entretien sur crédits du ministère de la Culture",
+       "plus": "Chacun peut entrer, croyant ou simple visiteur.",
+       "minus": "L'entretien reste payé par les impôts de tous.",
+       "budget": 0,
+       "axes": {
+        "soc": -1
+       },
+       "ind": {
+        "cohesion": 1
+       },
+       "real_note": "Une entrée payante pour les touristes a été proposée ; l'Église a maintenu la gratuité.",
+       "fx": [
+        {
+         "obj": "foule",
+         "x": 52,
+         "y": 27,
          "anim": "move",
          "to": {
-          "x": 84,
-          "y": 76
+          "x": 53.6,
+          "y": 22.3
          }
         },
         {
-         "obj": "voiture",
-         "x": 56.4,
-         "y": 32.4,
-         "anim": "move",
-         "to": {
-          "x": 76.4,
-          "y": 64.4
-         }
+         "obj": "panneau",
+         "x": 52,
+         "y": 21,
+         "anim": "appear",
+         "label": "Entrée libre"
         }
-       ],
-       "budget_note": "Plus de subvention à verser : le déficit baisse un peu."
+       ]
       },
       {
-       "id": "c",
-       "label": "Confier la ligne à une compagnie choisie sur appel d'offres",
-       "label_expert": "Délégation de service public après appel d'offres",
-       "plus": "Une entreprise peut faire mieux à moindre coût.",
-       "minus": "Le service s'arrête si elle perd de l'argent.",
-       "budget": 0.01,
+       "id": "b",
+       "label": "Faire payer 5 € aux touristes pour le patrimoine",
+       "label_expert": "Droit d'entrée de 5 € affecté au patrimoine religieux",
+       "plus": "De quoi réparer des églises dans tout le pays.",
+       "minus": "Une entrée payante dans un lieu de prière.",
+       "budget": 0.05,
        "axes": {
-        "eco": 2,
-        "eu": -1
+        "eco": 1
        },
        "ind": {
+        "cohesion": -1,
         "services": 1
        },
        "fx": [
         {
-         "obj": "train",
-         "x": 51.7,
-         "y": 23.9,
-         "anim": "move",
+         "obj": "file_attente",
+         "x": 52,
+         "y": 27,
+         "anim": "appear"
+        },
+        {
+         "obj": "pieces",
+         "x": 54,
+         "y": 25,
+         "anim": "rise"
+        }
+       ],
+       "budget_note": "Recette de billetterie pour le patrimoine : le déficit baisse un peu."
+      },
+      {
+       "id": "c",
+       "label": "Réduire l'avantage fiscal des très gros dons",
+       "label_expert": "Plafonner la réduction d'impôt mécénat des très grands dons",
+       "plus": "L'État perd moins de recettes d'impôt.",
+       "minus": "Les grands mécènes pourraient donner moins.",
+       "budget": 0.05,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "cohesion": -1
+       },
+       "real_note": "Pour Notre-Dame, la réduction d'impôt des particuliers a été portée à 75 % jusqu'à 1 000 € de don.",
+       "fx": [
+        {
+         "obj": "euro_flux",
+         "x": 54,
+         "y": 25,
+         "anim": "flow",
          "to": {
-          "x": 84,
-          "y": 76
+          "x": 52,
+          "y": 50
          }
         },
         {
          "obj": "loupe",
-         "x": 55.8,
-         "y": 31.9,
+         "x": 53,
+         "y": 24,
          "anim": "pulse"
         }
        ],
-       "budget_note": "L'opérateur choisi prend une partie du risque : le déficit baisse un peu."
+       "budget_note": "Moins de réduction d'impôt accordée : le déficit baisse un peu."
       },
       {
        "id": "d",
-       "label": "Financer le train par une petite taxe sur les vols",
-       "label_expert": "Financer la ligne par une écocontribution sur les billets d'avion",
-       "plus": "Le train de nuit est payé par l'avion.",
-       "minus": "Les billets d'avion coûtent un peu plus.",
-       "budget": 0.01,
+       "label": "Utiliser les dons restants pour les abords et l'accueil",
+       "label_expert": "Affecter le reliquat de la souscription nationale aux abords",
+       "plus": "Un parvis plus agréable pour les visiteurs.",
+       "minus": "Des donateurs voulaient seulement la cathédrale.",
+       "budget": 0,
        "axes": {
-        "env": -2
+        "eco": 1
        },
        "ind": {
-        "services": 1
+        "cohesion": 1
        },
        "fx": [
         {
-         "obj": "avion",
-         "x": 52.3,
-         "y": 24.1,
-         "anim": "fade"
+         "obj": "chantier_grue",
+         "x": 51,
+         "y": 27,
+         "anim": "grow"
         },
         {
-         "obj": "pieces",
-         "x": 56.3,
-         "y": 32.2,
-         "anim": "rise"
+         "obj": "foule",
+         "x": 52,
+         "y": 27,
+         "anim": "appear"
         }
-       ],
-       "budget_note": "La taxe sur les vols paie plus que le train : le déficit baisse un peu."
+       ]
       },
       {
        "id": "e",
-       "label": "Racheter des voitures-lits et rouvrir dix lignes",
-       "label_expert": "Lancer un plan national de trains de nuit avec matériel neuf",
-       "plus": "Un vrai réseau de nuit dans tout le pays.",
-       "minus": "Achat de trains très coûteux.",
-       "budget": -0.05,
+       "label": "Lancer un grand plan pour les églises de village",
+       "label_expert": "Financer un plan de restauration du patrimoine religieux rural",
+       "plus": "Le patrimoine des campagnes est sauvé.",
+       "minus": "Dépense nouvelle pour l'État.",
+       "budget": -0.1,
        "axes": {
-        "env": -2,
+        "soc": 1,
         "eco": -1
        },
        "ind": {
-        "services": 2,
-        "co2": -1
+        "cohesion": 1,
+        "emploi": 1
        },
        "fx": [
         {
-         "obj": "train",
-         "x": 51.9,
-         "y": 23.9,
+         "obj": "foule",
+         "x": 52,
+         "y": 27,
          "anim": "move",
          "to": {
-          "x": 84,
-          "y": 76
+          "x": 53.6,
+          "y": 22.3
          }
         },
         {
-         "obj": "euro_flux",
+         "obj": "panneau",
          "x": 52,
-         "y": 30,
-         "anim": "flow",
-         "to": {
-          "x": 70,
-          "y": 60
-         }
+         "y": 21,
+         "anim": "appear",
+         "label": "Patrimoine"
         }
        ],
-       "once": -0.5,
-       "budget_note": "Achat de matériel et exploitation (estimation du jeu) : le déficit augmente."
+       "budget_note": "Subventions de restauration (estimation du jeu) : le déficit augmente."
       }
      ]
     },
@@ -2075,245 +2047,236 @@ const GAME = {
      ]
     },
     {
-     "id": "v27_canicule_2019",
+     "id": "v25_vache_folle",
      "kind": "majeur",
-     "region": "occitanie",
-     "sector": "ecole",
-     "title": "Record absolu de chaleur, le brevet est reporté",
-     "simple": "Le thermomètre atteint 46 °C dans un village de l'Hérault, du jamais vu en France. Les écoles étouffent, le brevet des collèges est repoussé. Comment adapter le pays ?",
-     "expert": "Épisode caniculaire précoce avec record national de température : première vigilance rouge canicule, report des épreuves du diplôme national du brevet, fermetures d'écoles et adaptation du bâti scolaire.",
-     "context": "Les vagues de chaleur sont plus fréquentes et plus précoces. Beaucoup d'écoles ont été construites sans protection contre la chaleur. Adapter les bâtiments coûte des milliards aux communes.",
+     "region": "auvergne_rhone_alpes",
+     "sector": "agriculture",
+     "title": "Une maladie de la peau frappe les vaches des Alpes",
+     "simple": "Une maladie contagieuse des bovins, venue d'Italie, touche des élevages de Savoie. La règle impose d'abattre tout le troupeau touché. Les éleveurs sont sous le choc. Que faire ?",
+     "expert": "Foyers de dermatose nodulaire contagieuse (DNC (maladie contagieuse des bovins)), maladie virale transmise par insectes : dépeuplement total des foyers, zones réglementées, vaccination obligatoire autour des foyers et restrictions de mouvements des bovins.",
+     "context": "La maladie n'est pas dangereuse pour l'humain mais ruine les élevages et bloque les exportations. Abattre vite limite la propagation ; vacciner largement coûte et peut fermer certains marchés.",
      "real": {
-      "date": "28 juin 2019",
-      "place": "Vérargues, Hérault ; toute la France",
-      "fact": "Météo-France a mesuré 46 °C à Vérargues, record absolu en France. La vigilance rouge canicule a été déclenchée pour la première fois et les épreuves du brevet ont été reportées.",
-      "figures": "46,0 °C à Vérargues ; quatre départements en vigilance rouge.",
+      "date": "29 juin 2025 (premier foyer) ; automne 2025 (extension)",
+      "place": "Savoie et Haute-Savoie, puis d'autres départements",
+      "fact": "Un premier foyer de dermatose nodulaire contagieuse a été confirmé dans un élevage de Savoie. L'État a imposé l'abattage des troupeaux touchés et une vaccination autour des foyers, ce qui a provoqué la colère d'éleveurs.",
+      "figures": "Vaccination obligatoire dans un rayon d'environ 50 km autour des foyers.",
       "sources": [
        {
-        "label": "Futura : le record absolu de température en France porté à 46 °C",
-        "url": "https://www.futura-sciences.com/planete/breves/meteorologie-record-absolu-temperature-france-eleve-finalement-46-c-919/"
+        "label": "Ministère de l'Agriculture : dermatose nodulaire contagieuse, foire aux questions",
+        "url": "https://www.agriculture.gouv.fr/dermatose-nodulaire-contagieuse-des-bovins-dnc-foire-aux-questions"
        },
        {
-        "label": "Euronews : Météo-France révise le record de juin à 46 °C",
-        "url": "https://www.euronews.com/2019/07/19/meteo-france-revises-june-record-temperature-to-46-degrees-celsius"
+        "label": "Réussir : un foyer de DNC confirmé dans un élevage en Savoie",
+        "url": "https://www.reussir.fr/lesmarches/un-foyer-de-dermatose-nodulaire-contagieuse-dnc-confirme-dans-un-elevage-bovin-en-savoie"
        }
       ]
      },
      "camera": {
-      "region": "occitanie",
-      "x": 62,
-      "y": 78,
-      "zoom": 2.2
+      "region": "auvergne_rhone_alpes",
+      "x": 72,
+      "y": 56,
+      "zoom": 2.4
      },
      "fx": [
       {
-       "obj": "canicule",
-       "x": 62.4,
-       "y": 75.3,
+       "obj": "troupeau",
+       "x": 72,
+       "y": 56,
        "anim": "pulse"
       },
       {
-       "obj": "ecole",
-       "x": 63.5,
-       "y": 79.8,
-       "anim": "close",
+       "obj": "ferme",
+       "x": 73,
+       "y": 57,
+       "anim": "appear",
        "delay": 0.3
       },
       {
-       "obj": "secheresse",
-       "x": 59.5,
-       "y": 79.7,
-       "anim": "appear",
+       "obj": "camion",
+       "x": 68.5,
+       "y": 56.3,
+       "anim": "move",
+       "to": {
+        "x": 73.5,
+        "y": 55.9
+       },
        "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 62,
-       "y": 72.7,
-       "anim": "appear",
-       "label": "46 °C",
-       "delay": 1
-      }
-     ],
-     "recall": [
-      {
-       "event": "v22_canicule_2003",
-       "choice": "a",
-       "text": "Lors de la première canicule, vous avez créé un registre des personnes fragiles : les mairies appellent les aînés isolés.",
-       "ind": {
-        "cohesion": 1
-       }
-      },
-      {
-       "event": "v22_canicule_2003",
-       "choice": "b",
-       "text": "Lors de la première canicule, vous avez fait travailler un jour férié pour les aînés : cette recette finance une partie de l'aide."
-      },
-      {
-       "event": "v22_canicule_2003",
-       "choice": "c",
-       "text": "Lors de la première canicule, vous avez climatisé hôpitaux et maisons de retraite : les aînés sont protégés, les écoles non."
-      },
-      {
-       "event": "v22_canicule_2003",
-       "choice": "d",
-       "text": "Lors de la première canicule, vous avez recruté des soignants en maison de retraite : les établissements tiennent mieux le choc.",
-       "ind": {
-        "services": 1
-       }
-      },
-      {
-       "event": "v22_canicule_2003",
-       "choice": "e",
-       "text": "Lors de la première canicule, vous avez planté des arbres dans les villes et les cours d'école : certaines cours sont déjà plus fraîches."
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Rénover et végétaliser toutes les écoles",
-       "label_expert": "Plan national d'adaptation thermique du bâti scolaire",
-       "plus": "Des classes fraîches dans tout le pays.",
-       "minus": "Des milliards sur une décennie.",
-       "budget": -0.5,
+       "label": "Abattre tout le troupeau touché, comme la règle le prévoit",
+       "label_expert": "Dépeuplement total des foyers et zones réglementées",
+       "plus": "La maladie s'arrête plus vite.",
+       "minus": "Des éleveurs perdent tout leur troupeau.",
+       "budget": -0.1,
        "axes": {
-        "env": -1
+        "soc": 1
        },
        "ind": {
-        "services": 1
+        "emploi": -1,
+        "cohesion": -1,
+        "souverainete": 1
        },
-       "budget_note": "Subventions aux communes : le déficit augmente (estimation du jeu).",
+       "budget_note": "Indemnités d'abattage : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "ecole",
-         "x": 63,
-         "y": 79,
-         "anim": "grow"
+         "obj": "troupeau",
+         "x": 72,
+         "y": 56,
+         "anim": "fade"
         },
         {
-         "obj": "foret",
-         "x": 61,
-         "y": 78,
-         "anim": "grow"
+         "obj": "ferme",
+         "x": 73,
+         "y": 57,
+         "anim": "close"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Adapter le calendrier scolaire aux fortes chaleurs",
-       "label_expert": "Calendrier scolaire modulable et examens avancés avant les chaleurs",
-       "plus": "Aucun coût, des élèves protégés.",
-       "minus": "Les familles doivent réorganiser l'été.",
-       "budget": 0,
+       "label": "Vacciner tous les bovins du pays",
+       "label_expert": "Vaccination généralisée du cheptel bovin",
+       "plus": "Les élevages sont protégés partout.",
+       "minus": "Des exportations bloquées pendant des mois.",
+       "budget": -0.3,
        "axes": {
-        "soc": 1
+        "soc": -1
        },
        "ind": {
-        "cohesion": -1
+        "services": 1,
+        "emploi": -1
        },
+       "budget_note": "Achat des vaccins : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "ecole",
-         "x": 63,
-         "y": 79,
-         "anim": "close"
+         "obj": "cabinet_medical",
+         "x": 71,
+         "y": 55,
+         "anim": "grow"
         },
         {
-         "obj": "etiquette",
-         "x": 62,
-         "y": 73.1,
-         "anim": "appear",
-         "label": "Examens avancés"
+         "obj": "troupeau",
+         "x": 72,
+         "y": 56,
+         "anim": "appear"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Installer la climatisation dans les écoles",
-       "label_expert": "Équipement des salles de classe en climatisation",
-       "plus": "Effet immédiat dans les classes.",
-       "minus": "Consomme de l'électricité, réchauffe la rue.",
-       "budget": -0.2,
+       "label": "N'abattre que les bêtes malades et vacciner autour",
+       "label_expert": "Abattage partiel et vaccination en anneau",
+       "plus": "Les éleveurs gardent une partie des bêtes.",
+       "minus": "Un risque que le virus circule plus longtemps.",
+       "budget": 0,
        "axes": {
-        "env": 1
+        "soc": -1
        },
        "ind": {
-        "services": 1
+        "cohesion": 1
        },
-       "budget_note": "Achat et électricité : le déficit augmente (estimation du jeu).",
+       "budget_note": "Vaccins fournis par la banque européenne de vaccins : pas d'effet sur le déficit (estimation du jeu).",
        "fx": [
         {
-         "obj": "ecole",
-         "x": 62.9,
-         "y": 79,
-         "anim": "grow"
+         "obj": "troupeau",
+         "x": 72,
+         "y": 56,
+         "anim": "pulse"
         },
         {
-         "obj": "pylone",
-         "x": 65.3,
-         "y": 77.9,
+         "obj": "cabinet_medical",
+         "x": 71,
+         "y": 55,
          "anim": "appear"
         }
        ]
       },
       {
        "id": "d",
-       "label": "Financer l'adaptation par une taxe sur les climatiseurs",
-       "label_expert": "Écocontribution sur la vente de climatiseurs",
-       "plus": "Une recette pour adapter les bâtiments.",
-       "minus": "Les climatiseurs coûtent plus cher.",
-       "budget": 0.05,
+       "label": "Faire payer les contrôles par une cotisation des filières",
+       "label_expert": "Cotisation interprofessionnelle pour le fonds sanitaire",
+       "plus": "L'État dépense moins.",
+       "minus": "Le prix de la viande augmente un peu.",
+       "budget": 0.1,
        "axes": {
-        "env": -1,
-        "eco": -1
+        "eco": 1
        },
        "ind": {
         "pouvoir_achat": -1
        },
-       "budget_note": "Recette de l'écocontribution : le déficit baisse (estimation du jeu).",
+       "budget_note": "Cotisation des filières : le déficit baisse (estimation du jeu).",
        "fx": [
         {
          "obj": "pieces",
-         "x": 62,
-         "y": 78,
+         "x": 72,
+         "y": 56,
          "anim": "rise"
-        },
-        {
-         "obj": "ecole",
-         "x": 63,
-         "y": 79,
-         "anim": "appear"
         }
        ]
       },
       {
        "id": "e",
-       "label": "Reporter les travaux dans les écoles pour tenir le budget",
-       "label_expert": "Gel temporaire des dotations d'investissement scolaire",
-       "plus": "Des économies immédiates pour l'État.",
-       "minus": "Les écoles restent des fournaises.",
-       "budget": 0.2,
+       "label": "Déclencher la clause de sauvegarde sur la viande importée",
+       "label_expert": "Activation de la clause de sauvegarde bilatérale sur les viandes bovines",
+       "plus": "Les éleveurs ne subissent pas en plus les importations.",
+       "minus": "Les pays d'Amérique du Sud menacent de riposter.",
+       "budget": 0,
        "axes": {
-        "eco": 1
+        "eu": 1
        },
        "ind": {
-        "services": -1
+        "souverainete": 1,
+        "emploi": 1,
+        "pouvoir_achat": -1
        },
-       "budget_note": "Dotations gelées : le déficit baisse (estimation du jeu).",
        "fx": [
         {
-         "obj": "ecole",
-         "x": 63,
-         "y": 79,
+         "obj": "ferme",
+         "x": 73,
+         "y": 57,
          "anim": "pulse"
-        },
-        {
-         "obj": "pieces",
-         "x": 62,
-         "y": 78,
-         "anim": "rise"
         }
-       ]
+       ],
+       "requires": {
+        "event": "v22_mercosur",
+        "choice": "b"
+       }
+      }
+     ],
+     "recall": [
+      {
+       "event": "v22_mercosur",
+       "choice": "a",
+       "text": "Il y a quatre semaines, vous avez voté contre l'accord avec l'Amérique du Sud : la viande importée ne s'ajoutera pas à la crise sanitaire.",
+       "ind": {
+        "cohesion": 1
+       }
+      },
+      {
+       "event": "v22_mercosur",
+       "choice": "b",
+       "text": "Il y a quatre semaines, vous avez obtenu la clause de sauvegarde de l'accord : vous pouvez la déclencher si la viande importée afflue pendant la crise sanitaire."
+      },
+      {
+       "event": "v22_mercosur",
+       "choice": "c",
+       "text": "Il y a quatre semaines, vous avez versé des aides d'urgence aux éleveurs : une deuxième crise en un mois, et les éleveurs demandent de nouveau de l'aide."
+      },
+      {
+       "event": "v22_mercosur",
+       "choice": "d",
+       "text": "Il y a quatre semaines, vous avez joué l'accord commercial : la viande importée arrive alors que les éleveurs perdent leurs troupeaux.",
+       "ind": {
+        "emploi": -1
+       }
+      },
+      {
+       "event": "v22_mercosur",
+       "choice": "e",
+       "text": "Il y a quelques semaines, vous avez interdit la viande produite avec des produits interdits chez nous : les importations contrôlées rassurent un peu."
       }
      ]
     }
@@ -2337,134 +2300,214 @@ const GAME = {
    ],
    "events": [
     {
-     "id": "v44_detenus_frais",
+     "id": "v26_brexit_peche",
      "kind": "banal",
-     "region": "national",
-     "sector": "securite",
-     "title": "Faire payer une partie de leur détention aux détenus ?",
-     "simple": "Une journée en prison coûte cher à l'État. Plusieurs textes proposent que les détenus paient une part de leurs frais, sur leurs revenus ou leur travail en prison. D'autres craignent plus de récidive.",
-     "expert": "Contribution forfaitaire aux frais d'incarcération, prélevée sur les ressources ou le travail des personnes détenues condamnées ; opposants : endettement à la sortie, sorties sèches, effet sur la réinsertion.",
-     "context": "Selon l'exposé des motifs d'un des textes, une journée de détention coûte environ 105 euros. Les partisans y voient une responsabilisation, les opposants un frein à la réinsertion.",
+     "region": "hauts_de_france",
+     "sector": "agriculture",
+     "title": "Les pêcheurs de Boulogne privés d'eaux britanniques",
+     "simple": "Depuis que le Royaume-Uni a quitté l'Union européenne, les bateaux de Boulogne doivent avoir une licence pour pêcher dans ses eaux, tout près de nos côtes. Beaucoup attendent toujours, certains restent à quai.",
+     "expert": "Mise en œuvre du volet pêche de l'accord de commerce et de coopération : licences délivrées sur preuve d'antériorité, période d'ajustement et réduction progressive des quotas de l'UE dans les eaux britanniques.",
+     "context": "Une grande partie du poisson pêché par les bateaux des Hauts-de-France vient des eaux britanniques. La pêche relève de la compétence exclusive de l'Union européenne.",
      "real": {
-      "date": "Propositions de loi déposées depuis 2018",
-      "place": "Assemblée nationale et Sénat",
-      "fact": "Des propositions de loi successives veulent instaurer une participation des détenus aux frais d'incarcération. Un rapport a été examiné en commission des lois ; des amendements d'opposants s'y opposent.",
-      "figures": "Environ 105 € par journée de détention (exposé des motifs d'un texte) ; près des deux tiers des détenus sortent sans aménagement de peine (argument d'opposants).",
+      "date": "24 décembre 2020 (accord) ; 26 avril 2021 (plan présenté à Boulogne-sur-Mer)",
+      "place": "Boulogne-sur-Mer, Pas-de-Calais",
+      "fact": "Après la sortie du Royaume-Uni de l'Union européenne, les pêcheurs français ont dû obtenir des licences, délivrées au compte-gouttes, pour continuer à pêcher dans les eaux britanniques. L'État a présenté à Boulogne-sur-Mer un plan d'aide aux pêcheurs et aux mareyeurs.",
+      "figures": "Plan de 100 M€ validé par la Commission européenne ; arrêts temporaires indemnisés à 70 % du chiffre d'affaires de référence ; aide forfaitaire jusqu'à 30 000 € ; plan de sortie de flotte pour les bateaux dépendants des eaux britanniques.",
       "sources": [
        {
-        "label": "Assemblée nationale : rapport sur la participation des détenus aux frais d'incarcération",
-        "url": "https://questions.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1585_rapport-fond.pdf"
-       },
-       {
-        "label": "Assemblée nationale : proposition de loi sur la contribution obligatoire",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1059_proposition-loi.pdf"
-       },
-       {
-        "label": "Assemblée nationale : amendement d'opposition au texte",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1585/AN/18.pdf"
+        "label": "Ministère de la Mer : l'accompagnement des pêcheurs français après l'accord post-Brexit",
+        "url": "https://mer.gouv.fr/laccompagnement-des-pecheurs-francais-aux-consequences-de-laccord-post-brexit"
        }
       ]
      },
      "camera": {
-      "region": "national",
-      "x": 50,
-      "y": 40,
-      "zoom": 1.2
+      "region": "hauts_de_france",
+      "x": 45,
+      "y": 6,
+      "zoom": 2.4
      },
      "fx": [
       {
-       "obj": "prison",
-       "x": 50,
-       "y": 40,
-       "anim": "appear",
-       "delay": 0
+       "obj": "bateau_peche",
+       "x": 32,
+       "y": 9,
+       "anim": "move",
+       "to": {
+        "x": 27,
+        "y": 9.5
+       },
+       "count": 2
       },
       {
-       "obj": "pieces",
-       "x": 52,
-       "y": 38,
-       "anim": "appear",
+       "obj": "port",
+       "x": 46,
+       "y": 4.8,
+       "anim": "pulse",
        "delay": 0.4
       },
       {
-       "obj": "bulle",
-       "x": 47,
-       "y": 37,
+       "obj": "cadenas",
+       "x": 45.9,
+       "y": 10.1,
        "anim": "appear",
-       "delay": 0.8,
-       "label": "Débat"
+       "delay": 0.7
+      },
+      {
+       "obj": "etiquette",
+       "x": 49,
+       "y": 11.3,
+       "anim": "appear",
+       "label": "Licences en attente",
+       "delay": 1
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Instaurer une contribution forfaitaire par jour",
-       "label_expert": "Contribution forfaitaire par journée de détention",
-       "plus": "Une recette et une responsabilisation.",
-       "minus": "Dettes à la sortie, plus de risque de récidive.",
-       "budget": 0.1,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "label": "Indemniser les bateaux bloqués au port",
+       "label_expert": "Arrêts temporaires indemnisés à 70 % du chiffre d'affaires",
+       "plus": "Les marins sont payés en attendant les licences.",
+       "minus": "Argent public, sans garantie d'avoir les licences.",
+       "budget": 0,
+       "once": -0.03,
        "axes": {
-        "soc": 1
+        "eco": -1
        },
        "ind": {
-        "cohesion": -1
+        "cohesion": 1
        },
+       "budget_note": "Indemnités versées une fois aux armateurs : le déficit augmente un peu.",
+       "real_note": "Un plan d'aide a indemnisé les arrêts temporaires et soutenu la trésorerie des entreprises.",
        "fx": [
         {
+         "obj": "bateau_peche",
+         "x": 40,
+         "y": 6,
+         "anim": "pulse"
+        },
+        {
          "obj": "pieces",
-         "x": 50,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
+         "x": 46,
+         "y": 7,
+         "anim": "rise"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Prélever seulement sur le travail en prison",
-       "label_expert": "Prélèvement sur le produit du travail pénitentiaire",
-       "plus": "Lien avec l'effort, plus de travail en détention.",
-       "minus": "Peu de recettes, peu de postes disponibles.",
-       "budget": 0.03,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "label": "Payer la casse des bateaux de ceux qui arrêtent",
+       "label_expert": "Plan de sortie de flotte financé par la réserve d'ajustement au Brexit",
+       "plus": "Ceux qui veulent arrêter partent avec une aide.",
+       "minus": "Moins de bateaux, un port qui se vide peu à peu.",
+       "budget": 0,
+       "once": -0.02,
        "axes": {
-        "soc": 0
+        "eco": 1
        },
        "ind": {
-        "emploi": 1
+        "cohesion": -1,
+        "souverainete": -1
        },
+       "budget_note": "Primes de sortie, en partie payées par l'Union : le déficit augmente un peu.",
        "fx": [
         {
-         "obj": "usine",
-         "x": 51,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
+         "obj": "bateau_peche",
+         "x": 40,
+         "y": 5,
+         "anim": "fade"
+        },
+        {
+         "obj": "port",
+         "x": 46,
+         "y": 6,
+         "anim": "close"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Ne rien faire payer, investir dans la réinsertion",
-       "label_expert": "Renoncement à la contribution, programmes de réinsertion",
-       "plus": "Moins de récidive attendue à terme.",
-       "minus": "Une charge qui reste pour le contribuable.",
-       "budget": -0.2,
-       "budget_note": "Dépense : le déficit augmente.",
+       "label": "Bloquer les arrivages britanniques dans nos ports",
+       "label_expert": "Contrôles sanitaires et douaniers renforcés, en mesure de rétorsion",
+       "plus": "Londres est poussé à délivrer les licences.",
+       "minus": "Escalade commerciale, nos ports pénalisés aussi.",
+       "budget": -0.005,
        "axes": {
-        "soc": -1
+        "eu": 2,
+        "soc": 1
        },
        "ind": {
-        "cohesion": 1
+        "souverainete": 1,
+        "services": -1
+       },
+       "budget_note": "Douaniers et contrôles en plus : le déficit augmente très peu.",
+       "fx": [
+        {
+         "obj": "douane",
+         "x": 47,
+         "y": 8,
+         "anim": "appear"
+        },
+        {
+         "obj": "camion",
+         "x": 49,
+         "y": 9,
+         "anim": "shake"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Laisser l'Union européenne négocier les licences",
+       "label_expert": "Saisir le comité spécialisé pêche de l'accord de commerce et de coopération",
+       "plus": "L'Europe pèse plus lourd que la France seule.",
+       "minus": "Des mois d'attente pour les marins de Boulogne.",
+       "budget": 0,
+       "axes": {
+        "eu": -2
+       },
+       "ind": {
+        "souverainete": -1
        },
        "fx": [
         {
-         "obj": "ecole",
-         "x": 49,
-         "y": 41,
-         "anim": "appear",
-         "delay": 0
+         "obj": "batiment_ue",
+         "x": 63,
+         "y": 3,
+         "anim": "appear"
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 60,
+         "y": 5,
+         "anim": "pulse"
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Saisir le tribunal prévu par l'accord avec Londres",
+       "label_expert": "Engager la procédure d'arbitrage de l'accord de commerce",
+       "plus": "On fait respecter l'accord par le droit.",
+       "minus": "Procédure lente, bateaux toujours à quai.",
+       "budget": 0,
+       "axes": {
+        "eu": 1
+       },
+       "ind": {
+        "souverainete": 1
+       },
+       "fx": [
+        {
+         "obj": "batiment_ue",
+         "x": 63,
+         "y": 3,
+         "anim": "appear"
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 60,
+         "y": 5,
+         "anim": "pulse"
         }
        ]
       }
@@ -3449,228 +3492,256 @@ const GAME = {
      ]
     },
     {
-     "id": "v25_notre_dame",
+     "id": "v25_train_nuit",
      "kind": "banal",
-     "region": "ile_de_france",
-     "sector": "fiscalite",
-     "title": "Notre-Dame rouvre : faut-il payer pour entrer ?",
-     "simple": "Après l'incendie et plus de cinq ans de travaux, la cathédrale Notre-Dame de Paris rouvre ses portes. Elle a été réparée grâce aux dons de centaines de milliers de personnes. Des millions de visiteurs sont attendus.",
-     "expert": "Réouverture au culte et à la visite après une restauration financée par une souscription nationale. Les dons ont ouvert droit à des réductions d'impôt. Débat sur un droit d'entrée pour les touristes afin de financer le patrimoine religieux.",
-     "context": "En France, les grandes cathédrales appartiennent à l'État et l'entrée y est gratuite. Beaucoup d'églises de village ont besoin de travaux que les communes ne peuvent pas payer.",
+     "region": "paca",
+     "sector": "transports",
+     "title": "Le train de nuit pour Nice peut-il revenir ?",
+     "simple": "Le train de nuit entre Paris et Nice a été arrêté parce qu'il perdait de l'argent. On montait le soir, on se réveillait au bord de la mer. Des voyageurs demandent son retour.",
+     "expert": "Ligne de nuit Paris-Austerlitz – Nice supprimée faute de rentabilité, puis relancée sous convention de l'État, financée dans un plan de relance ferroviaire. Débat sur le coût par voyageur et sur l'ouverture à la concurrence.",
+     "context": "Un train de nuit roule lentement, avec peu de places par voiture, et coûte cher à faire tourner. Mais il remplace des trajets en avion ou en voiture et dessert des villes moyennes.",
      "real": {
-      "date": "15 avril 2019 (incendie) ; 7 décembre 2024 (réouverture)",
-      "place": "Notre-Dame de Paris",
-      "fact": "Après l'incendie, la cathédrale a été restaurée grâce aux dons de particuliers et d'entreprises, et a rouvert au public après plus de cinq ans de fermeture.",
-      "figures": "846 M€ de dons, environ 340 000 donateurs de 150 pays ; 2 063 jours de fermeture.",
+      "date": "Décembre 2017 (arrêt) ; 20 mai 2021 (retour)",
+      "place": "Paris-Austerlitz – Nice",
+      "fact": "Le train de nuit Paris-Nice, arrêté faute de rentabilité, a été relancé avec le financement de l'État, plus de trois ans plus tard.",
+      "figures": "100 M€ prévus pour les trains de nuit dans un plan de relance ferroviaire de 5,3 Md€. Environ 12 heures de trajet. Deux lignes de nuit en service au moment de la relance, une dizaine visée à terme.",
       "sources": [
        {
-        "label": "Adnkronos : Notre-Dame, la restauration en chiffres",
-        "url": "https://english.adnkronos.com/2024/11/29/france-notre-dame-towards-reopening-the-restoration-in-figures/"
-       },
-       {
-        "label": "Ministère de la Culture : dossier Notre-Dame de Paris",
-        "url": "https://www.culture.gouv.fr/dossiers/notre-dame-de-paris-renaissance-d-un-symbole"
+        "label": "Euronews : la France relance le train de nuit Paris-Nice",
+        "url": "https://www.euronews.com/2021/05/20/france-restarts-paris-nice-night-train-service-3-years-after-cancellation-over-low-profita"
        }
       ]
      },
      "camera": {
-      "region": "ile_de_france",
-      "x": 52,
-      "y": 25,
-      "zoom": 2.6
+      "region": "paca",
+      "x": 64.1,
+      "y": 45.1,
+      "zoom": 1.8
      },
      "fx": [
       {
-       "obj": "chantier_grue",
-       "x": 53,
-       "y": 24,
-       "anim": "fade"
+       "obj": "train",
+       "x": 49.9,
+       "y": 23.2,
+       "anim": "move",
+       "to": {
+        "x": 84,
+        "y": 76
+       }
       },
       {
-       "obj": "foule",
-       "x": 49.8,
-       "y": 26.1,
+       "obj": "panneau",
+       "x": 56,
+       "y": 28,
        "anim": "appear",
-       "delay": 0.4
+       "label": "Ligne fermée",
+       "delay": 0.5
       },
       {
-       "obj": "etiquette",
-       "x": 50.2,
-       "y": 20.2,
-       "anim": "appear",
-       "label": "846 M€ de dons",
+       "obj": "avion",
+       "x": 54.2,
+       "y": 25,
+       "anim": "move",
+       "to": {
+        "x": 84,
+        "y": 76
+       },
        "delay": 0.8
       },
       {
-       "obj": "pieces",
-       "x": 54,
-       "y": 25,
-       "anim": "rise",
+       "obj": "etiquette",
+       "x": 52.6,
+       "y": 28.6,
+       "anim": "appear",
+       "label": "12 h de trajet",
        "delay": 1.1
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Garder l'entrée gratuite pour tous",
-       "label_expert": "Maintenir la gratuité, entretien sur crédits du ministère de la Culture",
-       "plus": "Chacun peut entrer, croyant ou simple visiteur.",
-       "minus": "L'entretien reste payé par les impôts de tous.",
-       "budget": 0,
+       "label": "Subventionner le train de nuit pour le relancer",
+       "label_expert": "Train d'équilibre du territoire, l'État autorité organisatrice",
+       "plus": "On voyage en dormant, sans prendre l'avion.",
+       "minus": "Chaque billet est en partie payé par l'État.",
+       "budget": -0.03,
        "axes": {
-        "soc": -1
+        "env": -1,
+        "eco": -1
        },
        "ind": {
+        "services": 1
+       },
+       "real_note": "C'est ce qui a été fait : l'État finance la ligne dans le cadre d'un plan de relance du train.",
+       "followup": "Le train de nuit pour Nice affiche complet pendant les vacances.",
+       "followup_in": 1,
+       "followup_ind": {
         "cohesion": 1
        },
-       "real_note": "Une entrée payante pour les touristes a été proposée ; l'Église a maintenu la gratuité.",
        "fx": [
         {
-         "obj": "foule",
-         "x": 52,
-         "y": 27,
+         "obj": "train",
+         "x": 51.4,
+         "y": 23.8,
          "anim": "move",
          "to": {
-          "x": 53.6,
-          "y": 22.3
+          "x": 84,
+          "y": 76
          }
         },
         {
-         "obj": "panneau",
+         "obj": "euro_flux",
          "x": 52,
-         "y": 21,
-         "anim": "appear",
-         "label": "Entrée libre"
+         "y": 30,
+         "anim": "flow",
+         "to": {
+          "x": 70,
+          "y": 60
+         }
         }
-       ]
+       ],
+       "budget_note": "Chaque billet en partie payé par l'État : le déficit augmente un peu."
       },
       {
        "id": "b",
-       "label": "Faire payer 5 € aux touristes pour le patrimoine",
-       "label_expert": "Droit d'entrée de 5 € affecté au patrimoine religieux",
-       "plus": "De quoi réparer des églises dans tout le pays.",
-       "minus": "Une entrée payante dans un lieu de prière.",
-       "budget": 0.05,
+       "label": "Laisser la ligne fermée, elle n'est pas rentable",
+       "label_expert": "Maintenir la fermeture de la ligne déficitaire",
+       "plus": "L'argent va aux lignes les plus utilisées.",
+       "minus": "Des voyageurs reprennent l'avion ou la route.",
+       "budget": 0.02,
        "axes": {
-        "eco": 1
+        "eco": 1,
+        "env": 1
        },
        "ind": {
-        "cohesion": -1,
+        "services": -1
+       },
+       "fx": [
+        {
+         "obj": "avion",
+         "x": 52.6,
+         "y": 24.3,
+         "anim": "move",
+         "to": {
+          "x": 84,
+          "y": 76
+         }
+        },
+        {
+         "obj": "voiture",
+         "x": 56.4,
+         "y": 32.4,
+         "anim": "move",
+         "to": {
+          "x": 76.4,
+          "y": 64.4
+         }
+        }
+       ],
+       "budget_note": "Plus de subvention à verser : le déficit baisse un peu."
+      },
+      {
+       "id": "c",
+       "label": "Confier la ligne à une compagnie choisie sur appel d'offres",
+       "label_expert": "Délégation de service public après appel d'offres",
+       "plus": "Une entreprise peut faire mieux à moindre coût.",
+       "minus": "Le service s'arrête si elle perd de l'argent.",
+       "budget": 0.01,
+       "axes": {
+        "eco": 2,
+        "eu": -1
+       },
+       "ind": {
         "services": 1
        },
        "fx": [
         {
-         "obj": "file_attente",
-         "x": 52,
-         "y": 27,
-         "anim": "appear"
-        },
-        {
-         "obj": "pieces",
-         "x": 54,
-         "y": 25,
-         "anim": "rise"
-        }
-       ],
-       "budget_note": "Recette de billetterie pour le patrimoine : le déficit baisse un peu."
-      },
-      {
-       "id": "c",
-       "label": "Réduire l'avantage fiscal des très gros dons",
-       "label_expert": "Plafonner la réduction d'impôt mécénat des très grands dons",
-       "plus": "L'État perd moins de recettes d'impôt.",
-       "minus": "Les grands mécènes pourraient donner moins.",
-       "budget": 0.05,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "cohesion": -1
-       },
-       "real_note": "Pour Notre-Dame, la réduction d'impôt des particuliers a été portée à 75 % jusqu'à 1 000 € de don.",
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 54,
-         "y": 25,
-         "anim": "flow",
+         "obj": "train",
+         "x": 51.7,
+         "y": 23.9,
+         "anim": "move",
          "to": {
-          "x": 52,
-          "y": 50
+          "x": 84,
+          "y": 76
          }
         },
         {
          "obj": "loupe",
-         "x": 53,
-         "y": 24,
+         "x": 55.8,
+         "y": 31.9,
          "anim": "pulse"
         }
        ],
-       "budget_note": "Moins de réduction d'impôt accordée : le déficit baisse un peu."
+       "budget_note": "L'opérateur choisi prend une partie du risque : le déficit baisse un peu."
       },
       {
        "id": "d",
-       "label": "Utiliser les dons restants pour les abords et l'accueil",
-       "label_expert": "Affecter le reliquat de la souscription nationale aux abords",
-       "plus": "Un parvis plus agréable pour les visiteurs.",
-       "minus": "Des donateurs voulaient seulement la cathédrale.",
-       "budget": 0,
+       "label": "Financer le train par une petite taxe sur les vols",
+       "label_expert": "Financer la ligne par une écocontribution sur les billets d'avion",
+       "plus": "Le train de nuit est payé par l'avion.",
+       "minus": "Les billets d'avion coûtent un peu plus.",
+       "budget": 0.01,
        "axes": {
-        "eco": 1
+        "env": -2
        },
        "ind": {
-        "cohesion": 1
+        "services": 1
        },
        "fx": [
         {
-         "obj": "chantier_grue",
-         "x": 51,
-         "y": 27,
-         "anim": "grow"
+         "obj": "avion",
+         "x": 52.3,
+         "y": 24.1,
+         "anim": "fade"
         },
         {
-         "obj": "foule",
-         "x": 52,
-         "y": 27,
-         "anim": "appear"
+         "obj": "pieces",
+         "x": 56.3,
+         "y": 32.2,
+         "anim": "rise"
         }
-       ]
+       ],
+       "budget_note": "La taxe sur les vols paie plus que le train : le déficit baisse un peu."
       },
       {
        "id": "e",
-       "label": "Lancer un grand plan pour les églises de village",
-       "label_expert": "Financer un plan de restauration du patrimoine religieux rural",
-       "plus": "Le patrimoine des campagnes est sauvé.",
-       "minus": "Dépense nouvelle pour l'État.",
-       "budget": -0.1,
+       "label": "Racheter des voitures-lits et rouvrir dix lignes",
+       "label_expert": "Lancer un plan national de trains de nuit avec matériel neuf",
+       "plus": "Un vrai réseau de nuit dans tout le pays.",
+       "minus": "Achat de trains très coûteux.",
+       "budget": -0.05,
        "axes": {
-        "soc": 1,
+        "env": -2,
         "eco": -1
        },
        "ind": {
-        "cohesion": 1,
-        "emploi": 1
+        "services": 2,
+        "co2": -1
        },
        "fx": [
         {
-         "obj": "foule",
-         "x": 52,
-         "y": 27,
+         "obj": "train",
+         "x": 51.9,
+         "y": 23.9,
          "anim": "move",
          "to": {
-          "x": 53.6,
-          "y": 22.3
+          "x": 84,
+          "y": 76
          }
         },
         {
-         "obj": "panneau",
+         "obj": "euro_flux",
          "x": 52,
-         "y": 21,
-         "anim": "appear",
-         "label": "Patrimoine"
+         "y": 30,
+         "anim": "flow",
+         "to": {
+          "x": 70,
+          "y": 60
+         }
         }
        ],
-       "budget_note": "Subventions de restauration (estimation du jeu) : le déficit augmente."
+       "once": -0.5,
+       "budget_note": "Achat de matériel et exploitation (estimation du jeu) : le déficit augmente."
       }
      ]
     }
@@ -4670,236 +4741,245 @@ const GAME = {
      ]
     },
     {
-     "id": "v25_vache_folle",
+     "id": "v27_canicule_2019",
      "kind": "majeur",
-     "region": "auvergne_rhone_alpes",
-     "sector": "agriculture",
-     "title": "Une maladie de la peau frappe les vaches des Alpes",
-     "simple": "Une maladie contagieuse des bovins, venue d'Italie, touche des élevages de Savoie. La règle impose d'abattre tout le troupeau touché. Les éleveurs sont sous le choc. Que faire ?",
-     "expert": "Foyers de dermatose nodulaire contagieuse (DNC (maladie contagieuse des bovins)), maladie virale transmise par insectes : dépeuplement total des foyers, zones réglementées, vaccination obligatoire autour des foyers et restrictions de mouvements des bovins.",
-     "context": "La maladie n'est pas dangereuse pour l'humain mais ruine les élevages et bloque les exportations. Abattre vite limite la propagation ; vacciner largement coûte et peut fermer certains marchés.",
+     "region": "occitanie",
+     "sector": "ecole",
+     "title": "Record absolu de chaleur, le brevet est reporté",
+     "simple": "Le thermomètre atteint 46 °C dans un village de l'Hérault, du jamais vu en France. Les écoles étouffent, le brevet des collèges est repoussé. Comment adapter le pays ?",
+     "expert": "Épisode caniculaire précoce avec record national de température : première vigilance rouge canicule, report des épreuves du diplôme national du brevet, fermetures d'écoles et adaptation du bâti scolaire.",
+     "context": "Les vagues de chaleur sont plus fréquentes et plus précoces. Beaucoup d'écoles ont été construites sans protection contre la chaleur. Adapter les bâtiments coûte des milliards aux communes.",
      "real": {
-      "date": "29 juin 2025 (premier foyer) ; automne 2025 (extension)",
-      "place": "Savoie et Haute-Savoie, puis d'autres départements",
-      "fact": "Un premier foyer de dermatose nodulaire contagieuse a été confirmé dans un élevage de Savoie. L'État a imposé l'abattage des troupeaux touchés et une vaccination autour des foyers, ce qui a provoqué la colère d'éleveurs.",
-      "figures": "Vaccination obligatoire dans un rayon d'environ 50 km autour des foyers.",
+      "date": "28 juin 2019",
+      "place": "Vérargues, Hérault ; toute la France",
+      "fact": "Météo-France a mesuré 46 °C à Vérargues, record absolu en France. La vigilance rouge canicule a été déclenchée pour la première fois et les épreuves du brevet ont été reportées.",
+      "figures": "46,0 °C à Vérargues ; quatre départements en vigilance rouge.",
       "sources": [
        {
-        "label": "Ministère de l'Agriculture : dermatose nodulaire contagieuse, foire aux questions",
-        "url": "https://www.agriculture.gouv.fr/dermatose-nodulaire-contagieuse-des-bovins-dnc-foire-aux-questions"
+        "label": "Futura : le record absolu de température en France porté à 46 °C",
+        "url": "https://www.futura-sciences.com/planete/breves/meteorologie-record-absolu-temperature-france-eleve-finalement-46-c-919/"
        },
        {
-        "label": "Réussir : un foyer de DNC confirmé dans un élevage en Savoie",
-        "url": "https://www.reussir.fr/lesmarches/un-foyer-de-dermatose-nodulaire-contagieuse-dnc-confirme-dans-un-elevage-bovin-en-savoie"
+        "label": "Euronews : Météo-France révise le record de juin à 46 °C",
+        "url": "https://www.euronews.com/2019/07/19/meteo-france-revises-june-record-temperature-to-46-degrees-celsius"
        }
       ]
      },
      "camera": {
-      "region": "auvergne_rhone_alpes",
-      "x": 72,
-      "y": 56,
-      "zoom": 2.4
+      "region": "occitanie",
+      "x": 62,
+      "y": 78,
+      "zoom": 2.2
      },
      "fx": [
       {
-       "obj": "troupeau",
-       "x": 72,
-       "y": 56,
+       "obj": "canicule",
+       "x": 62.4,
+       "y": 75.3,
        "anim": "pulse"
       },
       {
-       "obj": "ferme",
-       "x": 73,
-       "y": 57,
-       "anim": "appear",
+       "obj": "ecole",
+       "x": 63.5,
+       "y": 79.8,
+       "anim": "close",
        "delay": 0.3
       },
       {
-       "obj": "camion",
-       "x": 68.5,
-       "y": 56.3,
-       "anim": "move",
-       "to": {
-        "x": 73.5,
-        "y": 55.9
-       },
+       "obj": "secheresse",
+       "x": 59.5,
+       "y": 79.7,
+       "anim": "appear",
        "delay": 0.6
+      },
+      {
+       "obj": "etiquette",
+       "x": 62,
+       "y": 72.7,
+       "anim": "appear",
+       "label": "46 °C",
+       "delay": 1
+      }
+     ],
+     "recall": [
+      {
+       "event": "v22_canicule_2003",
+       "choice": "a",
+       "text": "Lors de la première canicule, vous avez créé un registre des personnes fragiles : les mairies appellent les aînés isolés.",
+       "ind": {
+        "cohesion": 1
+       }
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "b",
+       "text": "Lors de la première canicule, vous avez fait travailler un jour férié pour les aînés : cette recette finance une partie de l'aide."
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "c",
+       "text": "Lors de la première canicule, vous avez climatisé hôpitaux et maisons de retraite : les aînés sont protégés, les écoles non."
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "d",
+       "text": "Lors de la première canicule, vous avez recruté des soignants en maison de retraite : les établissements tiennent mieux le choc.",
+       "ind": {
+        "services": 1
+       }
+      },
+      {
+       "event": "v22_canicule_2003",
+       "choice": "e",
+       "text": "Lors de la première canicule, vous avez planté des arbres dans les villes et les cours d'école : certaines cours sont déjà plus fraîches."
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Abattre tout le troupeau touché, comme la règle le prévoit",
-       "label_expert": "Dépeuplement total des foyers et zones réglementées",
-       "plus": "La maladie s'arrête plus vite.",
-       "minus": "Des éleveurs perdent tout leur troupeau.",
-       "budget": -0.1,
+       "label": "Rénover et végétaliser toutes les écoles",
+       "label_expert": "Plan national d'adaptation thermique du bâti scolaire",
+       "plus": "Des classes fraîches dans tout le pays.",
+       "minus": "Des milliards sur une décennie.",
+       "budget": -0.5,
        "axes": {
-        "soc": 1
+        "env": -1
        },
        "ind": {
-        "emploi": -1,
-        "cohesion": -1,
-        "souverainete": 1
+        "services": 1
        },
-       "budget_note": "Indemnités d'abattage : le déficit augmente (estimation du jeu).",
+       "budget_note": "Subventions aux communes : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "troupeau",
-         "x": 72,
-         "y": 56,
-         "anim": "fade"
+         "obj": "ecole",
+         "x": 63,
+         "y": 79,
+         "anim": "grow"
         },
         {
-         "obj": "ferme",
-         "x": 73,
-         "y": 57,
-         "anim": "close"
+         "obj": "foret",
+         "x": 61,
+         "y": 78,
+         "anim": "grow"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Vacciner tous les bovins du pays",
-       "label_expert": "Vaccination généralisée du cheptel bovin",
-       "plus": "Les élevages sont protégés partout.",
-       "minus": "Des exportations bloquées pendant des mois.",
-       "budget": -0.3,
+       "label": "Adapter le calendrier scolaire aux fortes chaleurs",
+       "label_expert": "Calendrier scolaire modulable et examens avancés avant les chaleurs",
+       "plus": "Aucun coût, des élèves protégés.",
+       "minus": "Les familles doivent réorganiser l'été.",
+       "budget": 0,
        "axes": {
-        "soc": -1
+        "soc": 1
        },
        "ind": {
-        "services": 1,
-        "emploi": -1
+        "cohesion": -1
        },
-       "budget_note": "Achat des vaccins : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "cabinet_medical",
-         "x": 71,
-         "y": 55,
-         "anim": "grow"
+         "obj": "ecole",
+         "x": 63,
+         "y": 79,
+         "anim": "close"
         },
         {
-         "obj": "troupeau",
-         "x": 72,
-         "y": 56,
-         "anim": "appear"
+         "obj": "etiquette",
+         "x": 62,
+         "y": 73.1,
+         "anim": "appear",
+         "label": "Examens avancés"
         }
        ]
       },
       {
        "id": "c",
-       "label": "N'abattre que les bêtes malades et vacciner autour",
-       "label_expert": "Abattage partiel et vaccination en anneau",
-       "plus": "Les éleveurs gardent une partie des bêtes.",
-       "minus": "Un risque que le virus circule plus longtemps.",
-       "budget": 0,
+       "label": "Installer la climatisation dans les écoles",
+       "label_expert": "Équipement des salles de classe en climatisation",
+       "plus": "Effet immédiat dans les classes.",
+       "minus": "Consomme de l'électricité, réchauffe la rue.",
+       "budget": -0.2,
        "axes": {
-        "soc": -1
+        "env": 1
        },
        "ind": {
-        "cohesion": 1
+        "services": 1
        },
-       "budget_note": "Vaccins fournis par la banque européenne de vaccins : pas d'effet sur le déficit (estimation du jeu).",
+       "budget_note": "Achat et électricité : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "troupeau",
-         "x": 72,
-         "y": 56,
-         "anim": "pulse"
+         "obj": "ecole",
+         "x": 62.9,
+         "y": 79,
+         "anim": "grow"
         },
         {
-         "obj": "cabinet_medical",
-         "x": 71,
-         "y": 55,
+         "obj": "pylone",
+         "x": 65.3,
+         "y": 77.9,
          "anim": "appear"
         }
        ]
       },
       {
        "id": "d",
-       "label": "Faire payer les contrôles par une cotisation des filières",
-       "label_expert": "Cotisation interprofessionnelle pour le fonds sanitaire",
-       "plus": "L'État dépense moins.",
-       "minus": "Le prix de la viande augmente un peu.",
-       "budget": 0.1,
+       "label": "Financer l'adaptation par une taxe sur les climatiseurs",
+       "label_expert": "Écocontribution sur la vente de climatiseurs",
+       "plus": "Une recette pour adapter les bâtiments.",
+       "minus": "Les climatiseurs coûtent plus cher.",
+       "budget": 0.05,
        "axes": {
-        "eco": 1
+        "env": -1,
+        "eco": -1
        },
        "ind": {
         "pouvoir_achat": -1
        },
-       "budget_note": "Cotisation des filières : le déficit baisse (estimation du jeu).",
+       "budget_note": "Recette de l'écocontribution : le déficit baisse (estimation du jeu).",
        "fx": [
         {
          "obj": "pieces",
-         "x": 72,
-         "y": 56,
+         "x": 62,
+         "y": 78,
          "anim": "rise"
+        },
+        {
+         "obj": "ecole",
+         "x": 63,
+         "y": 79,
+         "anim": "appear"
         }
        ]
       },
       {
        "id": "e",
-       "label": "Déclencher la clause de sauvegarde sur la viande importée",
-       "label_expert": "Activation de la clause de sauvegarde bilatérale sur les viandes bovines",
-       "plus": "Les éleveurs ne subissent pas en plus les importations.",
-       "minus": "Les pays d'Amérique du Sud menacent de riposter.",
-       "budget": 0,
+       "label": "Reporter les travaux dans les écoles pour tenir le budget",
+       "label_expert": "Gel temporaire des dotations d'investissement scolaire",
+       "plus": "Des économies immédiates pour l'État.",
+       "minus": "Les écoles restent des fournaises.",
+       "budget": 0.2,
        "axes": {
-        "eu": 1
+        "eco": 1
        },
        "ind": {
-        "souverainete": 1,
-        "emploi": 1,
-        "pouvoir_achat": -1
+        "services": -1
        },
+       "budget_note": "Dotations gelées : le déficit baisse (estimation du jeu).",
        "fx": [
         {
-         "obj": "ferme",
-         "x": 73,
-         "y": 57,
+         "obj": "ecole",
+         "x": 63,
+         "y": 79,
          "anim": "pulse"
+        },
+        {
+         "obj": "pieces",
+         "x": 62,
+         "y": 78,
+         "anim": "rise"
         }
-       ],
-       "requires": {
-        "event": "v22_mercosur",
-        "choice": "b"
-       }
-      }
-     ],
-     "recall": [
-      {
-       "event": "v22_mercosur",
-       "choice": "a",
-       "text": "Il y a quatre semaines, vous avez voté contre l'accord avec l'Amérique du Sud : la viande importée ne s'ajoutera pas à la crise sanitaire.",
-       "ind": {
-        "cohesion": 1
-       }
-      },
-      {
-       "event": "v22_mercosur",
-       "choice": "b",
-       "text": "Il y a quatre semaines, vous avez obtenu la clause de sauvegarde de l'accord : vous pouvez la déclencher si la viande importée afflue pendant la crise sanitaire."
-      },
-      {
-       "event": "v22_mercosur",
-       "choice": "c",
-       "text": "Il y a quatre semaines, vous avez versé des aides d'urgence aux éleveurs : une deuxième crise en un mois, et les éleveurs demandent de nouveau de l'aide."
-      },
-      {
-       "event": "v22_mercosur",
-       "choice": "d",
-       "text": "Il y a quatre semaines, vous avez joué l'accord commercial : la viande importée arrive alors que les éleveurs perdent leurs troupeaux.",
-       "ind": {
-        "emploi": -1
-       }
-      },
-      {
-       "event": "v22_mercosur",
-       "choice": "e",
-       "text": "Il y a quelques semaines, vous avez interdit la viande produite avec des produits interdits chez nous : les importations contrôlées rassurent un peu."
+       ]
       }
      ]
     },
@@ -5785,214 +5865,134 @@ const GAME = {
      ]
     },
     {
-     "id": "v26_brexit_peche",
+     "id": "v44_detenus_frais",
      "kind": "banal",
-     "region": "hauts_de_france",
-     "sector": "agriculture",
-     "title": "Les pêcheurs de Boulogne privés d'eaux britanniques",
-     "simple": "Depuis que le Royaume-Uni a quitté l'Union européenne, les bateaux de Boulogne doivent avoir une licence pour pêcher dans ses eaux, tout près de nos côtes. Beaucoup attendent toujours, certains restent à quai.",
-     "expert": "Mise en œuvre du volet pêche de l'accord de commerce et de coopération : licences délivrées sur preuve d'antériorité, période d'ajustement et réduction progressive des quotas de l'UE dans les eaux britanniques.",
-     "context": "Une grande partie du poisson pêché par les bateaux des Hauts-de-France vient des eaux britanniques. La pêche relève de la compétence exclusive de l'Union européenne.",
+     "region": "national",
+     "sector": "securite",
+     "title": "Faire payer une partie de leur détention aux détenus ?",
+     "simple": "Une journée en prison coûte cher à l'État. Plusieurs textes proposent que les détenus paient une part de leurs frais, sur leurs revenus ou leur travail en prison. D'autres craignent plus de récidive.",
+     "expert": "Contribution forfaitaire aux frais d'incarcération, prélevée sur les ressources ou le travail des personnes détenues condamnées ; opposants : endettement à la sortie, sorties sèches, effet sur la réinsertion.",
+     "context": "Selon l'exposé des motifs d'un des textes, une journée de détention coûte environ 105 euros. Les partisans y voient une responsabilisation, les opposants un frein à la réinsertion.",
      "real": {
-      "date": "24 décembre 2020 (accord) ; 26 avril 2021 (plan présenté à Boulogne-sur-Mer)",
-      "place": "Boulogne-sur-Mer, Pas-de-Calais",
-      "fact": "Après la sortie du Royaume-Uni de l'Union européenne, les pêcheurs français ont dû obtenir des licences, délivrées au compte-gouttes, pour continuer à pêcher dans les eaux britanniques. L'État a présenté à Boulogne-sur-Mer un plan d'aide aux pêcheurs et aux mareyeurs.",
-      "figures": "Plan de 100 M€ validé par la Commission européenne ; arrêts temporaires indemnisés à 70 % du chiffre d'affaires de référence ; aide forfaitaire jusqu'à 30 000 € ; plan de sortie de flotte pour les bateaux dépendants des eaux britanniques.",
+      "date": "Propositions de loi déposées depuis 2018",
+      "place": "Assemblée nationale et Sénat",
+      "fact": "Des propositions de loi successives veulent instaurer une participation des détenus aux frais d'incarcération. Un rapport a été examiné en commission des lois ; des amendements d'opposants s'y opposent.",
+      "figures": "Environ 105 € par journée de détention (exposé des motifs d'un texte) ; près des deux tiers des détenus sortent sans aménagement de peine (argument d'opposants).",
       "sources": [
        {
-        "label": "Ministère de la Mer : l'accompagnement des pêcheurs français après l'accord post-Brexit",
-        "url": "https://mer.gouv.fr/laccompagnement-des-pecheurs-francais-aux-consequences-de-laccord-post-brexit"
+        "label": "Assemblée nationale : rapport sur la participation des détenus aux frais d'incarcération",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1585_rapport-fond.pdf"
+       },
+       {
+        "label": "Assemblée nationale : proposition de loi sur la contribution obligatoire",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1059_proposition-loi.pdf"
+       },
+       {
+        "label": "Assemblée nationale : amendement d'opposition au texte",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1585/AN/18.pdf"
        }
       ]
      },
      "camera": {
-      "region": "hauts_de_france",
-      "x": 45,
-      "y": 6,
-      "zoom": 2.4
+      "region": "national",
+      "x": 50,
+      "y": 40,
+      "zoom": 1.2
      },
      "fx": [
       {
-       "obj": "bateau_peche",
-       "x": 32,
-       "y": 9,
-       "anim": "move",
-       "to": {
-        "x": 27,
-        "y": 9.5
-       },
-       "count": 2
+       "obj": "prison",
+       "x": 50,
+       "y": 40,
+       "anim": "appear",
+       "delay": 0
       },
       {
-       "obj": "port",
-       "x": 46,
-       "y": 4.8,
-       "anim": "pulse",
+       "obj": "pieces",
+       "x": 52,
+       "y": 38,
+       "anim": "appear",
        "delay": 0.4
       },
       {
-       "obj": "cadenas",
-       "x": 45.9,
-       "y": 10.1,
+       "obj": "bulle",
+       "x": 47,
+       "y": 37,
        "anim": "appear",
-       "delay": 0.7
-      },
-      {
-       "obj": "etiquette",
-       "x": 49,
-       "y": 11.3,
-       "anim": "appear",
-       "label": "Licences en attente",
-       "delay": 1
+       "delay": 0.8,
+       "label": "Débat"
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Indemniser les bateaux bloqués au port",
-       "label_expert": "Arrêts temporaires indemnisés à 70 % du chiffre d'affaires",
-       "plus": "Les marins sont payés en attendant les licences.",
-       "minus": "Argent public, sans garantie d'avoir les licences.",
-       "budget": 0,
-       "once": -0.03,
+       "label": "Instaurer une contribution forfaitaire par jour",
+       "label_expert": "Contribution forfaitaire par journée de détention",
+       "plus": "Une recette et une responsabilisation.",
+       "minus": "Dettes à la sortie, plus de risque de récidive.",
+       "budget": 0.1,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
        "axes": {
-        "eco": -1
+        "soc": 1
        },
        "ind": {
-        "cohesion": 1
+        "cohesion": -1
        },
-       "budget_note": "Indemnités versées une fois aux armateurs : le déficit augmente un peu.",
-       "real_note": "Un plan d'aide a indemnisé les arrêts temporaires et soutenu la trésorerie des entreprises.",
        "fx": [
         {
-         "obj": "bateau_peche",
-         "x": 40,
-         "y": 6,
-         "anim": "pulse"
-        },
-        {
          "obj": "pieces",
-         "x": 46,
-         "y": 7,
-         "anim": "rise"
+         "x": 50,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
         }
        ]
       },
       {
        "id": "b",
-       "label": "Payer la casse des bateaux de ceux qui arrêtent",
-       "label_expert": "Plan de sortie de flotte financé par la réserve d'ajustement au Brexit",
-       "plus": "Ceux qui veulent arrêter partent avec une aide.",
-       "minus": "Moins de bateaux, un port qui se vide peu à peu.",
-       "budget": 0,
-       "once": -0.02,
+       "label": "Prélever seulement sur le travail en prison",
+       "label_expert": "Prélèvement sur le produit du travail pénitentiaire",
+       "plus": "Lien avec l'effort, plus de travail en détention.",
+       "minus": "Peu de recettes, peu de postes disponibles.",
+       "budget": 0.03,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
        "axes": {
-        "eco": 1
+        "soc": 0
        },
        "ind": {
-        "cohesion": -1,
-        "souverainete": -1
+        "emploi": 1
        },
-       "budget_note": "Primes de sortie, en partie payées par l'Union : le déficit augmente un peu.",
        "fx": [
         {
-         "obj": "bateau_peche",
-         "x": 40,
-         "y": 5,
-         "anim": "fade"
-        },
-        {
-         "obj": "port",
-         "x": 46,
-         "y": 6,
-         "anim": "close"
+         "obj": "usine",
+         "x": 51,
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
         }
        ]
       },
       {
        "id": "c",
-       "label": "Bloquer les arrivages britanniques dans nos ports",
-       "label_expert": "Contrôles sanitaires et douaniers renforcés, en mesure de rétorsion",
-       "plus": "Londres est poussé à délivrer les licences.",
-       "minus": "Escalade commerciale, nos ports pénalisés aussi.",
-       "budget": -0.005,
+       "label": "Ne rien faire payer, investir dans la réinsertion",
+       "label_expert": "Renoncement à la contribution, programmes de réinsertion",
+       "plus": "Moins de récidive attendue à terme.",
+       "minus": "Une charge qui reste pour le contribuable.",
+       "budget": -0.2,
+       "budget_note": "Dépense : le déficit augmente.",
        "axes": {
-        "eu": 2,
-        "soc": 1
+        "soc": -1
        },
        "ind": {
-        "souverainete": 1,
-        "services": -1
+        "cohesion": 1
        },
-       "budget_note": "Douaniers et contrôles en plus : le déficit augmente très peu.",
        "fx": [
         {
-         "obj": "douane",
-         "x": 47,
-         "y": 8,
-         "anim": "appear"
-        },
-        {
-         "obj": "camion",
+         "obj": "ecole",
          "x": 49,
-         "y": 9,
-         "anim": "shake"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Laisser l'Union européenne négocier les licences",
-       "label_expert": "Saisir le comité spécialisé pêche de l'accord de commerce et de coopération",
-       "plus": "L'Europe pèse plus lourd que la France seule.",
-       "minus": "Des mois d'attente pour les marins de Boulogne.",
-       "budget": 0,
-       "axes": {
-        "eu": -2
-       },
-       "ind": {
-        "souverainete": -1
-       },
-       "fx": [
-        {
-         "obj": "batiment_ue",
-         "x": 63,
-         "y": 3,
-         "anim": "appear"
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 60,
-         "y": 5,
-         "anim": "pulse"
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Saisir le tribunal prévu par l'accord avec Londres",
-       "label_expert": "Engager la procédure d'arbitrage de l'accord de commerce",
-       "plus": "On fait respecter l'accord par le droit.",
-       "minus": "Procédure lente, bateaux toujours à quai.",
-       "budget": 0,
-       "axes": {
-        "eu": 1
-       },
-       "ind": {
-        "souverainete": 1
-       },
-       "fx": [
-        {
-         "obj": "batiment_ue",
-         "x": 63,
-         "y": 3,
-         "anim": "appear"
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 60,
-         "y": 5,
-         "anim": "pulse"
+         "y": 41,
+         "anim": "appear",
+         "delay": 0
         }
        ]
       }

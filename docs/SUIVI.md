@@ -295,3 +295,5 @@
 - Flash : `shortText` ne coupe plus au milieu d'une phrase (« … ») ; s'arrête à la fin d'une idée (deux-points, virgule).
 - Scènes : `scripts/scenes_compactes.js` regroupe chaque scène autour de son objet principal (9 unités, étiquettes à 6), mer/terre respectées ; les objets qui restent sur la carte n'ont plus d'étiquette ; voile clair `#voile` sur le décor pendant une scène.
 - Neige : plaques dessinées une à une (le motif SVG glissait sur iPhone), montagnes de Noël réenneigées (`assets/noel/mt2_*`), images de Noël chargées depuis le bon dossier.
+- Premières semaines plus immersives (`scripts/semaines_immersives.js`, échanges de même type, rappels respectés) : S1 canicule, gilets jaunes, Louvre, Mercosur ; S2 Italie, Notre-Dame, alternants, vache folle ; S3 pêcheurs et Brexit.
+- Écran de départ plus clair : « 1. Ce que vous savez déjà » (Découverte / Curieux / Expert : mots et quiz) et « 2. Combien voulez-vous lire ? » (Flash / Normal / Culture : longueur). Mêmes noms dans les réglages.

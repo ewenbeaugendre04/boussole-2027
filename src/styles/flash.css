@@ -26,3 +26,4 @@
 #answerBtn{overflow:hidden}
 #answerBtn.auto::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:rgba(255,255,255,.75);transform-origin:left;animation:autoFill var(--auto,2800ms) linear forwards}
 @keyframes autoFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.modes-s{display:block;font-size:13px;color:var(--ink-2);margin:-2px 0 6px;font-weight:600}
