@@ -70,11 +70,8 @@ function showLevel(){
     cloudReveal(function(){ hideScreen(); }, function(){ showNews(function(){ enterGame(true); }); });
   });
 }
-/* Entrée dans le jeu : un ciel se referme (nuages qui arrivent des deux côtés, logo qui apparaît), puis les nuages s'écartent en profondeur
-   pendant que la carte « descend » vers sa place ; l'interface arrive ensuite par étapes (haut, bas, le reste). */
-function cloudReveal(under, after){
-  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
-  if(rm){ under(); document.body.classList.remove('prelaunch'); setTimeout(after, 250); return; }
+/* Le ciel de nuages (fermé) avec le titre au milieu. */
+function cloudSky(titre, sous){
   var o = document.createElement('div'); o.id = 'cloudO'; o.setAttribute('aria-hidden', 'true');
   var h = '<i class="sky"></i>', n = 14;
   for(var i = 0; i < n; i++){
@@ -82,8 +79,16 @@ function cloudReveal(under, after){
     var w = 52 + d * 14 + (i * 7) % 16, off = -20 + (i * 5) % 14;
     h += '<i class="cl ' + side + ' d' + d + '" style="top:' + (-8 + i * 7.6) + '%;--w:' + w + '%;--in:' + (i * 38) + 'ms;--out:' + (d === 3 ? 1500 : d === 2 ? 2000 : 2500) + 'ms;--dl:' + (i % 4) * 90 + 'ms;' + (side === 'l' ? 'left:' : 'right:') + off + '%"></i>';
   }
-  h += '<div class="cl-title"><span class="cl-compass">' + COMPASS + '</span><b>2027</b><em>jeu politique</em></div>';
-  o.innerHTML = h; document.body.appendChild(o);
+  h += '<div class="cl-title"><span class="cl-compass">' + COMPASS + '</span><b>' + titre + '</b><em>' + sous + '</em></div>';
+  o.innerHTML = h; return o;
+}
+/* Entrée dans le jeu : un ciel se referme (nuages qui arrivent des deux côtés, logo qui apparaît), puis les nuages s'écartent en profondeur
+   pendant que la carte « descend » vers sa place ; l'interface arrive ensuite par étapes (haut, bas, le reste). */
+function cloudReveal(under, after){
+  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(rm){ under(); document.body.classList.remove('prelaunch'); setTimeout(after, 250); return; }
+  var o = cloudSky('2027', 'jeu politique');
+  document.body.appendChild(o);
   requestAnimationFrame(function(){ requestAnimationFrame(function(){ o.classList.add('in'); }); });
   setTimeout(function(){ under(); }, 600);
   setTimeout(function(){ o.classList.add('open'); document.body.classList.add('descend'); }, 2100);
@@ -94,3 +99,18 @@ function cloudReveal(under, after){
 /* service d'actualités retiré : on passe directement au plateau (le guide s'insère ici au premier lancement) */
 function showNews(after){ if(after) after(); }
 
+
+/* Appli iPhone : l'écran de lancement natif se termine en fondu sur ces nuages déjà fermés (même titre),
+   puis l'appli appelle boussoleOuvrir() et les nuages s'écartent, comme à l'entrée en partie. */
+(function(){
+  if(!window.BOUSSOLE_APP) return;
+  var o = cloudSky('2027', 'Boussole France'), fait = false;
+  o.classList.add('app', 'in');
+  document.body.appendChild(o);
+  window.boussoleOuvrir = function(){
+    if(fait) return; fait = true;
+    o.classList.add('open');
+    setTimeout(function(){ o.remove(); }, 2800);
+  };
+  setTimeout(window.boussoleOuvrir, 9000);   /* au cas où l'appli ne l'appellerait pas */
+})();

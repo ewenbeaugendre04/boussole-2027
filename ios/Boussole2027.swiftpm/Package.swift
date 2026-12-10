@@ -25,7 +25,7 @@ let package = Package(
             name: "AppModule",
             path: ".",
             exclude: ["LISEZMOI.md", "Pubs/PUBS.md", "Pubs/Info-pubs.plist"],
-            resources: [.copy("web"), .process("Assets.xcassets")]
+            resources: [.copy("web"), .copy("Polices"), .process("Assets.xcassets")]
         )
     ]
 )

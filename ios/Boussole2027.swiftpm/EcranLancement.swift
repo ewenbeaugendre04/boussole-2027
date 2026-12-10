@@ -1,51 +1,44 @@
 import SwiftUI
+import CoreText
 
 /// Écran de lancement (environ 4 s) pendant que le jeu se charge en arrière-plan.
-/// 1. Quatre mots clés « tombent » l'un après l'autre : zoom, flou, lettres qui se resserrent,
-///    onde de choc et petite secousse à l'impact, retour haptique.
-/// 2. La boussole apparaît (l'aiguille tourne et se cale au nord), le nom de l'appli s'écrit,
-///    un trait bleu-blanc-rouge se déploie dessous.
-/// 3. Sortie : la boussole fonce vers l'écran et tout s'efface, le jeu apparaît derrière.
-/// Natif (SwiftUI) : fluide même si la page web travaille fort au démarrage.
+/// Fond blanc, police du jeu (Nunito), même style que le titre de la transition « nuages » :
+/// lettres blanches cerclées de bleu canard (sans ombre).
+/// 1. Quatre mots clés « tombent » l'un après l'autre (zoom, flou, onde, secousse, retour haptique).
+/// 2. La boussole (l'aiguille se cale au nord), « 2027 » et « Boussole France ».
+/// 3. Fondu vers le jeu, qui attend derrière avec les nuages fermés et le même titre ;
+///    les nuages s'écartent (Pont.ouvrirNuages) : même transition qu'à l'entrée en partie.
 struct EcranLancement: View {
     var fini: () -> Void
 
     static let mots = ["Vraies situations", "Vos décisions", "Sans parti pris", "Chiffres sourcés"]
-    static let nom = "Boussole France 2027"
-    static let fond = Color(red: 0.27, green: 0.66, blue: 0.80)   // même bleu que la mer du jeu
-    private let parMot = 0.66                                       // durée d'un mot à l'écran (secondes)
+    static let canard = Color(red: 0.09, green: 0.34, blue: 0.42)   // #17566b, contour du titre dans le jeu
+    private let parMot = 0.66
 
     @State private var index = -1
     @State private var visible = false
-    @State private var onde = false           // onde de choc à l'impact d'un mot
+    @State private var onde = false
     @State private var secousse: CGFloat = 0
-    @State private var finale = false         // boussole + nom
-    @State private var aiguille = -220.0
-    @State private var trait = false          // trait tricolore sous le nom
-    @State private var sortie = false
+    @State private var finale = false
+    @State private var aiguille = -200.0
     @Environment(\.accessibilityReduceMotion) private var reduire
+
+    init(fini: @escaping () -> Void) { self.fini = fini; Polices.enregistrer() }
 
     var body: some View {
         ZStack {
-            Self.fond.ignoresSafeArea().opacity(sortie ? 0 : 1)
+            Color.white.ignoresSafeArea()
 
-            // onde de choc
-            Circle()
-                .stroke(.white.opacity(0.55), lineWidth: 3)
+            Circle()   // onde de choc à l'impact
+                .stroke(Self.canard.opacity(0.35), lineWidth: 3)
                 .frame(width: 220, height: 220)
                 .scaleEffect(onde ? 2.4 : 0.3)
                 .opacity(onde ? 0 : (index >= 0 && !reduire ? 0.9 : 0))
 
             if !finale && index >= 0 && index < Self.mots.count {
-                Text(Self.mots[index])
-                    .font(.system(size: 60, weight: .black, design: .rounded))
-                    .tracking(reduire ? 0 : (visible ? -1.5 : 22))          // les lettres se resserrent
+                TitreJeu(texte: Self.mots[index], taille: 54, contour: 6)
                     .minimumScaleFactor(0.4)
-                    .lineLimit(2)
-                    .multilineTextAlignment(.center)
-                    .foregroundStyle(.white)
-                    .shadow(color: .black.opacity(0.22), radius: 12, y: 8)
-                    .padding(.horizontal, 26)
+                    .padding(.horizontal, 22)
                     .scaleEffect(reduire ? 1 : (visible ? 1 : 2.1))
                     .blur(radius: reduire ? 0 : (visible ? 0 : 16))
                     .opacity(visible ? 1 : 0)
@@ -53,32 +46,22 @@ struct EcranLancement: View {
                     .transition(.opacity)
             }
 
-            if finale {
-                VStack(spacing: 20) {
+            if finale {   // même mise en page que le titre des nuages dans le jeu
+                VStack(spacing: 6) {
                     Boussole(aiguille: reduire ? 0 : aiguille)
-                        .frame(width: 150, height: 150)
-                        .shadow(color: .black.opacity(0.22), radius: 16, y: 10)
-                    VStack(spacing: 10) {
-                        Text(Self.nom)
-                            .font(.system(size: 36, weight: .black, design: .rounded))
-                            .tracking(reduire ? 0 : (visible ? 0 : 14))
-                            .minimumScaleFactor(0.5)
-                            .lineLimit(1)
-                            .foregroundStyle(.white)
-                            .padding(.horizontal, 24)
-                        Tricolore()
-                            .frame(width: trait ? 190 : 0, height: 5)
-                    }
-                    .opacity(sortie ? 0 : 1)
+                        .frame(width: 92, height: 92)
+                    TitreJeu(texte: "2027", taille: 76, contour: 7)
+                    Text("Boussole France")
+                        .font(Polices.nunito(27, noir: false))
+                        .foregroundStyle(Self.canard)
                 }
-                .scaleEffect(reduire ? 1 : (sortie ? 7 : (visible ? 1 : 0.6)))   // sortie : on « traverse » la boussole
-                .opacity(sortie ? 0 : (visible ? 1 : 0))
-                .transition(.opacity)
+                .scaleEffect(reduire ? 1 : (visible ? 1 : 0.8))
+                .opacity(visible ? 1 : 0)
             }
         }
         .offset(x: secousse)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Self.nom + ". " + Self.mots.joined(separator: ", "))
+        .accessibilityLabel("Boussole France 2027. " + Self.mots.joined(separator: ", "))
         .task { await derouler() }
     }
 
@@ -92,7 +75,7 @@ struct EcranLancement: View {
             onde = false
             index = i
             withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) { visible = true }
-            await pause(0.12)                                   // l'impact, quand le mot touche l'écran
+            await pause(0.12)
             choc.impactOccurred(intensity: 0.8)
             withAnimation(.easeOut(duration: 0.5)) { onde = true }
             if !reduire { await secouer() }
@@ -100,18 +83,13 @@ struct EcranLancement: View {
             withAnimation(.easeIn(duration: parMot * 0.2)) { visible = false }
             await pause(parMot * 0.2)
         }
-        // la boussole et le nom
         visible = false
         finale = true
-        withAnimation(.spring(response: 0.45, dampingFraction: 0.68)) { visible = true }
-        withAnimation(.interpolatingSpring(stiffness: 55, damping: 6.5)) { aiguille = 0 }
-        withAnimation(.easeOut(duration: 0.6).delay(0.35)) { trait = true }
+        withAnimation(.interpolatingSpring(stiffness: 120, damping: 11)) { visible = true }
+        withAnimation(.interpolatingSpring(stiffness: 45, damping: 6)) { aiguille = 0 }
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
-        await pause(1.45)
-        // sortie vers le jeu
-        withAnimation(.easeIn(duration: 0.55)) { sortie = true }
-        await pause(0.55)
-        fini()
+        await pause(1.3)
+        fini()   // App.swift : fondu vers le jeu, puis les nuages s'écartent
     }
 
     @MainActor private func secouer() async {
@@ -122,15 +100,45 @@ struct EcranLancement: View {
     }
 }
 
-/// Trait bleu-blanc-rouge sous le nom.
-struct Tricolore: View {
+/// Texte au style du titre du jeu : lettres blanches, épais contour bleu canard, sans ombre.
+struct TitreJeu: View {
+    let texte: String
+    let taille: CGFloat
+    let contour: CGFloat
+
     var body: some View {
-        HStack(spacing: 0) {
-            Color(red: 0.0, green: 0.33, blue: 0.64)
-            Color.white
-            Color(red: 0.94, green: 0.25, blue: 0.21)
+        let t = Text(texte).font(Polices.nunito(taille, noir: true)).tracking(-taille * 0.02)
+        ZStack {
+            // contour : le texte répété tout autour
+            ForEach(0..<16, id: \.self) { i in
+                let a = Double(i) / 16 * 2 * .pi
+                t.foregroundStyle(EcranLancement.canard)
+                    .offset(x: CGFloat(cos(a)) * contour * 0.5, y: CGFloat(sin(a)) * contour * 0.5)
+            }
+            t.foregroundStyle(.white)
         }
-        .clipShape(Capsule())
+        .multilineTextAlignment(.center)
+        .lineLimit(2)
+    }
+}
+
+/// Police du jeu (Nunito, licence OFL), embarquée dans le dossier Polices.
+enum Polices {
+    private static var fait = false
+    static func enregistrer() {
+        guard !fait else { return }
+        fait = true
+        for nom in ["Nunito-Black", "Nunito-ExtraBold"] {
+            if let url = Bundle.module.url(forResource: nom, withExtension: "ttf", subdirectory: "Polices") {
+                CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
+            }
+        }
+    }
+    static func nunito(_ taille: CGFloat, noir: Bool) -> Font {
+        let nom = noir ? "Nunito-Black" : "Nunito-ExtraBold"
+        return UIFont(name: nom, size: taille) != nil
+            ? .custom(nom, size: taille)
+            : .system(size: taille, weight: noir ? .black : .heavy, design: .rounded)   // secours
     }
 }
 

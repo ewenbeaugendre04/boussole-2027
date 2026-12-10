@@ -26,6 +26,7 @@ struct JeuView: UIViewRepresentable {
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.allowsBackForwardNavigationGestures = false
         if #available(iOS 16.4, *) { web.isInspectable = true }   // inspection depuis Safari sur Mac (pour corriger les bugs)
+        Pont.web = web
         web.load(URLRequest(url: URL(string: "\(FichiersDuJeu.schema)://local/index.html")!))
         return web
     }
@@ -34,6 +35,9 @@ struct JeuView: UIViewRepresentable {
 
     /// Les liens vers l'extérieur (sources, articles) s'ouvrent dans Safari, pas dans le jeu.
     final class Liens: NSObject, WKNavigationDelegate {
+        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+            Task { @MainActor in if Pont.demande { Pont.ouvrirNuages() } }
+        }
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             if let url = action.request.url, url.scheme == FichiersDuJeu.schema, url.host == "action" {
@@ -48,5 +52,17 @@ struct JeuView: UIViewRepresentable {
             }
             decisionHandler(.allow)
         }
+    }
+}
+
+/// Lien entre l'appli et la page du jeu.
+@MainActor
+enum Pont {
+    static weak var web: WKWebView?
+    static var demande = false   // si la page n'était pas encore prête, on rouvre à la fin de son chargement
+    /// Fin de l'écran de lancement : le jeu (qui attend avec les nuages fermés) les écarte.
+    static func ouvrirNuages() {
+        demande = true
+        web?.evaluateJavaScript("window.boussoleOuvrir && window.boussoleOuvrir()", completionHandler: nil)
     }
 }

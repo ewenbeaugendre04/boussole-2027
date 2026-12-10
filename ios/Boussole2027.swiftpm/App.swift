@@ -21,7 +21,8 @@ struct JeuApp: App {
                 }
                 if lancement {
                     EcranLancement {
-                        withAnimation(.easeOut(duration: 0.2)) { lancement = false }   // l écran de lancement a déjà fait sa sortie (zoom + fondu)
+                        Pont.ouvrirNuages()                                              // derrière : les nuages du jeu s'écartent
+                        withAnimation(.easeInOut(duration: 0.45)) { lancement = false }  // fondu du blanc vers les nuages
                         consentement.demarrer()   // question d'âge et accords pubs seulement après l'écran de lancement
                     }
                     .transition(.opacity)
