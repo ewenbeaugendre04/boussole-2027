@@ -290,12 +290,13 @@ function buildBirds(){
 }
 function buildAvion(){ /* un avion de ligne traverse la France de temps en temps, haut dans le ciel */
   var ml = $('movers'); if(!ml || typeof U2P !== 'function') return;
-  (XMAS ? [[[-5, 50.6], [9.5, 43.2], 8], [[9.8, 49.6], [-4.5, 44.2], 85]] : [[[-5, 50.6], [9.5, 43.2], 8]]).forEach(function(v){ /* Noël : deux passages du traîneau */
+  var ciel = $('ciell'); if(ciel) ciel.innerHTML = '';
+  (XMAS ? [[[-5.5, 50.2], [10.5, 47.6], 25]] : [[[-5, 50.6], [9.5, 43.2], 8]]).forEach(function(v){ /* Noël : un seul passage du traîneau, tout en haut de la carte, au-dessus des balises */
     var a = P(v[0][0], v[0][1]), b = P(v[1][0], v[1][1]), qa = U2P(a[0], a[1]), qb = U2P(b[0], b[1]), s = VBK * 3.6, ang = Math.atan2(qb[1] - qa[1], qb[0] - qa[0]) * 180 / Math.PI;
     var el = document.createElement('div'); el.className = 'avion-vol';
     el.style.setProperty('--x0', F(qa[0]) + 'px'); el.style.setProperty('--y0', F(qa[1]) + 'px'); el.style.setProperty('--x1', F(qb[0]) + 'px'); el.style.setProperty('--y1', F(qb[1]) + 'px');
     el.style.animationDelay = v[2] + 's'; el.style.width = F(s) + 'px';
-    if(XMAS){ el.style.width = F(s * 3 * 1.24) + 'px'; /* image avec halo doré déjà dessiné (aucun filtre CSS : Safari les découpe en rectangle) */ el.classList.add('traineau-vol'); if(qb[0] < qa[0]) el.classList.add('rtl'); el.innerHTML = '<img src="assets/noel/traineau_lum.webp" alt="" style="width:100%;display:block;' + (qb[0] < qa[0] ? '' : 'transform:scaleX(-1)') + '">'; ml.appendChild(el); return; } /* Noël : le traîneau remplace l'avion */
+    if(XMAS){ el.style.width = F(s * 3 * 1.24 * 1.6) + 'px'; /* plus gros : il vole haut, au-dessus des balises */ /* image avec halo doré déjà dessiné (aucun filtre CSS : Safari les découpe en rectangle) */ el.classList.add('traineau-vol'); if(qb[0] < qa[0]) el.classList.add('rtl'); el.innerHTML = '<img src="assets/noel/traineau_lum.webp" alt="" style="width:100%;display:block;' + (qb[0] < qa[0] ? '' : 'transform:scaleX(-1)') + '">'; (ciel || ml).appendChild(el); return; } /* Noël : le traîneau remplace l'avion, dans le calque du ciel (au-dessus des balises) */
     el.innerHTML = '<svg viewBox="-12 -12 24 24" style="transform:rotate(' + F(ang) + 'deg)"><path d="M1.5,-.6 L-3.5,-9.5 L-5,-9.5 L-2.5,-.6 Z M1.5,.6 L-3.5,9.5 L-5,9.5 L-2.5,.6 Z M-7.6,-.4 L-10,-3.6 L-10.8,-3.6 L-9.6,-.4 Z M-7.6,.4 L-10,3.6 L-10.8,3.6 L-9.6,.4 Z" fill="#F2F4F6"/><rect x="-2.2" y="-5.6" width="2.2" height=".9" rx=".45" fill="#F2F4F6"/><rect x="-2.2" y="4.7" width="2.2" height=".9" rx=".45" fill="#F2F4F6"/><path d="M-10.5,0 Q-10.5,-.85 -8,-.85 L8.5,-.85 Q11,-.85 11,0 Q11,.85 8.5,.85 L-8,.85 Q-10.5,.85 -10.5,0 Z" fill="#F2F4F6"/><path d="M9.2,-.45 Q10.3,-.3 10.3,0 Q10.3,.3 9.2,.45 Z" fill="#F2F4F6"/></svg><i class="avion-trainee" style="transform:rotate(' + F(ang) + 'deg)"></i>';
     ml.appendChild(el);
   });
