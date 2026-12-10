@@ -28,12 +28,12 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .vs-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
 .vs-k{font-size:12px;font-weight:900;color:#fff;background:#C0573A;padding:3px 10px;border-radius:999px}
 .vs-d{font-size:13px;font-weight:700;color:#7A6E5C}
-.vs-t{font-family:"Iowan Old Style","Charter","Georgia",serif;font-size:24px;font-weight:700;margin:10px 0 8px;line-height:1.2}
+.vs-t{font-family:var(--f-body,inherit);font-size:24px;font-weight:700;margin:10px 0 8px;line-height:1.2}
 .frise{list-style:none;margin:0 0 12px;padding:0 0 0 18px;border-left:3px solid #E5B9A6;position:relative}
 .frise li{position:relative;margin:0 0 10px}
 .frise li::before{content:"";position:absolute;left:-26px;top:6px;width:13px;height:13px;border-radius:50%;background:#C0573A;border:3px solid #FFFBF2}
 .frise li.apres::before{background:#1F9E8F}
-.frise p,.vs-ctx p{font-family:"Iowan Old Style","Charter","Georgia",serif;font-size:17px;line-height:1.55;margin:0}
+.frise p,.vs-ctx p{font-family:var(--f-body,inherit);font-size:17px;line-height:1.55;margin:0}
 .vs-fig,.vs-ctx,.vs-notes,.vs-src{margin:12px 0;padding:10px 12px;border-radius:14px;background:rgba(192,87,58,.07)}
 .vs-fig{font-size:16px;font-weight:800;line-height:1.4}
 .vs-fig>span,.vs-ctx>span,.vs-notes>span,.vs-src>span{display:block;font-size:12px;font-weight:900;color:#9A5A40;margin-bottom:4px;font-family:inherit}
@@ -44,8 +44,8 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .vs-src a,.vs-src em{display:block;font-size:14px;line-height:1.4;margin:4px 0;color:#1A6F86;font-style:normal;word-break:break-word}
 .vs-neutre{font-size:13.5px;color:#7A6E5C;margin:6px 2px 10px}
 /* Culture : le recto se lit aussi comme un livre */
-.lect-2 .ctext{font-family:"Iowan Old Style","Charter","Georgia",serif;font-size:17.5px;line-height:1.6}
-.lect-2 details.ctx p{font-family:"Iowan Old Style","Charter","Georgia",serif;font-size:16.5px;line-height:1.55}
+.lect-2 .ctext{font-family:var(--f-body,inherit);font-size:17.5px;line-height:1.6}
+.lect-2 details.ctx p{font-family:var(--f-body,inherit);font-size:16.5px;line-height:1.55}
 /* deux questions, une à la fois */
 .mhint .mh-step{display:block;font-weight:800}
 .choice[hidden],.mgrp[hidden]{display:none!important}
@@ -53,3 +53,10 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 @media (prefers-reduced-motion:reduce){.rv.turning{animation:none!important}}
 .lect-2 .ctext,.lect-2 details.ctx p,.frise p,.vs-ctx p{font-weight:400;letter-spacing:.005em}
 .frise p{color:inherit}
+
+/* lecture moderne : police de l'appli, chiffres en gras */
+.vs-t{font-family:var(--f-display,inherit);font-weight:900;font-size:22px}
+.lect-2 .ctext,.frise p,.vs-ctx p{font-size:17px;line-height:1.55;font-weight:500}
+.ctext strong,.frise strong,.vs-ctx strong{font-weight:900;color:var(--ink)}
+.rv-verso .frise strong,.rv-verso .vs-ctx strong{color:inherit}
+.ctext{font-size:17px;line-height:1.5}

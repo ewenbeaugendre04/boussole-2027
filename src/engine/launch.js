@@ -33,29 +33,39 @@ function showTitle(){
   s.querySelector('#btnNew').addEventListener('click', function(){ snd('tap'); hideScreen(function(){ if(!guideSeen()) openGuide(showLevel); else showLevel(); }); });
 }
 function showLevel(){
-  var opts = [[1, 'Découverte', 'On explique chaque mot.'], [2, 'Curieux', 'Je suis l\'actualité de temps en temps.'], [3, 'Expert', 'Les vrais termes, sans simplifier.']];
-  var html = '<div class="pic-intro">' + capImg('pic-cap', 2) + '<div class="g-bulle"><b>1. Ce que vous savez déjà</b><p>Change les mots employés et la difficulté du quiz du jour.</p></div></div>' +
-    '<div class="lvls">' + opts.map(function(o){ return '<button class="lvl pressable" data-lvl="' + o[0] + '" aria-pressed="false"><span class="dots" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="' + (k <= o[0] ? 'f' : '') + '" style="height:' + (8 + k * 6) + 'px"></i>'; }).join('') + '</span><span><b>' + o[1] + '</b><span>' + o[2] + '</span></span></button>'; }).join('') + '</div>' +
-    '<div class="modes" role="radiogroup" aria-label="Façon de jouer"><b class="modes-h">2. Combien voulez-vous lire ?</b><span class="modes-s">Change la longueur des textes. Les situations sont les mêmes partout.</span>' +
-      '<button class="mode pressable" data-d="0" role="radio" aria-checked="true"><span class="mode-i">⚡</span><span><b>Flash</b><span>Deux lignes par situation et les effets en icônes. Une situation se joue en 30 secondes.</span></span></button>' +
-      '<button class="mode pressable" data-d="1" role="radio" aria-checked="false"><span class="mode-i">◎</span><span><b>Normal</b><span>Un court résumé et les chiffres clés. Ce qui s\'est vraiment passé, à un toucher.</span></span></button>' +
-      '<button class="mode pressable" data-d="2" role="radio" aria-checked="false"><span class="mode-i">▤</span><span><b>Culture</b><span>Toute l\'histoire : le contexte, les chiffres, ce qui a été décidé en vrai et les sources.</span></span></button>' +
-    '<input type="hidden" id="depthR" value="0"></div>' +
-    '<button class="btn brass pressable" id="btnGo" hidden>Commencer</button>';
-  var s = screen(html, 'level'); s.classList.add('lvlscr');
-  var dr = s.querySelector('#depthR'), lvl = 0, go = s.querySelector('#btnGo');
-  s.querySelectorAll('.mode').forEach(function(m){ m.addEventListener('click', function(){ snd('tap'); vibe(6); dr.value = m.getAttribute('data-d');
-    s.querySelectorAll('.mode').forEach(function(x){ x.setAttribute('aria-checked', String(x === m)); }); }); });
-  s.querySelectorAll('.lvl').forEach(function(b){ b.addEventListener('click', function(){
-    snd('tap'); vibe(8); lvl = +b.getAttribute('data-lvl');
-    s.querySelectorAll('.lvl').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
-    s.querySelector('.lvls').classList.add('chosen');
-    go.textContent = 'Commencer en niveau ' + b.querySelector('b').textContent;
-    if(go.hidden){ go.hidden = false; go.classList.add('pop'); } else { go.classList.remove('pop'); void go.offsetWidth; go.classList.add('pop'); }
-  }); });
+  /* Écran de départ : deux choix en une touche chacun, avec un aperçu en direct de la carte de situation */
+  var LV = [[1, '🌱', 'Découverte', 'On vous explique chaque mot.'], [2, '🔎', 'Curieux', 'Vous suivez l\'actualité de temps en temps.'], [3, '🎓', 'Expert', 'Les vrais termes, sans rien simplifier.']];
+  var MD = [[0, '⚡', 'Flash', '≈ 30 s', 'L\'essentiel en deux lignes, les effets en icônes.'], [1, '📖', 'Normal', '≈ 1 min', 'Un court résumé, les chiffres clés, et ce qui s\'est vraiment passé.'], [2, '🏛️', 'Culture', '≈ 3 min', 'Toute l\'histoire : contexte, décisions réelles et sources.']];
+  function tile(cls, k, ic, name, sub){ return '<button class="st ' + cls + ' pressable" data-' + (cls === 'st-lv' ? 'lvl' : 'd') + '="' + k + '" role="radio" aria-checked="false"><span class="st-ic" aria-hidden="true">' + ic + '</span><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; }
+  var html = '<div class="setup">' +
+    '<div class="su-top">' + capImg('su-cap', 2) + '<div><b>Votre partie, en deux touches</b><p>Vous pourrez tout changer ensuite dans les réglages.</p></div></div>' +
+    '<section class="su-sec"><h3>Ce que vous savez déjà</h3><div class="su-row" role="radiogroup" aria-label="Votre niveau">' + LV.map(function(o){ return tile('st-lv', o[0], o[1], o[2]); }).join('') + '</div><p class="su-desc" id="suLv" aria-live="polite"></p></section>' +
+    '<section class="su-sec"><h3>Combien voulez-vous lire ?</h3><div class="su-row" role="radiogroup" aria-label="Lecture">' + MD.map(function(o){ return tile('st-md', o[0], o[1], o[2], o[3]); }).join('') + '</div><p class="su-desc" id="suMd" aria-live="polite"></p></section>' +
+    '<div class="su-prev" aria-hidden="true"><span class="su-pk">Aperçu d\'une situation</span><div class="su-card"></div></div>' +
+    '<button class="btn brass pressable" id="btnGo">Commencer la partie</button></div>';
+  var s = screen(html, 'level'); s.classList.add('lvlscr', 'setupscr');
+  var lvl = 2, dep = 1, go = s.querySelector('#btnGo');
+  var ev = (GAME.days || []).reduce(function(a, d){ return a.concat(d.events); }, []).filter(function(e){ return e.id === 'v22_canicule_2003'; })[0];
+  function preview(){
+    var c = s.querySelector('.su-card'); if(!ev){ c.parentNode.hidden = true; return; }
+    var t = lvl === 3 ? (ev.expert || ev.simple) : (ev.simple || ev.expert); if(dep === 0) t = shortText(t);
+    var r = ev.real || {};
+    c.className = 'su-card d' + dep;
+    c.innerHTML = '<b class="su-t">' + esc(ev.title) + '</b><p>' + boldNums(esc(t)) + '</p>' +
+      (dep >= 1 && r.figures ? '<div class="su-kpi"><span>Le chiffre</span><b>' + esc(String(r.figures).replace(/\s*\([^)]*\)/g, '').split(/[.;:]/)[0]) + '</b></div>' : '') +
+      (dep >= 1 ? '<div class="su-turn">↻ Ce qui s\'est vraiment passé</div>' : '<div class="su-pills"><i>🏥 ▲</i><i>🤝 ▲</i><i class="neg">€ déficit ▲</i></div>');
+  }
+  function pick(sel, val){
+    s.querySelectorAll(sel).forEach(function(x){ x.setAttribute('aria-checked', String(+x.getAttribute(sel === '.st-lv' ? 'data-lvl' : 'data-d') === val)); });
+  }
+  function sync(){ pick('.st-lv', lvl); pick('.st-md', dep);
+    s.querySelector('#suLv').textContent = LV[lvl - 1][3]; s.querySelector('#suMd').textContent = MD[dep][4]; preview(); }
+  s.querySelectorAll('.st-lv').forEach(function(b){ b.addEventListener('click', function(){ snd('tap'); vibe(6); lvl = +b.getAttribute('data-lvl'); sync(); }); });
+  s.querySelectorAll('.st-md').forEach(function(b){ b.addEventListener('click', function(){ snd('tap'); vibe(6); dep = +b.getAttribute('data-d'); sync(); }); });
+  sync();
   go.addEventListener('click', function(){
-    if(!lvl) return; snd('tap'); vibe(8);
-    S = freshState(lvl); S.depth = +dr.value; save();
+    snd('tap'); vibe(8);
+    S = freshState(lvl); S.depth = dep; save();
     cloudReveal(function(){ hideScreen(); }, function(){ showNews(function(){ enterGame(true); }); });
   });
 }

@@ -53,6 +53,7 @@
     bd.querySelectorAll('aside.real, details.realdd, .fl-fact').forEach(function(x){ x.remove(); });
     if(d < 2) bd.querySelectorAll('details.ctx').forEach(function(x){ x.remove(); });
     var txt = bd.querySelector('.ctext');
+    if(txt && !txt.querySelector('strong')) txt.innerHTML = boldNums(txt.innerHTML); /* chiffres en gras */
     if(txt && d >= 1) txt.insertAdjacentHTML('afterend', tiles(ev));
     if(txt && d === 2 && ev.context){ bd.querySelectorAll('details.ctx').forEach(function(x){ x.remove(); }); }
     var has = ev.real && (ev.real.fact || ev.real.date);
