@@ -52,12 +52,19 @@ var LEGAL = {
     'Les chiffres (budget, dette, effets des mesures) sont des ordres de grandeur sourcés ou des estimations signalées comme telles. Ils peuvent comporter des erreurs : signalez-les, nous les corrigerons.',
     'Le dossier des candidats résume des positions publiques à une date donnée, sans jugement. Il ne remplace pas la lecture des programmes officiels.',
     'L\'application est fournie « en l\'état », sans garantie. Vous vous engagez à ne pas l\'utiliser pour diffuser de fausses informations ou détourner son contenu.',
-    'L\'application peut afficher des publicités non politiques (voir « Publicité »). Ces conditions peuvent évoluer ; la date de mise à jour figure ci-dessous.']],
+    'L\'application peut afficher des publicités non politiques (voir « Publicité »). Ces conditions peuvent évoluer ; la date de mise à jour figure ci-dessous.',
+    'Âge : le jeu est ouvert à tous. Avant 15 ans, l\'accord d\'un parent est nécessaire pour accepter une publicité personnalisée ; sans cet accord, seules des publicités non personnalisées peuvent être affichées.']],
+  fiab:['Fiabilité des informations', [
+    'Chaque situation repose sur des faits réels : ses sources sont au dos de la carte (« Ce qui s\'est vraiment passé »).',
+    'Les informations sont vérifiées et mises à jour régulièrement, mais une erreur ou une imprécision reste possible, en particulier dans les chiffrages.',
+    'Les montants marqués « estimation du jeu » sont des ordres de grandeur calculés pour le jeu : ils servent à comparer les choix, pas à prévoir le budget réel.',
+    'Les situations sont simplifiées pour tenir sur une carte. Pour décider, lisez aussi les sources et les programmes officiels.']],
   conf:['Confidentialité', [
     'Aucune donnée personnelle n\'est collectée. Pas de compte, pas de profil, pas de traceur de mesure d\'audience.',
     'Votre partie (décisions, jauges, réglages) est enregistrée uniquement dans le stockage local de votre appareil. Elle n\'est jamais envoyée sur un serveur. Vous pouvez l\'effacer à tout moment depuis le menu ou en effaçant les données du site.',
     'Les polices et images sont hébergées avec l\'application : aucun appel à des services tiers pendant le jeu.',
-    'Si des publicités sont ajoutées dans la version application, elles seront non ciblées sur vos réponses : vos choix politiques ne sont jamais transmis à une régie.']],
+    'Si des publicités sont ajoutées dans la version application, elles ne dépendront jamais de vos réponses : vos choix politiques ne sont jamais transmis à une régie. Une publicité personnalisée ne sera affichée qu\'avec votre accord (fenêtre de consentement, et autorisation de suivi d\'Apple sur iPhone), que vous pourrez refuser ou retirer sans perdre l\'accès au jeu.',
+    'Vos droits (accès, effacement, opposition) s\'exercent auprès de l\'éditeur ; vous pouvez aussi saisir la CNIL.']],
   pub:['Publicité', [
     'La version finale pourra afficher des publicités pour financer la gratuité, en dehors des écrans de décision.',
     'Aucune publicité politique, militante ou électorale n\'est acceptée. Les publicités ne dépendent jamais de vos réponses dans le jeu.',
@@ -71,7 +78,7 @@ var LEGAL = {
 function openLegal(k, after){
   var L = LEGAL[k];
   var html = '<h2 class="ctitle">' + esc(L[0]) + '</h2>' + L[1].map(function(t){ return '<p class="legal-p">' + esc(t) + '</p>'; }).join('') +
-    '<p class="muted" style="font-size:12px">Mise à jour : novembre 2026.</p><button class="btn wide brass pressable" data-close style="margin-top:10px">Fermer</button>';
+    '<p class="muted" style="font-size:12px">Mise à jour : décembre 2026.</p><button class="btn wide brass pressable" data-close style="margin-top:10px">Fermer</button>';
   openCard(html, { label:L[0], onClose:function(){ if(after) after(); } });
 }
 (function(){
@@ -81,7 +88,7 @@ function openLegal(k, after){
     var ref = document.getElementById('mCand') || document.getElementById('mBudget'); if(!ref) return;
     var box = document.createElement('div'); box.className = 'm-legal';
     box.innerHTML = '<button class="btn wide pressable" id="mGuide">Revoir le guide</button>' +
-      '<p class="m-links"><a href="#" data-lg="cgu">Conditions</a> · <a href="#" data-lg="conf">Confidentialité</a> · <a href="#" data-lg="pub">Publicité</a> · <a href="#" data-lg="mentions">À propos</a></p>';
+      '<p class="m-links"><a href="#" data-lg="cgu">Conditions</a> · <a href="#" data-lg="conf">Confidentialité</a> · <a href="#" data-lg="fiab">Fiabilité</a> · <a href="#" data-lg="pub">Publicité</a> · <a href="#" data-lg="mentions">À propos</a></p>';
     ref.parentNode.insertBefore(box, ref.nextSibling);
     box.querySelector('#mGuide').onclick = function(){ closeCard(true); openGuide(); };
     box.addEventListener('click', function(e){ var a = e.target.closest('[data-lg]'); if(a){ e.preventDefault(); closeCard(true); openLegal(a.getAttribute('data-lg')); } });

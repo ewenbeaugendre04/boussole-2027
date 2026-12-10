@@ -331,7 +331,7 @@ const GAME = {
     "url": "https://www.economie.gouv.fr/actualites/presentation-du-projet-de-budget-pour-2026"
    }
   ],
-  "note": "Ordres de grandeur, à vérifier. Recettes, dépenses, déficit et dette : comptes 2025 de l'Insee (premiers résultats). 1 semaine de jeu = 1/52 d'année : la dette augmente chaque semaine du déficit / 52 plus les effets annuels cumulés / 52 ; les coûts ponctuels (once) s'appliquent tout de suite. Le coût des mesures reprend des chiffres publics quand ils existent (voir les sources de chaque événement et proposition) et des estimations prudentes sinon.",
+  "note": "Ordres de grandeur sourcés. Recettes, dépenses, déficit et dette : comptes 2025 de l'Insee (premiers résultats). 1 semaine de jeu = 1/52 d'année : la dette augmente chaque semaine du déficit / 52 plus les effets annuels cumulés / 52 ; les coûts ponctuels (once) s'appliquent tout de suite. Le coût des mesures reprend des chiffres publics quand ils existent (voir les sources de chaque événement et proposition) et des estimations prudentes sinon.",
   "periodes_par_an": 52
  },
  "scales": {
@@ -397,6 +397,10 @@ const GAME = {
        {
         "label": "Santé publique France : la vague de chaleur d'août 2003, que s'est-il passé ?",
         "url": "https://www.santepubliquefrance.fr/climat/fortes-chaleurs-canicule/article/la-vague-de-chaleur-daout-2003-que-sest-il-passe"
+       },
+       {
+        "label": "CNSA : la journée de solidarité en 2026",
+        "url": "https://www.cnsa.fr/sites/default/files/2026-05/CP_Journee-de-solidarite-2026.pdf"
        }
       ]
      },
@@ -510,7 +514,7 @@ const GAME = {
         "cohesion": -1,
         "services": 1
        },
-       "real_note": "Choix fait ensuite : une journée de solidarité finance l'autonomie des personnes âgées (environ 2 à 3 Md€ par an, ordre de grandeur à vérifier).",
+       "real_note": "Choix fait ensuite : une journée de solidarité finance l'autonomie des personnes âgées (3,36 Md€ par an selon la CNSA).",
        "fx": [
         {
          "obj": "usine",

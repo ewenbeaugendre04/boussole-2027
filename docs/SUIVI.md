@@ -319,3 +319,9 @@
 - Programmes : 4 propositions ajoutées (vote à 16 ans, prêts directs de la Banque de France à l'État, moratoire sur l'interdiction de louer les passoires, service public de l'autonomie), classées dans tests/check_data.js (familles internes).
 - Neutralité : aucune étiquette de source avec un nom ; une source peu fiable retirée (rsa_suspendu_condamnes).
 - À suivre : dette T3 (18/12), issue du 49.3 et des motions de censure, manifestation du 19/12 (mouvement contre la vie chère), Livret A au 1/2.
+
+## 10/12 (fin) — règles des applis, fiabilité, ralentissements
+- Textes légaux (guide.js) : âge (majorité numérique à 15 ans), pubs personnalisées seulement avec accord (CMP + ATT Apple), nouvelle page « Fiabilité ». Mentions légales encore « à compléter avant publication » (LCEN : éditeur/hébergeur).
+- Petites mentions de fiabilité : au dos de chaque carte, et au recto une situation sur trois.
+- Lenteurs : vagues 190 → 70, filtres saturate retirés (carte et dessins), météo qui ne relit plus la carte à chaque image. Repos 5 s : 2,9 s de blocages → 0,5 s (CPU ×4). À faire : zoom encore lourd (232 images + 916 ellipses), démarrage lourd (cuisson du décor).
+- Pubs : AdMob (Google Mobile Ads, paquet Swift) + UMP (accord RGPD) + ATT, bannière autour du WKWebView ; bloquer les catégories politiques (règlement UE 2024/900).

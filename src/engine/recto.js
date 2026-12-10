@@ -23,6 +23,7 @@
       (notes ? '<div class="vs-notes"><span>Ce que chaque réponse a donné en vrai</span><ul>' + notes + '</ul></div>' : '') +
       (src.length ? '<div class="vs-src"><span>Sources</span>' + src.map(function(x){ return x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label || x.url) + '</a>' : '<em>' + esc(x.label) + '</em>'; }).join('') + '</div>' : '') +
       '<p class="vs-neutre">Il n\'y a pas de « bonne réponse » : comparez simplement avec ce qui a été fait.</p>' +
+      '<p class="fiab-note">Informations vérifiées et sourcées régulièrement ; une erreur ou une imprécision de chiffrage reste possible. <a href="#" data-fiab>En savoir plus</a></p>' +
       '<button class="btn wide pressable vs-back" type="button">Revenir à la situation</button>';
   }
   function flip(card, toVerso){
@@ -70,6 +71,10 @@
     var ve = document.createElement('div'); ve.className = 'rv-verso'; ve.innerHTML = has ? verso(ev) : '';
     w.appendChild(re); w.appendChild(ve); bd.appendChild(w);
     card.classList.add('rvcard', 'lect-' + d);
+    /* petite mention sous les réponses, une situation sur trois environ (pour ne pas lasser) */
+    var nFiab = (S.fiabN = (S.fiabN || 0) + 1);
+    if(nFiab % 3 === 1){ var ch = re.querySelector('.choices'); if(ch) ch.insertAdjacentHTML('afterend', '<p class="fiab-note">Chiffres sourcés au dos de la carte. Les estimations du jeu sont des ordres de grandeur : une erreur reste possible.</p>'); }
+    card.querySelectorAll('[data-fiab]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); if(typeof openLegal === 'function') openLegal('fiab'); }); });
     var bt = card.querySelector('.rv-turn'); if(bt) bt.addEventListener('click', function(){ flip(card, true); });
     var bk = card.querySelector('.vs-back'); if(bk) bk.addEventListener('click', function(){ flip(card, false); });
     if(has) gestures(card);

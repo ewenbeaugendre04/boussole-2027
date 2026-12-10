@@ -84,3 +84,7 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .su-card p{font-size:14.5px}
 .ctext strong,.frise strong,.vs-ctx strong,.cu-box strong,.su-card strong,.vs-fig{font-weight:650}
 .vs-fig{font-size:15.5px}
+/* mention de fiabilité, en petit */
+.fiab-note{margin:8px 4px 4px;font-size:12px;line-height:1.4;color:var(--ink-2);opacity:.85}
+.rv-verso .fiab-note{color:#7A6E5C}
+.fiab-note a{color:inherit;text-decoration:underline}

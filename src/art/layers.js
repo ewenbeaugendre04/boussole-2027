@@ -132,13 +132,17 @@ function setWeather(w){
   wctx.clearRect(0, 0, W, H);
   if(reduceMotion) drawWeather(0);
 }
+var WX_DIRTY = true, WX_M = null, WX_F = 0, WX_BR = null, WX_IR = null;
 function drawWeather(dt){
   var dpr = Math.min(2, window.devicePixelRatio || 1), SW = wx.width / dpr, SH = wx.height / dpr;
-  wctx.setTransform(dpr, 0, 0, dpr, 0, 0); wctx.clearRect(0, 0, SW, SH);
-  if(!parts.length) return;
-  var wl = $('world'), W = wl.offsetWidth || SW, H = wl.offsetHeight || SH, br = board.getBoundingClientRect(), wr = wl.getBoundingClientRect(), m;
-  try{ m = new DOMMatrix(getComputedStyle(wl).transform); }catch(e){ m = new DOMMatrix(); }
-  var o = new DOMMatrix().translate(wr.left - br.left, wr.top - br.top).multiply(new DOMMatrix([m.a, m.b, m.c, m.d, 0, 0]));
+  if(!parts.length){ if(WX_DIRTY){ wctx.setTransform(dpr, 0, 0, dpr, 0, 0); wctx.clearRect(0, 0, SW, SH); WX_DIRTY = false; } return; } /* rien à dessiner : on ne touche plus au canevas */
+  wctx.setTransform(dpr, 0, 0, dpr, 0, 0); wctx.clearRect(0, 0, SW, SH); WX_DIRTY = true;
+  var wl = $('world'), W = wl.offsetWidth || SW, H = wl.offsetHeight || SH;
+  /* position de la carte relue toutes les 6 images seulement : la relire à chaque image forçait le navigateur à tout recalculer */
+  if(!WX_M || ++WX_F % 6 === 0){ WX_BR = board.getBoundingClientRect(); var wr = wl.getBoundingClientRect(), br = WX_BR, m;
+    try{ m = new DOMMatrix(getComputedStyle(wl).transform); }catch(e){ m = new DOMMatrix(); }
+    WX_M = new DOMMatrix().translate(wr.left - br.left, wr.top - br.top).multiply(new DOMMatrix([m.a, m.b, m.c, m.d, 0, 0])); }
+  var o = WX_M;
   wctx.setTransform(dpr * o.a, dpr * o.b, dpr * o.c, dpr * o.d, dpr * o.e, dpr * o.f); /* repère de la carte (suit la caméra) */
   var dark = document.documentElement.getAttribute('data-theme') === 'dark';
   parts.forEach(function(p){
@@ -160,7 +164,7 @@ function drawWeather(dt){
     }
   });
   wctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  var ins = document.querySelector('#map .inset'); if(ins){ var ir = ins.getBoundingClientRect(); wctx.clearRect(ir.left - br.left - 4, ir.top - br.top - 4, ir.width + 8, ir.height + 8); } /* rien sur le cadre Outre-mer */
+  var br = WX_BR, ins = document.querySelector('#map .inset'); if(ins && br){ if(WX_F % 6 === 0 || !WX_IR) WX_IR = ins.getBoundingClientRect(); var ir = WX_IR; wctx.clearRect(ir.left - br.left - 4, ir.top - br.top - 4, ir.width + 8, ir.height + 8); } /* rien sur le cadre Outre-mer */
 }
 
 /* ---------- Décor statique mis en cache : rendu une fois en image ---------- */
