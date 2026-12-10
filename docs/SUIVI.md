@@ -312,3 +312,10 @@
 - `ios/Boussole2027.swiftpm` : appli SwiftUI (Swift Playgrounds sur iPad, ou Xcode) qui embarque le jeu (`web/`, rempli par `scripts/build_ios.py`), servi par l'adresse interne `jeu://local/` (hors ligne, sauvegarde conservée, liens externes dans Safari, portrait). Icône 1024. Le site publie `app-ios.zip` (étape ajoutée dans pages.yml).
 - Rangement : scripts de contenu déjà appliqués dans `scripts/historique/` (ne pas relancer), source du dossier candidats dans `docs/sources/`, images de travail supprimées, `docs/ARCHITECTURE.md`.
 - Prochaine grosse étape proposée : redessiner la carte avec PixiJS (moteur de jeu web) pour la netteté et la fluidité ; l'appli iOS n'aura rien à changer.
+
+## 10/12/2026 (nuit) : vérification de l'actualité (`scripts/historique/actu_10dec2026.js`, ne pas relancer)
+- Vérifié : budget (compromis députés-sénateurs échoué le 9/12, 49.3 attendu en nouvelle lecture, 49.3 aussi sur le budget de la Sécu avec motion de censure le 11/12, loi spéciale possible avant le 17-19/12) → n27_loi_speciale mis à jour. Les 191 médicaments « déremboursés » le 2/12 sont surtout des boîtes déjà retirées du marché : pas de situation (ce serait trompeur).
+- Nouvelles situations : n27_carburant_ormuz (S9 : blocage d'Ormuz depuis fin février, gazole record 2,41 €/L, stocks stratégiques libérés, taxes ≈ 42 %) ; n27_sans_domicile (S22 : Insee 10/12, 343 000 sans domicile, 39 200 sans abri, 110 000 mineurs).
+- Programmes : 4 propositions ajoutées (vote à 16 ans, prêts directs de la Banque de France à l'État, moratoire sur l'interdiction de louer les passoires, service public de l'autonomie), classées dans tests/check_data.js (familles internes).
+- Neutralité : aucune étiquette de source avec un nom ; une source peu fiable retirée (rsa_suspendu_condamnes).
+- À suivre : dette T3 (18/12), issue du 49.3 et des motions de censure, manifestation du 19/12 (mouvement contre la vie chère), Livret A au 1/2.

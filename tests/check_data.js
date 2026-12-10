@@ -378,6 +378,8 @@ if (V27) {
   FAMILLES.ecologiste.push('vols_courts_train');
   /* propositions budget ajoutées le 6/12/2026 */
   FAMILLES.gauche.push('pfu_bareme'); FAMILLES.droite.push('regle_desendettement'); FAMILLES.centre.push('loi_integrale_vss');
+  /* propositions des programmes ajoutées le 10/12/2026 (classement interne, jamais affiché) */
+  FAMILLES.gauche.push('service_public_autonomie'); FAMILLES.droite.push('moratoire_passoires'); FAMILLES.centre.push('vote_16_ans'); FAMILLES.souverainiste.push('banque_france_pret_etat');
 
 }
 const classes = Object.values(FAMILLES).flat();
