@@ -323,5 +323,5 @@
 ## 10/12 (fin) — règles des applis, fiabilité, ralentissements
 - Textes légaux (guide.js) : âge (majorité numérique à 15 ans), pubs personnalisées seulement avec accord (CMP + ATT Apple), nouvelle page « Fiabilité ». Mentions légales encore « à compléter avant publication » (LCEN : éditeur/hébergeur).
 - Petites mentions de fiabilité : au dos de chaque carte, et au recto une situation sur trois.
-- Lenteurs : vagues 190 → 70, filtres saturate retirés (carte et dessins), météo qui ne relit plus la carte à chaque image. Repos 5 s : 2,9 s de blocages → 0,5 s (CPU ×4). À faire : zoom encore lourd (232 images + 916 ellipses), démarrage lourd (cuisson du décor).
+- Lenteurs : vagues animées par calque (4 calques × ~48 vagues, fondu + glissement, plus de stroke-dashoffset) — 190 vagues conservées ; neige de Noël 55 flocons dessinés en un seul tracé ; filtres saturate retirés (carte et dessins), météo qui ne relit plus la carte à chaque image. Repos 5 s : 2,9 s de blocages → 0,5 s (CPU ×4). À faire : zoom encore lourd (232 images + 916 ellipses), démarrage lourd (cuisson du décor).
 - Pubs : AdMob (Google Mobile Ads, paquet Swift) + UMP (accord RGPD) + ATT, bannière autour du WKWebView ; bloquer les catégories politiques (règlement UE 2024/900).

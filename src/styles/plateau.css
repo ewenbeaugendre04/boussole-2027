@@ -6,9 +6,11 @@
 #pinl{pointer-events:none}
 #pinl .pin{pointer-events:auto}
 .waves{fill:none;stroke:var(--wave);stroke-width:.45;stroke-linecap:round;opacity:0;will-change:opacity,transform}
-#wavesA,#wavesB{opacity:1}
-.wv{stroke:#fff;stroke-width:.3;stroke-dasharray:10;stroke-dashoffset:10;opacity:0;transform-box:fill-box;animation:vaguelette 7s ease-in-out infinite}
-@keyframes vaguelette{0%{stroke-dashoffset:10;opacity:0;transform:translate(0,0)}25%{stroke-dashoffset:0;opacity:.95}65%{opacity:.85}100%{stroke-dashoffset:-10;opacity:0;transform:translate(40%,25%)}}
+/* les vagues ne bougent pas une à une : chaque calque entier apparaît, glisse un peu vers la côte et s'efface (animation légère pour le téléphone) */
+#wavesA,#wavesB,#wavesC,#wavesD{animation:vagueCalque 8s ease-in-out infinite}
+#wavesB{animation-delay:-2s}#wavesC{animation-delay:-4s}#wavesD{animation-delay:-6s}
+@keyframes vagueCalque{0%{opacity:0;transform:translate(0,0)}30%{opacity:.95}65%{opacity:.8}100%{opacity:0;transform:translate(.35%,.25%)}}
+.wv{stroke:#fff;stroke-width:.3}
 .is-night .wv{stroke:var(--foam)}
 @keyframes wavA{0%,100%{opacity:0;transform:translate3d(0,0,0)}50%{opacity:.8;transform:translate3d(5px,0,0)}}
 #foamsvg{opacity:1}
@@ -20,7 +22,7 @@
 .r2{animation-delay:-3.25s}
 @keyframes ressac{0%{transform:scale(1.004);opacity:0}15%{opacity:.85}100%{transform:scale(1.05);opacity:0}}
 .is-night .ecume,.is-night .ressac{stroke:var(--foam)}
-@media (prefers-reduced-motion:reduce){.wv,.ressac,.ecume{animation:none}.wv{opacity:.6;stroke-dashoffset:0}.ressac{opacity:0}}
+@media (prefers-reduced-motion:reduce){#wavesA,#wavesB,#wavesC,#wavesD,.ressac,.ecume{animation:none}#wavesA,#wavesB,#wavesC,#wavesD{opacity:.6}.ressac{opacity:0}}
 @keyframes foamO{0%,100%{opacity:.75}50%{opacity:.25}}
 .mv{position:absolute;left:0;top:0;will-change:transform;display:block}
 .mv svg{width:100%;height:100%;display:block;overflow:visible}

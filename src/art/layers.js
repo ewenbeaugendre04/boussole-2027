@@ -126,7 +126,7 @@ function sizeWx(){ var r = board.getBoundingClientRect(), dpr = Math.min(2, wind
 function setWeather(w){
   wxKind = w || 'soleil'; board.setAttribute('data-weather', wxKind); parts = []; if($('frTop')) bakeDecor();
   var W = $('world').offsetWidth || board.getBoundingClientRect().width, H = $('world').offsetHeight || board.getBoundingClientRect().height; /* particules dans le repère de la carte : elles suivent la caméra */
-  var n = { pluie:90, neige:70, vent:16, canicule:8, soleil:0 }[wxKind] || 0; if(XMAS && (wxKind === 'soleil' || wxKind === 'canicule')) n = 38; /* Noël : il neige doucement par beau temps */
+  var n = { pluie:90, neige:70, vent:16, canicule:8, soleil:0 }[wxKind] || 0; if(XMAS && (wxKind === 'soleil' || wxKind === 'canicule')) n = 55; /* Noël : il neige doucement par beau temps */
   if(reduceMotion) n = Math.round(n / 3);
   for(var i = 0; i < n; i++) parts.push({ x:Math.random() * W, y:Math.random() * H, v:.6 + Math.random() * .8, s:Math.random() });
   wctx.clearRect(0, 0, W, H);
@@ -145,6 +145,8 @@ function drawWeather(dt){
   var o = WX_M;
   wctx.setTransform(dpr * o.a, dpr * o.b, dpr * o.c, dpr * o.d, dpr * o.e, dpr * o.f); /* repère de la carte (suit la caméra) */
   var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+  var flocons = wxKind === 'neige' || (XMAS && (wxKind === 'soleil' || wxKind === 'canicule'));
+  if(flocons){ wctx.fillStyle = 'rgba(255,255,255,.9)'; wctx.beginPath(); } /* tous les flocons en un seul dessin : beaucoup moins coûteux */
   parts.forEach(function(p){
     if(wxKind === 'pluie'){
       p.y += 520 * p.v * dt; p.x -= 90 * p.v * dt; if(p.y > H){ p.y = -10; p.x = Math.random() * W * 1.2; }
@@ -152,7 +154,7 @@ function drawWeather(dt){
       wctx.beginPath(); wctx.moveTo(p.x, p.y); wctx.lineTo(p.x + 3.4, p.y - 13 * p.v); wctx.stroke();
     } else if(wxKind === 'neige' || (XMAS && (wxKind === 'soleil' || wxKind === 'canicule'))){
       p.y += 34 * p.v * dt; p.x += Math.sin((p.y + p.s * 100) / 30) * 12 * dt; if(p.y > H){ p.y = -6; p.x = Math.random() * W; }
-      wctx.fillStyle = 'rgba(255,255,255,.9)'; wctx.beginPath(); wctx.arc(p.x, p.y, 1.4 + p.s * 1.8, 0, 6.3); wctx.fill();
+      var rr = 1.4 + p.s * 1.8; wctx.moveTo(p.x + rr, p.y); wctx.arc(p.x, p.y, rr, 0, 6.3);
     } else if(wxKind === 'vent'){
       p.x += 260 * p.v * dt; if(p.x > W + 80){ p.x = -120; p.y = Math.random() * H; }
       wctx.strokeStyle = dark ? 'rgba(220,214,240,.35)' : 'rgba(255,255,255,.75)'; wctx.lineWidth = 1.6; wctx.lineCap = 'round';
@@ -163,6 +165,7 @@ function drawWeather(dt){
       wctx.beginPath(); for(var k = 0; k <= 50; k += 5){ var yy = p.y + Math.sin((k + p.y) / 6) * 2.2; if(k === 0) wctx.moveTo(p.x + k, yy); else wctx.lineTo(p.x + k, yy); } wctx.stroke();
     }
   });
+  if(flocons) wctx.fill();
   wctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   var br = WX_BR, ins = document.querySelector('#map .inset'); if(ins && br){ if(WX_F % 6 === 0 || !WX_IR) WX_IR = ins.getBoundingClientRect(); var ir = WX_IR; wctx.clearRect(ir.left - br.left - 4, ir.top - br.top - 4, ir.width + 8, ir.height + 8); } /* rien sur le cadre Outre-mer */
 }
@@ -228,7 +231,7 @@ function fitView(){
   VBK = K; VBW = w; VBH = h;
   VBX = 49.5 - (WM + r.width / 2) / K; VBY = 47 - (WM + fr.t + uh / 2) / K;
   var vb = F(VBX) + ' ' + F(VBY) + ' ' + F(w) + ' ' + F(h);
-  ['map', 'wavesA', 'wavesB', 'foamsvg', 'labelsvg'].forEach(function(id){ $(id).setAttribute('viewBox', vb); });
+  ['map', 'wavesA', 'wavesB', 'wavesC', 'wavesD', 'foamsvg', 'labelsvg'].forEach(function(id){ $(id).setAttribute('viewBox', vb); });
   world.style.width = WW + 'px'; world.style.height = WH + 'px';
   if(typeof RUN === 'undefined' || !RUN || !RUN.busy) camSet(1, -WM, -WM, 0);
 }
