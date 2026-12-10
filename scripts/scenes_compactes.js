@@ -17,7 +17,7 @@ function compact(list){
   list.forEach(f => {
     if(f === c) return;
     const lim = f.obj === 'etiquette' ? RL : R, d = Math.hypot(f.x - c.x, f.y - c.y);
-    if(d <= lim) return;
+    if(d <= lim || d > 18) return; /* au-delà de 18 : c'est un autre lieu voulu (ex. Bruxelles puis Paris), on n'y touche pas */
     const k = lim / d, nx = +(c.x + (f.x - c.x) * k).toFixed(1), ny = +(c.y + (f.y - c.y) * k).toFixed(1);
     const to = f.to ? { x: +(f.to.x + nx - f.x).toFixed(1), y: +(f.to.y + ny - f.y).toFixed(1) } : null;
     const pts = [[nx, ny]].concat(to ? [[to.x, to.y]] : []);

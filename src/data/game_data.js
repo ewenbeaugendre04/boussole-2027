@@ -606,12 +606,12 @@ const GAME = {
         },
         {
          "obj": "euro_flux",
-         "x": 52.6,
-         "y": 35,
+         "x": 52,
+         "y": 50,
          "anim": "flow",
          "to": {
-          "x": 53.6,
-          "y": 11
+          "x": 53,
+          "y": 26
          }
         }
        ],
@@ -650,12 +650,12 @@ const GAME = {
         },
         {
          "obj": "euro_flux",
-         "x": 52.6,
-         "y": 35,
+         "x": 52,
+         "y": 50,
          "anim": "flow",
          "to": {
-          "x": 53.6,
-          "y": 11
+          "x": 53,
+          "y": 26
          }
         }
        ],
@@ -732,8 +732,8 @@ const GAME = {
       },
       {
        "obj": "manifestants",
-       "x": 48.4,
-       "y": 48.3,
+       "x": 65,
+       "y": 55,
        "anim": "appear",
        "delay": 0.3
       },
@@ -754,8 +754,8 @@ const GAME = {
       },
       {
        "obj": "bulle",
-       "x": 45.6,
-       "y": 38,
+       "x": 52,
+       "y": 30,
        "anim": "appear",
        "label": "On ne peut plus faire le plein",
        "delay": 1.2
@@ -837,8 +837,8 @@ const GAME = {
         },
         {
          "obj": "manifestants",
-         "x": 53.5,
-         "y": 51,
+         "x": 65,
+         "y": 55,
          "anim": "fade"
         }
        ],
@@ -919,8 +919,8 @@ const GAME = {
         },
         {
          "obj": "voiture",
-         "x": 49.4,
-         "y": 33.6,
+         "x": 45,
+         "y": 48,
          "anim": "shake",
          "count": 3
         }
@@ -1265,24 +1265,24 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 51.2,
-       "y": 19.9,
+       "x": 40,
+       "y": 33,
        "anim": "move",
        "to": {
-        "x": 64.2,
-        "y": 11.9
+        "x": 53,
+        "y": 25
        },
        "label": "Viande importée",
        "delay": 0.6
       },
       {
        "obj": "tracteur",
-       "x": 51.8,
-       "y": 20.4,
+       "x": 45,
+       "y": 30,
        "anim": "move",
        "to": {
-        "x": 58.8,
-        "y": 14.4
+        "x": 52,
+        "y": 24
        },
        "count": 6,
        "delay": 0.9
@@ -1329,12 +1329,12 @@ const GAME = {
         },
         {
          "obj": "tracteur",
-         "x": 58.3,
-         "y": 13.7,
+         "x": 52,
+         "y": 24,
          "anim": "move",
          "to": {
-          "x": 52.3,
-          "y": 19.7
+          "x": 46,
+          "y": 30
          },
          "count": 3
         }
@@ -1407,14 +1407,14 @@ const GAME = {
         },
         {
          "obj": "troupeau",
-         "x": 49.2,
-         "y": 32.5,
+         "x": 40,
+         "y": 60,
          "anim": "appear"
         },
         {
          "obj": "ferme",
-         "x": 49.7,
-         "y": 32.7,
+         "x": 42,
+         "y": 62,
          "anim": "pulse"
         }
        ],
@@ -1455,8 +1455,8 @@ const GAME = {
         },
         {
          "obj": "pieces",
-         "x": 35.8,
-         "y": 43.1,
+         "x": 52,
+         "y": 24,
          "anim": "rise"
         }
        ],
@@ -3169,14 +3169,14 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 44.8,
-         "y": 91.1,
+         "x": 53.5,
+         "y": 83.5,
          "anim": "appear"
         },
         {
          "obj": "incendie",
-         "x": 45.3,
-         "y": 91.7,
+         "x": 53,
+         "y": 86,
          "anim": "fade"
         }
        ],
@@ -3550,8 +3550,8 @@ const GAME = {
       },
       {
        "obj": "etiquette",
-       "x": 52.6,
-       "y": 28.6,
+       "x": 68.2,
+       "y": 59.3,
        "anim": "appear",
        "label": "12 h de trajet",
        "delay": 1.1
@@ -3667,8 +3667,8 @@ const GAME = {
         },
         {
          "obj": "loupe",
-         "x": 55.8,
-         "y": 31.9,
+         "x": 70,
+         "y": 60,
          "anim": "pulse"
         }
        ],
@@ -3696,8 +3696,8 @@ const GAME = {
         },
         {
          "obj": "pieces",
-         "x": 56.3,
-         "y": 32.2,
+         "x": 70,
+         "y": 60,
          "anim": "rise"
         }
        ],
@@ -3963,8 +3963,8 @@ const GAME = {
       },
       {
        "obj": "centrale_nucleaire",
-       "x": 55.1,
-       "y": 8.3,
+       "x": 43,
+       "y": 13,
        "anim": "appear",
        "delay": 0.3
       },
@@ -4382,8 +4382,8 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 71.6,
-         "y": 6.6,
+         "x": 96,
+         "y": 14,
          "anim": "appear"
         }
        ]
@@ -4451,8 +4451,8 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 71.6,
-         "y": 6.6,
+         "x": 96,
+         "y": 14,
          "anim": "appear"
         }
        ],
@@ -5582,8 +5582,8 @@ const GAME = {
       },
       {
        "obj": "commerce",
-       "x": 44.4,
-       "y": 31.7,
+       "x": 30,
+       "y": 42,
        "anim": "close",
        "count": 3,
        "delay": 0.3
@@ -5610,8 +5610,8 @@ const GAME = {
       },
       {
        "obj": "personnage",
-       "x": 53.9,
-       "y": 35.1,
+       "x": 58.8,
+       "y": 54.5,
        "anim": "fade",
        "count": 3,
        "delay": 1.3
@@ -5651,8 +5651,8 @@ const GAME = {
         },
         {
          "obj": "commerce",
-         "x": 45,
-         "y": 29.7,
+         "x": 30,
+         "y": 42,
          "anim": "pulse",
          "count": 3
         },
@@ -5693,14 +5693,14 @@ const GAME = {
         },
         {
          "obj": "commerce",
-         "x": 54.2,
-         "y": 32.7,
+         "x": 60,
+         "y": 55,
          "anim": "pulse"
         },
         {
          "obj": "commerce",
-         "x": 45,
-         "y": 29.7,
+         "x": 30,
+         "y": 42,
          "anim": "close"
         }
        ],
@@ -5737,15 +5737,15 @@ const GAME = {
         },
         {
          "obj": "etiquette",
-         "x": 47,
-         "y": 27.4,
+         "x": 30,
+         "y": 39,
          "anim": "appear",
          "label": "Prêt garanti"
         },
         {
          "obj": "commerce",
-         "x": 45,
-         "y": 29.7,
+         "x": 30,
+         "y": 42,
          "anim": "appear"
         }
        ],
@@ -5782,8 +5782,8 @@ const GAME = {
         },
         {
          "obj": "commerce",
-         "x": 44.7,
-         "y": 31.3,
+         "x": 30,
+         "y": 42,
          "anim": "appear"
         }
        ]
@@ -5815,8 +5815,8 @@ const GAME = {
         },
         {
          "obj": "commerce",
-         "x": 45,
-         "y": 29.7,
+         "x": 30,
+         "y": 42,
          "anim": "pulse",
          "count": 3
         },
@@ -7612,8 +7612,8 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 88.5,
-         "y": 21,
+         "x": 63,
+         "y": 4,
          "anim": "shake"
         }
        ]
@@ -7768,12 +7768,12 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 56.7,
-       "y": 46.3,
+       "x": 64.6,
+       "y": 55.4,
        "anim": "move",
        "to": {
-        "x": 61.1,
-        "y": 47.9
+        "x": 69,
+        "y": 57
        },
        "delay": 0.7
       },
@@ -7809,8 +7809,8 @@ const GAME = {
         },
         {
          "obj": "ecole",
-         "x": 43.4,
-         "y": 35.3,
+         "x": 31,
+         "y": 64,
          "anim": "pulse"
         }
        ]
@@ -7868,8 +7868,8 @@ const GAME = {
         },
         {
          "obj": "soignants",
-         "x": 58.4,
-         "y": 46.4,
+         "x": 66,
+         "y": 54,
          "anim": "appear"
         }
        ]
@@ -8978,12 +8978,12 @@ const GAME = {
         },
         {
          "obj": "euro_flux",
-         "x": 65.7,
-         "y": 18.4,
+         "x": 52,
+         "y": 24,
          "anim": "flow",
          "to": {
-          "x": 87.7,
-          "y": 12.4
+          "x": 74,
+          "y": 18
          }
         }
        ],
@@ -10500,8 +10500,8 @@ const GAME = {
       },
       {
        "obj": "bulle",
-       "x": 43.7,
-       "y": 70.7,
+       "x": 40,
+       "y": 85,
        "anim": "appear",
        "label": "Afrique",
        "delay": 0.5
@@ -10805,19 +10805,19 @@ const GAME = {
       },
       {
        "obj": "tgv",
-       "x": 65.4,
-       "y": 11.7,
+       "x": 70,
+       "y": 28,
        "anim": "move",
        "to": {
-        "x": 75.4,
-        "y": 18.7
+        "x": 80,
+        "y": 35
        },
        "delay": 0.6
       },
       {
        "obj": "usine",
-       "x": 67.4,
-       "y": 10.9,
+       "x": 82,
+       "y": 37,
        "anim": "appear",
        "delay": 0.8
       },
@@ -10884,12 +10884,12 @@ const GAME = {
         },
         {
          "obj": "tgv",
-         "x": 65.4,
-         "y": 11.7,
+         "x": 70,
+         "y": 28,
          "anim": "move",
          "to": {
-          "x": 75.4,
-          "y": 18.7
+          "x": 80,
+          "y": 35
          }
         }
        ]
@@ -11011,8 +11011,8 @@ const GAME = {
         },
         {
          "obj": "usine",
-         "x": 67.7,
-         "y": 13.7,
+         "x": 82,
+         "y": 37,
          "anim": "appear"
         }
        ]
@@ -11239,15 +11239,15 @@ const GAME = {
         },
         {
          "obj": "maison",
-         "x": 43,
-         "y": 49.1,
+         "x": 25.8,
+         "y": 47.3,
          "anim": "grow",
          "count": 3
         },
         {
          "obj": "chantier_grue",
-         "x": 43.2,
-         "y": 48.3,
+         "x": 27.5,
+         "y": 45.3,
          "anim": "appear"
         }
        ],
@@ -11506,15 +11506,15 @@ const GAME = {
       },
       {
        "obj": "ecole",
-       "x": 46.5,
-       "y": 37.2,
+       "x": 40,
+       "y": 46,
        "anim": "appear",
        "delay": 0.3
       },
       {
        "obj": "ecole",
-       "x": 55.6,
-       "y": 38.1,
+       "x": 64,
+       "y": 56,
        "anim": "appear",
        "delay": 0.6
       },
@@ -11552,8 +11552,8 @@ const GAME = {
         },
         {
          "obj": "ecole",
-         "x": 46.6,
-         "y": 37.2,
+         "x": 40,
+         "y": 46,
          "anim": "grow"
         }
        ]
@@ -11580,8 +11580,8 @@ const GAME = {
         },
         {
          "obj": "ecole",
-         "x": 55.8,
-         "y": 38.2,
+         "x": 64,
+         "y": 56,
          "anim": "pulse"
         }
        ]
@@ -11611,8 +11611,8 @@ const GAME = {
         },
         {
          "obj": "ecole",
-         "x": 55.8,
-         "y": 38.2,
+         "x": 64,
+         "y": 56,
          "anim": "grow"
         }
        ]
@@ -17678,8 +17678,8 @@ const GAME = {
       },
       {
        "obj": "colis",
-       "x": 59.8,
-       "y": 57.6,
+       "x": 64.8,
+       "y": 65.5,
        "anim": "appear",
        "delay": 0.4
       },
@@ -17991,8 +17991,8 @@ const GAME = {
       },
       {
        "obj": "bulle",
-       "x": 58.8,
-       "y": 12,
+       "x": 52,
+       "y": 25,
        "anim": "appear",
        "label": "Cessez-le-feu",
        "delay": 0.5
@@ -18576,36 +18576,36 @@ const GAME = {
       },
       {
        "obj": "centrale_nucleaire",
-       "x": 83.1,
-       "y": 51.5,
+       "x": 68.5,
+       "y": 53.9,
        "anim": "pulse",
        "delay": 0.4
       },
       {
        "obj": "centrale_nucleaire",
-       "x": 83.7,
-       "y": 53.5,
+       "x": 40,
+       "y": 72,
        "anim": "pulse",
        "delay": 0.6
       },
       {
        "obj": "centrale_nucleaire",
-       "x": 86,
-       "y": 43.3,
+       "x": 56,
+       "y": 10,
        "anim": "pulse",
        "delay": 0.8
       },
       {
        "obj": "manifestants",
-       "x": 84.3,
-       "y": 45.3,
+       "x": 52,
+       "y": 25.8,
        "anim": "appear",
        "delay": 1.1
       },
       {
        "obj": "loupe",
-       "x": 83,
-       "y": 50.7,
+       "x": 66,
+       "y": 52,
        "anim": "appear",
        "delay": 1.4
       }
@@ -18679,12 +18679,12 @@ const GAME = {
         },
         {
          "obj": "euro_flux",
-         "x": 69,
-         "y": 25.1,
+         "x": 52,
+         "y": 24,
          "anim": "flow",
          "to": {
-          "x": 95,
-          "y": 27.1
+          "x": 78,
+          "y": 26
          }
         },
         {
@@ -18723,15 +18723,15 @@ const GAME = {
         },
         {
          "obj": "panneaux_solaires",
-         "x": 33.5,
-         "y": 48.3,
+         "x": 45,
+         "y": 75,
          "anim": "grow",
          "count": 2
         },
         {
          "obj": "centrale_nucleaire",
-         "x": 35.9,
-         "y": 33.2,
+         "x": 56,
+         "y": 10,
          "anim": "fade"
         }
        ],
@@ -19032,12 +19032,12 @@ const GAME = {
         },
         {
          "obj": "pieces",
-         "x": 51.5,
-         "y": 40,
+         "x": 52,
+         "y": 50,
          "anim": "flow",
          "to": {
-          "x": 50.5,
-          "y": 21
+          "x": 51,
+          "y": 31
          }
         }
        ],
@@ -20995,15 +20995,15 @@ const GAME = {
       },
       {
        "obj": "parlement",
-       "x": 56.8,
-       "y": 45.7,
+       "x": 52,
+       "y": 24,
        "anim": "pulse",
        "delay": 0.3
       },
       {
        "obj": "manifestants",
-       "x": 57.3,
-       "y": 45.6,
+       "x": 54,
+       "y": 26,
        "anim": "appear",
        "delay": 0.6
       }
@@ -23340,8 +23340,8 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 66.7,
-         "y": 13.6,
+         "x": 63,
+         "y": 4,
          "anim": "pulse"
         }
        ],
@@ -26295,16 +26295,16 @@ const GAME = {
       },
       {
        "obj": "bulle",
-       "x": 58.9,
-       "y": 11.8,
+       "x": 50.8,
+       "y": 29.5,
        "anim": "appear",
        "label": "Groenland",
        "delay": 0.4
       },
       {
        "obj": "conteneurs",
-       "x": 55,
-       "y": 8.5,
+       "x": 37,
+       "y": 20,
        "anim": "shake",
        "delay": 0.7
       }
@@ -26475,16 +26475,16 @@ const GAME = {
       },
       {
        "obj": "maison",
-       "x": 60.7,
-       "y": 33.2,
+       "x": 52,
+       "y": 45,
        "anim": "appear",
        "count": 4,
        "delay": 1
       },
       {
        "obj": "etiquette",
-       "x": 61.7,
-       "y": 30.1,
+       "x": 50.8,
+       "y": 40.5,
        "anim": "blink",
        "label": "Facture × 2 ?",
        "delay": 1.3
@@ -26571,15 +26571,15 @@ const GAME = {
         },
         {
          "obj": "maison",
-         "x": 50.4,
-         "y": 32.9,
+         "x": 48,
+         "y": 46,
          "anim": "pulse",
          "count": 2
         },
         {
          "obj": "etiquette",
-         "x": 50.8,
-         "y": 29.9,
+         "x": 48,
+         "y": 43,
          "anim": "appear",
          "label": "Chèque énergie"
         }
@@ -26618,8 +26618,8 @@ const GAME = {
         },
         {
          "obj": "centrale_gaz",
-         "x": 60.7,
-         "y": 21.9,
+         "x": 97,
+         "y": 13,
          "anim": "fade"
         }
        ],
@@ -26699,8 +26699,8 @@ const GAME = {
         },
         {
          "obj": "centrale_nucleaire",
-         "x": 81.5,
-         "y": 26.3,
+         "x": 70,
+         "y": 54,
          "anim": "pulse"
         }
        ],
@@ -29140,15 +29140,15 @@ const GAME = {
       },
       {
        "obj": "eleves",
-       "x": 53.1,
-       "y": 32.4,
+       "x": 66,
+       "y": 54,
        "anim": "appear",
        "delay": 0.4
       },
       {
        "obj": "ecole",
-       "x": 44.8,
-       "y": 32.9,
+       "x": 31,
+       "y": 64,
        "anim": "pulse",
        "delay": 0.7
       },
@@ -29245,8 +29245,8 @@ const GAME = {
         },
         {
          "obj": "eleves",
-         "x": 56.2,
-         "y": 35,
+         "x": 66,
+         "y": 54,
          "anim": "pulse"
         }
        ]
@@ -29519,8 +29519,8 @@ const GAME = {
         },
         {
          "obj": "mairie",
-         "x": 53.1,
-         "y": 34.5,
+         "x": 58,
+         "y": 48,
          "anim": "close"
         }
        ]
@@ -29659,8 +29659,8 @@ const GAME = {
       },
       {
        "obj": "drapeau_ue",
-       "x": 54.7,
-       "y": 26.4,
+       "x": 61.8,
+       "y": 3.5,
        "anim": "blink",
        "delay": 0.7
       }
