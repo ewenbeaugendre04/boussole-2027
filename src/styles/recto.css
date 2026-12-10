@@ -69,3 +69,7 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .cu-pm i::before{position:absolute;left:2px;font-weight:900}
 .cu-pm i.p::before{content:"+";color:#1F7A4F}.cu-pm i.m::before{content:"−";color:#B23A2E}
 .choice[aria-expanded=true] .cu-pm{display:none}
+/* Variante à essayer : police de livre pour la lecture des situations (?police=serif) */
+html[data-font=serif] .ctext,html[data-font=serif] .frise p,html[data-font=serif] .vs-ctx p,html[data-font=serif] .cu-box p,html[data-font=serif] .su-card p{font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:400;font-size:17.5px;line-height:1.6}
+html[data-font=serif] .vs-t,html[data-font=serif] .ctitle{font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:700}
+html[data-font=serif] .ctext strong,html[data-font=serif] .frise strong,html[data-font=serif] .vs-ctx strong,html[data-font=serif] .cu-box strong{font-weight:700}
