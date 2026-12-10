@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Clés à ajouter à l'Info.plist de l'appli dans Xcode (onglet Info de la cible). Voir PUBS.md. -->
+<plist version="1.0">
+<dict>
+	<!-- Identifiant de l'APPLI AdMob (avec ~). Ci-dessous : identifiant de test Google, à remplacer avant publication. -->
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~1458002511</string>
+	<!-- Texte de la fenêtre de suivi d'Apple (ATT). -->
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Votre accord permet d'afficher des publicités plus adaptées. Le jeu reste entièrement jouable si vous refusez.</string>
+	<!-- Réseaux publicitaires autorisés à mesurer les installations sans vous suivre.
+	     Copier la liste complète et à jour depuis la page « Update your Info.plist » de Google AdMob. -->
+	<key>SKAdNetworkItems</key>
+	<array>
+		<dict><key>SKAdNetworkIdentifier</key><string>cstr6suwn9.skadnetwork</string></dict>
+	</array>
+</dict>
+</plist>

@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
 // Appli iPhone / iPad de « 2027 : jeu politique ».
-// À ouvrir avec Swift Playgrounds (iPad ou Mac) ou Xcode. Le dossier « web » est rempli par : python3 scripts/build_ios.py
+// À ouvrir avec Swift Playgrounds (iPad ou Mac) ou Xcode. Publicités : voir Pubs/PUBS.md (Xcode sur Mac). Le dossier « web » est rempli par : python3 scripts/build_ios.py
 import PackageDescription
 import AppleProductTypes
 
@@ -24,7 +24,7 @@ let package = Package(
         .executableTarget(
             name: "AppModule",
             path: ".",
-            exclude: ["LISEZMOI.md"],
+            exclude: ["LISEZMOI.md", "Pubs/PUBS.md", "Pubs/Info-pubs.plist"],
             resources: [.copy("web"), .process("Assets.xcassets")]
         )
     ]

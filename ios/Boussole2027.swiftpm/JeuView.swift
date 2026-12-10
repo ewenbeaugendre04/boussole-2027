@@ -13,6 +13,9 @@ struct JeuView: UIViewRepresentable {
         config.allowsInlineMediaPlayback = true
         config.mediaTypesRequiringUserActionForPlayback = []
         config.websiteDataStore = .default()          // sauvegarde persistante entre deux lancements
+        // Signale au jeu qu'il tourne dans l'appli (affiche « Mes choix publicitaires » dans le menu si les pubs sont actives)
+        let drapeau = "window.BOUSSOLE_APP = { pubs: \(ReglagesPubs.actives && PubsDisponibles.sdk) };"
+        config.userContentController.addUserScript(WKUserScript(source: drapeau, injectionTime: .atDocumentStart, forMainFrameOnly: true))
 
         let web = WKWebView(frame: .zero, configuration: config)
         web.navigationDelegate = context.coordinator
@@ -33,6 +36,11 @@ struct JeuView: UIViewRepresentable {
     final class Liens: NSObject, WKNavigationDelegate {
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+            if let url = action.request.url, url.scheme == FichiersDuJeu.schema, url.host == "action" {
+                if url.path == "/choix-pub" { Task { @MainActor in Consentement.shared.modifierChoix() } }
+                decisionHandler(.cancel)
+                return
+            }
             if let url = action.request.url, let s = url.scheme, s == "http" || s == "https" || s == "mailto" {
                 UIApplication.shared.open(url)
                 decisionHandler(.cancel)

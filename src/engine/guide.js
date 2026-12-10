@@ -88,7 +88,9 @@ function openLegal(k, after){
     var ref = document.getElementById('mCand') || document.getElementById('mBudget'); if(!ref) return;
     var box = document.createElement('div'); box.className = 'm-legal';
     box.innerHTML = '<button class="btn wide pressable" id="mGuide">Revoir le guide</button>' +
-      '<p class="m-links"><a href="#" data-lg="cgu">Conditions</a> · <a href="#" data-lg="conf">Confidentialité</a> · <a href="#" data-lg="fiab">Fiabilité</a> · <a href="#" data-lg="pub">Publicité</a> · <a href="#" data-lg="mentions">À propos</a></p>';
+      '<p class="m-links"><a href="#" data-lg="cgu">Conditions</a> · <a href="#" data-lg="conf">Confidentialité</a> · <a href="#" data-lg="fiab">Fiabilité</a> · <a href="#" data-lg="pub">Publicité</a> · <a href="#" data-lg="mentions">À propos</a>' +
+      /* dans l'appli iPhone avec pubs : changer ses choix à tout moment (RGPD) */
+      (window.BOUSSOLE_APP && window.BOUSSOLE_APP.pubs ? ' · <a href="jeu://action/choix-pub">Mes choix publicitaires</a>' : '') + '</p>';
     ref.parentNode.insertBefore(box, ref.nextSibling);
     box.querySelector('#mGuide').onclick = function(){ closeCard(true); openGuide(); };
     box.addEventListener('click', function(e){ var a = e.target.closest('[data-lg]'); if(a){ e.preventDefault(); closeCard(true); openLegal(a.getAttribute('data-lg')); } });
