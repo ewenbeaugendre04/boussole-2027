@@ -304,4 +304,4 @@
 - Normal et Culture vraiment différents : Culture ajoute au recto le chiffre complet, un encadré « Pour comprendre » (texte expert, pour les niveaux Découverte et Curieux) et les + / − de chaque réponse visibles sans toucher ; au verso « Et ensuite » et ce que chaque réponse a donné en vrai (Normal : frise, chiffres, sources). L'aperçu de l'écran de départ le montre.
 
 
-- Polices de lecture à comparer (police de l'appli inchangée) : `?police=a` = titres Bricolage Grotesque + textes Figtree ; `?police=b` = textes Lexend ; `?police=normal` pour revenir (`boussole27_police`). Les chiffres en gras ne se coupent plus en fin de ligne.
+- Polices des situations (choix d'Ewen) : titres Bricolage Grotesque (800), textes Lexend (350, interligne 1,6, chiffres en gras 650) ; le reste de l'appli reste en Nunito. Fichiers dans `assets/fonts`. Chiffres en gras insécables.
