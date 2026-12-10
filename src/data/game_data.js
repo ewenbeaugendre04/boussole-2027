@@ -43642,60 +43642,60 @@ const GAME = {
   {
    "q": "À combien s'élève la dette publique de la France (fin du 2e trimestre 2026) ?",
    "a": [
-    "Environ 2 900 Md€",
-    "Environ 3 300 Md€",
     "Environ 3 600 Md€",
-    "Environ 4 100 Md€"
+    "Environ 4 100 Md€",
+    "Environ 5 900 Md€",
+    "Environ 8 600 Md€"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "3 595,5 milliards d'euros, soit 119 % de la richesse produite en un an (Insee).",
    "ev": "n27_effort_43"
   },
   {
    "q": "Combien l'État devrait-il payer d'intérêts sur sa dette en 2027 ?",
    "a": [
-    "Environ 52 Md€",
     "Environ 67 Md€",
     "Environ 91 Md€",
-    "Environ 118 Md€"
+    "Environ 118 Md€",
+    "Environ 170 Md€"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 91 milliards, contre 79 l'année précédente.",
    "ev": "n27_charge_dette"
   },
   {
    "q": "Quel déficit public le projet de budget 2027 vise-t-il ?",
    "a": [
+    "3,6 % du PIB",
     "4,1 % du PIB",
     "4,6 % du PIB",
-    "5 % du PIB",
-    "5,9 % du PIB"
+    "5 % du PIB"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "5 % de la richesse produite, contre 5,4 % attendus pour 2026.",
    "ev": "n27_effort_43"
   },
   {
    "q": "Quel est le taux du Livret A depuis le 1er août 2026 ?",
    "a": [
+    "0,6 %",
+    "0,8 %",
     "1,2 %",
-    "1,7 %",
-    "2,4 %",
-    "3 %"
+    "1,7 %"
    ],
-   "ok": 1,
+   "ok": 3,
    "ex": "1,7 %. Avec l'inflation récente, la formule pourrait le faire monter au prochain changement.",
    "ev": "n27_livret_taux"
   },
   {
    "q": "Quel est le plafond actuel du Livret A ?",
    "a": [
-    "15 300 €",
-    "19 125 €",
     "22 950 €",
-    "34 950 €"
+    "34 950 €",
+    "51 000 €",
+    "74 000 €"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "22 950 €. Relever ce plafond fait débat.",
    "ev": "n27_livret_plafond"
   },
@@ -43714,72 +43714,72 @@ const GAME = {
   {
    "q": "Combien d'agents publics sont payés selon le « point d'indice » ?",
    "a": [
-    "3,2 millions",
     "4,4 millions",
     "5,7 millions",
-    "7,1 millions"
+    "7,1 millions",
+    "10 millions"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 5,7 millions. Augmenter le point de 1 % coûte environ 2,4 milliards.",
    "ev": "n27_point_indice"
   },
   {
    "q": "Combien d'élèves en moins sont attendus à la prochaine rentrée ?",
    "a": [
-    "Environ 60 000",
     "Environ 110 000",
     "Environ 180 000",
-    "Environ 260 000"
+    "Environ 260 000",
+    "Environ 390 000"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 180 000, à cause de la baisse des naissances.",
    "ev": "n27_ecole_postes"
   },
   {
    "q": "Combien coûteraient les six premiers réacteurs nucléaires EPR2 (euros constants) ?",
    "a": [
+    "25 Md€",
+    "36 Md€",
     "51,7 Md€",
-    "72,8 Md€",
-    "89,5 Md€",
-    "118 Md€"
+    "72,8 Md€"
    ],
-   "ok": 1,
+   "ok": 3,
    "ex": "72,8 milliards, soit environ 100 milliards en euros courants.",
    "ev": "v44_huit_epr"
   },
   {
    "q": "Combien de réacteurs EPR2 le programme nucléaire compte-t-il désormais ?",
    "a": [
-    "8",
-    "10",
-    "12",
-    "14"
+    "14",
+    "20",
+    "29",
+    "42"
    ],
-   "ok": 3,
+   "ok": 0,
    "ex": "Six programmés et huit de plus annoncés, sur quatre sites.",
    "ev": "v44_huit_epr"
   },
   {
    "q": "Combien a coûté la construction du réacteur de Flamanville selon la Cour des comptes ?",
    "a": [
-    "Environ 12,4 Md€",
     "Environ 17,9 Md€",
     "Environ 23,7 Md€",
-    "Environ 31,2 Md€"
+    "Environ 31,2 Md€",
+    "Environ 45 Md€"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 23,7 milliards, bien plus que prévu au départ.",
    "ev": "v28_epr_flamanville"
   },
   {
    "q": "Combien de personnes sont mortes de la canicule de 2003 (décès en excès) ?",
    "a": [
-    "Environ 4 600",
-    "Environ 9 200",
     "Environ 14 800",
-    "Environ 21 300"
+    "Environ 21 300",
+    "Environ 32 000",
+    "Environ 47 000"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "Environ 14 800 décès en excès. En 2019, grâce au plan canicule, c'était environ dix fois moins.",
    "ev": "v22_canicule_2003"
   },
@@ -43810,60 +43810,60 @@ const GAME = {
   {
    "q": "Quelle part des paiements par carte en zone euro passe par Visa et Mastercard ?",
    "a": [
-    "Environ 41 %",
     "Environ 55 %",
     "Environ 69 %",
-    "Environ 84 %"
+    "Environ 84 %",
+    "Environ 95 %"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "69 % selon la Banque de France : d'où l'idée d'un paiement européen.",
    "ev": "v31_cartes"
   },
   {
    "q": "Quelle taxe s'applique aux gains sur les cryptomonnaies ?",
    "a": [
-    "25 %",
     "30 %",
     "31,4 %",
-    "36 %"
+    "36 %",
+    "52 %"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "31,4 %, avec une vente sans impôt jusqu'à 305 € par an.",
    "ev": "n27_crypto"
   },
   {
    "q": "Combien coûte chaque année l'abattement de 10 % sur les pensions des retraités ?",
    "a": [
+    "Environ 1,4 Md€",
     "Environ 2,1 Md€",
     "Environ 3,8 Md€",
-    "Environ 5,6 Md€",
-    "Environ 8,3 Md€"
+    "Environ 5,6 Md€"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 5,6 milliards par an.",
    "ev": "n27_abattement"
   },
   {
    "q": "Combien ont coûté les boucliers sur l'électricité et le gaz (coût net, deux ans) ?",
    "a": [
+    "Environ 6,7 Md€",
     "Environ 9,7 Md€",
     "Environ 14,6 Md€",
-    "Environ 20,4 Md€",
-    "Environ 31 Md€"
+    "Environ 20,4 Md€"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 20,4 milliards nets.",
    "ev": "v22_bouclier"
   },
   {
    "q": "Quel déficit public la crise du Covid a-t-elle provoqué en un an ?",
    "a": [
-    "Environ 120 Md€",
-    "Environ 180 Md€",
     "Environ 250 Md€",
-    "Environ 340 Md€"
+    "Environ 340 Md€",
+    "Environ 490 Md€",
+    "Environ 710 Md€"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "Environ 250 milliards d'euros.",
    "ev": "v22_covid"
   },
@@ -43894,12 +43894,12 @@ const GAME = {
   {
    "q": "Combien de candidats se sont inscrits lors de la première session de Parcoursup ?",
    "a": [
+    "Environ 330 000",
     "Environ 480 000",
     "Environ 640 000",
-    "Environ 810 000",
-    "Environ 1,1 million"
+    "Environ 810 000"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 810 000 candidats.",
    "ev": "v27_parcoursup"
   },
@@ -43930,48 +43930,48 @@ const GAME = {
   {
    "q": "Combien d'avions de chasse la France vise-t-elle (armée de l'air et marine) ?",
    "a": [
-    "137",
     "185",
     "225",
-    "290"
+    "290",
+    "420"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "225 avions de chasse.",
    "ev": "v41_rafale"
   },
   {
    "q": "Combien de pays reconnaissent l'État de Palestine à l'ONU ?",
    "a": [
-    "Environ 100",
-    "Environ 125",
     "Environ 150",
-    "Environ 175"
+    "Environ 175",
+    "Environ 200",
+    "Environ 250"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "Environ 150 des 193 États membres.",
    "ev": "v35_palestine"
   },
   {
    "q": "Combien de voyageurs ont été touchés par les sabotages des lignes à grande vitesse ?",
    "a": [
-    "Environ 300 000",
     "Environ 550 000",
     "Environ 800 000",
-    "Environ 1,4 million"
+    "Environ 1,4 million",
+    "Environ 2 millions"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 800 000 voyageurs.",
    "ev": "v28_sabotage_tgv"
   },
   {
    "q": "Combien d'agents publics sont au niveau du Smic ?",
    "a": [
+    "Environ 100 000",
     "Environ 150 000",
     "Environ 250 000",
-    "Environ 400 000",
-    "Environ 700 000"
+    "Environ 400 000"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 400 000 agents.",
    "ev": "n27_point_indice"
   },
@@ -44016,22 +44016,22 @@ const GAME = {
    "a": [
     "Environ 35 %",
     "Environ 60 %",
-    "Environ 85 %",
-    "Environ 97 %"
+    "Environ 72 %",
+    "Environ 85 %"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "85 % pour au moins un PFAS, ces « polluants éternels ».",
    "ev": "v25_pfas"
   },
   {
    "q": "Combien l'État prévoit-il d'emprunter sur les marchés en 2027 ?",
    "a": [
-    "Environ 180 Md€",
     "Environ 260 Md€",
     "Environ 340 Md€",
-    "Environ 450 Md€"
+    "Environ 450 Md€",
+    "Environ 650 Md€"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 340 milliards d'euros d'emprunts prévus.",
    "ev": "n27_oat_italie"
   },
@@ -44062,48 +44062,48 @@ const GAME = {
   {
    "q": "Combien de personnes la fuite de données de France Travail a-t-elle pu toucher ?",
    "a": [
-    "Jusqu'à 4 millions",
     "Jusqu'à 12 millions",
     "Jusqu'à 25 millions",
-    "Jusqu'à 43 millions"
+    "Jusqu'à 43 millions",
+    "Jusqu'à 62 millions"
    ],
-   "ok": 3,
+   "ok": 2,
    "ex": "Jusqu'à 43 millions de personnes potentiellement concernées.",
    "ev": "v28_france_travail_cyber"
   },
   {
    "q": "Quel prix garanti est prévu pour l'électricité des six premiers EPR2 ?",
    "a": [
+    "Au plus 41 €/MWh",
     "Au plus 60 €/MWh",
     "Au plus 80 €/MWh",
-    "Au plus 100 €/MWh",
-    "Au plus 140 €/MWh"
+    "Au plus 100 €/MWh"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Un prix plafonné à 100 €/MWh sur 40 ans.",
    "ev": "v43_epr2_bruxelles"
   },
   {
    "q": "Combien d'Ukrainiens sont arrivés en France après l'invasion russe ?",
    "a": [
-    "Environ 40 000",
-    "Environ 75 000",
     "Environ 115 000",
-    "Environ 300 000"
+    "Environ 300 000",
+    "Environ 440 000",
+    "Environ 640 000"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "Environ 115 000 personnes, surtout des femmes et des enfants.",
    "ev": "v26_ukraine"
   },
   {
    "q": "Combien de signalements de ruptures de médicaments en un an ?",
    "a": [
-    "Environ 1 200",
     "Environ 2 900",
     "Environ 4 900",
-    "Environ 9 800"
+    "Environ 9 800",
+    "Environ 14 000"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "4 925 signalements, 30 % de plus que l'année précédente.",
    "ev": "v22_medicaments"
   },
@@ -44134,12 +44134,12 @@ const GAME = {
   {
    "q": "Combien de militaires compte l'opération Sentinelle en temps normal ?",
    "a": [
+    "Environ 550",
     "Environ 800",
     "Environ 3 000",
-    "Environ 10 000",
-    "Environ 25 000"
+    "Environ 10 000"
    ],
-   "ok": 1,
+   "ok": 2,
    "ex": "Environ 3 000 militaires en temps normal.",
    "ev": "v26_vigipirate"
   },
@@ -44158,12 +44158,12 @@ const GAME = {
   {
    "q": "À combien est valorisée l'entreprise française d'intelligence artificielle Mistral ?",
    "a": [
+    "Plus de 2 Md€",
     "Plus de 3 Md€",
     "Plus de 9 Md€",
-    "Plus de 21 Md€",
-    "Plus de 60 Md€"
+    "Plus de 21 Md€"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Plus de 21 milliards d'euros.",
    "ev": "v41_mistral"
   },
@@ -44182,36 +44182,36 @@ const GAME = {
   {
    "q": "Combien coûtent aujourd'hui les frais d'inscription en licence à l'université ?",
    "a": [
-    "78 €",
     "178 €",
     "378 €",
-    "900 €"
+    "900 €",
+    "1 300 €"
    ],
-   "ok": 1,
+   "ok": 0,
    "ex": "178 € par an ; une proposition parlait de 900 €.",
    "ev": "v32_universite"
   },
   {
    "q": "Combien de tonnes d'or la Banque de France détient-elle ?",
    "a": [
-    "Environ 600 t",
     "Environ 1 200 t",
     "Environ 2 400 t",
-    "Environ 8 100 t"
+    "Environ 8 100 t",
+    "Environ 12 000 t"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 2 400 tonnes.",
    "ev": "v41_or_bitcoin"
   },
   {
    "q": "Combien de morts la tempête Xynthia a-t-elle causés en France ?",
    "a": [
-    "12",
-    "29",
     "47",
-    "112"
+    "112",
+    "180",
+    "260"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "47 morts, dont 29 à La Faute-sur-Mer.",
    "ev": "v22_xynthia"
   },
@@ -44278,110 +44278,262 @@ const GAME = {
   {
    "q": "Combien d'ingénieurs sont partis à l'étranger après leurs études en dix ans ?",
    "a": [
+    "Environ 5 500",
     "Environ 8 000",
     "Environ 18 000",
-    "Environ 40 000",
-    "Environ 120 000"
+    "Environ 40 000"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 40 000 ingénieurs.",
    "ev": "v41_cerveaux"
   },
   {
    "q": "Combien de chats et de chiens abandonnés en plus en un an selon l'étude citée ?",
    "a": [
-    "+5 %",
-    "+11 %",
     "+20,8 %",
-    "+42 %"
+    "+42 %",
+    "+61 %",
+    "+88 %"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "+20,8 % en un an.",
    "ev": "v37_animaux"
   },
   {
    "q": "Quel est le budget de la Défense (hors pensions) ?",
    "a": [
-    "Environ 32 Md€",
     "Environ 44 Md€",
     "Environ 57 Md€",
-    "Environ 80 Md€"
+    "Environ 80 Md€",
+    "Environ 120 Md€"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "57,1 milliards d'euros hors pensions.",
    "ev": "v36_rearmement"
   },
   {
    "q": "Combien de traversées réussies de la Manche en petit bateau sur un an ?",
    "a": [
-    "Environ 9 000",
     "Environ 22 000",
     "Environ 41 000",
-    "Environ 90 000"
+    "Environ 90 000",
+    "Environ 160 000"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "41 472 traversées ; au moins 29 morts en mer.",
    "ev": "v29_manche"
   },
   {
    "q": "Combien d'IVG ont lieu chaque année en France ?",
    "a": [
+    "Environ 62 000",
     "Environ 90 000",
     "Environ 160 000",
-    "Environ 250 000",
-    "Environ 410 000"
+    "Environ 250 000"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 250 000 par an.",
    "ev": "v41_ivg"
   },
   {
    "q": "Quelle part des actifs travaille le dimanche ?",
    "a": [
-    "Environ 8 %",
-    "Environ 15 %",
     "Environ 23,5 %",
-    "Environ 38 %"
+    "Environ 38 %",
+    "Environ 55 %",
+    "Environ 80 %"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "23,5 % des actifs.",
    "ev": "v33_dimanche"
   },
   {
    "q": "Combien de refus d'obtempérer par jour en moyenne ?",
    "a": [
-    "Environ 12",
     "Environ 35",
     "Environ 77",
-    "Environ 190"
+    "Environ 190",
+    "Environ 280"
    ],
-   "ok": 2,
+   "ok": 1,
    "ex": "Environ 77 par jour, dont 22 % aggravés.",
    "ev": "v41_obtemperer"
   },
   {
    "q": "Combien la France exporte-t-elle de vin vers les États-Unis chaque année ?",
    "a": [
-    "Environ 0,6 Md€",
-    "Environ 1,3 Md€",
     "Environ 2,4 Md€",
-    "Environ 5 Md€"
+    "Environ 5 Md€",
+    "Environ 8 Md€",
+    "Environ 12 Md€"
    ],
-   "ok": 2,
+   "ok": 0,
    "ex": "Environ 2,4 milliards de vin et 1,5 milliard de spiritueux.",
    "ev": "v34_douanes"
   },
   {
    "q": "Combien de ménages ont été expulsés avec la force publique en un an ?",
    "a": [
+    "Environ 4 100",
     "Environ 6 000",
     "Environ 14 000",
-    "Environ 30 500",
-    "Environ 80 000"
+    "Environ 30 500"
    ],
-   "ok": 2,
+   "ok": 3,
    "ex": "Environ 30 500 ménages.",
    "ev": "v38_expulsions"
+  },
+  {
+   "id": "actu_chomage_t3",
+   "q": "Quel est le taux de chômage en France au 3e trimestre 2026 ?",
+   "a": [
+    "8,2 %",
+    "9,1 %",
+    "9,8 %",
+    "10,6 %"
+   ],
+   "ok": 0,
+   "ex": "8,2 % selon l'Insee, quasi stable sur le trimestre mais en hausse de 0,4 point sur un an."
+  },
+  {
+   "id": "actu_inflation_nov",
+   "q": "De combien les prix ont-ils augmenté sur un an en novembre 2026 (première estimation) ?",
+   "a": [
+    "+0,9 %",
+    "+1,6 %",
+    "+2,9 %",
+    "+4,4 %"
+   ],
+   "ok": 2,
+   "ex": "+2,9 % selon l'Insee, après +3,4 % en octobre ; les prix de l'énergie ont reculé sur le mois.",
+   "ev": "n27_recession"
+  },
+  {
+   "id": "actu_inflation_janv",
+   "q": "Début 2026, l'inflation était très basse. Elle a remonté jusqu'à quel niveau en octobre 2026 ?",
+   "a": [
+    "+1,2 %",
+    "+2,1 %",
+    "+2,6 %",
+    "+3,4 %"
+   ],
+   "ok": 3,
+   "ex": "+3,4 % en octobre 2026, contre seulement +0,3 % en janvier (Insee)."
+  },
+  {
+   "id": "actu_pib_t3",
+   "q": "Comment a évolué la richesse produite (PIB) au 3e trimestre 2026 ?",
+   "a": [
+    "−0,2 %",
+    "+0,3 %",
+    "+0,6 %",
+    "+1,1 %"
+   ],
+   "ok": 0,
+   "ex": "−0,2 % (chiffre révisé par l'Insee fin novembre) : deux reculs en trois trimestres.",
+   "ev": "n27_recession"
+  },
+  {
+   "id": "actu_bce",
+   "q": "À quel niveau la BCE a-t-elle remonté son taux de dépôt en septembre 2026 ?",
+   "a": [
+    "1,75 %",
+    "2 %",
+    "2,50 %",
+    "3,25 %"
+   ],
+   "ok": 2,
+   "ex": "2,50 %, inchangé lors de la réunion d'octobre ; prochaine décision le 17 décembre."
+  },
+  {
+   "id": "actu_livret_a",
+   "q": "Quel est le taux du Livret A depuis le 1er août 2026 ?",
+   "a": [
+    "1,7 %",
+    "2,4 %",
+    "3 %",
+    "3,5 %"
+   ],
+   "ok": 0,
+   "ex": "1,7 % ; prochaine révision le 1er février 2027.",
+   "ev": "n27_livret_taux"
+  },
+  {
+   "id": "actu_credit_immo",
+   "q": "Quel était le taux moyen des nouveaux crédits immobiliers en octobre 2026 ?",
+   "a": [
+    "2,40 %",
+    "2,95 %",
+    "3,49 %",
+    "4,30 %"
+   ],
+   "ok": 2,
+   "ex": "3,49 %, contre 3,16 % en décembre 2025 (Observatoire Crédit Logement/CSA)."
+  },
+  {
+   "id": "actu_gazole",
+   "q": "Quel record le prix moyen du gazole a-t-il atteint cet automne ?",
+   "a": [
+    "1,79 € le litre",
+    "1,98 € le litre",
+    "2,16 € le litre",
+    "2,41 € le litre"
+   ],
+   "ok": 3,
+   "ex": "2,41 € le litre, avec le blocage du détroit d'Ormuz ; les taxes pèsent environ 42 % du prix.",
+   "ev": "n27_carburant_ormuz"
+  },
+  {
+   "id": "actu_sdf",
+   "q": "Combien de personnes sans domicile l'Insee a-t-il comptées (publication de décembre 2026) ?",
+   "a": [
+    "Environ 120 000",
+    "Environ 210 000",
+    "Environ 343 000",
+    "Environ 600 000"
+   ],
+   "ok": 2,
+   "ex": "Environ 343 000, dont 39 200 dormant dans la rue et environ 110 000 mineurs (Insee).",
+   "ev": "n27_sans_domicile"
+  },
+  {
+   "id": "actu_sdf_mineurs",
+   "q": "Parmi les personnes sans domicile, combien sont des mineurs ?",
+   "a": [
+    "Environ 110 000",
+    "Environ 160 000",
+    "Environ 220 000",
+    "Environ 290 000"
+   ],
+   "ok": 0,
+   "ex": "Environ 110 000 mineurs sur 343 000 personnes sans domicile (Insee).",
+   "ev": "n27_sans_domicile"
+  },
+  {
+   "id": "actu_cafe_mairie",
+   "q": "Une enquête de presse a relevé une machine à café vendue 60 € en magasin. Combien une mairie l'a-t-elle payée ?",
+   "a": [
+    "75 €",
+    "95 €",
+    "120 €",
+    "160 €"
+   ],
+   "ok": 3,
+   "ex": "160 €, via une centrale d'achat publique ; celle-ci répond qu'en moyenne ses prix restent inférieurs à ceux du privé.",
+   "ev": "n27_achats_publics"
+  },
+  {
+   "id": "actu_commande_publique",
+   "q": "Combien pèsent chaque année les achats publics (État, collectivités, hôpitaux…) ?",
+   "a": [
+    "Environ 45 Md€",
+    "Environ 90 Md€",
+    "Environ 233 Md€",
+    "Environ 410 Md€"
+   ],
+   "ok": 2,
+   "ex": "Environ 233 Md€ en 2024 (Observatoire économique de la commande publique), dont 43 % pour les collectivités.",
+   "ev": "n27_achats_publics"
   }
  ],
  "updates": [

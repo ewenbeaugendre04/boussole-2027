@@ -20,13 +20,17 @@ function defiSet(key){ /* 5 questions différentes par jour, mêmes pour tout le
 function defiOptions(q, r){
   var lv = S ? num(S.level, 2) : 2, all = q.a.map(function(_, i){ return i; });
   if(lv >= 3 || q.a.length <= 3) return all;
-  var others = all.filter(function(i){ return i !== q.ok; });
-  if(lv <= 1){ /* facile : les deux réponses les plus éloignées, de part et d'autre si possible */
-    var lo = others.filter(function(i){ return i < q.ok; }), hi = others.filter(function(i){ return i > q.ok; });
-    var pick = lo.length && hi.length ? [lo[0], hi[hi.length - 1]] : (lo.length ? lo.slice(0, 2) : hi.slice(-2));
-    return [q.ok].concat(pick); }
-  var near = others.filter(function(i){ return Math.abs(i - q.ok) === 1; }), drop = near[Math.floor(r() * near.length)];
-  return [q.ok].concat(others.filter(function(i){ return i !== drop; }).slice(0, 2));
+  /* Les réponses chiffrées sont rangées dans l'ordre : on choisit au hasard combien de leurres sont en dessous
+     de la bonne réponse (0, 1 ou 2), pour qu'elle ne soit pas toujours la valeur du milieu. */
+  var lo = all.filter(function(i){ return i < q.ok; }), hi = all.filter(function(i){ return i > q.ok; });
+  var ts = [0, 1, 2].filter(function(t){ return lo.length >= t && hi.length >= 2 - t; });
+  var t = ts[Math.floor(r() * ts.length)];
+  function au(l, n, loin){ /* n leurres d'un côté : les plus éloignés (facile) ou au hasard (moyen) */
+    if(lv <= 1) return loin ? l.slice(0, n) : l.slice(l.length - n);
+    var c = l.slice(); for(var i = c.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), x = c[i]; c[i] = c[j]; c[j] = x; }
+    return c.slice(0, n);
+  }
+  return [q.ok].concat(au(lo, t, true), au(hi, 2 - t, false));
 }
 function defiQ(key, qi){
   var q = DAILY[qi], r = rng(hash(key + ':' + qi)), order = defiOptions(q, r);
