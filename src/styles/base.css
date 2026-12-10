@@ -457,7 +457,7 @@ body.prelaunch #ribbon,body.prelaunch #launch,body.prelaunch #quests,body.prelau
 #cloudO.open .cl-title{opacity:0;transform:translateY(-70%) scale(1.12);transition:opacity .6s ease,transform .8s ease}
 #cloudO .cl-compass svg{width:84px;height:84px;filter:drop-shadow(0 4px 0 #17566b)}
 #cloudO.app:not(.open) .cl,#cloudO.app:not(.open) .sky,#cloudO.app:not(.open) .cl-title{transition:none}
-#cloudO.app .cl-compass svg{animation:none;filter:none}#cloudO.app .cl-title b{text-shadow:none}
+#cloudO.app .cl-compass svg{animation:none;filter:none}#cloudO.app .cl-title b,#cloudO.app .cl-title em{display:none}#cloudO.app .cl-compass svg{width:130px;height:130px}
 #cloudO.in .cl-compass svg{animation:compassSpin 1.5s cubic-bezier(.3,.1,.2,1) .6s both}
 @keyframes compassSpin{from{transform:rotate(-200deg)}60%{transform:rotate(14deg)}to{transform:rotate(0)}}
 #cloudO .cl-title b{font-size:76px;line-height:1;font-weight:800;letter-spacing:-.035em;color:#fff;-webkit-text-stroke:7px #17566b;paint-order:stroke fill;text-shadow:0 6px 0 #17566b;margin-top:6px}

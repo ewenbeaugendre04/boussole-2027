@@ -100,7 +100,7 @@ function cloudReveal(under, after){
 function showNews(after){ if(after) after(); }
 
 
-/* Appli iPhone : l'écran de lancement natif se termine en fondu sur ces nuages déjà fermés (même titre),
+/* Appli iPhone : l'écran de lancement natif se termine en fondu sur ces nuages déjà fermés (même boussole, sans texte),
    puis l'appli appelle boussoleOuvrir() et les nuages s'écartent, comme à l'entrée en partie. */
 (function(){
   if(!window.BOUSSOLE_APP) return;

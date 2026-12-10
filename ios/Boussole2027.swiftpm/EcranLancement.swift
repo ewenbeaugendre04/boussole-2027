@@ -5,8 +5,8 @@ import CoreText
 /// Fond blanc, police du jeu (Nunito), même style que le titre de la transition « nuages » :
 /// lettres blanches cerclées de bleu canard (sans ombre).
 /// 1. Quatre mots clés « tombent » l'un après l'autre (zoom, flou, onde, secousse, retour haptique).
-/// 2. La boussole (l'aiguille se cale au nord), « 2027 » et « Boussole France ».
-/// 3. Fondu vers le jeu, qui attend derrière avec les nuages fermés et le même titre ;
+/// 2. Seulement le logo : la boussole, dont l'aiguille se cale au nord.
+/// 3. Fondu vers le jeu, qui attend derrière avec les nuages fermés et la même boussole ;
 ///    les nuages s'écartent (Pont.ouvrirNuages) : même transition qu'à l'entrée en partie.
 struct EcranLancement: View {
     var fini: () -> Void
@@ -46,17 +46,11 @@ struct EcranLancement: View {
                     .transition(.opacity)
             }
 
-            if finale {   // même mise en page que le titre des nuages dans le jeu
-                VStack(spacing: 6) {
-                    Boussole(aiguille: reduire ? 0 : aiguille)
-                        .frame(width: 92, height: 92)
-                    TitreJeu(texte: "2027", taille: 76, contour: 7)
-                    Text("Boussole France")
-                        .font(Polices.nunito(27, noir: false))
-                        .foregroundStyle(Self.canard)
-                }
-                .scaleEffect(reduire ? 1 : (visible ? 1 : 0.8))
-                .opacity(visible ? 1 : 0)
+            if finale {   // seulement le logo : la boussole, à la même place que dans les nuages du jeu
+                Boussole(aiguille: reduire ? 0 : aiguille)
+                    .frame(width: 130, height: 130)
+                    .scaleEffect(reduire ? 1 : (visible ? 1 : 0.6))
+                    .opacity(visible ? 1 : 0)
             }
         }
         .offset(x: secousse)
