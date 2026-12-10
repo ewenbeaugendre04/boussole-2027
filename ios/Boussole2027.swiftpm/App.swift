@@ -21,7 +21,7 @@ struct JeuApp: App {
                 }
                 if lancement {
                     EcranLancement {
-                        withAnimation(.easeOut(duration: 0.45)) { lancement = false }
+                        withAnimation(.easeInOut(duration: 0.7)) { lancement = false }   // fondu vers le jeu
                         consentement.demarrer()   // question d'âge et accords pubs seulement après l'écran de lancement
                     }
                     .transition(.opacity)
