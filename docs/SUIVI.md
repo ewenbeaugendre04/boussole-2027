@@ -305,3 +305,4 @@
 
 
 - Polices des situations (choix d'Ewen) : titres Bricolage Grotesque (800), textes Lexend (350, interligne 1,6, chiffres en gras 650) ; le reste de l'appli reste en Nunito. Fichiers dans `assets/fonts`. Chiffres en gras insécables.
+- Netteté (10/12) : `art/nettete.js` — quand la caméra est arrêtée en zoom, la carte vectorielle (#map) et les petits dessins visibles (calque #sprz, images pleine résolution, triés par profondeur) remplacent l'image cuite du décor, floue au zoom ; retour à l'image cuite en vue d'ensemble. Grain du sol supprimé. 19 dessins les plus petits refaits en double résolution (`SIZE=2048 python3 scripts/sprites.py …`, l'ambulance retouchée à la main n'est pas refaite). Parties automatiques Flash, Normal, Culture (2 semaines) : aucune erreur.
