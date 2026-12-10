@@ -4,8 +4,8 @@ import CoreText
 /// Écran de lancement (environ 4 s) pendant que le jeu se charge en arrière-plan.
 /// Fond blanc, police du jeu (Nunito), même style que le titre de la transition « nuages » :
 /// lettres blanches cerclées de bleu canard (sans ombre).
-/// 1. Quatre mots clés « tombent » l'un après l'autre (zoom, flou, onde, secousse, retour haptique).
-/// 2. Seulement le logo : la boussole, dont l'aiguille se cale au nord.
+/// 1. Quatre mots clés « tombent » l'un après l'autre, chacun à sa place, et restent (onde, secousse, retour haptique).
+/// 2. Le logo (la boussole) arrive au milieu, l'aiguille se cale au nord ; puis tout s'efface.
 /// 3. Fondu vers le jeu, qui attend derrière avec les nuages fermés et la même boussole ;
 ///    les nuages s'écartent (Pont.ouvrirNuages) : même transition qu'à l'entrée en partie.
 struct EcranLancement: View {
@@ -13,11 +13,13 @@ struct EcranLancement: View {
 
     static let mots = ["Vraies situations", "Vos décisions", "Sans parti pris", "Chiffres sourcés"]
     static let canard = Color(red: 0.09, green: 0.34, blue: 0.42)   // #17566b, contour du titre dans le jeu
-    private let parMot = 0.66
+    /// Place de chaque mot (fractions de l'écran) et légère inclinaison ; le logo arrive au milieu.
+    static let places: [(x: CGFloat, y: CGFloat, angle: Double)] = [(0.42, 0.19, -4), (0.58, 0.34, 3), (0.42, 0.66, 3), (0.58, 0.81, -3)]
+    private let parMot = 0.6
 
-    @State private var index = -1
-    @State private var visible = false
-    @State private var onde = false
+    @State private var montres = [false, false, false, false]   // mots arrivés (ils restent jusqu'au logo)
+    @State private var onde = -1                                  // mot qui vient de tomber (onde de choc)
+    @State private var visible = false                            // logo
     @State private var secousse: CGFloat = 0
     @State private var finale = false
     @State private var aiguille = -200.0
@@ -29,24 +31,27 @@ struct EcranLancement: View {
         ZStack {
             Color.white.ignoresSafeArea()
 
-            Circle()   // onde de choc à l'impact
-                .stroke(Self.canard.opacity(0.35), lineWidth: 3)
-                .frame(width: 220, height: 220)
-                .scaleEffect(onde ? 2.4 : 0.3)
-                .opacity(onde ? 0 : (index >= 0 && !reduire ? 0.9 : 0))
-
-            if !finale && index >= 0 && index < Self.mots.count {
-                TitreJeu(texte: Self.mots[index], taille: 54, contour: 6)
-                    .minimumScaleFactor(0.4)
-                    .padding(.horizontal, 22)
-                    .scaleEffect(reduire ? 1 : (visible ? 1 : 2.1))
-                    .blur(radius: reduire ? 0 : (visible ? 0 : 16))
-                    .opacity(visible ? 1 : 0)
-                    .id(index)
-                    .transition(.opacity)
+            GeometryReader { g in
+                ForEach(Self.mots.indices, id: \.self) { i in
+                    let p = Self.places[i]
+                    ZStack {
+                        Circle()   // onde de choc à l'impact
+                            .stroke(Self.canard.opacity(0.3), lineWidth: 3)
+                            .frame(width: 180, height: 180)
+                            .scaleEffect(onde >= i ? 2.2 : 0.3)
+                            .opacity(reduire || !montres[i] || onde >= i ? 0 : 0.9)   // apparaît avec le mot, s'étend et s'efface à l'impact
+                            .animation(.easeOut(duration: 0.5), value: onde)
+                        TitreJeu(texte: Self.mots[i], taille: 30, contour: 5)
+                            .fixedSize()
+                            .scaleEffect(reduire ? 1 : (montres[i] ? 1 : 2.2))
+                            .opacity(montres[i] ? 1 : 0)
+                    }
+                    .rotationEffect(.degrees(p.angle))
+                    .position(x: g.size.width * p.x, y: g.size.height * p.y)
+                }
             }
 
-            if finale {   // seulement le logo : la boussole, à la même place que dans les nuages du jeu
+            if finale {   // le logo au milieu, à la même place que dans les nuages du jeu
                 Boussole(aiguille: reduire ? 0 : aiguille)
                     .frame(width: 130, height: 130)
                     .scaleEffect(reduire ? 1 : (visible ? 1 : 0.6))
@@ -65,19 +70,13 @@ struct EcranLancement: View {
         func pause(_ s: Double) async { try? await Task.sleep(nanoseconds: UInt64(max(0, s) * 1e9)) }
         await pause(0.2)
         for i in Self.mots.indices {
-            visible = false
-            onde = false
-            index = i
-            withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) { visible = true }
-            await pause(0.12)
+            withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) { montres[i] = true }
+            await pause(0.12)                     // l'impact
+            onde = i
             choc.impactOccurred(intensity: 0.8)
-            withAnimation(.easeOut(duration: 0.5)) { onde = true }
             if !reduire { await secouer() }
-            await pause(parMot * 0.8 - 0.12 - (reduire ? 0 : 0.12))
-            withAnimation(.easeIn(duration: parMot * 0.2)) { visible = false }
-            await pause(parMot * 0.2)
+            await pause(parMot - 0.12 - (reduire ? 0 : 0.12))
         }
-        visible = false
         finale = true
         withAnimation(.interpolatingSpring(stiffness: 120, damping: 11)) { visible = true }
         withAnimation(.interpolatingSpring(stiffness: 45, damping: 6)) { aiguille = 0 }
