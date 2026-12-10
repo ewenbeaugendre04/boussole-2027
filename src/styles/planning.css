@@ -77,3 +77,28 @@ body.await-week:not(.touring) #mainBtn::before{content:"Quand vous êtes prêt";
 #hud .tour-zoom{transform-origin:50% 0}
 .pin.tour-pin{animation:tourPin 1.6s ease-in-out infinite;transform-origin:50% 100%}
 @keyframes tourPin{50%{transform:translateY(-2px) scale(1.05)}}
+/* découverte : textes plus grands, mots clés en gras */
+body.touring #pic .g-bulle{padding:14px 16px}
+body.touring #pic .g-bulle b{font-size:20px}
+body.touring #pic .g-bulle p{font-size:16.5px;line-height:1.42;color:var(--ink)}
+body.touring #pic .g-bulle strong{font-weight:900;color:var(--ink)}
+body.touring #pic .btn{font-size:16px;padding:9px 16px}
+/* les jauges vraiment mises en avant : elles se remplissent et brillent l'une après l'autre */
+body.tour-jauges #gauges .gauge{animation:jaugeHi 1.6s ease-in-out infinite;box-shadow:0 0 0 3px var(--roof)}
+body.tour-jauges #gauges .gauge:nth-child(2){animation-delay:.18s}body.tour-jauges #gauges .gauge:nth-child(3){animation-delay:.36s}
+body.tour-jauges #gauges .gauge:nth-child(4){animation-delay:.54s}body.tour-jauges #gauges .gauge:nth-child(5){animation-delay:.72s}body.tour-jauges #gauges .gauge:nth-child(6){animation-delay:.9s}
+body.tour-jauges #gauges .fi{animation:jaugeFill 1.6s ease-in-out infinite;transform-origin:0 50%}
+@keyframes jaugeHi{0%,100%{transform:scale(1)}40%{transform:scale(1.04)}}
+@keyframes jaugeFill{0%,100%{transform:scaleX(1)}45%{transform:scaleX(1.35)}70%{transform:scaleX(.8)}}
+@media (prefers-reduced-motion:reduce){body.tour-jauges #gauges .gauge,body.tour-jauges #gauges .fi{animation:none}}
+body.pre-week #ribbon,body.pre-week #quests,body.pre-week #launch{opacity:0;pointer-events:none;transition:opacity .3s}
+/* Cap accompagne la première situation */
+#coach{position:fixed;left:10px;right:10px;bottom:calc(150px + env(safe-area-inset-bottom));z-index:19;display:flex;align-items:flex-end;gap:6px;pointer-events:none;animation:coachIn .35s cubic-bezier(.3,1.4,.5,1) both}
+#coach .coach-cap{width:74px;height:auto;flex:none}
+#coach p{margin:0;background:var(--paper);border:2.5px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 14px;font-size:16px;line-height:1.42;color:var(--ink);box-shadow:0 6px 18px rgba(10,40,50,.18)}
+#coach strong,.coach-in strong{font-weight:900}
+#coach.out{opacity:0;transform:translateY(8px);transition:.2s}
+.coach-in{display:flex;gap:8px;align-items:center;margin:4px 0 10px;padding:10px 12px;border-radius:14px;background:color-mix(in srgb,var(--roof) 14%,var(--paper));border:2px solid color-mix(in srgb,var(--roof) 45%,transparent)}
+.coach-in .coach-cap{width:44px;height:auto;flex:none}
+.coach-in p{margin:0;font-size:15px;line-height:1.4;color:var(--ink)}
+@keyframes coachIn{from{opacity:0;transform:translateY(12px)}}

@@ -19,6 +19,11 @@ function startDayView(intro, entry){
   restoreStays(); camHome(0);
   renderPins(pop);
   if(!d) return;
+  /* toute première ouverture : on présente d'abord l'appli (pas d'annonce de semaine), la semaine 1 s'annonce quand le joueur la lance */
+  if(entry === 'new' && S.dayIdx === 0 && !S.tourDone && typeof boardTour === 'function'){
+    S.introShown = 0; S.dt0 = false; save(); renderDock(); renderLaunch(); document.body.classList.add('pre-week');
+    boardTour(function(){ document.body.classList.remove('pre-week'); awaitWeek(); }); return;
+  }
   showDayTitle(fresh.ids.length, function(){ S.introShown = S.dayIdx;
     /* une bulle de Cap ou une annonce attend le joueur : on revient au plateau ; sinon un clic lance directement la première situation */
     var tip = (d.unlock && !S.unlockSeen[S.dayIdx]) || (typeof PIC_TIPS !== 'undefined' && PIC_TIPS[S.dayIdx + 1] && (S.pics || []).indexOf(S.dayIdx + 1) < 0);
@@ -143,11 +148,13 @@ $('mainBtn').addEventListener('click', function(){ document.body.classList.remov
   snd('tap');
   if(S.finished || !today()){ showEnd(); return; }
   if(RUN.busy){ if(RUN.ev && !layer.classList.contains('on') && !$('result').classList.contains('on')) openEvent(RUN.ev); return; }
-  if(nextInQueue()) playNext(); else if(isMonthEnd()) showRecap(); else nudgeReforms(advanceDay);
+  if(nextInQueue()) playFirst(); else if(isMonthEnd()) showRecap(); else nudgeReforms(advanceDay);
 });
+/* semaine 1 d'une nouvelle partie : l'annonce de la semaine vient au moment où le joueur la lance */
+function playFirst(){ if(S.dayIdx === 0 && S.dt0 === false){ S.dt0 = true; save(); showDayTitle(0, function(){ playNext(); }); } else playNext(); }
 $('deckBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); $('deckBtn').classList.remove('hint'); openDeck(); } });
 $('ann').addEventListener('click', function(){ clearTimeout(ANN_T); hideAnn(); });
-$('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playNext(); });
+$('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playFirst(); });
 function awaitWeek(){ document.body.classList.add('await-week'); renderDock(); }
 $('orientBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openOrientation(); } });
 $('menuBtn').addEventListener('click', function(){ snd('tap'); openMenu(); });

@@ -261,7 +261,7 @@ function buildSprites(){
   loadSprData();
   l.innerHTML = sprItems().map(function(it){
     var w = it.w * VBK, h = it.h * VBK, q = U2P(it.x, it.y);
-    return '<img src="' + SPR_DIR + it.id + '.webp" alt="" decoding="async" loading="lazy" style="left:' + F(q[0] - w / 2) + 'px;top:' + F(q[1] - h * .86) + 'px;width:' + F(w) + 'px;height:' + F(h) + 'px' + (it.f ? ';transform:scaleX(-1)' : '') + '">';
+    return '<img src="' + sprUrl(it.id) + '" alt="" decoding="async" loading="lazy" style="left:' + F(q[0] - w / 2) + 'px;top:' + F(q[1] - h * .86) + 'px;width:' + F(w) + 'px;height:' + F(h) + 'px' + (it.f ? ';transform:scaleX(-1)' : '') + '">';
   }).join('');
 }
 /* Animation sur la terre : de petits vols d'oiseaux traversent la carte de temps en temps (trajectoire droite, battement d'ailes). */

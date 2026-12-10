@@ -11,10 +11,12 @@ function tourPin(){
 function boardTour(done){
   var demo = [], ring = null, raf = 0, target = null, i = 0;
   var steps = [
-    { pin:true, t:'Les pastilles', p:'Chaque pastille est une situation réelle. Touchez-la, puis choisissez.' },
-    { demo:true, t:'Une carte qui change', p:'Vos choix restent sur la carte : aider les agriculteurs fait pousser des champs.' },
-    { hl:'#hud', zoom:1, t:'Budget et jauges', p:'Chaque choix coûte ou rapporte, et fait bouger ces six jauges.' },
-    { hl:'#mainBtn', zoom:1.04, t:'À vous !', p:'Touchez « Lancer la semaine ». La flamme en haut, c\'est le défi du jour.' }
+    { t:'Bienvenue au gouvernement', p:'Pendant un an, jusqu\'à l\'élection de 2027, vous décidez face à de **vraies situations**. Petit tour du plateau en 30 secondes.' },
+    { pin:true, t:'Les pastilles', p:'Chaque pastille est une **situation réelle** : une tempête, un hôpital, le budget… Vous y répondrez une par une.' },
+    { demo:true, t:'Une carte qui vous ressemble', p:'Vos choix restent sur la carte : aider les agriculteurs fait **pousser des champs**.' },
+    { hl:'#plate', zoom:1.06, t:'Le budget de l\'État', p:'Chaque choix **coûte ou rapporte** : le déficit et la dette bougent ici.' },
+    { hl:'#gauges', zoom:1.02, gauges:true, t:'Les six jauges', p:'**Pouvoir d\'achat, emploi, climat, cohésion, souveraineté, services publics.** Elles montent ou baissent après chaque décision : à vous de trouver votre équilibre.' },
+    { hl:'#mainBtn', zoom:1.04, t:'À vous !', p:'Touchez **« Lancer la semaine 1 »** : je vous accompagne sur la première situation.' }
   ];
   document.body.classList.add('touring');
   ring = document.createElement('div'); ring.id = 'tourRing'; ring.setAttribute('aria-hidden', 'true'); document.body.appendChild(ring);
@@ -36,12 +38,12 @@ function boardTour(done){
   }
   function end(){
     unmark(); cancelAnimationFrame(raf); var rg = ring; setTimeout(function(){ rg.remove(); }, 300);
-    document.body.classList.remove('touring'); S.tourDone = true; save(); camHome(900);
+    document.body.classList.remove('touring', 'tour-jauges'); S.tourDone = true; save(); camHome(900);
     setTimeout(done, 400);
   }
   function show(s, last){
     var btns = last ? [{ l:'Compris', brass:true, go:end }] : [{ l:'Passer', go:end }, { l:'Suivant', brass:true, go:function(){ i++; step(); } }];
-    if(!capSay(s.t, s.p, btns, [1, 2, 0, 3][i])){ i++; step(); }
+    if(!capSay(s.t, s.p, btns, [1, 1, 2, 0, 0, 3][i])){ i++; step(); }
   }
   function step(){
     unmark();
@@ -63,7 +65,8 @@ function boardTour(done){
       }, 1000);
     } else {
       camHome(900);
-      var el = document.querySelector(s.hl);
+      var el = s.hl && document.querySelector(s.hl);
+      document.body.classList.toggle('tour-jauges', !!s.gauges);
       if(el){ el.style.setProperty('--tz', s.zoom || 1); el.classList.add('tour-zoom'); target = el; }
     }
     setTimeout(function(){ show(s, last); }, wait);

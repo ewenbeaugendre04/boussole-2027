@@ -67,7 +67,15 @@ function regionLabel(id){ return (REG[id] && REG[id].label) || ''; }
 function depthOf(){ return !S ? 1 : (S.depth != null ? +S.depth : (S.fast ? 0 : 1)); }
 function isFast(){ return depthOf() === 0; }
 /* mode rapide : une seule phrase courte, sans perdre l'information de base */
-function shortText(t){ t = String(t || ''); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t; var m2 = m && s.length < 100 && t.slice(s.length).match(/^\s*[^.!?]+[.!?]/); if(m2 && !/\?\s*$/.test(m2[0]) && s.length + m2[0].length <= 200) s += m2[0]; if(s.length > 200) s = s.slice(0, 197).replace(/\s+\S*$/, '') + '…'; return s; } /* une phrase, ou deux si la première est courte (sinon on perd le sens) */
+function shortText(t){ /* mode Flash : une phrase entière (deux si la première est courte), jamais coupée au milieu par « … » */
+  t = String(t || '').trim(); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t;
+  var m2 = m && s.length < 100 && t.slice(s.length).match(/^\s*[^.!?]+[.!?]/); if(m2 && !/\?\s*$/.test(m2[0]) && s.length + m2[0].length <= 200) s += m2[0];
+  if(s.length > 170){ /* trop long : on s'arrête à la fin d'une idée (deux-points, point-virgule, puis virgule) */
+    var cut = -1, rx = [/\s[:;]\s/g, /,\s/g];
+    for(var k = 0; k < rx.length && cut < 0; k++){ var mm, last = -1; rx[k].lastIndex = 0; while((mm = rx[k].exec(s)) && mm.index <= 165){ if(mm.index >= 45) last = mm.index; } cut = last; }
+    if(cut > 0) s = s.slice(0, cut).replace(/[\s,;:]+$/, '') + '.';
+  }
+  return s; }
 function levelMode(){ var m = G.levels && (G.levels[S.level] || G.levels[String(S.level)]); return m || (S.level >= 3 ? 'expert' : 'simple'); }
 function evText(ev){ return levelMode() === 'expert' ? (ev.expert || ev.simple || ev.text || '') : (ev.simple || ev.expert || ev.text || ''); }
 function choiceLabel(ch){ if(ch && ch.parts) return ch.parts.map(choiceLabel).join(' + '); var m = levelMode(); return (m === 'expert' ? (ch.label_expert || ch.label) : (ch.label_simple || ch.label)) || ''; }

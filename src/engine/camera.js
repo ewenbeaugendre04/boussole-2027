@@ -34,7 +34,7 @@ function evCamera(o){
 function wait(ms){ return new Promise(function(res){ setTimeout(res, reduceMotion ? Math.min(ms, 200) : ms); }); }
 
 /* ---------- Caméra libre : seulement hors du déroulé guidé ---------- */
-function freeOK(){ return S && !S._preview && !RUN.busy && !layer.classList.contains('on') && !$('dayTitle').classList.contains('on') && !$('result').classList.contains('on') && !document.querySelector('.screen'); }
+function freeOK(){ return S && !document.body.classList.contains('touring') && !S._preview && !RUN.busy && !layer.classList.contains('on') && !$('dayTitle').classList.contains('on') && !$('result').classList.contains('on') && !document.querySelector('.screen'); }
 function freeApply(){
   var z = clamp(CAM.z, 1, 2.6), cb = camBounds(z, true);
   CAM.z = z; CAM.tx = clamp(CAM.tx, cb.x0, cb.x1); CAM.ty = clamp(CAM.ty, cb.y0, cb.y1);
@@ -139,9 +139,9 @@ function beginScene(){
   SCENE = { occ:[], labs:[], live:[] };
   Array.prototype.forEach.call($('stayl').children, function(el){ if(el._rc) SCENE.occ.push(el._rc); });
   Array.prototype.forEach.call($('labl').querySelectorAll('[data-stay]'), function(l){ var x = parseFloat(l.style.left), y = parseFloat(l.style.top), w = l.offsetWidth, h = l.offsetHeight; SCENE.labs.push({ l:x - w / 2, r:x + w / 2, t:y - h, b:y }); });
-  $('stayl').classList.add('dim'); $('labl').classList.add('dim');
+  $('stayl').classList.add('dim'); $('labl').classList.add('dim'); var v = $('voile'); if(v) v.classList.add('on'); /* le décor s'efface un peu : la scène ressort */
 }
-function endScene(){ $('stayl').classList.remove('dim'); $('labl').classList.remove('dim'); Array.prototype.forEach.call(document.querySelectorAll('.fx.fresh,.fxlab.fresh'), function(e){ e.classList.remove('fresh'); }); }
+function endScene(){ var v = $('voile'); if(v) v.classList.remove('on'); $('stayl').classList.remove('dim'); $('labl').classList.remove('dim'); Array.prototype.forEach.call(document.querySelectorAll('.fx.fresh,.fxlab.fresh'), function(e){ e.classList.remove('fresh'); }); }
 function clearFx(){
   Array.prototype.slice.call($('fxl').children).concat(Array.prototype.slice.call($('labl').querySelectorAll('.fxlab:not([data-stay])'))).forEach(function(el){
     el.classList.add('gone'); setTimeout(function(){ el.remove(); }, 500);
@@ -153,7 +153,7 @@ function restoreStays(){
   var l = $('stayl'); l.innerHTML = ''; $('labl').innerHTML = '';
   SCENE = { occ:[], labs:[], live:[] };
   var saveCam = CAM; CAM = { z:1, tx:0, ty:0 };
-  arr(S && S.stays).forEach(function(s){ var neuf = STAY_INIT && !STAY_SEEN.has(s); STAY_SEEN.add(s); spawnFx(s.fx, l, { still:true, k:s.k || VBK * 1.2 * 1.45, labPx:12 }).els.forEach(function(el){ el._stay = s; var b = el.firstChild; if(neuf && b && b.classList){ b.classList.add('a-appear'); b.style.animationDelay = '.7s'; b.style.opacity = '0'; } }); }); /* un nouveau bâtiment apparaît en douceur, pas d'un coup derrière la carte */
+  arr(S && S.stays).filter(function(s){ return s.fx && s.fx.obj !== 'etiquette'; }).forEach(function(s){ var neuf = STAY_INIT && !STAY_SEEN.has(s); STAY_SEEN.add(s); spawnFx(Object.assign({}, s.fx, { label:'' }), l, { still:true, k:s.k || VBK * 1.2 * 1.45, labPx:12 }) /* les objets qui restent sur la carte n'ont plus d'étiquette : sinon des phrases s'accumulent partout */.els.forEach(function(el){ el._stay = s; var b = el.firstChild; if(neuf && b && b.classList){ b.classList.add('a-appear'); b.style.animationDelay = '.7s'; b.style.opacity = '0'; } }); }); /* un nouveau bâtiment apparaît en douceur, pas d'un coup derrière la carte */
   STAY_INIT = true;
   CAM = saveCam;
   SCENE = { occ:[], labs:[], live:[] };

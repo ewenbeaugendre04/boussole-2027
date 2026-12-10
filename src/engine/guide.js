@@ -99,7 +99,7 @@ var PIC_TIPS = {
 function capSay(title, text, btns, pose){
   if(typeof document === 'undefined' || document.getElementById('pic')) return false;
   var d = document.createElement('div'); d.id = 'pic'; d.setAttribute('role', 'status');
-  d.innerHTML = capImg('pic-cap', pose == null ? 1 : pose) + '<div class="g-bulle"><b>' + esc(title) + '</b><p>' + esc(text) + '</p><div class="pic-btns">' +
+  d.innerHTML = capImg('pic-cap', pose == null ? 1 : pose) + '<div class="g-bulle"><b>' + esc(title) + '</b><p>' + esc(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>') + '</p><div class="pic-btns">' +
     btns.map(function(b, i){ return '<button class="btn pressable' + (b.brass ? ' brass' : '') + '" data-i="' + i + '">' + esc(b.l) + '</button>'; }).join('') + '</div></div>';
   document.body.appendChild(d);
   d.querySelectorAll('button').forEach(function(el){ el.onclick = function(){ var b = btns[+el.getAttribute('data-i')]; d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); if(b.go) b.go(); }; });

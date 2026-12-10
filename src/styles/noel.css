@@ -12,7 +12,7 @@ html[data-season=noel] body::after{content:"";position:fixed;left:0;right:0;top:
 @media (prefers-reduced-motion:reduce){html[data-season=noel] body::after{animation:none}}
 /* le traîneau passe plus souvent, avec une traînée d'étoiles */
 html[data-season=noel] .avion-vol{animation-duration:150s}
-html[data-season=noel][data-theme=light] #app:not(.is-night) #sprl img.mt2{filter:brightness(1.06) contrast(1.2) saturate(1.25)}
 /* un passage d'environ 14 s toutes les 2 min 30 par traîneau (deux trajets décalés) */
 html[data-season=noel] .avion-vol.traineau-vol{animation-name:traineauVol}
 @keyframes traineauVol{0%{transform:translate(var(--x0),var(--y0));opacity:0}1%{opacity:.95}9%{opacity:.95}10%{transform:translate(var(--x1),var(--y1));opacity:0}100%{transform:translate(var(--x1),var(--y1));opacity:0}}
+html[data-season=noel][data-theme=light] #app:not(.is-night) #sprl img.mt2{filter:contrast(1.08)}
