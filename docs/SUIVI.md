@@ -303,3 +303,4 @@
 - Une seule police partout (Nunito, celle de l'appli) : plus de police de livre. `boldNums()` met les chiffres en gras (texte de situation, frise, contexte), sans toucher aux entités HTML.
 - Normal et Culture vraiment différents : Culture ajoute au recto le chiffre complet, un encadré « Pour comprendre » (texte expert, pour les niveaux Découverte et Curieux) et les + / − de chaque réponse visibles sans toucher ; au verso « Et ensuite » et ce que chaque réponse a donné en vrai (Normal : frise, chiffres, sources). L'aperçu de l'écran de départ le montre.
 - Variante à essayer : `?police=serif` (mémorisée dans `boussole27_police`, `?police=normal` pour revenir) met les textes des situations en police de livre (Iowan Old Style sur iPhone).
+- Variante 100 % police de livre : `?police=livre` (toute l'appli).
