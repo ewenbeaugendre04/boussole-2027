@@ -205,6 +205,7 @@ function openEvent(ev){
   var major = ev.kind === 'majeur', vis = visibleChoices(ev), M = multiOf(ev);
   if(M) M.pairs = M.pairs.map(function(p){ return p.filter(function(id){ return vis.some(function(c){ return c.id === id; }); }); }).filter(function(p){ return p.length >= 2; });
   if(M && !M.pairs.length) M = null;
+  if(M && S.dayIdx < 4) M = null; /* début de partie : une seule réponse à la fois (demande d'Ewen) */
   /* une seule réponse, sauf événements « multi » : une réponse à court terme + une à long terme */
   var G = null;
   if(M){
@@ -221,7 +222,7 @@ function openEvent(ev){
   var html = '<div class="chead">' + medal(ev.sector, major ? 'major' : '') + '<div class="meta"><b>' + (major ? 'Événement majeur' : 'Au quotidien') + '</b><br>' + esc(regionLabel(ev.region) || 'Tout le pays') + ', ' + esc(sectorLabel(ev.sector)) + '</div></div>' + recallHtml(ev) +
     '<h2 class="ctitle">' + esc(ev.title) + '</h2><p class="ctext">' + esc(isFast() ? shortText(evText(ev)) : evText(ev)) + '</p>' + (isFast() && ev.real && (ev.real.fact || ev.real.date) ? '<details class="ctx realdd"><summary>La situation réelle</summary>' + realHtml(ev.real) + '</details>' : realHtml(ev.real)) +
     (ev.context ? '<details class="ctx"' + (depthOf() === 2 ? ' open' : '') + '><summary>Ce qu\'il faut savoir</summary><p>' + esc(ev.context) + '</p></details>' : '') +
-    (G ? '<div class="mhint"><span class="mh-k">Deux décisions</span>Choisissez une réponse pour le court terme, puis une pour le long terme.</div>' : '') +
+    (G ? '<div class="mhint"><span class="mh-k">Deux questions</span><span class="mh-step">Question 1 sur 2 : que faire tout de suite ?</span></div>' : '') +
     '<div class="choices" role="list">' + vis.map(function(ch, i){
       var pk = false, gh = '';
       if(G){ var g = G.grp(ch), pg = i ? G.grp(vis[i - 1]) : ''; if(g !== pg) gh = '<div class="mgrp">' + (g === 'long' ? 'Long terme : une réponse' : 'Court terme : une réponse') + '</div>'; }
@@ -250,11 +251,14 @@ function openEvent(ev){
   });
   /* événement multi : une réponse par groupe (court terme, long terme), puis validation */
   var sel = { court:null, long:null };
+  var step = G ? 1 : 0; /* deux décisions : une question à la fois */
+  function showStep(){ if(!G) return; card.classList.toggle('mstep2', step === 2); card.querySelectorAll('.choice').forEach(function(b){ b.hidden = (b.getAttribute('data-g') || 'court') !== (step === 1 ? 'court' : 'long'); }); card.querySelectorAll('.mgrp').forEach(function(m){ m.hidden = true; }); var h = card.querySelector('.mh-step'); if(h) h.textContent = step === 1 ? 'Question 1 sur 2 : que faire tout de suite ?' : 'Question 2 sur 2 : et pour plus tard ?'; }
   function say(t){ var m = card.querySelector('.mmsg'); if(m) m.textContent = t; }
   function syncBar(){
     var go = card.querySelector('#mGo'); if(!go) return; var n = (sel.court ? 1 : 0) + (sel.long ? 1 : 0);
-    go.disabled = n < 1; go.textContent = n === 2 ? 'Valider mes 2 décisions' : 'Valider ma décision';
-    say(n === 0 ? 'Aucune réponse choisie.' : !sel.court ? 'Vous pouvez aussi choisir pour le court terme.' : !sel.long ? 'Vous pouvez aussi choisir pour le long terme.' : 'Les effets des deux décisions s\'additionnent.');
+    if(step === 1){ go.disabled = !sel.court; go.textContent = 'Question suivante'; say(sel.court ? 'Ensuite : et pour plus tard ?' : 'Choisissez une réponse.'); card.querySelector('.mbar').classList.toggle('ready', !!sel.court); return; }
+    go.disabled = false; go.textContent = sel.long ? 'Valider mes 2 décisions' : 'Valider sans décision à long terme';
+    say(sel.long ? 'Les effets des deux décisions s\'additionnent.' : 'Vous pouvez choisir une réponse pour plus tard.');
     card.querySelector('.mbar').classList.toggle('ready', n >= 1);
   }
   function pickIn(btn){
@@ -263,7 +267,8 @@ function openEvent(ev){
     sel[g] = sel[g] === id ? null : id; if(sel[g]) btn.classList.add('picked');
     btn.setAttribute('aria-expanded', sel[g] ? 'true' : 'false'); snd('tap'); vibe(8); syncBar();
   }
-  if(G){ syncBar(); card.querySelector('#mGo').addEventListener('click', function(){
+  if(G){ showStep(); syncBar(); card.querySelector('#mGo').addEventListener('click', function(){
+    if(step === 1){ if(!sel.court) return; step = 2; showStep(); syncBar(); snd('tap'); var bd = card.querySelector('.cbody'), h = card.querySelector('.mhint'); if(bd && h) bd.scrollTo({ top:Math.max(0, h.offsetTop - 12), behavior:reduceMotion ? 'auto' : 'smooth' }); return; }
     if(!sel.court && !sel.long) return;
     var order = vis.filter(function(c){ return c.id === sel.court || c.id === sel.long; });
     decide(ev, order.length > 1 ? mergeChoices(order) : order[0], card);
