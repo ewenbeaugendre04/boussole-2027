@@ -57,3 +57,4 @@
 .su-card.d2 p{font-size:15px}
 .screen.setupscr{justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-top:calc(env(safe-area-inset-top) + 14px)}
 .setupscr .st{min-height:84px;padding:8px 4px}.setupscr .su-sec{padding:10px 10px 8px}.setupscr .su-desc{margin-top:6px;font-size:13.5px}
+.su-ctx{margin-top:8px;padding:6px 10px;border-radius:12px;background:rgba(31,158,143,.08);border:2px solid rgba(31,158,143,.22);font-size:13.5px;line-height:1.4}.su-ctx span{display:block;font-size:11.5px;font-weight:900;color:#1A7A6F}.su-pm i{display:block;font-style:normal;font-size:12.5px;font-weight:800;color:#1F7A4F;margin-top:4px}

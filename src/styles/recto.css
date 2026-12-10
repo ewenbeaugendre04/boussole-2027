@@ -60,3 +60,12 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .ctext strong,.frise strong,.vs-ctx strong{font-weight:900;color:var(--ink)}
 .rv-verso .frise strong,.rv-verso .vs-ctx strong{color:inherit}
 .ctext{font-size:17px;line-height:1.5}
+/* Culture : encadré « Pour comprendre » et avantages / inconvénients visibles sur chaque réponse */
+.cu-box{margin:10px 0 4px;padding:10px 12px;border-radius:14px;background:rgba(31,158,143,.08);border:2px solid rgba(31,158,143,.22)}
+.cu-box span{display:block;font-size:12px;font-weight:900;color:#1A7A6F;margin-bottom:3px}
+.cu-box p{margin:0;font-size:15.5px;line-height:1.5}
+.cu-pm{display:block;margin-top:6px}
+.cu-pm i{display:block;font-style:normal;font-size:13.5px;line-height:1.4;padding-left:18px;position:relative;color:var(--ink-2);margin:2px 0}
+.cu-pm i::before{position:absolute;left:2px;font-weight:900}
+.cu-pm i.p::before{content:"+";color:#1F7A4F}.cu-pm i.m::before{content:"−";color:#B23A2E}
+.choice[aria-expanded=true] .cu-pm{display:none}

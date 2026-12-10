@@ -19,7 +19,7 @@
     return '<div class="vs-h"><span class="vs-k">En vrai</span><span class="vs-d">' + esc([fmtDate(r.date), r.place].filter(Boolean).join(' · ')) + '</span></div>' +
       '<h3 class="vs-t">Ce qui s\'est passé</h3>' + (tl ? '<ol class="frise">' + tl + '</ol>' : '') +
       (r.figures ? '<div class="vs-fig"><span>En chiffres</span>' + esc(r.figures) + '</div>' : '') +
-      (d >= 1 && ev.context ? '<div class="vs-ctx"><span>Et ensuite</span><p>' + esc(ev.context) + '</p></div>' : '') +
+      (d === 2 && ev.context ? '<div class="vs-ctx"><span>Et ensuite</span><p>' + esc(ev.context) + '</p></div>' : '') +
       (notes ? '<div class="vs-notes"><span>Ce que chaque réponse a donné en vrai</span><ul>' + notes + '</ul></div>' : '') +
       (src.length ? '<div class="vs-src"><span>Sources</span>' + src.map(function(x){ return x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label || x.url) + '</a>' : '<em>' + esc(x.label) + '</em>'; }).join('') + '</div>' : '') +
       '<p class="vs-neutre">Il n\'y a pas de « bonne réponse » : comparez simplement avec ce qui a été fait.</p>' +
@@ -55,7 +55,13 @@
     var txt = bd.querySelector('.ctext');
     if(txt && !txt.querySelector('strong')) txt.innerHTML = boldNums(txt.innerHTML); /* chiffres en gras */
     if(txt && d >= 1) txt.insertAdjacentHTML('afterend', tiles(ev));
-    if(txt && d === 2 && ev.context){ bd.querySelectorAll('details.ctx').forEach(function(x){ x.remove(); }); }
+    if(txt && d === 2){ /* Culture : plus fourni dès le recto */
+      bd.querySelectorAll('details.ctx').forEach(function(x){ x.remove(); });
+      var k = bd.querySelector('.kpi.big b'); if(k && ev.real && ev.real.figures) k.innerHTML = boldNums(esc(ev.real.figures));
+      var cu = levelMode() === 'expert' ? '' : (ev.expert && ev.expert !== evText(ev) ? ev.expert : ''); /* les causes en détail ; « ce qui a suivi » reste au verso */
+      if(cu) (bd.querySelector('.kpis') || txt).insertAdjacentHTML('afterend', '<div class="cu-box"><span>Pour comprendre</span><p>' + boldNums(esc(cu)) + '</p></div>');
+      bd.querySelectorAll('.choice').forEach(function(c){ var det = c.querySelector('.det'); if(det && !c.querySelector('.cu-pm')){ var pm = det.querySelectorAll('.pm'); if(pm.length) c.insertAdjacentHTML('beforeend', '<span class="cu-pm">' + Array.prototype.map.call(pm, function(x){ var t = x.lastElementChild.textContent.replace(/^Ce que ça peut (apporter|coûter)/, ''); return '<i class="' + (x.querySelector('.sg').textContent === '+' ? 'p' : 'm') + '">' + esc(t.trim()) + '</i>'; }).join('') + '</span>'); } });
+    }
     var has = ev.real && (ev.real.fact || ev.real.date);
     if(txt && has) (bd.querySelector('.kpis') || txt).insertAdjacentHTML('afterend', '<button class="rv-turn pressable" type="button"><span class="rv-ic" aria-hidden="true">↻</span><span>Ce qui s\'est vraiment passé</span><small>Touchez ou glissez la carte</small></button>');
     var w = document.createElement('div'); w.className = 'rv';
