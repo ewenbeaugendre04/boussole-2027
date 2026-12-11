@@ -8168,46 +8168,42 @@ const GAME = {
      },
      "camera": {
       "region": "paca",
-      "x": 72,
-      "y": 81,
+      "x": 70.6,
+      "y": 78,
       "zoom": 2.4
      },
      "fx": [
       {
        "obj": "immeuble",
-       "x": 69.8,
-       "y": 82.1,
-       "anim": "shake",
-       "count": 2
-      },
-      {
-       "obj": "ambulance",
-       "x": 75.6,
-       "y": 82.6,
-       "anim": "appear",
-       "delay": 0.4
-      },
-      {
-       "obj": "foule",
-       "x": 70.1,
-       "y": 79.4,
-       "anim": "appear",
-       "delay": 0.7
+       "x": 69.6,
+       "y": 76.8,
+       "anim": "shake"
       },
       {
        "obj": "etiquette",
-       "x": 72,
-       "y": 77,
+       "x": 69.6,
+       "y": 72.6,
        "anim": "appear",
        "label": "Immeubles évacués",
-       "delay": 1
+       "delay": 0.6
+      },
+      {
+       "obj": "ambulance",
+       "x": 66.4,
+       "y": 77.6,
+       "anim": "move",
+       "to": {
+        "x": 67.4,
+        "y": 78.4
+       },
+       "delay": 0.9
       },
       {
        "obj": "foule",
-       "x": 65.5,
-       "y": 81.7,
+       "x": 73.8,
+       "y": 76.2,
        "anim": "appear",
-       "delay": 1.6
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -17684,8 +17680,8 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 45.4,
-       "y": 10.2,
+       "x": 50,
+       "y": 9.6,
        "anim": "appear",
        "delay": 1.2
       },
