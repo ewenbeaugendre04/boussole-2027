@@ -43688,7 +43688,7 @@ const GAME = {
    "ev": "n27_livret_taux"
   },
   {
-   "q": "Quel est le plafond actuel du Livret A ?",
+   "q": "Quel est le plafond du Livret A (décembre 2026) ?",
    "a": [
     "22 950 €",
     "34 950 €",
@@ -43700,7 +43700,7 @@ const GAME = {
    "ev": "n27_livret_plafond"
   },
   {
-   "q": "Combien coûtent chaque année les niches fiscales (réductions et exonérations d'impôts) ?",
+   "q": "Combien coûtent chaque année les niches fiscales (réductions et exonérations d'impôts), selon la Cour des comptes en novembre 2026 ?",
    "a": [
     "Environ 54 Md€",
     "Environ 72 Md€",
@@ -43724,7 +43724,7 @@ const GAME = {
    "ev": "n27_point_indice"
   },
   {
-   "q": "Combien d'élèves en moins sont attendus à la prochaine rentrée ?",
+   "q": "Combien d'élèves en moins sont attendus à la rentrée 2027 ?",
    "a": [
     "Environ 110 000",
     "Environ 180 000",
@@ -43736,7 +43736,7 @@ const GAME = {
    "ev": "n27_ecole_postes"
   },
   {
-   "q": "Combien coûteraient les six premiers réacteurs nucléaires EPR2 (euros constants) ?",
+   "q": "Combien coûteraient les six premiers réacteurs nucléaires EPR2 (euros constants, chiffre de décembre 2026) ?",
    "a": [
     "25 Md€",
     "36 Md€",
@@ -43748,7 +43748,7 @@ const GAME = {
    "ev": "v44_huit_epr"
   },
   {
-   "q": "Combien de réacteurs EPR2 le programme nucléaire compte-t-il désormais ?",
+   "q": "Combien de réacteurs EPR2 le programme nucléaire compte-t-il depuis l'annonce du 8 décembre 2026 ?",
    "a": [
     "14",
     "20",
@@ -43760,7 +43760,7 @@ const GAME = {
    "ev": "v44_huit_epr"
   },
   {
-   "q": "Combien a coûté la construction du réacteur de Flamanville selon la Cour des comptes ?",
+   "q": "Combien a coûté la construction du réacteur de Flamanville selon la Cour des comptes (rapport de janvier 2025) ?",
    "a": [
     "Environ 17,9 Md€",
     "Environ 23,7 Md€",
@@ -43796,7 +43796,7 @@ const GAME = {
    "ev": "v27_canicule_2019"
   },
   {
-   "q": "Combien de foyers la tempête Ciarán a-t-elle privés d'électricité ?",
+   "q": "Combien de foyers la tempête Ciarán (novembre 2023) a-t-elle privés d'électricité ?",
    "a": [
     "Environ 400 000",
     "Environ 750 000",
@@ -43832,7 +43832,7 @@ const GAME = {
    "ev": "n27_crypto"
   },
   {
-   "q": "Combien coûte chaque année l'abattement de 10 % sur les pensions des retraités ?",
+   "q": "Combien coûte chaque année l'abattement de 10 % sur les pensions des retraités (projet de budget 2027) ?",
    "a": [
     "Environ 1,4 Md€",
     "Environ 2,1 Md€",
@@ -43844,7 +43844,7 @@ const GAME = {
    "ev": "n27_abattement"
   },
   {
-   "q": "Combien ont coûté les boucliers sur l'électricité et le gaz (coût net, deux ans) ?",
+   "q": "Combien ont coûté les boucliers sur l'électricité et le gaz en 2022 et 2023 (coût net) ?",
    "a": [
     "Environ 6,7 Md€",
     "Environ 9,7 Md€",
@@ -43856,7 +43856,7 @@ const GAME = {
    "ev": "v22_bouclier"
   },
   {
-   "q": "Quel déficit public la crise du Covid a-t-elle provoqué en un an ?",
+   "q": "Quel déficit public la crise du Covid a-t-elle provoqué en 2020 ?",
    "a": [
     "Environ 250 Md€",
     "Environ 340 Md€",
@@ -43868,7 +43868,7 @@ const GAME = {
    "ev": "v22_covid"
   },
   {
-   "q": "Combien de personnes ont été évacuées à Marseille après l'effondrement de la rue d'Aubagne ?",
+   "q": "Combien de personnes ont été évacuées à Marseille après l'effondrement de la rue d'Aubagne (novembre 2018) ?",
    "a": [
     "Environ 800",
     "Environ 1 500",
@@ -43880,7 +43880,7 @@ const GAME = {
    "ev": "v27_rue_aubagne"
   },
   {
-   "q": "Combien d'hectares a brûlé le grand incendie de l'Aude ?",
+   "q": "Combien d'hectares a brûlé le grand incendie de l'Aude (août 2025) ?",
    "a": [
     "Environ 5 000 ha",
     "Environ 9 000 ha",
@@ -43892,7 +43892,7 @@ const GAME = {
    "ev": "v22_aude"
   },
   {
-   "q": "Combien de candidats se sont inscrits lors de la première session de Parcoursup ?",
+   "q": "Combien de candidats se sont inscrits lors de la première session de Parcoursup, en 2018 ?",
    "a": [
     "Environ 330 000",
     "Environ 480 000",
@@ -43904,7 +43904,7 @@ const GAME = {
    "ev": "v27_parcoursup"
   },
   {
-   "q": "Combien de patients sont concernés par les 151 territoires en manque de médecins ?",
+   "q": "Combien de patients sont concernés par les 151 territoires en manque de médecins (carte de juin 2025) ?",
    "a": [
     "Plus de 900 000",
     "Plus de 1,6 million",
@@ -43916,7 +43916,7 @@ const GAME = {
    "ev": "v25_medecins"
   },
   {
-   "q": "Quel est le coût estimé du cyclone Chido à Mayotte ?",
+   "q": "Quel est le coût estimé du cyclone Chido à Mayotte (décembre 2024) ?",
    "a": [
     "Environ 600 M€",
     "Environ 1,1 Md€",
@@ -43940,7 +43940,7 @@ const GAME = {
    "ev": "v41_rafale"
   },
   {
-   "q": "Combien de pays reconnaissent l'État de Palestine à l'ONU ?",
+   "q": "Combien de pays reconnaissent l'État de Palestine à l'ONU (septembre 2025) ?",
    "a": [
     "Environ 150",
     "Environ 175",
@@ -43952,7 +43952,7 @@ const GAME = {
    "ev": "v35_palestine"
   },
   {
-   "q": "Combien de voyageurs ont été touchés par les sabotages des lignes à grande vitesse ?",
+   "q": "Combien de voyageurs ont été touchés par les sabotages des lignes à grande vitesse, la veille des Jeux de Paris (juillet 2024) ?",
    "a": [
     "Environ 550 000",
     "Environ 800 000",
@@ -44000,7 +44000,7 @@ const GAME = {
    "ev": "n27_loi_speciale"
   },
   {
-   "q": "Quelle note l'agence Moody's donne-t-elle à la dette française ?",
+   "q": "Quelle note l'agence Moody's donne-t-elle à la dette française (fin 2026) ?",
    "a": [
     "AA, perspective stable",
     "Aa3, perspective négative",
@@ -44012,7 +44012,7 @@ const GAME = {
    "ev": "n27_notation"
   },
   {
-   "q": "Combien d'échantillons d'œufs dépassaient la norme européenne sur les PFAS dans l'étude citée ?",
+   "q": "Combien d'échantillons d'œufs dépassaient la norme européenne sur les PFAS dans l'étude de 2023 ?",
    "a": [
     "Environ 35 %",
     "Environ 60 %",
@@ -44036,7 +44036,7 @@ const GAME = {
    "ev": "n27_oat_italie"
   },
   {
-   "q": "Combien de temps a duré le vol des bijoux au Louvre ?",
+   "q": "Combien de temps a duré le vol des bijoux au Louvre (octobre 2025) ?",
    "a": [
     "Moins de 7 minutes",
     "Environ 20 minutes",
@@ -44048,7 +44048,7 @@ const GAME = {
    "ev": "v22_louvre"
   },
   {
-   "q": "Combien de dons Notre-Dame de Paris a-t-elle reçus pour sa reconstruction ?",
+   "q": "Combien de dons Notre-Dame de Paris a-t-elle reçus pour sa reconstruction après l'incendie d'avril 2019 ?",
    "a": [
     "Environ 320 M€",
     "Environ 560 M€",
@@ -44060,7 +44060,7 @@ const GAME = {
    "ev": "v25_notre_dame"
   },
   {
-   "q": "Combien de personnes la fuite de données de France Travail a-t-elle pu toucher ?",
+   "q": "Combien de personnes la fuite de données de France Travail (mars 2024) a-t-elle pu toucher ?",
    "a": [
     "Jusqu'à 12 millions",
     "Jusqu'à 25 millions",
@@ -44084,7 +44084,7 @@ const GAME = {
    "ev": "v43_epr2_bruxelles"
   },
   {
-   "q": "Combien d'Ukrainiens sont arrivés en France après l'invasion russe ?",
+   "q": "Combien d'Ukrainiens sont arrivés en France après l'invasion russe de février 2022 ?",
    "a": [
     "Environ 115 000",
     "Environ 300 000",
@@ -44096,7 +44096,7 @@ const GAME = {
    "ev": "v26_ukraine"
   },
   {
-   "q": "Combien de signalements de ruptures de médicaments en un an ?",
+   "q": "Combien de signalements de ruptures de médicaments en 2023 ?",
    "a": [
     "Environ 2 900",
     "Environ 4 900",
@@ -44120,7 +44120,7 @@ const GAME = {
    "ev": "v41_flat_tax"
   },
   {
-   "q": "Combien ont coûté aux assureurs les émeutes qui ont suivi la mort d'un adolescent à Nanterre ?",
+   "q": "Combien ont coûté aux assureurs les émeutes qui ont suivi la mort d'un adolescent à Nanterre (juin 2023) ?",
    "a": [
     "Environ 120 M€",
     "Environ 300 M€",
@@ -44144,7 +44144,7 @@ const GAME = {
    "ev": "v26_vigipirate"
   },
   {
-   "q": "Combien de boîtes de lait infantile ont été rappelées dans l'affaire Lactalis ?",
+   "q": "Combien de boîtes de lait infantile ont été rappelées dans l'affaire Lactalis (fin 2017) ?",
    "a": [
     "Environ 800 000",
     "Environ 3 millions",
@@ -44156,7 +44156,7 @@ const GAME = {
    "ev": "v27_lactalis"
   },
   {
-   "q": "À combien est valorisée l'entreprise française d'intelligence artificielle Mistral ?",
+   "q": "À combien est valorisée l'entreprise française d'intelligence artificielle Mistral (septembre 2026) ?",
    "a": [
     "Plus de 2 Md€",
     "Plus de 3 Md€",
@@ -44168,7 +44168,7 @@ const GAME = {
    "ev": "v41_mistral"
   },
   {
-   "q": "D'où venaient environ 80 % des graines de moutarde utilisées en France ?",
+   "q": "D'où venaient environ 80 % des graines de moutarde utilisées en France lors de la pénurie de 2022 ?",
    "a": [
     "De l'Inde",
     "Du Canada",
@@ -44204,7 +44204,7 @@ const GAME = {
    "ev": "v41_or_bitcoin"
   },
   {
-   "q": "Combien de morts la tempête Xynthia a-t-elle causés en France ?",
+   "q": "Combien de morts la tempête Xynthia (février 2010) a-t-elle causés en France ?",
    "a": [
     "47",
     "112",
@@ -44252,7 +44252,7 @@ const GAME = {
    "ev": "n27_tv_tva"
   },
   {
-   "q": "Combien de manifestants le premier jour de la grande grève contre la réforme des retraites (selon le ministère) ?",
+   "q": "Combien de manifestants le 5 décembre 2019, premier jour de la grande grève contre la réforme des retraites (selon le ministère) ?",
    "a": [
     "Environ 250 000",
     "Environ 500 000",
@@ -44288,7 +44288,7 @@ const GAME = {
    "ev": "v41_cerveaux"
   },
   {
-   "q": "Combien de chats et de chiens abandonnés en plus en un an selon l'étude citée ?",
+   "q": "Combien de chats et de chiens abandonnés en plus en un an (bilan de l'été 2026) ?",
    "a": [
     "+20,8 %",
     "+42 %",
@@ -44312,7 +44312,7 @@ const GAME = {
    "ev": "v36_rearmement"
   },
   {
-   "q": "Combien de traversées réussies de la Manche en petit bateau sur un an ?",
+   "q": "Combien de traversées réussies de la Manche en petit bateau en 2025 ?",
    "a": [
     "Environ 22 000",
     "Environ 41 000",
@@ -44348,7 +44348,7 @@ const GAME = {
    "ev": "v33_dimanche"
   },
   {
-   "q": "Combien de refus d'obtempérer par jour en moyenne ?",
+   "q": "Combien de refus d'obtempérer par jour en moyenne en 2025 ?",
    "a": [
     "Environ 35",
     "Environ 77",
@@ -44372,7 +44372,7 @@ const GAME = {
    "ev": "v34_douanes"
   },
   {
-   "q": "Combien de ménages ont été expulsés avec la force publique en un an ?",
+   "q": "Combien de ménages ont été expulsés avec la force publique en 2025 ?",
    "a": [
     "Environ 4 100",
     "Environ 6 000",
