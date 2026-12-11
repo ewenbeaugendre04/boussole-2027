@@ -1606,7 +1606,7 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Annoncer tout de suite 10 milliards d'économies",
+       "label": "Couper 10 milliards dans les dépenses de l'État",
        "label_expert": "Plan d'économies immédiat sur les dépenses de l'État",
        "plus": "Les prêteurs sont rassurés.",
        "minus": "Services publics réduits.",
@@ -1630,7 +1630,7 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Taxer davantage les plus riches et les grandes entreprises",
+       "label": "Faire payer plus d'impôts aux plus riches et aux grandes entreprises",
        "label_expert": "Hausse ciblée des prélèvements sur les hauts revenus et les grands groupes",
        "plus": "Recettes sans couper de services.",
        "minus": "Risque de départs et moins d'investissement.",
@@ -1654,10 +1654,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Moitié économies, moitié recettes",
+       "label": "5 milliards d'économies et 5 milliards d'impôts en plus",
        "label_expert": "Ajustement mixte dépenses et prélèvements",
-       "plus": "Effort partagé entre tous.",
-       "minus": "Mécontente tout le monde un peu.",
+       "plus": "L'État dépense un peu moins et les plus aisés paient un peu plus : personne ne porte tout.",
+       "minus": "Les services publics et les plus aisés font chacun un effort, et les deux s'en plaignent.",
        "budget": 7,
        "axes": {
         "eco": 0

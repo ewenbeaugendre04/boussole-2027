@@ -51,14 +51,14 @@
 
 
 /* ===== v2.2 ===== */
-#labl{z-index:2}
+#stayl,#fxl{z-index:1}#labl{z-index:3} /* les étiquettes passent toujours au-dessus des dessins : plus de texte caché */
 .fxlab{transform:translate(-50%,-100%);bottom:auto!important;max-width:none;animation-name:labIn2!important;animation-fill-mode:backwards!important;transition:left .4s,top .4s}
 .fx{transition:left .45s cubic-bezier(.3,1.3,.5,1),top .45s cubic-bezier(.3,1.3,.5,1)}
 @keyframes labIn2{0%{transform:translate(-50%,-100%) scale(.3);opacity:0}60%{transform:translate(-50%,-100%) scale(1.08);opacity:1}100%{transform:translate(-50%,-100%);opacity:1}}
 .fxlab.gone{transition:opacity .45s;opacity:0}
 .l-bulle::after{bottom:-.5em}
 #stayl .fx,#labl .fxlab[data-stay]{transition:opacity .5s}
-#stayl.dim .fx:not(.fresh){opacity:.32}
+#stayl.dim .fx:not(.fresh){opacity:.55}
 #labl.dim .fxlab[data-stay]:not(.fresh){opacity:0}
 #board.zoomed #movers .car{opacity:.5}
 
@@ -251,4 +251,4 @@ body.cinema #caption{top:calc(env(safe-area-inset-top) + 12px)}
 .mbar{flex-wrap:wrap;gap:6px 10px}
 .mbar .mmsg{flex:1 1 100%;text-align:center;font-size:12.5px}
 .mbar .btn{flex:1 1 100%}
-#voile{pointer-events:none;background:rgba(248,251,246,0);transition:background .6s ease}#voile.on{background:rgba(248,251,246,.42)}html[data-theme=dark] #voile.on{background:rgba(10,30,40,.4)}
+#voile{pointer-events:none;background:rgba(248,251,246,0);transition:background .6s ease}#voile.on{background:rgba(248,251,246,.16)}html[data-theme=dark] #voile.on{background:rgba(10,30,40,.4)}

@@ -110,7 +110,7 @@ function fxDuration(fx, n, ds){
   return d + t;
 }
 /* taille : les objets restent lisibles quel que soit le zoom de la caméra */
-function fxK(){ return VBK * 1.34 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }
+function fxK(){ return VBK * 1.6 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }   /* dessins des scènes plus grands : on voit ce qui se passe */
 function labPx(){ return F(13.5 / (CAM.z || 1)); }
 /* zone visible et libre de l'écran, en coordonnées du calque monde */
 function safeRect(){

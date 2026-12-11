@@ -95,3 +95,7 @@ html[data-police=serif] body,html[data-police=serif] button,html[data-police=ser
 html[data-police=serif] .ctitle,html[data-police=serif] .vs-t,html[data-police=serif] .su-card .su-t,html[data-police=serif] .kpi.big b{font-family:var(--f-display);font-weight:700;letter-spacing:-.005em}
 html[data-police=serif] .ctext,html[data-police=serif] .frise p,html[data-police=serif] .vs-ctx p,html[data-police=serif] .cu-box p,html[data-police=serif] .su-card p,html[data-police=serif] .cu-pm i,html[data-police=serif] .vs-fig,html[data-police=serif] .vs-notes li span{font-family:var(--f-body);font-weight:400;font-size:17.5px;line-height:1.6;letter-spacing:0}
 html[data-police=serif] .ctext strong,html[data-police=serif] .frise strong,html[data-police=serif] .vs-ctx strong,html[data-police=serif] .cu-box strong,html[data-police=serif] .su-card strong,html[data-police=serif] .vs-fig{font-weight:700}
+
+/* Ce qui s'est vraiment passé : en police de livre (serif), comme un récit d'archive ; le reste reste en sans serif */
+.envrai p,.frise p,.vs-ctx p,.vs-notes li span{font-family:"Iowan Old Style","Charter","Georgia",serif!important;font-weight:400!important;font-size:1.06em;line-height:1.55;letter-spacing:0}
+.envrai p strong,.frise p strong,.vs-ctx p strong{font-weight:700}
