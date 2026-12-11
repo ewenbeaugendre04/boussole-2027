@@ -27,16 +27,25 @@ for nom, part in ENNEIGEMENT.items():
     alt_g = 1 - rows / h                                                                         # altitude dans l'image entière
     altitude = .55 * alt + .45 * alt_g
     seuil = 1 - part                                                                             # au-dessus : neige
-    # neige : sur les faces claires, et partout près des sommets
-    m = lisse(altitude, seuil - .08, seuil + .12) * lisse(L + altitude * .5, .45, .7)
-    m = np.maximum(m, lisse(altitude, seuil + .25, seuil + .45))
-    # couleur de la neige : blanc sur les faces éclairées, bleu-gris dans l'ombre (le relief reste lisible)
-    t = lisse(L, .25, .75)[..., None]
-    ombre, lumiere = np.array([.62, .71, .84], np.float32), np.array([.99, 1, 1], np.float32)
+    # bruit doux (fixe) : la limite de la neige est irrégulière, comme une vraie ligne de neige
+    rng = np.random.default_rng(hash(nom) % 2**32)
+    petit = rng.random((h // 24 + 2, w // 24 + 2)).astype(np.float32)
+    bruit = np.asarray(Image.fromarray((petit * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255 - .5
+    # neige : sur les faces claires, et partout près des sommets ; bord net (plus de fondu baveux)
+    brut = lisse(altitude + bruit * .12, seuil - .06, seuil + .1) * lisse(L + altitude * .5 + bruit * .06, .36, .56)
+    brut = np.maximum(brut, lisse(altitude + bruit * .1, seuil + .22, seuil + .36))
+    m = lisse(brut, .38, .55)
+    # la neige garde les facettes de la montagne : blanc pur au soleil, bleu froid à l'ombre
+    t = lisse(L, .15, .7)[..., None]
+    ombre, lumiere = np.array([.6, .7, .89], np.float32), np.array([1, 1, 1], np.float32)
     neige = ombre * (1 - t) + lumiere * t
-    # roche un peu refroidie (hiver)
-    roche = rgb * np.array([.92, .96, 1.04], np.float32)
+    neige = neige * (.86 + .14 * lisse(L, .25, .8))[..., None]
+    # roche plus sombre et froide sous la neige : meilleur contraste
+    roche = rgb * np.array([.86, .9, .98], np.float32)
     out = roche * (1 - m[..., None]) + neige * m[..., None]
+    # quelques reflets qui scintillent sur la neige au soleil
+    eclats = (rng.random((h, w)) > .9975) & (m > .9) & (L > .6)
+    out[eclats] = 1
     res = np.dstack([np.clip(out, 0, 1), a])
     Image.fromarray((res * 255).astype(np.uint8)).save(ROOT / 'assets/noel' / f'{nom}.webp', 'WEBP', quality=92, method=6)
     print(nom, 'neige', round(float((m * opaque).sum() / opaque.sum()) * 100), '%')
