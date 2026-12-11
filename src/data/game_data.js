@@ -14406,11 +14406,15 @@ const GAME = {
      "expert": "Projet de loi de financement de la Sécurité sociale : gel de la revalorisation des pensions au-delà de 1 260 € mensuels, pour un rendement de 4,1 Md€, dont 3 Md€ pour la Sécurité sociale ; le Sénat a proposé de relever le seuil à 1 500 €.",
      "context": "Les retraites représentent environ 14 % de la richesse produite, le premier poste de dépenses publiques. Geler rapporte beaucoup, mais fait perdre du pouvoir d'achat à des millions de retraités modestes ou moyens.",
      "real": {
-      "date": "Projet de budget de la Sécurité sociale pour 2027",
+      "date": "Projet de budget de la Sécurité sociale pour 2027, annonce du 8 décembre 2026",
       "place": "France entière",
-      "fact": "Le gouvernement veut ramener le déficit de la Sécurité sociale de 21,8 à 12,7 milliards d'euros, en partie grâce à ce gel des pensions moyennes et hautes.",
+      "fact": "Le gouvernement a finalement renoncé au gel : les pensions continueront de suivre les prix. En échange, il veut réduire l'abattement fiscal des retraités.",
       "figures": "Gel au-dessus de 1 260 €/mois : 4,1 Md€. Seuil à 1 500 € : environ 0,2 Md€ de coût en plus.",
       "sources": [
+       {
+        "label": "LCP : lycéens, retraités, agriculteurs, qui bénéficie des derniers ajustements du budget",
+        "url": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du"
+       },
        {
         "label": "Sénat, l'essentiel du PLFSS 2027",
         "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
@@ -18349,11 +18353,15 @@ const GAME = {
      "expert": "Mission « Agriculture, alimentation » : environ 4 Md€, crédits de paiement en recul de 4,12 à 3,58 Md€ selon le Sénat ; fonds de gestion des risques porté à 600 M€ ; la PAC européenne apporte environ 9 Md€ par an.",
      "context": "Sécheresses, maladies des animaux, concurrence des importations : les agriculteurs demandent de l'aide. Mais chaque aide nouvelle doit être financée.",
      "real": {
-      "date": "Projet de loi de finances pour 2027",
+      "date": "Projet de loi de finances pour 2027, annonce début décembre 2026",
       "place": "France entière",
-      "fact": "Le Sénat relève une baisse des crédits de la mission agriculture. Le Premier ministre a annoncé un effort de 500 à 700 millions d'euros, en partie déjà prévu ailleurs.",
+      "fact": "Le Sénat relève une baisse des crédits de la mission agriculture. Le Premier ministre a annoncé un effort de 500 à 700 millions d'euros, en partie déjà prévu ailleurs. Il a ensuite annoncé un plan de relance de 300 millions d'euros après les catastrophes climatiques de l'été, applicable dès le début de l'année suivante.",
       "figures": "Crédits de paiement : 3,58 Md€ contre 4,12 Md€. Fonds pour les agriculteurs sinistrés : 600 M€.",
       "sources": [
+       {
+        "label": "LCP : lycéens, retraités, agriculteurs, qui bénéficie des derniers ajustements du budget",
+        "url": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du"
+       },
        {
         "label": "Sénat : crédits de la mission Agriculture dans le PLF 2027",
         "url": "https://www.senat.fr/rap/l26-156-33/l26-156-33-syn.pdf"
@@ -20082,11 +20090,19 @@ const GAME = {
      "expert": "Mouvement lycéen et étudiant : manque d'enseignants remplaçants, Parcoursup, précarité étudiante, convergence avec les mobilisations contre la vie chère.",
      "context": "Céder vite coûte cher ; laisser durer le mouvement risque des violences et une année scolaire perturbée.",
      "real": {
-      "date": "Mobilisation de mi-septembre à octobre 2026",
+      "date": "Mobilisation de mi-septembre à décembre 2026, annonces du 7 décembre (Parcoursup suspendu pour 2028)",
       "place": "Lille, Paris, Rennes et toute la France",
-      "fact": "Plus de 250 000 manifestants ont défilé lors du pic de la mobilisation ; 800 établissements ont été perturbés.",
-      "figures": "3 000 professeurs remplaçants supplémentaires annoncés par le gouvernement.",
+      "fact": "Après deux mois de mobilisation, le gouvernement a annoncé la suspension de Parcoursup d'ici un peu plus d'un an, 60 000 places de plus à l'université (dont 30 000 dès l'an prochain), des bourses qui suivent les prix et 28 élèves au plus en seconde d'ici deux ans.",
+      "figures": "Plus de 250 000 manifestants au pic de la mobilisation, 800 établissements perturbés. Bourses : 100 000 étudiants de plus concernés.",
       "sources": [
+       {
+        "label": "LCP : lycéens, retraités, agriculteurs, qui bénéficie des derniers ajustements du budget",
+        "url": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du"
+       },
+       {
+        "label": "Paris Match : colère des lycéens et étudiants, le gouvernement dévoile de nouvelles mesures",
+        "url": "https://www.parismatch.be/actualites/monde/2026/12/07/colere-des-lyceens-et-etudiants-en-france-le-gouvernement-devoile-de-nouvelles-mesures-UWVZNJZ7PZAXFPYF3LZPPFXXGY/"
+       },
        {
         "label": "L'Étudiant : la mobilisation lycéenne gagne les étudiants",
         "url": "https://www.letudiant.fr/educpros/actualite/la-mobilisation-lyceenne-gagne-la-communaute-etudiante.html"
@@ -21324,11 +21340,19 @@ const GAME = {
      "expert": "Engagement de la responsabilité du gouvernement sur le projet de loi de finances (article 49.3), avec risque de motion de censure ; alternative : accord de non-censure ou loi spéciale reconduisant le budget précédent.",
      "context": "Sans budget voté avant la fin de l'année, l'État ne peut plus lever certains impôts ni engager de nouvelles dépenses. Chaque camp défend des priorités opposées : économies, impôts, services publics.",
      "real": {
-      "date": "Début décembre 2026",
+      "date": "9 au 19 décembre 2026",
       "place": "Assemblée nationale, Paris",
-      "fact": "Le Premier ministre a demandé l'autorisation d'engager éventuellement la responsabilité du gouvernement sur le budget de l'année suivante, et consulte les groupes pour éviter la censure.",
-      "figures": "Une motion de censure doit réunir la majorité absolue des députés pour faire tomber le gouvernement.",
+      "fact": "Députés et sénateurs ne se sont pas mis d'accord en commission mixte paritaire. Le budget est revenu à l'Assemblée, où le Premier ministre devrait de nouveau engager la responsabilité du gouvernement (49.3).",
+      "figures": "Le délai de 70 jours pour voter le budget expire quelques jours plus tard ; l'adoption définitive est visée dans la foulée, si le gouvernement n'est pas renversé. Une motion de censure doit réunir la majorité absolue des députés.",
       "sources": [
+       {
+        "label": "Public Sénat : pas d'accord entre députés et sénateurs, un nouveau 49.3 se profile",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+       },
+       {
+        "label": "Legifiscal : budgets 2027, la dernière ligne s'éclaircit",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4767-budgets-2027-derniere-ligne-eclaircit.html"
+       },
        {
         "label": "TRT Français : budget, le gouvernement prêt à risquer la censure",
         "url": "https://www.trtfrancais.com/article/c2ff51629877"
@@ -28364,15 +28388,23 @@ const GAME = {
      "region": "national",
      "sector": "retraites",
      "title": "L'avantage fiscal des retraités plafonné ?",
-     "simple": "Les retraités paient l'impôt sur 90 % seulement de leur pension : 10 % sont retirés d'office. Cet avantage coûte 5,6 milliards par an. Le limiter a déjà été refusé une fois par les députés. Que décider ?",
+     "simple": "Les retraités paient l'impôt sur 90 % seulement de leur pension : 10 % sont retirés d'office. Cet avantage coûte 5,6 milliards par an. Les députés ont refusé un plafond à 3 000 € ; le gouvernement propose maintenant 1 000 €. Que décider ?",
      "expert": "Abattement de 10 % sur les pensions pour frais professionnels, alors que les retraités n'en ont plus ; plafond actuel d'environ 4 500 € par foyer, que le projet voulait ramener à 3 000 €.",
      "context": "Cet avantage profite surtout aux retraités aisés, qui paient l'impôt sur le revenu. Le supprimer rapporte, mais touche aussi des retraités moyens.",
      "real": {
-      "date": "Projet de loi de finances pour 2027",
+      "date": "Projet de loi de finances pour 2027, annonce du 8 décembre 2026",
       "place": "France entière",
-      "fact": "La baisse du plafond de l'abattement des retraités de 4 500 € à 3 000 € a été rejetée à l'Assemblée nationale en première lecture.",
-      "figures": "Coût de l'abattement : environ 5,6 Md€ par an.",
+      "fact": "Après le refus d'un plafond à 3 000 € par les députés, le ministre du Travail a annoncé que le gouvernement reprenait la solution du Sénat : un plafond de l'abattement à 1 000 € par foyer, contre 4 439 € aujourd'hui.",
+      "figures": "Coût de l'abattement : environ 5,6 Md€ par an. Plafond actuel : 4 439 € ; plafond annoncé : 1 000 €, atteint dès 10 000 € de pensions par an (environ 833 € par mois).",
       "sources": [
+       {
+        "label": "LCP : lycéens, retraités, agriculteurs, qui bénéficie des derniers ajustements du budget",
+        "url": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du"
+       },
+       {
+        "label": "Le Tribunal du Net : abattement de 10 %, le gouvernement tranche pour un plafond à 1 000 €",
+        "url": "https://www.letribunaldunet.fr/argent/abattement-10-retraites-gouvernement-plafond-1000-euros-combien-impot.html"
+       },
        {
         "label": "Moneyvox : le top 7 des niches de l'impôt sur le revenu en 2027 (abattement des retraités)",
         "url": "https://www.moneyvox.fr/impot/actualites/110670/impot-sur-le-revenu-le-top-7-des-niches-fiscales-les-plus-couteuses-pour-etat-en-2027"
@@ -28460,10 +28492,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Remplacer par 1 000 € pour tous",
-       "label_expert": "Abattement forfaitaire de 1 000 € par retraité",
-       "plus": "Plus juste pour les petites pensions.",
-       "minus": "Hausse d'impôt pour beaucoup.",
+       "label": "Plafonner l'avantage à 1 000 € par foyer",
+       "label_expert": "Plafond de l'abattement de 10 % à 1 000 €",
+       "plus": "Environ 2 milliards par an, payés surtout par les retraités aisés.",
+       "minus": "Dès 833 € de pension par mois, l'impôt peut augmenter.",
        "budget": 2,
        "axes": {
         "eco": -1
