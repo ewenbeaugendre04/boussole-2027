@@ -188,6 +188,7 @@ var OBJ = {
     sh(13) + R_(-13, -2, 26, 2, '#E3DCD0', SK) + R_(-11, -11, 22, 9, CREAM, SK) + [-9.6, -6.4, -3.2, 0, 3.2, 6.4].map(function(x){ return R_(x + .3, -10.4, 1.4, 8.4, '#FBF8F1', SKT); }).join('') +
     P_('M-12,-11L0,-15.4L12,-11Z', '#EDE7DC', SK) + P_('M-4.4,-15.4Q-4.4,-21 0,-21Q4.4,-21 4.4,-15.4Z', 'var(--house-side)', SK) + P_('M0,-21V-23', 'none', LN) },
   cathedrale:{ cat:'batiments', w:12, h:12, d:'' },
+  centrale_charbon:{ cat:'energie', w:12, h:12, d:'' },
   musee:{ cat:'batiments', w:30, h:24, d:
     sh(13) + R_(-13, -2, 26, 2, '#E3DCD0', SK) + R_(-11, -10, 22, 8, CREAM, SK) +
     P_('M-6,-2L0,-11L6,-2Z', GLASS, SK) + P_('M-3,-2L0,-7L3,-2M-6,-2L0,-11', 'none', ' stroke="#FBF8F1" stroke-width=".35"') +

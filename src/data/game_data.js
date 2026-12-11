@@ -7334,8 +7334,8 @@ const GAME = {
       },
       {
        "obj": "voiture",
-       "x": 46.4,
-       "y": 24.8,
+       "x": 58.4,
+       "y": 22.6,
        "anim": "smoke",
        "delay": 0.7
       },
@@ -7352,8 +7352,8 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 47.6,
-       "y": 28,
+       "x": 43.6,
+       "y": 26.4,
        "anim": "appear",
        "delay": 1.4
       }
@@ -7657,38 +7657,40 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "centrale_gaz",
+       "obj": "centrale_charbon",
        "x": 75,
-       "y": 22.6,
-       "anim": "smoke"
-      },
-      {
-       "obj": "usine",
-       "x": 79,
-       "y": 23.8,
+       "y": 23.4,
        "anim": "smoke",
-       "delay": 0.3
+       "label": "Centrale à charbon"
       },
       {
        "obj": "pylone",
-       "x": 70.7,
-       "y": 23.2,
+       "x": 65.6,
+       "y": 20.6,
        "anim": "appear",
        "delay": 0.6
       },
       {
-       "obj": "eolienne",
-       "x": 75,
-       "y": 26,
+       "obj": "personnage",
+       "x": 80.6,
+       "y": 25.8,
        "anim": "appear",
-       "delay": 1.2
+       "delay": 1
       },
       {
        "obj": "personnage",
-       "x": 81.5,
-       "y": 26.1,
+       "x": 69,
+       "y": 26.6,
        "anim": "appear",
-       "delay": 2.1
+       "delay": 1.3
+      },
+      {
+       "obj": "etiquette",
+       "x": 75,
+       "y": 18.6,
+       "anim": "appear",
+       "label": "Les 2 dernières de France",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -7710,8 +7712,8 @@ const GAME = {
        "fx": [
         {
          "obj": "centrale_gaz",
-         "x": 73,
-         "y": 20.5,
+         "x": 75,
+         "y": 23.4,
          "anim": "smoke"
         }
        ],
@@ -7735,7 +7737,7 @@ const GAME = {
         {
          "obj": "chantier_grue",
          "x": 75,
-         "y": 19.9,
+         "y": 23.4,
          "anim": "grow"
         }
        ],
@@ -7757,10 +7759,16 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "usine",
-         "x": 77,
-         "y": 20.5,
+         "obj": "centrale_charbon",
+         "x": 75,
+         "y": 23.4,
          "anim": "smoke"
+        },
+        {
+         "obj": "thermometre",
+         "x": 79,
+         "y": 20.6,
+         "anim": "appear"
         }
        ],
        "budget_note": "Coût d'environ 0.1 Md€ par an : le déficit augmente."

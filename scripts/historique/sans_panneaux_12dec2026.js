@@ -12,3 +12,4 @@ e.fx = [ { obj:'mairie', x:52, y:24.4, anim:'shake' }, { obj:'etiquette', x:52, 
   { obj:'foule', x:47.6, y:28, anim:'appear', delay:1.4 } ];
 fs.writeFileSync(P, 'const GAME = ' + JSON.stringify(G, null, 1) + ';\n');
 console.log('panneaux remplacés :', n);
+/* + charbon (v41_charbon) : vraie centrale à charbon, plus d'éolienne ni d'usine */
