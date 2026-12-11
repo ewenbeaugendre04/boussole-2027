@@ -165,7 +165,7 @@ body.cinema #dock{transform:translateY(12px)}
 #ribbon,#quests{top:calc(var(--uT, 0px) + 4px)}
 #reforms{top:calc(var(--uT, 0px) + 52px)}
 #caption{top:calc(var(--uT, 0px) + 58px)}
-body.cinema #caption{top:calc(env(safe-area-inset-top) + 12px)}
+body.cinema #caption{top:calc(env(safe-area-inset-top) + 16vh)}
 #tray{bottom:calc(var(--uB, 0px) + 8px)}
 #zoomBtns{bottom:calc(var(--uB, 0px) + 10px)}
 #launch{bottom:calc(var(--uB, 0px) + 18px)}

@@ -69,3 +69,4 @@ console.log('2 situations ajoutées');
 /* + piscines recomposé : piscine devant, foule sur les côtés, cadenas */
 /* + Aude : étiquette sans poteau, 3 arbres ; train de nuit : gare au lieu de l'avion */
 /* + Ukraine : scène ramenée à Strasbourg (gare, train qui arrive, familles), plus rien hors de la carte */
+/* + médicaments (v22_medicaments) recomposé autour de la pharmacie, caméra sur la scène */
