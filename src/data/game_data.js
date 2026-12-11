@@ -3572,8 +3572,8 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 52,
-      "y": 40,
+      "x": 49.8,
+      "y": 24.9,
       "zoom": 1.2
      },
      "fx": [
@@ -5938,7 +5938,7 @@ const GAME = {
        "obj": "hopital",
        "x": 53,
        "y": 40,
-       "anim": "blink"
+       "anim": "pulse"
       },
       {
        "obj": "etiquette",
@@ -9906,8 +9906,8 @@ const GAME = {
      },
      "camera": {
       "region": "grand_est",
-      "x": 62.3,
-      "y": 14.8,
+      "x": 69.2,
+      "y": 19.9,
       "zoom": 2.4
      },
      "fx": [
@@ -10237,8 +10237,8 @@ const GAME = {
      },
      "camera": {
       "region": "bourgogne_franche_comte",
-      "x": 53.6,
-      "y": 42,
+      "x": 68.5,
+      "y": 39.8,
       "zoom": 2.4
      },
      "fx": [
@@ -17206,8 +17206,8 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 52,
-      "y": 45,
+      "x": 53.6,
+      "y": 28.8,
       "zoom": 1.2
      },
      "fx": [
@@ -18830,8 +18830,8 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 30,
-      "y": 60,
+      "x": 41.3,
+      "y": 45.3,
       "zoom": 1.2
      },
      "fx": [
@@ -23527,8 +23527,8 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 60,
-      "y": 60,
+      "x": 55.6,
+      "y": 34.1,
       "zoom": 1.2
      },
      "fx": [
@@ -26083,7 +26083,7 @@ const GAME = {
        "obj": "drone",
        "x": 72,
        "y": 18,
-       "anim": "blink"
+       "anim": "pulse"
       },
       {
        "obj": "antenne",
@@ -29408,8 +29408,8 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 52,
-      "y": 40,
+      "x": 48.2,
+      "y": 17.9,
       "zoom": 1.2
      },
      "fx": [
