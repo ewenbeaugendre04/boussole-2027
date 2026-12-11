@@ -119,3 +119,10 @@ html[data-theme=dark] .vs-src :is(a,em),.is-night .vs-src :is(a,em){color:#8FD6E
 html[data-theme=dark] .rv-verso .fiab-note,.is-night .rv-verso .fiab-note{color:#B9C6C3}
 html[data-theme=dark] .vs-plus,.is-night .vs-plus{background:rgba(31,165,143,.12)}
 html[data-theme=dark] .vs-plus :is(summary span,.vs-plus-src span),.is-night .vs-plus :is(summary span,.vs-plus-src span){color:#6FD8C4}
+/* les mots à connaître */
+.gloss{margin:6px 0 10px;border-radius:12px;background:color-mix(in srgb,var(--paper-2) 70%,transparent);padding:2px 12px}
+.gloss summary{cursor:pointer;font-weight:700;font-size:14px;padding:8px 0;list-style:none}
+.gloss summary::-webkit-details-marker{display:none}
+.gloss summary::before{content:"?";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--brass);color:#fff;font-size:12px;margin-right:7px;vertical-align:1px}
+.gloss summary small{font-weight:500;color:var(--ink-2);margin-left:4px}
+.gloss dl{margin:0 0 8px}.gloss dt{font-weight:800;font-size:13.5px;margin-top:6px}.gloss dd{margin:1px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink-2)}

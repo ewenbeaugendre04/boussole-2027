@@ -49,6 +49,7 @@ function openReform(id){
     '<div class="chips" style="margin:0 0 8px">' + budgetChips(p.budget, p.once, FL ? '' : p.budget_note, FL) + (w ? '<span class="chip">Durée : ' + w + (w > 1 ? ' semaines' : ' semaine') + '</span>' : '<span class="chip">Effet immédiat</span>') + (steps.some(function(s){ return s.block; }) ? '<span class="chip">Vote incertain</span>' : '') + '</div>' +
     '<div class="rf-pm' + (FL ? ' flash' : '') + '"><div><div class="pl"><span class="sg">+</span> Ce que ça apporte</div><ul>' + clampList(p.benefits, FL ? 1 : 3) + '</ul></div>' +
     '<div><div class="pl"><span class="sg">−</span> Ce qui peut coincer</div><ul>' + clampList(p.problems, FL ? 1 : 3) + '</ul></div></div>' +
+    (typeof glossHtml === 'function' ? glossHtml(p.label, p.simple, p.expert, p.term, arr(p.benefits).join(' '), arr(p.problems).join(' '), p.budget_note, p.why_cost, p.why_gain) : '') +
     '<details class="ctx rf-more"><summary>Voir le détail</summary><div class="rf-d">' +
       (FL ? '<ul class="rf-fl">' + arr(p.benefits).slice(1, 3).concat(arr(p.problems).slice(1, 3)).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + (p.budget_note ? '<p class="muted">' + esc(p.budget_note) + '</p>' : '') : '') +
       (p.why_cost ? '<p><b>Pourquoi ça coûte :</b> ' + esc(p.why_cost) + '</p>' : '') +

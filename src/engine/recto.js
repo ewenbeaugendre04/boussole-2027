@@ -109,6 +109,9 @@
       if(cu) (bd.querySelector('.kpis') || txt).insertAdjacentHTML('afterend', '<div class="cu-box"><span>Pour comprendre</span><p>' + boldNums(esc(cu)) + '</p></div>');
       bd.querySelectorAll('.choice').forEach(function(c){ var det = c.querySelector('.det'); if(det && !c.querySelector('.cu-pm')){ var pm = det.querySelectorAll('.pm'); if(pm.length) c.insertAdjacentHTML('beforeend', '<span class="cu-pm">' + Array.prototype.map.call(pm, function(x){ var t = x.lastElementChild.textContent.replace(/^Ce que ça peut (apporter|coûter)/, ''); return '<i class="' + (x.querySelector('.sg').textContent === '+' ? 'p' : 'm') + '">' + esc(t.trim()) + '</i>'; }).join('') + '</span>'); } });
     }
+    /* les mots à connaître (sigles, termes techniques) de la situation et de ses réponses */
+    if(txt && typeof glossHtml === 'function'){ var gh = glossHtml(ev.title, evText(ev), d === 2 ? ev.expert : '', arr(ev.choices).map(function(c){ return [choiceLabel(c), c.plus, c.minus, c.budget_note].join(' '); }).join(' '));
+      if(gh){ var chs = bd.querySelector('.choices'); if(chs) chs.insertAdjacentHTML('beforebegin', gh); } }
     var has = ev.real && (ev.real.fact || ev.real.date);
     if(txt && has) (bd.querySelector('.kpis') || txt).insertAdjacentHTML('afterend', '<button class="rv-turn pressable" type="button"><span class="rv-ic" aria-hidden="true">↻</span><span>Ce qui s\'est vraiment passé</span><small>Touchez ou glissez la carte</small></button>');
     var w = document.createElement('div'); w.className = 'rv';
