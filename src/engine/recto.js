@@ -12,6 +12,14 @@
     if(r.place) out.push('<div class="kpi"><span>Où</span><b>' + esc(r.place) + '</b></div>');
     return out.length ? '<div class="kpis">' + out.join('') + '</div>' : '';
   }
+  /* « En savoir plus » (tous les modes) : une explication courte et sourcée sur la question de fond
+     (ex. : la maladie touche-t-elle l'homme ? le nucléaire pollue-t-il ?). Données : ev.more = { q, text, sources }. */
+  function plusHtml(m){
+    if(!m || !m.text) return '';
+    var ps = String(m.text).split(/\n+/).map(function(t){ return '<p>' + esc(t.trim()) + '</p>'; }).join('');
+    var ss = arr(m.sources).filter(function(x){ return x && x.url; }).map(function(x){ return '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label || x.url) + '</a>'; }).join('');
+    return '<details class="vs-plus"><summary><span>En savoir plus</span>' + (m.q ? '<b>' + esc(m.q) + '</b>' : '') + '</summary>' + ps + (ss ? '<div class="vs-plus-src"><span>Sources</span>' + ss + '</div>' : '') + '</details>';
+  }
   function verso(ev){
     var r = ev.real || {}, d = depthOf(), f = sentences(r.fact), src = arr(r.sources).filter(function(x){ return x && (x.url || x.label); });
     var tl = f.map(function(t, i){ return '<li class="' + (i === f.length - 1 && f.length > 1 ? 'apres' : '') + '"><p>' + esc(t.trim()) + '</p></li>'; }).join('');
@@ -19,6 +27,7 @@
     return '<div class="vs-h"><span class="vs-k">En vrai</span><span class="vs-d">' + esc([fmtDate(r.date), r.place].filter(Boolean).join(' · ')) + '</span></div>' +
       '<h3 class="vs-t">Ce qui s\'est passé</h3>' + (tl ? '<ol class="frise">' + tl + '</ol>' : '') +
       (r.figures ? '<div class="vs-fig"><span>En chiffres</span>' + esc(r.figures) + '</div>' : '') +
+      plusHtml(ev.more) +
       (d === 2 && ev.context ? '<div class="vs-ctx"><span>Et ensuite</span><p>' + esc(ev.context) + '</p></div>' : '') +
       (notes ? '<div class="vs-notes"><span>Ce que chaque réponse a donné en vrai</span><ul>' + notes + '</ul></div>' : '') +
       (src.length ? '<div class="vs-src"><span>Sources</span>' + src.map(function(x){ return x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label || x.url) + '</a>' : '<em>' + esc(x.label) + '</em>'; }).join('') + '</div>' : '') +

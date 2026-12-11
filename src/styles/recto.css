@@ -99,3 +99,15 @@ html[data-police=serif] .ctext strong,html[data-police=serif] .frise strong,html
 /* Ce qui s'est vraiment passé : en police de livre (serif), comme un récit d'archive ; le reste reste en sans serif */
 .envrai p,.frise p,.vs-ctx p,.vs-notes li span{font-family:"Iowan Old Style","Charter","Georgia",serif!important;font-weight:400!important;font-size:1.06em;line-height:1.55;letter-spacing:0}
 .envrai p strong,.frise p strong,.vs-ctx p strong{font-weight:700}
+
+/* « En savoir plus » au dos de la carte */
+.vs-plus{margin:12px 0;border-radius:14px;border:2px solid color-mix(in srgb,#1FA58F 45%,transparent);background:color-mix(in srgb,#1FA58F 7%,#fff);overflow:hidden}
+.vs-plus summary{list-style:none;cursor:pointer;padding:10px 40px 10px 12px;position:relative}
+.vs-plus summary::-webkit-details-marker{display:none}
+.vs-plus summary::after{content:'+';position:absolute;right:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:#1FA58F;color:#fff;font:800 18px/24px var(--f-display);text-align:center}
+.vs-plus[open] summary::after{content:'−'}
+.vs-plus summary span{display:block;font:800 12px/1.2 var(--f-display);color:#14806F;text-transform:none}
+.vs-plus summary b{display:block;font:800 15.5px/1.3 var(--f-display);color:var(--ink);margin-top:2px}
+.vs-plus p{margin:0 12px 8px;font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:400;font-size:16px;line-height:1.55;color:var(--ink)}
+.vs-plus-src{margin:4px 12px 12px;font-size:13px}.vs-plus-src span{display:block;font-weight:800;font-size:12px;color:#14806F;margin-bottom:2px}
+.vs-plus-src a{display:block;color:var(--ink-2);text-decoration:underline;margin:2px 0}

@@ -35,7 +35,7 @@ const inZone = (x, y, z) => x >= z.x[0] && x <= z.x[1] && y >= z.y[0] && y <= z.
 const atSea = (x, y) => SEA_ZONES.some(z => inZone(x, y, z));
 const atOpenSea = (x, y) => SEA_ZONES.some(z => !z.inset && inZone(x, y, z));
 const factYears = [];
-// v2.1 : aucune date ni aucun mois dans le déroulé (seulement dans real.date, les sources, le budget et les news).
+// v2.1 : aucune date ni aucun mois dans le déroulé (seulement dans real.date, les sources, le budget et les news). (« En savoir plus », ev.more, peut dater ses faits : c'est une explication, pas le déroulé.)
 const DATE_RE = /\b(janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre)\b|\b(19|20)\d{2}\b/i;
 function scanDates(obj, where) {
   if (!V21) return;
@@ -43,7 +43,7 @@ function scanDates(obj, where) {
     if (typeof o === 'string') { const m = o.match(DATE_RE); if (m) err(where + path + ' : date ou mois dans le déroulé « ' + m[0] + ' »'); return; }
     if (!o || typeof o !== 'object') return;
     for (const [k, v] of Object.entries(o)) {
-      if (['date', 'sources', 'url', 'fx', 'camera'].includes(k)) continue;
+      if (['date', 'sources', 'url', 'fx', 'camera', 'more'].includes(k)) continue;
       walk(v, path + '.' + k);
     }
   })(obj, '');
