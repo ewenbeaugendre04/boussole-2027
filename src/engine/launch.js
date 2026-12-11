@@ -16,12 +16,17 @@ function showTitle(){
   RUN.busy = false; RUN.ev = null; $('result').classList.remove('on'); $('fxl').innerHTML = ''; hideCaption(); camHome(0);
   // le plateau tourne en fond
   if(!S){ S = freshState(1); S._preview = true; renderAll(); $('pinl').innerHTML = ''; $('stayl').innerHTML = ''; buildClouds('soleil'); setWeather('soleil'); }
+  /* plus d'écran de choix : on arrive directement sur la carte (partie en cours), ou sur le réglage de départ (première fois).
+     Une nouvelle partie se lance depuis le menu. */
+  if(saved && !saved.finished){ S = saved; showNews(function(){ enterGame(false); }); return; }
+  if(!saved){ if(!guideSeen()) openGuide(showLevel); else showLevel(); return; }
   var html = '<div class="logo">' + COMPASS + '<h1>2027<span>jeu politique</span></h1></div>' +
     '<p class="pitch">Aux commandes du pays, semaine après semaine. Des choix concrets, un budget qui tourne, et votre boussole qui se dessine.</p>';
   if(saved && !saved.finished){
     var pc = Math.round(100 * saved.dayIdx / Math.max(1, DAYS.length));
     html += '<div class="lprog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pc + '" aria-label="Avancement de la partie"><div class="lprog-t"><span>Avancement</span><b>' + pc + ' %</b></div><div class="lprog-b"><i style="width:' + pc + '%"></i></div></div>';
-    html += '<button class="btn brass pressable" id="btnContinue" data-autofocus>Continuer la partie<br><small style="font-family:var(--f-body);font-weight:400;font-size:13px">semaine ' + (saved.dayIdx + 1) + ' sur ' + DAYS.length + ', ' + MONTHS[(saved.month - 1) % 12] + ' ' + saved.year + '</small></button><button class="btn pressable" id="btnNew">Nouvelle partie</button>';
+    /* une seule touche : on reprend la partie (une nouvelle partie se lance depuis le menu) */
+    html += '<button class="btn brass pressable" id="btnContinue" data-autofocus>Jouer<br><small style="font-family:var(--f-body);font-weight:400;font-size:13px">semaine ' + (saved.dayIdx + 1) + ' sur ' + DAYS.length + ', ' + MONTHS[(saved.month - 1) % 12] + ' ' + saved.year + '</small></button>';
   } else {
     html += '<button class="btn brass pressable" id="btnNew" data-autofocus>' + (saved && saved.finished ? 'Rejouer une année' : 'Commencer') + '</button>';
     if(saved && saved.finished) html += '<button class="btn pressable" id="btnContinue">Revoir mon bilan</button>';
@@ -30,7 +35,7 @@ function showTitle(){
   var s = screen(html, 'title');
   var c = s.querySelector('#btnContinue');
   if(c) c.addEventListener('click', function(){ snd('tap'); S = saved; hideScreen(function(){ if(!saved.finished) showNews(function(){ enterGame(false); }); else enterGame(false); }); });
-  s.querySelector('#btnNew').addEventListener('click', function(){ snd('tap'); hideScreen(function(){ if(!guideSeen()) openGuide(showLevel); else showLevel(); }); });
+  var nb = s.querySelector('#btnNew'); if(nb) nb.addEventListener('click', function(){ snd('tap'); hideScreen(function(){ if(!guideSeen()) openGuide(showLevel); else showLevel(); }); });
 }
 function showLevel(){
   /* Écran de départ : deux choix en une touche chacun, avec un aperçu en direct de la carte de situation */
