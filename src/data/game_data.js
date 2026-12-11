@@ -460,7 +460,7 @@ const GAME = {
        "delay": 1.6
       },
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 55.6,
        "y": 25.5,
        "anim": "appear",
@@ -3605,7 +3605,7 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "soldats",
        "x": 55,
        "y": 26,
        "anim": "appear",
@@ -7818,7 +7818,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "avion",
+       "obj": "avion_chasse",
        "x": 50,
        "y": 80,
        "anim": "move",
@@ -7849,7 +7849,7 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "soldats",
        "x": 56.3,
        "y": 83.8,
        "anim": "appear",
@@ -7920,7 +7920,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "avion",
+         "obj": "avion_chasse",
          "x": 52,
          "y": 78.5,
          "anim": "move",
@@ -9111,7 +9111,7 @@ const GAME = {
        "delay": 1.3
       },
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 30.7,
        "y": 34.5,
        "anim": "appear",
@@ -11917,7 +11917,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "avion",
+       "obj": "avion_chasse",
        "x": 46,
        "y": 62,
        "anim": "move",
@@ -11991,7 +11991,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "avion",
+         "obj": "avion_chasse",
          "x": 45,
          "y": 60,
          "anim": "move",
@@ -12018,7 +12018,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "policiers",
+         "obj": "soldats",
          "x": 42,
          "y": 80,
          "anim": "pulse"
@@ -13260,7 +13260,7 @@ const GAME = {
        "delay": 0.4
       },
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 42,
        "y": 44,
        "anim": "move",
@@ -17232,7 +17232,7 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "soldats",
        "x": 55,
        "y": 26,
        "anim": "appear",
@@ -20200,7 +20200,7 @@ const GAME = {
        "anim": "pulse"
       },
       {
-       "obj": "avion",
+       "obj": "avion_chasse",
        "x": 60,
        "y": 25,
        "anim": "move",
@@ -20242,13 +20242,13 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "avion",
+         "obj": "avion_chasse",
          "x": 60,
          "y": 25,
          "anim": "grow"
         },
         {
-         "obj": "policiers",
+         "obj": "soldats",
          "x": 68,
          "y": 21,
          "anim": "appear"
@@ -23889,7 +23889,7 @@ const GAME = {
        "delay": 1.1
       },
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 69,
        "y": 59,
        "anim": "appear",
@@ -26092,14 +26092,14 @@ const GAME = {
        "delay": 0.5
       },
       {
-       "obj": "policiers",
+       "obj": "soldats",
        "x": 66.6,
        "y": 23.7,
        "anim": "appear",
        "delay": 0.7
       },
       {
-       "obj": "policiers",
+       "obj": "soldats",
        "x": 71.3,
        "y": 24.6,
        "anim": "appear",
@@ -28901,7 +28901,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "avion",
+       "obj": "avion_chasse",
        "x": 35,
        "y": 62,
        "anim": "move",
@@ -28939,7 +28939,7 @@ const GAME = {
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "soldats",
        "x": 41.3,
        "y": 65.8,
        "anim": "appear",
@@ -28963,7 +28963,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "avion",
+         "obj": "avion_chasse",
          "x": 33,
          "y": 60.5,
          "anim": "move",
@@ -34123,7 +34123,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 51,
        "y": 24,
        "anim": "appear",
@@ -34930,7 +34930,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "personnage",
+       "obj": "soignants",
        "x": 48.6,
        "y": 46.7,
        "anim": "appear",

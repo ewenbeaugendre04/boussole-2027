@@ -48,7 +48,7 @@ function placeRule(fx){
   return 'land';
 }
 /* rien sur le corps d'une montagne (camion, usine, maison…) : seuls neige, forêt, pylône, troupeau, chalet y vont */
-var MT_OK = { avion:1, canadair:1, drone:1, neige:1, foret:1, pylone:1, troupeau:1, chalet:1, station_ski:1, incendie:1, tempete:1, orage:1, canicule:1, secheresse:1, label:1 }, MT_BOX = null, MT_CUR = null;
+var MT_OK = { avion:1, avion_chasse:1, canadair:1, drone:1, neige:1, foret:1, pylone:1, troupeau:1, chalet:1, station_ski:1, incendie:1, tempete:1, orage:1, canicule:1, secheresse:1, label:1 }, MT_BOX = null, MT_CUR = null;
 function onMount(ux, uy){
   if(!MT_BOX){ MT_BOX = (typeof sprItems === 'function' ? sprItems() : []).filter(function(it){ return /^(mt2_|massif|chaine|mt_|montagne|pic_)/.test(it.id); })
     .map(function(it){ return [it.x - it.w * .4, it.y - it.h * .8, it.x + it.w * .4, it.y + it.h * .04]; }); }

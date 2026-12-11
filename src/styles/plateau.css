@@ -241,4 +241,4 @@ body.dt-on #hud,body.dt-on #dock,body.dt-on #ribbon,body.dt-on #launch,body.dt-o
 .emo{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;pointer-events:none}
 #sprz img{position:absolute;pointer-events:none;user-select:none}#sprz{pointer-events:none}
 /* ce qui vole passe toujours au-dessus des arbres et des bâtiments */
-#fxl .fx.o-canadair,#fxl .fx.o-avion,#fxl .fx.o-drone,#fxl .fx.o-helico,#fxl .fx.o-satellite{z-index:99999!important}
+#fxl .fx.o-canadair,#fxl .fx.o-avion,#fxl .fx.o-avion_chasse,#fxl .fx.o-drone,#fxl .fx.o-helico,#fxl .fx.o-satellite{z-index:99999!important}
