@@ -93,6 +93,8 @@ function budgetChips(b, once, note, short){
 
 /* ---------- v2.8 : réponses combinées, rappels, effets annoncés ---------- */
 var RPW = Math.max(1, Math.round(num(G.rules && G.rules.reforms_per_week, 2)));
+/* bonus : une proposition de plus la semaine où une jauge passe 70 */
+function rpw(){ return RPW + (S && S.bonusRf && S.bonusRf[S.dayIdx] ? 1 : 0); }
 function sumObj(list, key){ var o = {}; list.forEach(function(c){ var x = c[key] || {}; Object.keys(x).forEach(function(k){ o[k] = (o[k] || 0) + num(x[k]); }); }); return o; }
 function mergeChoices(parts){
   if(parts.length === 1) return parts[0];
@@ -182,7 +184,7 @@ function announce(kicker, title, o, ms){
 }
 function hideAnn(){ var el = $('ann'); if(el && el.classList.contains('on')){ el.classList.add('out'); setTimeout(function(){ el.classList.remove('on', 'out'); }, 300); } }
 function weekList(){ var w = S.weekApplied && S.weekApplied[S.dayIdx]; return w ? (Array.isArray(w) ? w : [w]) : []; }
-function reformsLeft(){ if(!S || S.finished) return 0; var avail = weekOffer().filter(function(p){ return !(p.id in S.applied); }).length; return Math.min(avail, Math.max(0, RPW - weekList().length)); }
+function reformsLeft(){ if(!S || S.finished) return 0; var avail = weekOffer().filter(function(p){ return !(p.id in S.applied); }).length; return Math.min(avail, Math.max(0, rpw() - weekList().length)); }
 function nPossible(n){ return n + (n > 1 ? ' possibles' : ' possible'); }
 /* avant la semaine suivante : rappel unique s'il reste des réformes à lancer et qu'aucune ne l'a été */
 function nudgeReforms(go){

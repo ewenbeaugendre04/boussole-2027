@@ -114,12 +114,24 @@ function capSay(title, text, btns, pose){
   d.querySelectorAll('button').forEach(function(el){ el.onclick = function(){ var b = btns[+el.getAttribute('data-i')]; d.classList.add('out'); setTimeout(function(){ d.remove(); }, 220); if(b.go) b.go(); }; });
   return true;
 }
+/* point orientation (toutes les 8 semaines à partir de la semaine 10) : où penchent vos choix, sans jugement */
+var wk6Like = false;
+function pointOrient(wk){
+  if(typeof orientation !== 'function') return null;
+  var o = orientation(), best = null;
+  Object.keys(o.glob).forEach(function(k){ var a = o.glob[k]; if(a.n >= 2){ var m = Math.abs(a.s / a.n); if(!best || m > best.m) best = { k:k, a:a, m:m }; } });
+  var n = o.count.choices + o.count.progs;
+  if(!best || n < 4) return null;
+  return ['Point orientation, semaine ' + wk, 'Vous avez fait **' + n + ' choix**. Sur « ' + axName(best.k) + ' », ils penchent ' + leanText(best.k, best.a) + '. Ce n\'est ni bien ni mal : regardez le détail par domaine.'];
+}
 function picTip(){
   if(!S) return;
   var wk = (S.dayIdx || 0) + 1, t = PIC_TIPS[wk]; S.pics = S.pics || [];
+  if(!t && wk >= 10 && (wk - 10) % 8 === 0 && S.pics.indexOf(wk) < 0){ t = pointOrient(wk); if(t) wk6Like = true; }
   if(!t || S.pics.indexOf(wk) >= 0) return;
   /* semaine 6 : c'est « Mon orientation » qui bouge, les autres boutons se calment */
   var fin = function(){ document.body.classList.remove('focus-orient'); };
-  var btns = wk === 6 ? [{ l:'Plus tard', go:fin }, { l:'Voir mon orientation', brass:true, go:function(){ fin(); var o = document.getElementById('orientBtn'); if(o) o.click(); } }] : [{ l:'Merci Cap' }];
-  if(capSay(t[0], t[1], btns, [1, 2, 0, 3][S.pics.length % 4])){ S.pics.push(wk); save(); if(wk === 6) document.body.classList.add('focus-orient'); }
+  var orient = wk === 6 || (typeof wk6Like !== 'undefined' && wk6Like); wk6Like = false;
+  var btns = orient ? [{ l:'Plus tard', go:fin }, { l:'Voir mon orientation', brass:true, go:function(){ fin(); var o = document.getElementById('orientBtn'); if(o) o.click(); } }] : [{ l:'Merci Cap' }];
+  if(capSay(t[0], t[1], btns, [1, 2, 0, 3][S.pics.length % 4])){ S.pics.push(wk); save(); if(orient) document.body.classList.add('focus-orient'); }
 }

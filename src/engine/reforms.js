@@ -9,7 +9,7 @@ function weekOffer(){
   if(Array.isArray(d.offer)) return d.offer.map(progById).filter(Boolean);
   return PROGS;
 }
-function appliedThisWeek(){ return weekList().length >= RPW; }
+function appliedThisWeek(){ return weekList().length >= rpw(); }
 function progWeeks(p){ return arr(p.steps).reduce(function(a, s){ return a + Math.max(1, num(s.weeks, 1)); }, 0); }
 function progStatus(id){
   if(!(id in S.applied)) return null;
@@ -25,9 +25,9 @@ function laterChips(p){
   }).join('');
 }
 function openDeck(){
-  var offer = weekOffer(), nUsed = weekList().length, left = Math.max(0, RPW - nUsed);
+  var offer = weekOffer(), nUsed = weekList().length, left = Math.max(0, rpw() - nUsed);
   var html = '<h2 class="ctitle" style="margin:2px 0 4px">Propositions de la semaine</h2><p class="muted" style="margin:0 0 6px">Des mesures présentes dans des programmes, sans nom ni parti.</p>' +
-    (offer.length ? '<div class="quota"><span class="q-dots">' + Array.apply(null, Array(RPW)).map(function(_, i){ return '<i class="' + (i < nUsed ? 'ok' : '') + '"></i>'; }).join('') + '</span><b>' + (left ? 'Encore ' + left + (left > 1 ? ' réformes possibles' : ' réforme possible') + ' cette semaine' : 'Quota de la semaine atteint : ' + RPW + ' réformes lancées') + '</b></div>' : '');
+    (offer.length ? '<div class="quota"><span class="q-dots">' + Array.apply(null, Array(rpw())).map(function(_, i){ return '<i class="' + (i < nUsed ? 'ok' : '') + '"></i>'; }).join('') + '</span><b>' + (left ? 'Encore ' + left + (left > 1 ? ' réformes possibles' : ' réforme possible') + ' cette semaine' : 'Quota de la semaine atteint : ' + rpw() + ' réformes lancées') + '</b></div>' : '');
   if(!offer.length) html += '<p class="ctext">' + (unlockDay() > S.dayIdx ? 'Les réformes arrivent la semaine prochaine. Concentre-toi sur les événements de cette semaine.' : 'Aucune proposition cette semaine.') + '</p>';
   html += '<div class="plist">' + offer.map(function(p){
     var st = progStatus(p.id), w = progWeeks(p);
@@ -60,7 +60,7 @@ function openReform(id){
     '</div></details>';
   var foot;
   if(st) foot = '<p class="rf-state">' + reformStateText(p) + '</p><button class="btn wide pressable" data-close>Fermer</button>';
-  else if(used) foot = '<p class="rf-state">Tu as déjà lancé ' + RPW + ' réformes cette semaine. Reviens la semaine prochaine.</p><button class="btn wide pressable" data-close>Fermer</button>';
+  else if(used) foot = '<p class="rf-state">Tu as déjà lancé ' + rpw() + ' réformes cette semaine. Reviens la semaine prochaine.</p><button class="btn wide pressable" data-close>Fermer</button>';
   else if(S.finished) foot = '<button class="btn wide pressable" data-close>Fermer</button>';
   else foot = '<div class="confirm-row" style="margin:0"><button class="btn pressable" data-back>Retour</button><button class="btn brass pressable prog-yes" data-yes="' + esc(p.id) + '">' + (w ? 'Lancer la réforme' : 'Appliquer') + '</button></div>';
   var card = openCard(html, { label:p.label, cls:'sheet rfsheet', footer:foot });
