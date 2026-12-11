@@ -356,3 +356,4 @@
 - (11/12) Propositions : carte recto verso comme les situations (recto.js versoProg) : « Les vrais chiffres et les sources » (mesure exacte, effet dans le jeu, coût, ce que ça rapporte, long terme, sources), en touchant le bouton ou en glissant. Flash : texte du détail qui s'affichait lettre par lettre corrigé (.rf-fl).
 - (11/12) Fonds blancs restés dans les trous de 9 dessins (pylône, vélo, caddie, grues, terminal GNL, prison, mine, rails) rendus transparents (scripts/historique/defond_blanc_11dec2026.py). Contrôle visuel de tous les dessins sur fond sombre : les autres sont propres.
 - (11/12) Ukraine (v26_ukraine) : scène ramenée en Alsace (gare, train qui arrive, familles, bus) ; avant, la caméra et les bus étaient hors de la carte.
+- (11/12) Semaine 6 (astuce « Votre orientation ») : seul le bouton « Mon orientation » bouge (body.focus-orient), les deux autres se calment ; boutons « Plus tard » / « Voir mon orientation ».

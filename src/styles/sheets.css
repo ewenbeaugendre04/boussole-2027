@@ -254,3 +254,9 @@ body.cinema #caption{top:calc(env(safe-area-inset-top) + 12px)}
 .mbar .btn{flex:1 1 100%}
 #voile{pointer-events:none;background:rgba(248,251,246,0);transition:background .6s ease}#voile.on{background:rgba(248,251,246,.16)}html[data-theme=dark] #voile.on{background:rgba(10,30,40,.4)}
 .rf-fl{margin:0 0 8px;padding-left:18px}.rf-fl li{margin-top:4px}
+/* semaine 6 : seul « Mon orientation » bouge */
+body.focus-orient #orientBtn{position:relative;animation:hintB 1.4s ease-in-out infinite}
+body.focus-orient #orientBtn::before{content:"";position:absolute;inset:-7px;border-radius:20px;border:3px solid var(--brass);animation:hintR 1.4s ease-out infinite;pointer-events:none}
+body.focus-orient #mainBtn,body.focus-orient #deckBtn,body.focus-orient #deckBtn::before{animation:none!important}
+body.focus-orient #deckBtn::after{display:none}
+@media (prefers-reduced-motion:reduce){body.focus-orient #orientBtn,body.focus-orient #orientBtn::before{animation:none}}

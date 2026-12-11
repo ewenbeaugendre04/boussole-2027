@@ -180,7 +180,7 @@ $('deckBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('ta
 $('ann').addEventListener('click', function(){ clearTimeout(ANN_T); hideAnn(); });
 $('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playFirst(); });
 function awaitWeek(){ document.body.classList.add('await-week'); renderDock(); }
-$('orientBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openOrientation(); } });
+$('orientBtn').addEventListener('click', function(){ document.body.classList.remove('focus-orient'); if(S && !S._preview){ snd('tap'); openOrientation(); } });
 $('menuBtn').addEventListener('click', function(){ snd('tap'); openMenu(); });
 $('plate').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openBudget(); } });
 $('dayToken').addEventListener('click', function(){ if(S && !S._preview && !RUN.busy) openPlanning(); });

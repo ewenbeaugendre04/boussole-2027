@@ -118,5 +118,8 @@ function picTip(){
   if(!S) return;
   var wk = (S.dayIdx || 0) + 1, t = PIC_TIPS[wk]; S.pics = S.pics || [];
   if(!t || S.pics.indexOf(wk) >= 0) return;
-  if(capSay(t[0], t[1], [{ l:'Merci Cap' }], [1, 2, 0, 3][S.pics.length % 4])){ S.pics.push(wk); save(); }
+  /* semaine 6 : c'est « Mon orientation » qui bouge, les autres boutons se calment */
+  var fin = function(){ document.body.classList.remove('focus-orient'); };
+  var btns = wk === 6 ? [{ l:'Plus tard', go:fin }, { l:'Voir mon orientation', brass:true, go:function(){ fin(); var o = document.getElementById('orientBtn'); if(o) o.click(); } }] : [{ l:'Merci Cap' }];
+  if(capSay(t[0], t[1], btns, [1, 2, 0, 3][S.pics.length % 4])){ S.pics.push(wk); save(); if(wk === 6) document.body.classList.add('focus-orient'); }
 }
