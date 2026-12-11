@@ -1,13 +1,14 @@
 'use strict';
 /* Candidats 2027 : données indicatives, générées par un script, neutres. Clés de matrice absentes = non documenté (null). */
 const CANDIDATS = {
- "maj": "2026-12-02",
+ "maj": "2026-12-12",
  "avertissement": "Indicatif : ne remplace pas la lecture des programmes. Positions estimées à partir des fiches sources, sur les axes du jeu.",
  "sources": {
   "lcp": "LCP, « Que retenir des 258 propositions du programme de Dominique de Villepin ? » (20/11/2026)",
   "presse": "Programmes publiés par les candidats, suivi de presidentielle-ia.org au 16/11/2026 (Retailleau : 13 mesures publiées les 12 et 13/11/2026)",
   "dossier": "Dossier présidentielle 2027 au 20/11/2026 (fiches par candidat, compilées d'après Poligraph, Fondation IFRAP, LCP, Public Sénat, vie-publique.fr)",
-  "ifop": "Baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, publié le 18/11/2026 (fourchettes selon les scénarios ; relayé par La Libre Belgique)"
+  "ifop": "Baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio, publié le 18/11/2026 (fourchettes selon les scénarios ; relayé par La Libre Belgique)",
+  "dec2026": "Programmes et déclarations relevés au 12/12/2026 (une source par position, lien sur chaque ligne de la fiche)"
  },
  "sondage_source": "ifop",
  "tri": "Candidats mesurés : par niveau dans le baromètre (milieu de fourchette). Puis non mesurés, groupés par proximité d'idées.",
@@ -124,22 +125,47 @@ const CANDIDATS = {
      "note": "TVA 0 % sur produits de base"
     },
     "logement": null,
-    "sante": null,
-    "securite": null,
+    "sante": {
+     "v": -1.5,
+     "source": "dec2026",
+     "note": "Plan d'urgence de 20 Md€, arrêt des fermetures de lits",
+     "url": "https://votons-2027.fr/candidats/le-pen/programme"
+    },
+    "securite": {
+     "v": 2,
+     "source": "dec2026",
+     "note": "Peines planchers, présomption de légitime défense pour les forces de l'ordre",
+     "url": "https://programme-candidat.fr/personnalites/marine-le-pen"
+    },
     "immigration": {
      "v": 2,
      "source": "dossier",
      "note": "Préférence nationale"
     },
-    "ecole": null,
+    "ecole": {
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Portable interdit, vouvoiement des enseignants, uniforme",
+     "url": "https://programme-candidat.fr/personnalites/marine-le-pen"
+    },
     "agriculture": {
      "v": 1,
      "source": "dossier",
      "note": "Patriotisme alimentaire, 80 % français"
     },
-    "defense": null,
+    "defense": {
+     "v": 2,
+     "source": "dec2026",
+     "note": "Sortie du commandement intégré de l'OTAN, défense portée à 3 % du PIB",
+     "url": "https://candidats-presidentielle-2027.fr/candidat/marine-le-pen"
+    },
     "numerique": null,
-    "retraites": null,
+    "retraites": {
+     "v": -1,
+     "source": "dec2026",
+     "note": "Abroger la réforme de 2023, départ entre 60 et 62 ans, pilier de capitalisation obligatoire",
+     "url": "https://www.barometre-2027.fr/programmes/marine-le-pen"
+    },
     "fiscalite": {
      "v": 0,
      "source": "dossier",
@@ -239,7 +265,12 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "100 % Sécu"
     },
-    "securite": null,
+    "securite": {
+     "v": -1.5,
+     "source": "dec2026",
+     "note": "Police de proximité, démantèlement des BAC et BRAV-M, interdiction des LBD",
+     "url": "https://quivoter2027.com/candidats/melenchon"
+    },
     "immigration": {
      "v": -2,
      "source": "dossier",
@@ -261,7 +292,12 @@ const CANDIDATS = {
      "note": "Sortie de l'OTAN, non-alignement"
     },
     "numerique": null,
-    "retraites": null,
+    "retraites": {
+     "v": -2,
+     "source": "dec2026",
+     "note": "Abroger les 64 ans, retraite à 60 ans à taux plein après 40 annuités",
+     "url": "https://lessentieldeleco.fr/9345-ce-que-contient-vraiment-le-programme-de-melenchon-pour-2027/"
+    },
     "fiscalite": {
      "v": -2,
      "source": "dossier",
@@ -346,7 +382,12 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "Marché unique + moratoire normatif"
     },
-    "salaires": null,
+    "salaires": {
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Salaire net augmenté en baissant la dépense sociale, temps de travail libre",
+     "url": "https://presidentielle2027-france.fr/programmes-en-detail/philippe"
+    },
     "logement": {
      "v": 1,
      "source": "dossier",
@@ -357,7 +398,12 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "Stabilisation des dépenses, 3 jours de carence"
     },
-    "securite": null,
+    "securite": {
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Peines courtes dès le premier délit, peines minimales, pouvoir de sanction des maires",
+     "url": "https://www.cnews.fr/france/2026-11-15/presidentielle-2027-que-contient-le-programme-dedouard-philippe-1954137"
+    },
     "immigration": {
      "v": 2,
      "source": "dossier",
@@ -380,9 +426,10 @@ const CANDIDATS = {
     },
     "numerique": null,
     "retraites": {
-     "v": 2,
-     "source": "dossier",
-     "note": "Âge légal à 65 ans"
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Départ à 65 ans, 45 annuités, part de capitalisation",
+     "url": "https://www.cnews.fr/france/2026-11-15/presidentielle-2027-que-contient-le-programme-dedouard-philippe-1954137"
     },
     "fiscalite": {
      "v": 2,
@@ -509,7 +556,12 @@ const CANDIDATS = {
      "note": "Soutien à l'Ukraine et à Taïwan"
     },
     "numerique": null,
-    "retraites": null,
+    "retraites": {
+     "v": 2,
+     "source": "dec2026",
+     "note": "Âge légal à 65 ans, étage de capitalisation obligatoire",
+     "url": "https://repere2027.fr/programmes/david-lisnard/"
+    },
     "fiscalite": {
      "v": 2,
      "source": "dossier",
@@ -599,13 +651,23 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "SMIC 1 700 €"
     },
-    "logement": null,
+    "logement": {
+     "v": -1.5,
+     "source": "dec2026",
+     "note": "Plus de logements sociaux, encadrement des loyers en zones tendues",
+     "url": "https://voteren2027.fr/candidats/glucksmann/"
+    },
     "sante": {
      "v": -1,
      "source": "dossier",
      "note": "Régulation de l'installation des médecins"
     },
-    "securite": null,
+    "securite": {
+     "v": -0.5,
+     "source": "dec2026",
+     "note": "Police de proximité et autorité républicaine, sans renoncer à l'État de droit",
+     "url": "https://quivoter2027.com/candidats/glucksmann"
+    },
     "immigration": {
      "v": -1,
      "source": "dossier",
@@ -627,7 +689,12 @@ const CANDIDATS = {
      "note": "Soutien massif à l'Ukraine, défense européenne"
     },
     "numerique": null,
-    "retraites": null,
+    "retraites": {
+     "v": -1,
+     "source": "dec2026",
+     "note": "Abroger la réforme de 2023, retour à 62 ans, départs modulés selon la pénibilité",
+     "url": "https://presitracker2027.fr/candidats/glucksmann"
+    },
     "fiscalite": {
      "v": -1,
      "source": "dossier",
@@ -721,9 +788,19 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "Droit au brut"
     },
-    "logement": null,
+    "logement": {
+     "v": 0.5,
+     "source": "dec2026",
+     "note": "400 000 constructions par an, loi de programmation, ZAN simplifié",
+     "url": "https://2027.help/candidates/gabriel-attal/programme"
+    },
     "sante": null,
-    "securite": null,
+    "securite": {
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Fin de l'excuse de minorité pour les récidivistes, comparutions immédiates élargies",
+     "url": "https://www.france-vote.fr/candidats/gabriel-attal"
+    },
     "immigration": {
      "v": 1,
      "source": "dossier",
@@ -749,7 +826,12 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "200 Md€ public-privé pour l'IA"
     },
-    "retraites": null,
+    "retraites": {
+     "v": 1,
+     "source": "dec2026",
+     "note": "Plus d'âge légal : durée de cotisation et dose de capitalisation",
+     "url": "https://2027.help/candidates/gabriel-attal/programme"
+    },
     "fiscalite": {
      "v": 1,
      "source": "dossier",
@@ -854,7 +936,12 @@ const CANDIDATS = {
      "source": "dossier",
      "note": "Liberté d'installation, incitations fiscales"
     },
-    "securite": null,
+    "securite": {
+     "v": 2,
+     "source": "dec2026",
+     "note": "Tolérance zéro, peines planchers, 7 000 policiers de plus sur le terrain",
+     "url": "https://duelpolitique.fr/candidats/bruno-retailleau"
+    },
     "immigration": {
      "v": 2,
      "source": "dossier",
@@ -876,7 +963,12 @@ const CANDIDATS = {
      "note": "OTAN maintenue et européanisée"
     },
     "numerique": null,
-    "retraites": null,
+    "retraites": {
+     "v": 1.5,
+     "source": "dec2026",
+     "note": "Âge minimal 63 ans, taux plein à 65 ans, capitalisation pour les jeunes",
+     "url": "https://lhemicycle.com/candidat/bruno-retailleau/"
+    },
     "fiscalite": {
      "v": 2,
      "source": "dossier",
