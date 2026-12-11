@@ -8,7 +8,7 @@ var GROW_SECT = { agriculture:'champ', sante:'cabinet_medical', ecole:'ecole', l
 /* lieux où poser les objets des réformes nationales, par secteur (repères des régions) */
 var GROW_SPOTS = {
   agriculture:[[46,38],[35,60],[74,24],[30,40],[57,12]], sante:[[52,26],[67,58],[36,62],[50,78]], ecole:[[53,24],[30,40],[66,60],[48,76]],
-  logement:[[51,23],[68,60],[78,76],[36,62]], securite:[[52,25],[78,77],[66,59],[56,10]], energie:[[16,30],[60,50],[40,30],[72,30]],
+  logement:[[51,23],[68,60],[78,76],[36,62]], securite:[[52,25],[78,77],[66,59],[56,10]], energie:[[34,24],[60,50],[44,60],[72,30]],
   salaires:[[57,11],[73,23],[66,58],[37,20]], transports:[[52,30],[60,55]], numerique:[[52,24],[50,79]], defense:[[20,32],[78,80]]
 };
 function growEnergy(txt){ return /nucl|EPR|réacteur/i.test(txt) ? 'centrale_nucleaire' : /solaire/i.test(txt) ? 'panneaux_solaires' : /éolien|renouvel/i.test(txt) ? 'eolienne' : /réseau|ligne|électri/i.test(txt) ? 'pylone' : null; }
@@ -52,8 +52,21 @@ function growFromReform(p){
   var spots = GROW_SPOTS[p.sector]; if(!o || !spots) return;
   var n = S.stays.filter(function(s){ return /^rf:/.test(s.key); }).length;
   var list = [0, 1].map(function(i){ var s = spots[(n + i) % spots.length]; return { obj:o, x:s[0] + (i ? 2 : 0), y:s[1] + (i ? 1.5 : 0), anim:'grow', stay:true, delay:.3 * i }; });
-  growTrim();
-  playFxList(list, 'rf:' + p.id, true, { delayScale:.6 });
+  /* la réforme aboutit pendant la nuit : on garde l'animation pour le matin (showReformGrow), sinon personne ne la voit */
+  S.rfGrow = arr(S.rfGrow).concat([{ id:p.id, label:p.label, list:list }]);
+}
+/* le matin : la caméra va sur place, les nouveaux bâtiments poussent avec le nom de la réforme, puis retour au plateau */
+function showReformGrow(id){
+  var g = arr(S.rfGrow).filter(function(x){ return x.id === id; })[0]; if(!g) return;
+  S.rfGrow = S.rfGrow.filter(function(x){ return x !== g; }); growTrim();
+  var f = g.list[0];
+  try{ camTo(f.x + 1, f.y, 2.2, 1300); }catch(e){}
+  setTimeout(function(){
+    playFxList(g.list, 'rf:' + g.id, true, { delayScale:.8 });
+    var lab = spawnFx({ obj:'etiquette', x:f.x + 1, y:f.y - 4.5, anim:'appear', label:g.label.length > 36 ? g.label.slice(0, 34) + '…' : g.label }, $('fxl'), {});
+    setTimeout(function(){ arr(lab && lab.els).forEach(function(el){ el.classList.add('gone'); setTimeout(function(){ el.remove(); }, 500); });
+      $('labl').querySelectorAll('.fxlab:not([data-stay])').forEach(function(el){ el.remove(); }); try{ camHome(1200); }catch(e){} }, 3800);
+  }, 1300);
 }
 (function(){
   var _decide = decide;

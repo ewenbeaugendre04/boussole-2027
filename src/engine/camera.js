@@ -126,6 +126,11 @@ function playFxList(list, key, live, opts){
     if(opts.reuse && !fx.stay){ var r = reuseFx(fx); if(r){ t = Math.max(t, r.t); return; } }
     if(fx.stay){
       if(S.stays.some(function(s){ return s.key === k; })) return;
+      /* pas d'entassement : un objet qui reste se pose à côté des autres, jamais dessus ; sans place libre, on ne l'ajoute pas */
+      if(live){ var near = function(x, y){ return S.stays.some(function(s){ return s.fx && Math.hypot(num(s.fx.x) - x, (num(s.fx.y) - y) * 1.5) < 3.6; }); };
+        if(near(num(fx.x), num(fx.y))){ var free = null;
+          for(var r = 3.8; r <= 8 && !free; r += 2.1) for(var a = 0; a < 6 && !free; a++){ var nx = num(fx.x) + Math.cos(a * 1.047 + r) * r, ny = num(fx.y) + Math.sin(a * 1.047 + r) * r * .65; if(!near(nx, ny)) free = [nx, ny]; }
+          if(!free) return; fx = Object.assign({}, fx, { x:Math.round(free[0] * 10) / 10, y:Math.round(free[1] * 10) / 10 }); } }
       var kk = fxK();
       if(live) S.stays.push({ key:k, fx:fx, day:S.dayIdx, k:kk });
       var rs = spawnFx(fx, $('stayl'), { delayScale:opts.delayScale, k:kk }); rs.els.forEach(function(el){ el._stay = { key:k }; }); t = Math.max(t, rs.t);
@@ -150,6 +155,8 @@ function clearFx(){
 }
 var STAY_SEEN = new WeakSet(), STAY_INIT = false; /* STAY_INIT : au chargement, rien ne s'anime */
 function restoreStays(){
+  /* une fois : on retire les objets entassés au même endroit dans les anciennes parties */
+  if(S && !S.staysV2){ var kept = []; arr(S.stays).forEach(function(s){ if(!s.fx || !kept.some(function(o){ return Math.hypot(num(o.fx.x) - num(s.fx.x), (num(o.fx.y) - num(s.fx.y)) * 1.5) < 3.6; })) kept.push(s); }); S.stays = kept; S.staysV2 = 1; save(); }
   var l = $('stayl'); l.innerHTML = ''; $('labl').innerHTML = '';
   SCENE = { occ:[], labs:[], live:[] };
   var saveCam = CAM; CAM = { z:1, tx:0, ty:0 };

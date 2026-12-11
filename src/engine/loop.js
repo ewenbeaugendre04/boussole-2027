@@ -28,7 +28,7 @@ function startDayView(intro, entry){
     /* une bulle de Cap ou une annonce attend le joueur : on revient au plateau ; sinon un clic lance directement la première situation */
     var tip = (d.unlock && !S.unlockSeen[S.dayIdx]) || (typeof PIC_TIPS !== 'undefined' && PIC_TIPS[S.dayIdx + 1] && (S.pics || []).indexOf(S.dayIdx + 1) < 0);
     var rn = arr(S.reformNews); S.reformNews = [];
-    rn.forEach(function(x, i){ setTimeout(function(){ if(typeof x === 'string') toast('<b>Réforme adoptée :</b>&nbsp;' + esc(x), 3200); else announce('Réforme adoptée', x.label, x, 4400); }, 200 + i * 4700); });
+    rn.forEach(function(x, i){ setTimeout(function(){ if(typeof x === 'string') toast('<b>Réforme adoptée :</b>&nbsp;' + esc(x), 3200); else { announce('Réforme adoptée', x.label, x, 4400); if(x.id && typeof showReformGrow === 'function') setTimeout(function(){ showReformGrow(x.id); }, 4700); } }, 200 + i * 10500); });
     save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900);
     /* à l'ouverture de l'appli, rien ne démarre seul : découverte du plateau (nouvelle partie), puis invitation à lancer la semaine */
     if(entry && !S.started[S.dayIdx]){ if(entry === 'new' && S.dayIdx === 0 && !S.tourDone && typeof boardTour === 'function') boardTour(awaitWeek); else awaitWeek(); return; }
