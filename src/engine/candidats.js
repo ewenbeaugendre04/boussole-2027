@@ -64,23 +64,27 @@ function openCandGlobal(){
     '<button class="btn wide pressable" data-cand-all>Voir toutes les fiches candidats</button>';
   candBindRows(openCard(html, { label:'Candidats proches' }));
 }
-function candTrack(label, ax, p){
+/* votre position (moyenne de vos choix) sur le même axe, à côté de celle du candidat */
+function myLean(a){ return a && a.n ? a.s / a.n : null; }
+function candTrack(label, ax, p, me){
   var v = p ? p.v : null, pct = v == null ? 50 : 50 + v / 2 * 50;
+  var meK = me == null ? '' : '<span class="knob me" title="Vous" style="left:' + F(50 + clamp(me, -2, 2) / 2 * 50) + '%"></span>';
   return '<div class="axis"><div class="an">' + esc(label) + (p ? '<small>' + esc(p.note) + '</small>' : '<small>position non connue</small>') + '</div>' +
-    '<div class="track sm cd-track" role="img" aria-label="' + esc(label + ' : ' + (v == null ? 'non connue' : v)) + '"><span class="knob' + (v == null ? ' none' : '') + '" style="left:' + F(pct) + '%"></span></div>' +
+    '<div class="track sm cd-track" role="img" aria-label="' + esc(label + ' : ' + (v == null ? 'non connue' : v)) + '"><span class="knob' + (v == null ? ' none' : '') + '" style="left:' + F(pct) + '%"></span>' + meK + '</div>' +
     '<div class="ends"><span>' + esc(ax.neg || '') + '</span><span>' + esc(ax.pos || '') + '</span></div></div>';
 }
 function openCandFiche(id){
   var c = candById(id); if(!c) return;
   var src = CAND.sources;
   var sects = arr(G.sectors).filter(function(s){ return c.secteurs[s.id]; });
+  var OR = typeof orientation === 'function' && S ? orientation() : { glob:{}, per:{} };
   var html = '<h2 class="ctitle" style="margin-top:2px">' + esc(c.nom) + '</h2>' +
     '<div class="meta">' + esc(c.parti) + ' · ' + (c.statut === 'declare' ? 'candidature déclarée' : c.statut === 'retire' ? 'a renoncé à se présenter' : 'candidature pressentie') + '</div>' +
     '<p class="cd-orig">Contenu tiré du ' + esc(CAND.origine[c.programme_origine] || '') + '.' +
     (c.sondage ? ' Baromètre du 18/11/2026 : ' + esc(c.sondage[0] === c.sondage[1] ? c.sondage[0] + ' %' : c.sondage[0] + ' à ' + c.sondage[1] + ' %') + '.' : '') + '</p>' +
     '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
-    '<div class="sec-h">Sur les axes du jeu</div>' + AXK.map(function(k){ return candTrack(axName(k), AXES[k] || {}, c.axes[k]); }).join('') +
-    (sects.length ? '<div class="sec-h">Par secteur</div>' + sects.map(function(s){ var k = CAND.secteur_axe[s.id]; return candTrack(s.label + ' · ' + axName(k), AXES[k] || {}, c.secteurs[s.id]); }).join('') : '') +
+    '<div class="sec-h">Sur les axes du jeu</div><p class="cd-leg"><i class="knob"></i> ' + esc(c.nom) + ' <i class="knob me"></i> Vous (vos choix)</p>' + AXK.map(function(k){ return candTrack(axName(k), AXES[k] || {}, c.axes[k], myLean(OR.glob[k])); }).join('') +
+    (sects.length ? '<div class="sec-h">Par secteur</div>' + sects.map(function(s){ var k = CAND.secteur_axe[s.id]; return candTrack(s.label + ' · ' + axName(k), AXES[k] || {}, c.secteurs[s.id], myLean(OR.per[s.id] && OR.per[s.id].ax[k])); }).join('') : '') +
     '<div class="sec-h">Sources</div><p class="cd-src">' + esc(src.dossier) + (c.sondage ? '<br>' + esc(src.ifop) : '') + '</p>' + candNote() +
     '<button class="btn wide pressable" data-cand-all>Toutes les fiches</button>';
   candBindRows(openCard(html, { label:'Fiche candidat' }));

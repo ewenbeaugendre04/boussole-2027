@@ -260,3 +260,8 @@ body.focus-orient #orientBtn::before{content:"";position:absolute;inset:-7px;bor
 body.focus-orient #mainBtn,body.focus-orient #deckBtn,body.focus-orient #deckBtn::before{animation:none!important}
 body.focus-orient #deckBtn::after{display:none}
 @media (prefers-reduced-motion:reduce){body.focus-orient #orientBtn,body.focus-orient #orientBtn::before{animation:none}}
+/* fiches candidat : votre position (losange orange) à côté de celle du candidat (rond) */
+.cd-track .knob.me,.cd-leg .knob.me{background:#F2A541;border-radius:4px;transform:rotate(45deg) scale(.82);z-index:2}
+.cd-leg{display:flex;align-items:center;gap:6px;font-size:13px;margin:0 0 6px;color:var(--ink-2)}
+.cd-leg .knob{position:static;display:inline-block;width:14px;height:14px;margin:0 2px 0 8px;border-width:2px}
+.cd-leg .knob:first-child{margin-left:0}
