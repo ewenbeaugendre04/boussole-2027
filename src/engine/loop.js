@@ -32,7 +32,8 @@ function startDayView(intro, entry){
     save(); renderDock(); renderLaunch(); maybeUnlock(); setTimeout(picTip, 900);
     /* à l'ouverture de l'appli, rien ne démarre seul : découverte du plateau (nouvelle partie), puis invitation à lancer la semaine */
     if(entry && !S.started[S.dayIdx]){ if(entry === 'new' && S.dayIdx === 0 && !S.tourDone && typeof boardTour === 'function') boardTour(awaitWeek); else awaitWeek(); return; }
-    if(!tip && !rn.length && !RUN.busy && nextInQueue()) setTimeout(playNext, 250); });
+    /* chaque nouvelle semaine : on reste sur le plateau, le joueur lance la semaine (rien ne démarre seul) */
+    if(!S.started[S.dayIdx]) awaitWeek(); });
 }
 function revealNotes(){
   var ids = [], changed = {};

@@ -89,7 +89,9 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .rv-verso .fiab-note{color:#7A6E5C}
 .fiab-note a{color:inherit;text-decoration:underline}
 
-/* Variante sans.html : une seule police partout (Nunito, comme l'interface), pour comparer */
-html[data-police=sans] .ctitle,html[data-police=sans] .vs-t,html[data-police=sans] .su-card .su-t,html[data-police=sans] .kpi.big b{font-family:var(--f-display);font-weight:900;letter-spacing:-.01em}
-html[data-police=sans] .ctext,html[data-police=sans] .frise p,html[data-police=sans] .vs-ctx p,html[data-police=sans] .cu-box p,html[data-police=sans] .su-card p,html[data-police=sans] .cu-pm i,html[data-police=sans] .vs-fig,html[data-police=sans] .vs-notes li span{font-family:var(--f-body);font-weight:500;line-height:1.55;letter-spacing:0}
-html[data-police=sans] .ctext strong,html[data-police=sans] .frise strong,html[data-police=sans] .vs-ctx strong,html[data-police=sans] .cu-box strong,html[data-police=sans] .su-card strong,html[data-police=sans] .vs-fig{font-weight:800}
+/* Variante serif.html : 100 % police de livre (serif) dans toute l'appli, pour comparer */
+html[data-police=serif]{--f-body:"Iowan Old Style","Charter","Georgia",serif;--f-display:"Iowan Old Style","Charter","Georgia",serif}
+html[data-police=serif] body,html[data-police=serif] button,html[data-police=serif] input{font-family:var(--f-body)}
+html[data-police=serif] .ctitle,html[data-police=serif] .vs-t,html[data-police=serif] .su-card .su-t,html[data-police=serif] .kpi.big b{font-family:var(--f-display);font-weight:700;letter-spacing:-.005em}
+html[data-police=serif] .ctext,html[data-police=serif] .frise p,html[data-police=serif] .vs-ctx p,html[data-police=serif] .cu-box p,html[data-police=serif] .su-card p,html[data-police=serif] .cu-pm i,html[data-police=serif] .vs-fig,html[data-police=serif] .vs-notes li span{font-family:var(--f-body);font-weight:400;font-size:17.5px;line-height:1.6;letter-spacing:0}
+html[data-police=serif] .ctext strong,html[data-police=serif] .frise strong,html[data-police=serif] .vs-ctx strong,html[data-police=serif] .cu-box strong,html[data-police=serif] .su-card strong,html[data-police=serif] .vs-fig{font-weight:700}
