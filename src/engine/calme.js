@@ -3,7 +3,7 @@
    - Les bulles de Cap attendent aussi (sauf pendant la découverte du plateau) et se cachent si une carte s'ouvre. */
 function uiBusy(){
   return !!(document.querySelector('#layer.on') || document.body.classList.contains('dt-on') || (typeof RUN !== 'undefined' && RUN.busy) ||
-    document.querySelector('section.screen:not(.hide)') || document.getElementById('guideO') || document.getElementById('introO'));
+    document.querySelector('section.screen:not(.hide)') || document.getElementById('guideO') || document.getElementById('introO') || document.querySelector('#ann.on'));
 }
 (function(){
   var _show = toastShow, timer = 0;
@@ -11,8 +11,13 @@ function uiBusy(){
     clearTimeout(timer);
     if(TOASTQ.length && uiBusy()){ $('toasts').innerHTML = ''; return; } /* reprend quand la voie est libre (voir la boucle plus bas) */
     _show.apply(this, arguments);
-    if(TOASTQ.length){ timer = setTimeout(function(){ var b = document.querySelector('#toasts .tq-b'); if(b) b.click(); }, 6500); }
+    /* le temps de lire : environ 1 s pour 3 mots, au moins 9 s */
+    if(TOASTQ.length){ var nm = String(TOASTQ[0]).replace(/<[^>]+>/g, ' ').split(/\s+/).length; timer = setTimeout(function(){ var b = document.querySelector('#toasts .tq-b'); if(b) b.click(); }, Math.max(9000, nm * 380)); }
   };
+  /* les annonces (réforme adoptée…) attendent que le petit message soit fermé : chacun son tour */
+  var _ann = announce, ANNQ = [];
+  announce = function(){ if(document.querySelector('#toasts .toast') || document.querySelector('#ann.on')){ ANNQ.push([].slice.call(arguments)); return; } _ann.apply(this, arguments); };
+  setInterval(function(){ if(ANNQ.length && !document.querySelector('#toasts .toast') && !document.querySelector('#ann.on') && !document.querySelector('#layer.on')) _ann.apply(null, ANNQ.shift()); }, 400);
   var _say = capSay;
   capSay = function(){
     if(!document.body.classList.contains('touring') && uiBusy()) return false; /* la bulle sera proposée plus tard */

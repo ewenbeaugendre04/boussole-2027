@@ -111,3 +111,11 @@ html[data-police=serif] .ctext strong,html[data-police=serif] .frise strong,html
 .vs-plus p{margin:0 12px 8px;font-family:"Iowan Old Style","Charter","Georgia",serif;font-weight:400;font-size:16px;line-height:1.55;color:var(--ink)}
 .vs-plus-src{margin:4px 12px 12px;font-size:13px}.vs-plus-src span{display:block;font-weight:800;font-size:12px;color:#14806F;margin-bottom:2px}
 .vs-plus-src a{display:block;color:var(--ink-2);text-decoration:underline;margin:2px 0}
+/* nuit / sombre : le verso se fond dans la carte (plus de bloc brun), liens et titres lisibles */
+html[data-theme=dark] .rv-verso,.is-night .rv-verso{background:rgba(255,255,255,.04);color:#EEF2F1}
+html[data-theme=dark] :is(.vs-fig,.vs-ctx,.vs-notes,.vs-src),.is-night :is(.vs-fig,.vs-ctx,.vs-notes,.vs-src){background:rgba(255,255,255,.07)}
+html[data-theme=dark] :is(.vs-fig,.vs-ctx,.vs-notes,.vs-src)>span,.is-night :is(.vs-fig,.vs-ctx,.vs-notes,.vs-src)>span{color:#F2A98C}
+html[data-theme=dark] .vs-src :is(a,em),.is-night .vs-src :is(a,em){color:#8FD6EA}
+html[data-theme=dark] .rv-verso .fiab-note,.is-night .rv-verso .fiab-note{color:#B9C6C3}
+html[data-theme=dark] .vs-plus,.is-night .vs-plus{background:rgba(31,165,143,.12)}
+html[data-theme=dark] .vs-plus :is(summary span,.vs-plus-src span),.is-night .vs-plus :is(summary span,.vs-plus-src span){color:#6FD8C4}

@@ -42,14 +42,15 @@ function openDeck(){
 function clampList(list, n){ return arr(list).slice(0, n).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join(''); }
 function openReform(id){
   var p = progById(id); if(!p) return;
-  var st = progStatus(id), used = appliedThisWeek(), w = progWeeks(p), steps = arr(p.steps);
+  var st = progStatus(id), used = appliedThisWeek(), w = progWeeks(p), steps = arr(p.steps), FL = isFast(); /* mode flash : texte court, un avantage, un inconvénient, l'un sous l'autre */
   var html = '<div class="chead">' + medal(p.sector) + '<div class="meta"><b>' + esc(sectorLabel(p.sector)) + '</b><br>' + esc(p.origin || '') + '</div></div>' +
     '<h2 class="ctitle" style="font-size:20px;margin:8px 0 4px">' + esc(p.label) + '</h2>' + termLine(p, 'pt') +
-    ((p.simple || p.expert || p.text) ? '<p class="rf-txt">' + esc(evText(p)) + '</p>' : '') +
-    '<div class="chips" style="margin:0 0 8px">' + budgetChips(p.budget, p.once, p.budget_note) + (w ? '<span class="chip">Durée : ' + w + (w > 1 ? ' semaines' : ' semaine') + '</span>' : '<span class="chip">Effet immédiat</span>') + (steps.some(function(s){ return s.block; }) ? '<span class="chip">Vote incertain</span>' : '') + '</div>' +
-    '<div class="rf-pm"><div><div class="pl"><span class="sg">+</span> Ce que ça apporte</div><ul>' + clampList(p.benefits, 3) + '</ul></div>' +
-    '<div><div class="pl"><span class="sg">−</span> Ce qui peut coincer</div><ul>' + clampList(p.problems, 3) + '</ul></div></div>' +
+    ((p.simple || p.expert || p.text) ? '<p class="rf-txt">' + esc(FL ? shortText(evText(p)) : evText(p)) + '</p>' : '') +
+    '<div class="chips" style="margin:0 0 8px">' + budgetChips(p.budget, p.once, FL ? '' : p.budget_note, FL) + (w ? '<span class="chip">Durée : ' + w + (w > 1 ? ' semaines' : ' semaine') + '</span>' : '<span class="chip">Effet immédiat</span>') + (steps.some(function(s){ return s.block; }) ? '<span class="chip">Vote incertain</span>' : '') + '</div>' +
+    '<div class="rf-pm' + (FL ? ' flash' : '') + '"><div><div class="pl"><span class="sg">+</span> Ce que ça apporte</div><ul>' + clampList(p.benefits, FL ? 1 : 3) + '</ul></div>' +
+    '<div><div class="pl"><span class="sg">−</span> Ce qui peut coincer</div><ul>' + clampList(p.problems, FL ? 1 : 3) + '</ul></div></div>' +
     '<details class="ctx rf-more"><summary>Voir le détail</summary><div class="rf-d">' +
+      (FL ? '<ul class="lst">' + arr(p.benefits).slice(1, 3).concat(arr(p.problems).slice(1, 3)).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + (p.budget_note ? '<p class="muted">' + esc(p.budget_note) + '</p>' : '') : '') +
       (p.why_cost ? '<p><b>Pourquoi ça coûte :</b> ' + esc(p.why_cost) + '</p>' : '') +
       (p.why_gain ? '<p><b>Ce que ça rapporte, et quand :</b> ' + esc(p.why_gain) + '</p>' : '') +
       (indChips(p.ind) ? '<div class="chips" style="margin-bottom:8px">' + indChips(p.ind) + '</div>' : '') +

@@ -64,8 +64,8 @@ function buildBoard(){
     /* plaques de neige dessinées une à une (un motif SVG « glisse » sur iPhone quand la caméra bouge) ; moins de neige vers le sud */
     var NE = [[6.2,2.1,1.74,0.68,0.66],[6.9,0.8,1.46,0.56,0.63],[1.3,1.3,1.31,0.63,0.54],[4.2,8.8,2.30,1.03,0.62],[18.5,0.7,2.13,0.88,0.54],[2.2,4.3,2.05,0.82,0.67],[12.1,5.2,1.54,0.60,0.52],[3.9,9.5,1.31,0.55,0.68],[8.6,4.2,2.01,0.93,0.57],[10.9,7.4,2.16,1.01,0.59],[18.6,1.7,1.29,0.61,0.55],[9.3,0.5,1.77,0.83,0.67],[16.6,4.4,1.82,0.82,0.67],[8.7,11.8,2.29,1.00,0.70]], yN = P(2, 46.3)[1], yS = P(2, 43.6)[1], sn = [];
     for(var ty = -10; ty < 110; ty += 14) for(var tx = -10; tx < 120; tx += 19) NE.forEach(function(e){ var y = ty + e[1], f = y <= yN ? 1 : y >= yS ? .12 : 1 - .88 * (y - yN) / (yS - yN); sn.push('<ellipse cx="' + F(tx + e[0]) + '" cy="' + F(y) + '" rx="' + e[2] + '" ry="' + e[3] + '" opacity="' + F(e[4] * f) + '"/>'); });
-    h.push('<linearGradient id="chaudFade" gradientUnits="userSpaceOnUse" x1="0" y1="' + F(yN) + '" x2="0" y2="' + F(yS) + '"><stop offset="0" stop-color="#8CCB63" stop-opacity="0"/><stop offset="1" stop-color="#8CCB63" stop-opacity=".7"/></linearGradient><rect x="-10" y="-10" width="130" height="120" fill="url(#chaudFade)" pointer-events="none"/>');
-    h.push('<g fill="#fff" pointer-events="none">' + sn.join('') + '</g>');
+    h.push('<linearGradient id="chaudFade" gradientUnits="userSpaceOnUse" x1="0" y1="' + F(yN) + '" x2="0" y2="' + F(yS) + '"><stop offset="0" stop-color="#8CCB63" stop-opacity="0"/><stop offset="1" stop-color="#8CCB63" stop-opacity=".7"/></linearGradient><rect x="-10" y="-10" width="130" height="120" class="chaudF" fill="url(#chaudFade)" pointer-events="none"/>');
+    h.push('<g class="neigeP" fill="#fff" pointer-events="none">' + sn.join('') + '</g>');
   }
   // champs
   var fields = [[1.5,48.3,9],[2.6,49.7,8],[4.2,48.9,7],[0.4,46.5,6],[-0.5,47.8,5],[1.2,44.0,5],[3.5,47.3,4],[-1.2,46.5,4]];
