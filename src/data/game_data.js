@@ -3253,48 +3253,48 @@ const GAME = {
      },
      "camera": {
       "region": "occitanie",
-      "x": 51,
-      "y": 85,
+      "x": 46,
+      "y": 84,
       "zoom": 2.4
      },
      "fx": [
       {
        "obj": "foret",
-       "x": 51,
+       "x": 46,
        "y": 85,
        "anim": "appear",
-       "count": 5
+       "count": 3
       },
       {
        "obj": "incendie",
-       "x": 50,
+       "x": 45,
        "y": 85,
        "anim": "smoke",
        "delay": 0.3
       },
       {
        "obj": "incendie",
-       "x": 53,
+       "x": 48,
        "y": 86,
        "anim": "smoke",
        "delay": 0.6
       },
       {
        "obj": "canadair",
-       "x": 58.9,
+       "x": 53.9,
        "y": 80.6,
        "anim": "move",
        "to": {
-        "x": 49.9,
+        "x": 44.9,
         "y": 85.6
        },
        "label": "Bombardier d'eau",
        "delay": 0.9
       },
       {
-       "obj": "panneau",
-       "x": 48.6,
-       "y": 81.4,
+       "obj": "etiquette",
+       "x": 44,
+       "y": 81,
        "anim": "appear",
        "label": "16 000 hectares",
        "delay": 1.3
@@ -3319,25 +3319,25 @@ const GAME = {
        "fx": [
         {
          "obj": "aeroport",
-         "x": 54.7,
+         "x": 49.7,
          "y": 79.3,
          "anim": "appear",
          "stay": true
         },
         {
          "obj": "avion",
-         "x": 57.5,
+         "x": 52.5,
          "y": 80.4,
          "anim": "move",
          "to": {
-          "x": 51,
+          "x": 46,
           "y": 85
          },
          "count": 2
         },
         {
          "obj": "incendie",
-         "x": 50,
+         "x": 45,
          "y": 85,
          "anim": "fade"
         }
@@ -3373,13 +3373,13 @@ const GAME = {
         },
         {
          "obj": "drapeau_ue",
-         "x": 53.5,
+         "x": 48.5,
          "y": 83.5,
          "anim": "appear"
         },
         {
          "obj": "incendie",
-         "x": 53,
+         "x": 48,
          "y": 86,
          "anim": "fade"
         }
@@ -3404,24 +3404,24 @@ const GAME = {
        "fx": [
         {
          "obj": "maison",
-         "x": 48.8,
+         "x": 43.8,
          "y": 83.5,
          "anim": "appear",
          "count": 3
         },
         {
          "obj": "tracteur",
-         "x": 51.2,
+         "x": 46.2,
          "y": 84.5,
          "anim": "move",
          "to": {
-          "x": 55.4,
+          "x": 50.4,
           "y": 87.1
          }
         },
         {
          "obj": "incendie",
-         "x": 53,
+         "x": 48,
          "y": 86,
          "anim": "fade",
          "delay": 1
@@ -3447,7 +3447,7 @@ const GAME = {
        "fx": [
         {
          "obj": "champ",
-         "x": 52,
+         "x": 47,
          "y": 85,
          "anim": "grow",
          "count": 3,
@@ -3455,13 +3455,13 @@ const GAME = {
         },
         {
          "obj": "ferme",
-         "x": 53.5,
+         "x": 48.5,
          "y": 83.5,
          "anim": "appear"
         },
         {
          "obj": "incendie",
-         "x": 50,
+         "x": 45,
          "y": 85,
          "anim": "fade"
         }
@@ -3486,7 +3486,7 @@ const GAME = {
        "fx": [
         {
          "obj": "champ",
-         "x": 52,
+         "x": 47,
          "y": 85,
          "anim": "grow",
          "count": 3,
@@ -3494,13 +3494,13 @@ const GAME = {
         },
         {
          "obj": "ferme",
-         "x": 53.5,
+         "x": 48.5,
          "y": 83.5,
          "anim": "appear"
         },
         {
          "obj": "incendie",
-         "x": 50,
+         "x": 45,
          "y": 85,
          "anim": "fade"
         }
@@ -3756,14 +3756,10 @@ const GAME = {
        "delay": 0.5
       },
       {
-       "obj": "avion",
-       "x": 54.2,
-       "y": 25,
-       "anim": "move",
-       "to": {
-        "x": 84,
-        "y": 76
-       },
+       "obj": "gare",
+       "x": 50.6,
+       "y": 26.4,
+       "anim": "appear",
        "delay": 0.8
       },
       {

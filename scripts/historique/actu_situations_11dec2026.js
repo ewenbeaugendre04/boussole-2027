@@ -67,3 +67,4 @@ G.days[12].events.push(fisc);   /* semaine 13 : avec les niches et les cryptos *
 fs.writeFileSync(P, 'const GAME = ' + JSON.stringify(G, null, 1) + ';\n');
 console.log('2 situations ajoutées');
 /* + piscines recomposé : piscine devant, foule sur les côtés, cadenas */
+/* + Aude : étiquette sans poteau, 3 arbres ; train de nuit : gare au lieu de l'avion */
