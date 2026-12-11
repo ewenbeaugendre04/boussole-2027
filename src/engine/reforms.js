@@ -198,14 +198,18 @@ function renderReforms(){
   }).join('');
 }
 /* blocage à l'Assemblée : joué comme un événement guidé */
+function lcFirst(t){ t = String(t || '').trim(); return t ? t.charAt(0).toLowerCase() + t.slice(1) : t; }
 function blockedReform(){ return Object.keys(S.reforms || {}).filter(function(id){ return S.reforms[id].status === 'bloque' && progById(id); })[0]; }
 function parisXY(){ var r = REGIONS.filter(function(r){ return /idf|ile_de|paris/i.test(r.id); })[0]; return r ? { x:num(r.x, 50), y:num(r.y, 23) } : { x:50, y:23 }; }
 function blockEvent(id){
   var p = progById(id), b = p.block || {}, pa = parisXY();
   return { id:'blk_' + id, _block:id, kind:'majeur', region:(REGIONS.filter(function(r){ return /idf|ile_de|paris/i.test(r.id); })[0] || {}).id, sector:p.sector,
-    title:b.title || 'Blocage à l\'Assemblée', simple:(b.text || '') , expert:(b.expert || b.text || ''), context:'Réforme concernée : ' + p.label + '.',
+    /* rappel de la réforme (Ewen : « on ne comprend pas de quoi ça parle ») : son nom dans le titre et ce qu'elle fait dans le texte */
+    title:'Bloquée à l\'Assemblée : ' + p.label,
+    simple:'Vous avez lancé cette réforme : ' + lcFirst(p.simple || p.label) + ' ' + (b.text || 'Une partie des députés refuse le texte.') + ' Que faire ?',
+    expert:'Réforme lancée : ' + (p.term || p.label) + '. ' + (b.expert || b.text || ''), context:'Réforme concernée : ' + p.label + '.',
     real:b.real, camera:{ x:pa.x, y:pa.y, zoom:2.6 },
-    fx:b.fx || [ { obj:'parlement', x:pa.x, y:pa.y, anim:'pulse' }, { obj:'bulle', x:pa.x + 1, y:pa.y - 6, anim:'appear', label:'Pas de majorité', delay:.5 }, { obj:'manifestants', x:pa.x - 6, y:pa.y + 3, anim:'shake', delay:.8 } ],
+    fx:b.fx || [ { obj:'parlement', x:pa.x, y:pa.y, anim:'pulse' }, { obj:'bulle', x:pa.x + 1, y:pa.y - 6, anim:'appear', label:'Pas de majorité', delay:.5 }, { obj:'etiquette', x:pa.x - 2, y:pa.y - 9, anim:'appear', label:(p.label.length > 34 ? p.label.slice(0, 32) + '…' : p.label), delay:.2 }, { obj:'manifestants', x:pa.x - 6, y:pa.y + 3, anim:'shake', delay:.8 } ],
     choices:arr(b.choices).map(function(c){ return Object.assign({ fx:c.fx || (c.outcome === 'abandon' ? [ { obj:'parlement', x:pa.x, y:pa.y, anim:'close' } ] : c.outcome === 'amend' ? [ { obj:'bulle', x:pa.x, y:pa.y - 6, anim:'appear', label:'Compromis' } ] : [ { obj:'parlement', x:pa.x, y:pa.y, anim:'appear' }, { obj:'etiquette', x:pa.x + 4, y:pa.y - 4, anim:'appear', label:'Adoptée' } ]) }, c); }) };
 }
 function resolveBlock(id, ch){
