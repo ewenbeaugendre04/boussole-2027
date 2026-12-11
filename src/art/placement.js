@@ -222,7 +222,7 @@ function placeLabel(el, x, y, labLayer, sf, ownRc, fontPx, inPlanche){
 var VEH_LEFT = { char:1, train:1, cargo:1, tracteur:1, camion:1, voiture:1, bus:1, tgv:1, ferry:1, voiture_police:1 };
 function spawnFx(fx, layer, opts){
   opts = opts || {};
-  FX_BIG = layer && layer.id === 'fxl' && !opts.px ? 1.5 * clamp(2.2 / (CAM.z || 1), .85, 1.25) : layer && layer.id === 'stayl' ? .8 : 1; /* ce qui reste sur la carte : un peu plus petit que le décor des villes */
+  FX_BIG = layer && layer.id === 'fxl' && !opts.px ? 1.5 * clamp(2.2 / (CAM.z || 1), .85, 1.25) : layer && layer.id === 'stayl' ? (/^(champ|vignes|serre|solaire|panneaux_solaires|bassine|piscine)$/.test(fx.obj) ? .5 : .65) : 1; /* ce qui reste sur la carte : un peu plus petit que le décor des villes */
   var om = !opts.px && inInset(fx); /* outre-mer : objets plus petits (îles miniatures), posés exactement sur l'île */
   var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : /^(personnage|colis|pieces|champ|foret|maison)$/.test(fx.obj) ? 4 : 2) /* au plus 2 gros objets identiques : 4 ambulances en file, on ne comprenait plus */, def = OBJ[fx.obj] || OBJ.etiquette;
   var ds = opts.delayScale == null ? 1 : opts.delayScale;
