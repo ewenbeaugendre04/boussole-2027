@@ -86,9 +86,13 @@ function termDetail(o){ if(!o.term || levelMode() === 'expert') return ''; retur
 
 /* ---------- Préférences ---------- */
 var PREF = Object.assign({ theme:null, sound:false, vib:false, font:'normal' }, fetchStore(PKEY) || {});
+if(!PREF.autoV){ if(PREF.theme === 'light') PREF.theme = 'auto'; PREF.autoV = 1; store(PKEY, PREF); } /* « Auto » devient le réglage de base (une fois) */
 function savePrefs(){ store(PKEY, PREF); }
+/* « Auto » (par défaut) : suit le mode sombre du téléphone, et change en direct s'il bascule */
+var THEME_MQ = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+if(THEME_MQ){ var thCh = function(){ if(!PREF.theme || PREF.theme === 'auto') applyTheme(); }; if(THEME_MQ.addEventListener) THEME_MQ.addEventListener('change', thCh); else if(THEME_MQ.addListener) THEME_MQ.addListener(thCh); }
 function applyTheme(){
-  var t = PREF.theme || 'light';
+  var t = PREF.theme === 'dark' || PREF.theme === 'light' ? PREF.theme : (THEME_MQ && THEME_MQ.matches ? 'dark' : 'light');
   document.documentElement.setAttribute('data-theme', t);
   if(typeof bakeDecor === 'function' && document.getElementById('frTop')) setTimeout(bakeDecor, 30);
   var m = document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content', t === 'dark' ? '#2D2B46' : '#86AEB0');
