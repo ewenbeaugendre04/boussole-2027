@@ -148,10 +148,33 @@ $('mainBtn').addEventListener('click', function(){ document.body.classList.remov
   snd('tap');
   if(S.finished || !today()){ showEnd(); return; }
   if(RUN.busy){ if(RUN.ev && !layer.classList.contains('on') && !$('result').classList.contains('on')) openEvent(RUN.ev); return; }
-  if(nextInQueue()) playFirst(); else if(isMonthEnd()) showRecap(); else nudgeReforms(advanceDay);
+  if(nextInQueue()){ if(S.started && S.started[S.dayIdx]) playNext(); else playFirst(); } else if(isMonthEnd()) showRecap(); else nudgeReforms(advanceDay);
 });
 /* semaine 1 d'une nouvelle partie : l'annonce de la semaine vient au moment où le joueur la lance */
-function playFirst(){ if(S.dayIdx === 0 && S.dt0 === false){ S.dt0 = true; save(); showDayTitle(0, function(){ playNext(); }); } else playNext(); }
+/* Lancer la semaine ne démarre plus une situation tout seul (demande d'Ewen) : on revient sur la carte,
+   un filet d'information défile un court instant, et le joueur touche la balise de son choix. */
+function playFirst(){
+  function pret(){ if(S.started && !S.started[S.dayIdx]){ S.started[S.dayIdx] = true; save(); } renderDock(); renderLaunch(); filetSemaine(); }
+  if(S.dayIdx === 0 && S.dt0 === false){ S.dt0 = true; save(); showDayTitle(0, pret); } else pret();
+}
+/* filet qui défile une fois sous les jauges, puis s'efface */
+function filetSemaine(){
+  var old = $('filet'); if(old) old.remove();
+  var d = today(); if(!d) return;
+  var n = remaining().length;
+  var bouts = ['Semaine ' + (S.dayIdx + 1), n + (n > 1 ? ' situations vous attendent sur la carte' : ' situation vous attend sur la carte'), 'Touchez une balise pour commencer'];
+  var f = document.createElement('div'); f.id = 'filet'; f.setAttribute('role', 'status');
+  var txt = bouts.map(esc).join('<i>•</i>');
+  f.innerHTML = '<div class="fl-in"><span>' + txt + '</span></div>';
+  var top = 180; ['gauges', 'ribbon', 'quests'].forEach(function(id){ var e = $(id); if(e && e.offsetParent){ var r = e.getBoundingClientRect(); if(r.height) top = Math.max(top, r.bottom + 8); } });   /* sous les jauges et le bandeau de la semaine */
+  f.style.top = Math.round(top) + 'px';
+  document.body.appendChild(f);
+  var span = f.querySelector('span'), dist = window.innerWidth + span.offsetWidth;
+  var dur = Math.min(8, Math.max(4.5, dist / 150));                   /* court : environ 150 px par seconde, 8 s au plus */
+  span.style.setProperty('--d', (-span.offsetWidth) + 'px'); span.style.animationDuration = dur + 's';
+  setTimeout(function(){ f.classList.add('out'); setTimeout(function(){ f.remove(); }, 450); }, dur * 1000);
+  f.addEventListener('click', function(){ f.classList.add('out'); setTimeout(function(){ f.remove(); }, 450); });
+}
 $('deckBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); $('deckBtn').classList.remove('hint'); openDeck(); } });
 $('ann').addEventListener('click', function(){ clearTimeout(ANN_T); hideAnn(); });
 $('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playFirst(); });

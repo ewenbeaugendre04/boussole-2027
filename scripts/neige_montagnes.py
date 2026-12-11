@@ -30,7 +30,7 @@ for nom, part in ENNEIGEMENT.items():
     rng = np.random.default_rng(hash(nom) % 2**32)
     # la neige recouvre toute la montagne, jusqu'au pied de la plus au sud (devant),
     # avec un petit dégradé tout en bas vers la roche
-    m = lisse(alt, .0, .1)
+    m = lisse(alt, .0, .14)
     # la neige garde les facettes de la montagne : blanc pur au soleil, bleu froid à l'ombre
     t = lisse(L, .15, .7)[..., None]
     ombre, lumiere = np.array([.6, .69, .86], np.float32), np.array([.93, .95, .98], np.float32)   # blanc un peu moins intense
