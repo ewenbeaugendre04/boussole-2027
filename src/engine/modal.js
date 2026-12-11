@@ -69,22 +69,24 @@ function indChips(ind){
   return Object.keys(ind || {}).filter(function(k){ return num(ind[k]) && INDL[k]; }).map(function(k){ var v = num(ind[k]); return '<span class="chip">' + esc(INDL[k]) + ' ' + (v > 0 ? '↑' : '↓') + Math.abs(v) + '</span>'; }).join('');
 }
 /* v2.6 : effet budgétaire toujours exprimé en DÉFICIT. Convention : budget > 0 = le déficit baisse ; budget < 0 = le déficit augmente. */
+/* petites sommes en millions (avant : « Déficit inchangé » pour moins de 50 M€, alors que le texte disait « le déficit baisse ») */
+function montant(a){ a = Math.abs(a); return a < .05 ? Math.max(1, Math.round(a * 1000)) + ' M€' : f1(a) + ' ' + UNIT; }
 function deficitText(b){
   b = num(b);
-  if(Math.abs(b) < .05) return 'Déficit inchangé';
-  return 'Déficit : ' + (b > 0 ? '−' : '+') + f1(Math.abs(b)) + ' ' + UNIT + ' par an (' + (b > 0 ? 'le déficit baisse' : 'le déficit augmente') + ')';
+  if(Math.abs(b) < .0005) return 'Déficit inchangé';
+  return 'Déficit : ' + (b > 0 ? '−' : '+') + montant(b) + ' par an (' + (b > 0 ? 'le déficit baisse' : 'le déficit augmente') + (Math.abs(b) < .05 ? ' un peu' : '') + ')';
 }
 function onceText(once){
   once = num(once);
-  if(Math.abs(once) < .05) return '';
-  return 'Une fois : dette ' + (once > 0 ? '−' : '+') + f1(Math.abs(once)) + ' ' + UNIT + ' (' + (once > 0 ? 'recette ponctuelle' : 'dépense ponctuelle') + ')';
+  if(Math.abs(once) < .0005) return '';
+  return 'Une fois : dette ' + (once > 0 ? '−' : '+') + montant(once) + ' (' + (once > 0 ? 'recette ponctuelle' : 'dépense ponctuelle') + ')';
 }
 function budgetChips(b, once, note, short){
   var o = '';
   b = num(b); once = num(once);
-  if(short) return '<span class="chip money">' + (Math.abs(b) < .05 ? 'Déficit inchangé' : 'Déficit ' + (b > 0 ? '−' : '+') + f1(Math.abs(b)) + ' ' + esc(UNIT) + '/an') + '</span>';
+  if(short) return '<span class="chip money">' + (Math.abs(b) < .0005 ? 'Déficit inchangé' : 'Déficit ' + (b > 0 ? '−' : '+') + esc(montant(b)) + '/an') + '</span>';
   o += '<span class="chip money" data-def="' + (b > 0 ? 'baisse' : b < 0 ? 'hausse' : 'stable') + '">' + esc(deficitText(b)) + '</span>';
-  if(Math.abs(once) >= .05) o += '<span class="chip money">' + esc(onceText(once)) + '</span>';
+  if(Math.abs(once) >= .0005) o += '<span class="chip money">' + esc(onceText(once)) + '</span>';
   if(note) o += '<small class="bnote">' + esc(note) + '</small>';
   return o;
 }

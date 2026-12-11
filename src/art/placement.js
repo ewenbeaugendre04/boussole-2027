@@ -110,7 +110,7 @@ function fxDuration(fx, n, ds){
   return d + t;
 }
 /* taille : les objets restent lisibles quel que soit le zoom de la caméra */
-function fxK(){ return VBK * 1.6 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }   /* dessins des scènes plus grands : on voit ce qui se passe */
+function fxK(){ return VBK * 1.9 * clamp(2.4 / (CAM.z || 1), .8, 1.45); }   /* dessins des scènes plus grands : on voit ce qui se passe */
 function labPx(){ return F(13.5 / (CAM.z || 1)); }
 /* zone visible et libre de l'écran, en coordonnées du calque monde */
 function safeRect(){
@@ -155,13 +155,15 @@ function findSpot(x, y, w, h, up, occ, sf, ignore, rel, valid, again){
   return best;
 }
 var PERS_SPR = ['personnage', 'personne_1', 'personne_2', 'personne_3', 'personne_4'], PERS_I = 0;
+/* taille des dessins d'une scène (calque #fxl) : nettement plus gros, compensé par le zoom pour rester lisibles */
+var FX_BIG = 1;
 function objEl(name, k, label, flip){
   var def = OBJ[name] || OBJ.etiquette;
   if(!OBJ[name]) label = label || String(name).replace(/_/g, ' ');
-  var w = def.w || 24, h = def.h || 24, sc = LOCAL * k * (def.s || 1);
+  var w = def.w || 24, h = def.h || 24, sc = LOCAL * k * (def.s || 1) * FX_BIG;
   var pw = w * sc, ph = h * sc;
   var spr0 = name === 'personnage' ? PERS_SPR[(PERS_I++) % PERS_SPR.length] : OBJ_SPR[name]; /* personnages variés */
-  if(spr0 && SPR_AR[spr0] && typeof VBK === 'number'){ var sw_ = Math.min(SPR_W[spr0] || 2.4, 3); pw = sw_ * VBK * (sw_ >= 2.6 ? 1.25 : 2); /* plafond : aucun objet animé géant */ ph = pw * SPR_AR[spr0]; sc = pw / w; } /* même échelle que le décor (x2 pour la lisibilité) */
+  if(spr0 && SPR_AR[spr0] && typeof VBK === 'number'){ var sw_ = Math.min(SPR_W[spr0] || 2.4, 3); pw = sw_ * VBK * (sw_ >= 2.6 ? 1.25 : 2) * FX_BIG; /* plafond : aucun objet animé géant ; FX_BIG : plus gros pendant une scène */ ph = pw * SPR_AR[spr0]; sc = pw / w; } /* même échelle que le décor (x2 pour la lisibilité) */
   var el = document.createElement('div'); el.className = 'fx o-' + name; if(def.cat) el.setAttribute('data-cat', def.cat);
   var b = document.createElement('div'); b.className = 'fxb';
   b.style.cssText = 'width:' + F(pw) + 'px;height:' + F(ph) + 'px;left:' + F(-pw / 2) + 'px;top:' + F(-ph + 2 * sc) + 'px';
@@ -208,6 +210,7 @@ function placeLabel(el, x, y, labLayer, sf, ownRc, fontPx, inPlanche){
 var VEH_LEFT = { char:1, train:1, cargo:1, tracteur:1, camion:1, voiture:1, bus:1, tgv:1, ferry:1, voiture_police:1 };
 function spawnFx(fx, layer, opts){
   opts = opts || {};
+  FX_BIG = layer && layer.id === 'fxl' && !opts.px ? 1.5 * clamp(2.2 / (CAM.z || 1), .85, 1.25) : 1;
   var om = !opts.px && inInset(fx); /* outre-mer : objets plus petits (îles miniatures), posés exactement sur l'île */
   var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : 12), def = OBJ[fx.obj] || OBJ.etiquette;
   var ds = opts.delayScale == null ? 1 : opts.delayScale;

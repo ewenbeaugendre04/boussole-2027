@@ -1994,10 +1994,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Rétablir l'exonération totale",
+       "label": "Ne plus faire payer de cotisations aux apprentis",
        "label_expert": "Rétablissement des exonérations sur le salaire des apprentis",
-       "plus": "Pouvoir d'achat des jeunes.",
-       "minus": "Coût pour la Sécurité sociale.",
+       "plus": "Les apprentis retrouvent leur paie d'avant, l'apprentissage attire plus.",
+       "minus": "Environ 400 millions de moins pour la Sécurité sociale.",
        "budget": -0.4,
        "axes": {
         "eco": -1
@@ -2020,8 +2020,8 @@ const GAME = {
        "id": "b",
        "label": "Garder les règles actuelles",
        "label_expert": "Maintien du plafond d'exonération à 50 % du Smic",
-       "plus": "Économies déjà votées.",
-       "minus": "Apprentis moins payés.",
+       "plus": "Les économies déjà votées sont gardées.",
+       "minus": "Les apprentis gagnent quelques dizaines d'euros de moins par mois.",
        "budget": 0,
        "axes": {
         "eco": 1
@@ -2040,10 +2040,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Aller plus loin et supprimer l'exonération",
+       "label": "Faire payer des cotisations sur toute la paie des apprentis",
        "label_expert": "Suppression complète de l'exonération pour les nouveaux contrats",
-       "plus": "Économies en plus.",
-       "minus": "Moins d'attrait pour l'apprentissage.",
+       "plus": "Environ 300 millions d'économies en plus pour la Sécurité sociale.",
+       "minus": "L'apprentissage devient moins attirant pour les jeunes.",
        "budget": 0.3,
        "axes": {
         "eco": 2
@@ -2562,7 +2562,7 @@ const GAME = {
      "region": "national",
      "sector": "fiscalite",
      "title": "43 milliards à trouver avant la présidentielle",
-     "simple": "L'État dépense chaque année bien plus qu'il ne gagne. Pour réduire un peu cet écart, le budget cherche 43 milliards d'euros, soit environ 630 € par habitant, en économies ou en impôts. Où les trouver ?",
+     "simple": "L'État dépense chaque année bien plus qu'il ne gagne. Le budget prévoit 43 milliards d'euros d'effort, soit environ 630 € par habitant : les crédits des ministères sont gelés (sauf la défense) et des impôts ciblés sont créés. Faut-il le voter tel quel, le corriger ou le repousser ?",
      "expert": "Projet de loi de finances et projet de loi de financement de la Sécurité sociale : 43 Md€ de mesures nouvelles (54 Md€ avec la montée en charge de mesures passées) ; sans elles, le déficit se creuserait d'environ 1 point de PIB.",
      "context": "La dette passerait de 115,7 % de la richesse produite à 121,7 % en deux ans. Quand la dette et le déficit montent trop, les prêteurs demandent plus d'intérêts pour continuer à prêter à la France. Ces intérêts sont payés par les impôts, chaque année, à la place d'écoles, d'hôpitaux ou de baisses d'impôts.",
      "real": {
@@ -2624,10 +2624,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Surtout des économies sur les dépenses",
+       "label": "Le plan, avec plus d'économies que d'impôts",
        "label_expert": "Ajustement porté aux trois quarts par la dépense",
-       "plus": "Pas de hausse d'impôts.",
-       "minus": "Aides et services réduits.",
+       "plus": "Les impôts augmentent moins, et l'État économise environ 2 milliards de plus.",
+       "minus": "Aides sociales, collectivités et services publics sont davantage rabotés.",
        "budget": 2,
        "axes": {
         "eco": 2
@@ -2648,10 +2648,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Surtout des hausses d'impôts",
+       "label": "Le plan, avec plus d'impôts que d'économies",
        "label_expert": "Ajustement porté aux trois quarts par les prélèvements",
-       "plus": "Services publics préservés.",
-       "minus": "Impôts parmi les plus hauts d'Europe.",
+       "plus": "Les aides et les services publics sont moins rabotés.",
+       "minus": "Entreprises et ménages aisés paient plus, dans un pays déjà très taxé.",
        "budget": 2,
        "axes": {
         "eco": -2
@@ -2672,10 +2672,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Garder le plan prévu",
+       "label": "Voter le plan tel quel : ministères gelés et impôts ciblés",
        "label_expert": "Adoption du projet en l'état",
-       "plus": "Cap clair pour les prêteurs.",
-       "minus": "Effort jugé injuste par beaucoup.",
+       "plus": "Un budget prévisible pour les prêteurs, qui surveillent la France.",
+       "minus": "Syndicats comme patronat jugent l'effort mal réparti.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -2693,10 +2693,10 @@ const GAME = {
       },
       {
        "id": "d",
-       "label": "Repousser l'effort après l'élection",
+       "label": "Repousser une partie de l'effort après l'élection",
        "label_expert": "Report de l'ajustement budgétaire",
-       "plus": "Aucune mesure impopulaire.",
-       "minus": "Déficit plus haut, taux en hausse.",
+       "plus": "Aucune mesure impopulaire avant le vote des Français.",
+       "minus": "Environ 10 milliards de déficit en plus, et des taux d'intérêt qui montent.",
        "budget": -10,
        "axes": {
         "eco": -1
@@ -2820,8 +2820,8 @@ const GAME = {
        "id": "a",
        "label": "Rembourser deux fois moins",
        "label_expert": "Abaissement du remboursement forfaitaire à 23,75 % du plafond",
-       "plus": "Argent public économisé.",
-       "minus": "Avantage aux candidats riches.",
+       "plus": "Environ 20 millions économisés à chaque présidentielle.",
+       "minus": "Les candidats sans fortune ni gros parti ont plus de mal à faire campagne.",
        "budget": 0.02,
        "axes": {
         "eco": 1
@@ -2843,8 +2843,8 @@ const GAME = {
        "id": "b",
        "label": "Baisser le plafond des dépenses de campagne",
        "label_expert": "Réduction du plafond de dépenses électorales",
-       "plus": "Campagnes plus sobres.",
-       "minus": "Moins de meetings et d'affiches.",
+       "plus": "Des campagnes plus sobres, qui coûtent moins à l'État.",
+       "minus": "Moins de meetings, d'affiches et de déplacements dans le pays.",
        "budget": 0.01,
        "axes": {
         "eco": 0
@@ -2865,8 +2865,8 @@ const GAME = {
        "id": "c",
        "label": "Garder les règles actuelles",
        "label_expert": "Maintien du droit en vigueur",
-       "plus": "Égalité des chances préservée.",
-       "minus": "Coût inchangé pour l'État.",
+       "plus": "Tous les candidats sérieux peuvent faire campagne à armes égales.",
+       "minus": "Le coût pour l'État ne change pas, environ 40 millions par élection.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -5605,10 +5605,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Monter la flat tax à 35 %",
+       "label": "Monter l'impôt sur l'épargne à 35 %",
        "label_expert": "Relèvement du prélèvement forfaitaire unique à 35 %",
-       "plus": "Recettes en plus.",
-       "minus": "Épargnants pénalisés.",
+       "plus": "Environ 1,5 milliard de recettes en plus, payées surtout par les gros épargnants.",
+       "minus": "Placer son argent en France rapporte moins, certains investissent ailleurs.",
        "budget": 1.5,
        "axes": {
         "eco": -2
@@ -5631,8 +5631,8 @@ const GAME = {
        "id": "b",
        "label": "Revenir à 30 %",
        "label_expert": "Retour du prélèvement forfaitaire unique à 30 %",
-       "plus": "Épargne encouragée.",
-       "minus": "Recette perdue.",
+       "plus": "Les épargnants et les investisseurs paient moins d'impôt.",
+       "minus": "Environ 800 millions de recettes en moins pour l'État.",
        "budget": -0.8,
        "axes": {
         "eco": 2
@@ -5655,8 +5655,8 @@ const GAME = {
        "id": "c",
        "label": "Garder 31,4 %",
        "label_expert": "Maintien du taux actuel",
-       "plus": "Stabilité.",
-       "minus": "Débat non tranché.",
+       "plus": "Les règles ne changent pas encore une fois.",
+       "minus": "Le débat sur la taxation du capital n'est pas tranché.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -6202,8 +6202,8 @@ const GAME = {
        "id": "a",
        "label": "Grand plan de formation aux métiers de l'IA",
        "label_expert": "Plan national de reconversion et de formation à l'IA",
-       "plus": "Les salariés s'adaptent.",
-       "minus": "Coûteux, résultats lents.",
+       "plus": "Les salariés et les jeunes apprennent à travailler avec l'IA.",
+       "minus": "Environ un milliard par an, et des résultats seulement dans quelques années.",
        "budget": -1,
        "axes": {
         "eco": -1
@@ -6226,8 +6226,8 @@ const GAME = {
        "id": "b",
        "label": "Taxer les entreprises qui remplacent des salariés par l'IA",
        "label_expert": "Contribution sur les gains de productivité liés à l'automatisation",
-       "plus": "Finance la protection sociale.",
-       "minus": "Peut freiner l'innovation.",
+       "plus": "De l'argent pour aider ceux qui perdent leur emploi.",
+       "minus": "Les entreprises peuvent installer leurs projets d'IA ailleurs.",
        "budget": 1,
        "axes": {
         "eco": -2
@@ -6251,8 +6251,8 @@ const GAME = {
        "id": "c",
        "label": "Laisser le marché s'adapter",
        "label_expert": "Pas d'intervention publique spécifique sur l'IA",
-       "plus": "Innovation rapide.",
-       "minus": "Les jeunes paient la transition.",
+       "plus": "Les entreprises s'équipent vite et restent compétitives.",
+       "minus": "Les jeunes débutants trouvent moins de postes en attendant.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -6557,10 +6557,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Viser un budget hors intérêts à l'équilibre en dix ans",
+       "label": "Réduire le déficit de 8 milliards de plus chaque année",
        "label_expert": "Objectif de solde primaire nul en dix ans",
-       "plus": "La dette arrête de grossir.",
-       "minus": "Effort de dizaines de milliards.",
+       "plus": "Dans dix ans, la France n'emprunte plus que pour payer ses intérêts.",
+       "minus": "Un effort de dizaines de milliards, en économies ou en impôts.",
        "budget": 8,
        "axes": {
         "eco": 2
@@ -6583,8 +6583,8 @@ const GAME = {
        "id": "b",
        "label": "Emprunter plus longtemps pour figer les taux",
        "label_expert": "Allongement de la maturité des émissions",
-       "plus": "Protège contre une hausse future.",
-       "minus": "Un peu plus cher aujourd'hui.",
+       "plus": "Les taux sont fixés pour longtemps, même s'ils montent ensuite.",
+       "minus": "Emprunter sur trente ans coûte un peu plus cher aujourd'hui.",
        "budget": -0.3,
        "axes": {
         "eco": 0
@@ -6606,8 +6606,8 @@ const GAME = {
        "id": "c",
        "label": "Continuer à emprunter pour investir",
        "label_expert": "Maintien de l'investissement financé par la dette",
-       "plus": "Écoles, rails et énergie financés.",
-       "minus": "La facture des intérêts grimpe.",
+       "plus": "Écoles, rails et énergie sont financés sans attendre.",
+       "minus": "La facture des intérêts grimpe chaque année un peu plus.",
        "budget": -2,
        "axes": {
         "eco": -1
@@ -7212,10 +7212,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Convertir les deux au gaz et biogaz",
+       "label": "Faire tourner les deux centrales au gaz et au biogaz",
        "label_expert": "Conversion des deux sites vers le gaz et le biogaz",
-       "plus": "Emplois et électricité garantis.",
-       "minus": "Émissions encore présentes.",
+       "plus": "Les emplois sont gardés et l'électricité est assurée l'hiver.",
+       "minus": "Le gaz émet moins que le charbon, mais émet encore du CO2.",
        "budget": -0.2,
        "axes": {
         "env": -1
@@ -7237,10 +7237,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Fermer et reconvertir les sites",
+       "label": "Fermer les deux centrales et créer d'autres activités sur place",
        "label_expert": "Fermeture et reconversion industrielle des deux sites",
-       "plus": "Fin du charbon.",
-       "minus": "Territoires touchés.",
+       "plus": "Plus une seule centrale à charbon en France.",
+       "minus": "Des centaines d'emplois à recaser dans deux villes.",
        "budget": 0.1,
        "axes": {
         "env": 2
@@ -7261,10 +7261,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Les garder en secours l'hiver",
+       "label": "Les garder au charbon, seulement pour les grands froids",
        "label_expert": "Maintien en réserve pour les pics de consommation",
-       "plus": "Sécurité électrique.",
-       "minus": "Très polluant.",
+       "plus": "Une sécurité en plus si l'électricité manque l'hiver.",
+       "minus": "Le charbon est l'électricité la plus polluante qui soit.",
        "budget": -0.1,
        "axes": {
         "env": -2
@@ -7362,10 +7362,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Construire seuls le successeur",
+       "label": "Construire seuls le futur avion de combat",
        "label_expert": "Programme national d'avion de combat",
-       "plus": "Indépendance totale.",
-       "minus": "Coût énorme.",
+       "plus": "La France décide de tout, sans dépendre de personne.",
+       "minus": "Plusieurs dizaines de milliards à payer seuls.",
        "budget": -0.6,
        "axes": {
         "eu": -1
@@ -7386,10 +7386,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Chercher d'autres partenaires",
+       "label": "Le construire avec d'autres pays (Royaume-Uni, Italie…)",
        "label_expert": "Coopération avec d'autres pays européens",
-       "plus": "Coûts partagés.",
-       "minus": "Négociations longues.",
+       "plus": "Le coût est partagé avec les nouveaux partenaires.",
+       "minus": "Des années de négociations avant de commencer.",
        "budget": -0.2,
        "axes": {
         "eu": 2
@@ -7409,10 +7409,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Moderniser le Rafale",
+       "label": "Améliorer le Rafale au lieu d'un nouvel avion",
        "label_expert": "Évolutions successives du Rafale existant",
-       "plus": "Moins cher.",
-       "minus": "Retard technologique possible.",
+       "plus": "Beaucoup moins cher, et les usines continuent de tourner.",
+       "minus": "Un avion conçu il y a longtemps, face à des concurrents plus récents.",
        "budget": 0,
        "axes": {
         "eu": 0
@@ -9205,10 +9205,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Réserver les marchés publics à l'IA européenne",
+       "label": "Faire travailler les administrations avec l'IA européenne",
        "label_expert": "Préférence européenne dans la commande publique d'IA",
-       "plus": "Données protégées.",
-       "minus": "Moins de choix, prix plus hauts.",
+       "plus": "Les données des Français restent en Europe.",
+       "minus": "Les services publics paient parfois plus cher, avec moins de choix.",
        "budget": -0.1,
        "axes": {
         "eu": 2
@@ -9228,10 +9228,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Financer de grands centres de calcul",
+       "label": "Financer de grands centres de calcul en France",
        "label_expert": "Investissement public dans les infrastructures de calcul",
-       "plus": "Capacité nationale.",
-       "minus": "Électricité et coût.",
+       "plus": "La France peut faire tourner ses propres IA.",
+       "minus": "Environ un milliard, et beaucoup d'électricité consommée.",
        "budget": -1,
        "axes": {
         "eco": -1
@@ -9255,8 +9255,8 @@ const GAME = {
        "id": "c",
        "label": "Laisser jouer la concurrence",
        "label_expert": "Neutralité de l'État entre fournisseurs d'IA",
-       "plus": "Meilleur prix.",
-       "minus": "Dépendance aux géants étrangers.",
+       "plus": "Les administrations achètent les outils les moins chers.",
+       "minus": "Les données et les outils dépendent des géants américains.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -11292,10 +11292,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Créer une petite réserve de bitcoins",
+       "label": "Acheter un peu de bitcoins pour l'État",
        "label_expert": "Constitution progressive d'une réserve publique de bitcoins",
-       "plus": "Pari sur un actif en hausse.",
-       "minus": "Risque de pertes fortes.",
+       "plus": "L'État gagne de l'argent si le cours monte.",
+       "minus": "Le bitcoin peut perdre la moitié de sa valeur en quelques mois.",
        "budget": -0.5,
        "axes": {
         "eco": 2
@@ -11316,10 +11316,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Garder seulement de l'or",
+       "label": "Ne garder que de l'or, comme aujourd'hui",
        "label_expert": "Maintien des réserves en or et devises classiques",
-       "plus": "Prudence.",
-       "minus": "Rate une éventuelle hausse.",
+       "plus": "L'or est une réserve stable depuis des siècles.",
+       "minus": "L'État ne profite pas d'une éventuelle hausse des cryptomonnaies.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -11338,10 +11338,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Encadrer plutôt les cryptomonnaies",
+       "label": "Mieux protéger les particuliers qui achètent des cryptos",
        "label_expert": "Renforcement de la régulation des crypto-actifs",
-       "plus": "Protège les épargnants.",
-       "minus": "Secteur freiné.",
+       "plus": "Moins d'arnaques et d'épargnants ruinés.",
+       "minus": "Les entreprises de cryptomonnaies s'installent dans d'autres pays.",
        "budget": 0,
        "axes": {
         "eu": 1
@@ -12011,8 +12011,8 @@ const GAME = {
        "id": "a",
        "label": "Peines beaucoup plus lourdes pour les incendiaires",
        "label_expert": "Aggravation des peines pour les incendies volontaires",
-       "plus": "Message dissuasif fort.",
-       "minus": "Effet incertain sur les pyromanes malades.",
+       "plus": "Celui qui met le feu exprès risque beaucoup plus gros.",
+       "minus": "Ne dissuade pas les personnes malades ou très jeunes.",
        "budget": 0,
        "axes": {
         "soc": 2
@@ -12033,8 +12033,8 @@ const GAME = {
        "id": "b",
        "label": "Drones et guetteurs dans les massifs",
        "label_expert": "Surveillance renforcée des massifs en période à risque",
-       "plus": "Feux repérés plus tôt.",
-       "minus": "Coût chaque été.",
+       "plus": "Les départs de feu sont repérés en quelques minutes.",
+       "minus": "Environ 100 millions à payer chaque été.",
        "budget": -0.1,
        "axes": {
         "soc": 1
@@ -12057,8 +12057,8 @@ const GAME = {
        "id": "c",
        "label": "Débroussaillage et prévention auprès des jeunes",
        "label_expert": "Obligations de débroussaillement et prévention scolaire",
-       "plus": "Agit sur les causes.",
-       "minus": "Résultats lents.",
+       "plus": "Moins de broussailles et des jeunes mieux informés.",
+       "minus": "Les résultats ne se voient qu'au bout de plusieurs années.",
        "budget": -0.05,
        "axes": {
         "env": 1
@@ -12815,10 +12815,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Taxer les bureaux vides",
+       "label": "Taxer les bureaux qui restent vides",
        "label_expert": "Taxe renforcée sur les bureaux vacants",
-       "plus": "Incite à transformer.",
-       "minus": "Pression sur les propriétaires.",
+       "plus": "Les propriétaires ont intérêt à transformer ou louer.",
+       "minus": "Les propriétaires de bureaux paient plus, même sans acheteur.",
        "budget": 0.2,
        "axes": {
         "eco": -1
@@ -12838,10 +12838,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Subventionner les transformations",
+       "label": "Payer une partie des travaux de transformation",
        "label_expert": "Aide publique aux opérations de transformation",
-       "plus": "Logements plus vite.",
-       "minus": "Coût public.",
+       "plus": "Des logements disponibles plus vite, surtout en ville.",
+       "minus": "Environ 400 millions d'argent public.",
        "budget": -0.4,
        "axes": {
         "eco": -1
@@ -12862,10 +12862,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Laisser faire la loi actuelle",
+       "label": "Laisser faire la loi qui vient d'être votée",
        "label_expert": "Application de la loi sans mesure nouvelle",
-       "plus": "Stabilité.",
-       "minus": "Rythme lent.",
+       "plus": "Aucune dépense ni taxe nouvelle.",
+       "minus": "Les transformations restent rares et lentes.",
        "budget": 0,
        "axes": {
         "eco": 1
@@ -13517,10 +13517,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Appliquer la TVA normale",
+       "label": "Passer la TVA des abonnements télé à 20 %",
        "label_expert": "Passage au taux normal",
-       "plus": "Recette pour l'État.",
-       "minus": "Abonnements plus chers.",
+       "plus": "Environ 200 millions de recettes pour l'État.",
+       "minus": "L'abonnement coûte environ un euro de plus par mois.",
        "budget": 0.2,
        "axes": {
         "eco": -1
@@ -13540,10 +13540,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Garder le taux réduit",
+       "label": "Garder la TVA réduite sur la télé payante",
        "label_expert": "Maintien du taux réduit",
-       "plus": "Prix inchangés.",
-       "minus": "Recette perdue.",
+       "plus": "Le prix des abonnements ne bouge pas.",
+       "minus": "L'État renonce à environ 200 millions.",
        "budget": 0,
        "axes": {
         "eco": 1
@@ -13560,10 +13560,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Taxer aussi les plateformes de vidéo",
+       "label": "Taxer aussi les plateformes de vidéo (films et séries)",
        "label_expert": "Contribution des plateformes de streaming",
-       "plus": "Égalité entre diffuseurs.",
-       "minus": "Abonnés en ligne touchés.",
+       "plus": "Les chaînes et les plateformes paient la même chose.",
+       "minus": "Les abonnements aux plateformes coûtent plus cher.",
        "budget": 0.3,
        "axes": {
         "eco": -1
@@ -13804,8 +13804,8 @@ const GAME = {
        "id": "a",
        "label": "Geler au-dessus de 1 260 €",
        "label_expert": "Gel des pensions supérieures à 1 260 € mensuels",
-       "plus": "4 milliards économisés.",
-       "minus": "Retraités moyens appauvris.",
+       "plus": "Environ 4 milliards d'économies pour la Sécurité sociale.",
+       "minus": "Une retraite de 1 500 € perd une vingtaine d'euros par mois face aux prix.",
        "budget": 4.1,
        "axes": {
         "eco": 1
@@ -13828,8 +13828,8 @@ const GAME = {
        "id": "b",
        "label": "Geler seulement au-dessus de 1 500 €",
        "label_expert": "Seuil de gel relevé à 1 500 €",
-       "plus": "Plus de retraités protégés.",
-       "minus": "Économie un peu plus faible.",
+       "plus": "Les retraites entre 1 260 € et 1 500 € suivent les prix.",
+       "minus": "Un peu moins d'économies, environ 3,9 milliards.",
        "budget": 3.9,
        "axes": {
         "eco": 0
@@ -13852,8 +13852,8 @@ const GAME = {
        "id": "c",
        "label": "Augmenter toutes les pensions comme les prix",
        "label_expert": "Revalorisation intégrale sur l'inflation",
-       "plus": "Aucun retraité perdant.",
-       "minus": "Le déficit de la Sécu reste haut.",
+       "plus": "Aucun retraité ne perd de pouvoir d'achat.",
+       "minus": "Le déficit de la Sécurité sociale reste aussi haut.",
        "budget": 0,
        "axes": {
         "eco": -1
@@ -15505,10 +15505,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "S'engager à soumettre leurs idées au vote",
+       "label": "Faire voter les Français sur leurs propositions",
        "label_expert": "Engagement à soumettre les propositions au Parlement",
-       "plus": "Démocratie renforcée.",
-       "minus": "Promesse difficile à tenir.",
+       "plus": "Les citoyens décident directement de mesures sur le budget.",
+       "minus": "Des idées peuvent être impossibles à appliquer ou coûteuses.",
        "budget": 0,
        "axes": {
         "soc": -1
@@ -15527,10 +15527,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Les écouter, sans engagement",
+       "label": "Les écouter, et garder ce que le gouvernement juge utile",
        "label_expert": "Prise en compte consultative des recommandations",
-       "plus": "Liberté du gouvernement.",
-       "minus": "Déception possible.",
+       "plus": "Le gouvernement reste libre de ses choix.",
+       "minus": "Les 150 citoyens risquent de se sentir inutiles.",
        "budget": 0,
        "axes": {
         "soc": 0
@@ -15550,10 +15550,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Préférer les experts",
+       "label": "Confier le travail à des experts plutôt",
        "label_expert": "Confier la trajectoire budgétaire à des experts",
-       "plus": "Décisions techniques.",
-       "minus": "Moins d'adhésion.",
+       "plus": "Des propositions chiffrées par des spécialistes.",
+       "minus": "Les Français se sentent moins associés aux choix.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -15913,10 +15913,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Voiture de prêt gratuite pour tous",
+       "label": "Obliger les constructeurs à prêter une voiture",
        "label_expert": "Mobilité de remplacement obligatoire aux frais des constructeurs",
-       "plus": "Familles protégées.",
-       "minus": "Coût pour les constructeurs.",
+       "plus": "Les familles peuvent continuer à se déplacer.",
+       "minus": "Les constructeurs paient des millions de voitures de prêt.",
        "budget": 0,
        "axes": {
         "eco": -1
@@ -15940,10 +15940,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Amendes contre les constructeurs en retard",
+       "label": "Mettre des amendes aux constructeurs trop lents",
        "label_expert": "Sanctions financières en cas de réparation tardive",
-       "plus": "Accélère les réparations.",
-       "minus": "Contentieux.",
+       "plus": "Les réparations vont plus vite.",
+       "minus": "Des procès qui peuvent durer des années.",
        "budget": 0.1,
        "axes": {
         "soc": 1
@@ -15963,10 +15963,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Vérifier au contrôle technique",
+       "label": "Vérifier l'airbag à chaque contrôle technique",
        "label_expert": "Contre-visite obligatoire pour les airbags dangereux",
-       "plus": "Aucun véhicule oublié.",
-       "minus": "Contraintes pour les propriétaires.",
+       "plus": "Aucune voiture dangereuse n'échappe au rappel.",
+       "minus": "Les propriétaires doivent faire réparer avant de passer.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -16049,10 +16049,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Étendre aux autres appareils",
+       "label": "Imposer le même câble aux montres, écouteurs, jouets…",
        "label_expert": "Extension du chargeur commun à d'autres équipements",
-       "plus": "Encore moins de déchets.",
-       "minus": "Contraintes pour les fabricants.",
+       "plus": "Moins de chargeurs jetés, un seul câble à la maison.",
+       "minus": "Les fabricants doivent revoir leurs produits.",
        "budget": 0,
        "axes": {
         "eu": 2,
@@ -16073,10 +16073,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Imposer aussi des batteries remplaçables",
+       "label": "Imposer des batteries que l'on peut changer soi-même",
        "label_expert": "Obligation de batteries amovibles et réparables",
-       "plus": "Appareils plus durables.",
-       "minus": "Appareils plus épais.",
+       "plus": "Les appareils durent plus longtemps.",
+       "minus": "Des appareils un peu plus épais et plus chers.",
        "budget": 0,
        "axes": {
         "env": 2
@@ -16097,8 +16097,8 @@ const GAME = {
        "id": "c",
        "label": "S'en tenir à la règle actuelle",
        "label_expert": "Pas d'extension du chargeur universel",
-       "plus": "Stabilité pour l'industrie.",
-       "minus": "Gaspillage restant.",
+       "plus": "Les fabricants ont le temps de s'adapter.",
+       "minus": "Des millions de chargeurs différents continuent d'être jetés.",
        "budget": 0,
        "axes": {
         "eu": -1
@@ -16863,8 +16863,8 @@ const GAME = {
        "id": "a",
        "label": "Augmenter les salaires des chercheurs",
        "label_expert": "Revalorisation des carrières de la recherche publique",
-       "plus": "Les talents restent.",
-       "minus": "Coût durable.",
+       "plus": "Les chercheurs ont moins de raisons de partir.",
+       "minus": "Environ 800 millions par an, chaque année.",
        "budget": -0.8,
        "axes": {
         "eco": -1
@@ -16885,10 +16885,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Attirer les chercheurs étrangers",
+       "label": "Attirer des chercheurs venus d'autres pays",
        "label_expert": "Programme d'accueil de chercheurs internationaux",
-       "plus": "Profite de la concurrence mondiale.",
-       "minus": "Ne retient pas les nôtres.",
+       "plus": "La France profite de chercheurs formés ailleurs.",
+       "minus": "Ne retient pas ceux qui partent.",
        "budget": -0.3,
        "axes": {
         "eu": 1
@@ -16912,10 +16912,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Avantage fiscal pour ceux qui reviennent",
+       "label": "Moins d'impôts pour les chercheurs qui reviennent",
        "label_expert": "Régime fiscal favorable aux talents de retour",
-       "plus": "Peu coûteux.",
-       "minus": "Injuste pour ceux restés.",
+       "plus": "Peu coûteux pour l'État.",
+       "minus": "Ceux qui sont restés trouvent cela injuste.",
        "budget": -0.1,
        "axes": {
         "eco": 1
@@ -17416,8 +17416,8 @@ const GAME = {
        "id": "a",
        "label": "Geler, mais relever les plus bas salaires",
        "label_expert": "Gel du point, relèvement de l'indice minimum",
-       "plus": "Économie préservée.",
-       "minus": "Colère des agents.",
+       "plus": "Environ 2 milliards d'économies, sans toucher aux plus petits salaires.",
+       "minus": "Enseignants, soignants et policiers perdent encore face aux prix.",
        "budget": 2,
        "axes": {
         "eco": 1
@@ -17439,8 +17439,8 @@ const GAME = {
        "id": "b",
        "label": "Augmenter le point de 1 %",
        "label_expert": "Revalorisation du point de 1 %",
-       "plus": "Geste pour tous les agents.",
-       "minus": "2,4 milliards à financer.",
+       "plus": "Tous les agents publics gagnent un peu plus.",
+       "minus": "2,4 milliards par an à financer.",
        "budget": -0.4,
        "axes": {
         "eco": -1
@@ -17463,8 +17463,8 @@ const GAME = {
        "id": "c",
        "label": "Suivre les prix (1,8 %)",
        "label_expert": "Indexation du point sur l'inflation prévue",
-       "plus": "Salaires maintenus.",
-       "minus": "Plus de 4 milliards par an.",
+       "plus": "Les agents ne perdent plus de pouvoir d'achat.",
+       "minus": "Plus de 4 milliards par an à financer.",
        "budget": -2.3,
        "axes": {
         "eco": -2
@@ -18064,10 +18064,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Stériliser les chats obligatoirement",
+       "label": "Obliger à stériliser les chats",
        "label_expert": "Stérilisation obligatoire des chats non destinés à la reproduction",
-       "plus": "Moins de chatons abandonnés.",
-       "minus": "Coût pour les propriétaires.",
+       "plus": "Beaucoup moins de portées de chatons abandonnés.",
+       "minus": "Une opération à payer par les propriétaires.",
        "budget": -0.05,
        "axes": {
         "env": 1
@@ -18087,10 +18087,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Aider les refuges",
+       "label": "Donner de l'argent aux refuges",
        "label_expert": "Subvention nationale aux refuges et associations",
-       "plus": "Animaux mieux accueillis.",
-       "minus": "Ne traite pas la cause.",
+       "plus": "Les animaux sont recueillis dans de bonnes conditions.",
+       "minus": "Les abandons continuent au même rythme.",
        "budget": -0.1,
        "axes": {
         "soc": 0
@@ -18111,10 +18111,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Punir plus fort l'abandon",
+       "label": "Punir plus durement l'abandon d'animal",
        "label_expert": "Aggravation des sanctions et contrôles de l'identification",
-       "plus": "Message dissuasif.",
-       "minus": "Difficile à prouver.",
+       "plus": "Abandonner un animal devient très risqué.",
+       "minus": "Difficile de retrouver et de prouver qui a abandonné.",
        "budget": 0.02,
        "axes": {
         "soc": 1
@@ -18685,8 +18685,8 @@ const GAME = {
        "id": "a",
        "label": "Envoyer des soldats dans la force internationale",
        "label_expert": "Participation militaire à la force de stabilisation",
-       "plus": "Poids diplomatique, aide sécurisée.",
-       "minus": "Soldats exposés.",
+       "plus": "La France pèse dans la sortie de crise et protège l'aide.",
+       "minus": "Des soldats français exposés sur un terrain dangereux.",
        "budget": -0.3,
        "axes": {
         "eu": 1,
@@ -18714,8 +18714,8 @@ const GAME = {
        "id": "b",
        "label": "Former la police et financer la reconstruction",
        "label_expert": "Formation des policiers palestiniens et contribution à la reconstruction",
-       "plus": "Aide utile sans soldats au sol.",
-       "minus": "Coûteux, résultats lents.",
+       "plus": "Une aide utile sans envoyer de soldats.",
+       "minus": "Plusieurs centaines de millions, pour des résultats lents.",
        "budget": -0.5,
        "axes": {
         "eu": 1
@@ -18737,8 +18737,8 @@ const GAME = {
        "id": "c",
        "label": "Seulement de l'aide humanitaire",
        "label_expert": "Maintien d'une aide strictement humanitaire",
-       "plus": "Soulage les civils vite.",
-       "minus": "Peu d'influence sur la suite.",
+       "plus": "Nourriture et soins arrivent vite aux civils.",
+       "minus": "La France compte peu dans la suite des événements.",
        "budget": -0.1,
        "axes": {
         "soc": 0
@@ -18760,8 +18760,8 @@ const GAME = {
        "id": "d",
        "label": "Conditionner l'aide au désarmement du Hamas",
        "label_expert": "Aide subordonnée au désarmement effectif",
-       "plus": "Exigence de sécurité.",
-       "minus": "Les civils attendent.",
+       "plus": "L'argent ne profite pas aux groupes armés.",
+       "minus": "Les civils attendent pendant les négociations.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -19204,10 +19204,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Plan d'urgence pour l'école",
+       "label": "Un plan d'urgence : bourses, repas et moyens pour les écoles",
        "label_expert": "Recrutement d'enseignants et repas étudiants à 1 €",
-       "plus": "Apaise la colère.",
-       "minus": "Plus de 1 Md€.",
+       "plus": "La colère retombe, les élèves et étudiants modestes sont aidés.",
+       "minus": "Plus d'un milliard d'euros à trouver.",
        "budget": -1.2,
        "axes": {
         "soc": -1
@@ -19228,10 +19228,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Négocier mesure par mesure",
+       "label": "Négocier avec les syndicats de lycéens et d'étudiants",
        "label_expert": "Concertation avec les organisations lycéennes",
-       "plus": "Dialogue.",
-       "minus": "Mouvement qui dure.",
+       "plus": "Chaque demande est discutée sereinement.",
+       "minus": "Les blocages peuvent durer pendant les discussions.",
        "budget": -0.2,
        "axes": {
         "soc": 0
@@ -19252,10 +19252,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Faire respecter l'ordre dans les lycées",
+       "label": "Débloquer les lycées avec la police",
        "label_expert": "Levée des blocages par les forces de l'ordre",
-       "plus": "Cours qui reprennent.",
-       "minus": "Risque d'escalade.",
+       "plus": "Les cours reprennent vite.",
+       "minus": "Risque de heurts entre jeunes et forces de l'ordre.",
        "budget": 0.01,
        "axes": {
         "soc": 2
@@ -19343,10 +19343,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Créer un délit de conduite sous gaz",
+       "label": "Punir la conduite sous gaz hilarant comme l'alcool",
        "label_expert": "Délit spécifique de conduite sous protoxyde d'azote",
-       "plus": "Routes plus sûres.",
-       "minus": "Contrôle difficile.",
+       "plus": "Les conducteurs risquent leur permis et la prison.",
+       "minus": "Pas de test simple pour contrôler sur la route.",
        "budget": 0.01,
        "axes": {
         "soc": 1
@@ -19370,10 +19370,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Interdire toute vente aux particuliers",
+       "label": "Interdire la vente de cartouches aux particuliers",
        "label_expert": "Vente réservée aux seuls professionnels",
-       "plus": "Coupe l'accès.",
-       "minus": "Marché noir possible.",
+       "plus": "Plus de cartouches en vente libre.",
+       "minus": "Un marché noir peut se développer.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -19392,10 +19392,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Prévention dans les lycées",
+       "label": "Faire de la prévention dans les lycées",
        "label_expert": "Campagnes de prévention et de soins",
-       "plus": "Agit sur l'usage.",
-       "minus": "Effet lent.",
+       "plus": "Les jeunes connaissent les dangers pour leurs nerfs.",
+       "minus": "Un effet lent sur les habitudes.",
        "budget": -0.05,
        "axes": {
         "soc": -1
@@ -19492,10 +19492,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Amendes beaucoup plus lourdes",
+       "label": "Mettre de lourdes amendes aux entreprises mal protégées",
        "label_expert": "Renforcement des sanctions en cas de fuite de données",
-       "plus": "Entreprises responsabilisées.",
-       "minus": "Coût pour elles.",
+       "plus": "Les entreprises investissent pour protéger nos données.",
+       "minus": "Une charge de plus pour les entreprises.",
        "budget": 0.05,
        "axes": {
         "soc": 1
@@ -19515,10 +19515,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Aider les PME à se protéger",
+       "label": "Payer la protection informatique des petites entreprises",
        "label_expert": "Aide publique à la cybersécurité des petites entreprises",
-       "plus": "Protège tout le tissu économique.",
-       "minus": "Coût public.",
+       "plus": "Les petites entreprises résistent mieux aux pirates.",
+       "minus": "Environ 200 millions d'argent public.",
        "budget": -0.2,
        "axes": {
         "eco": -1
@@ -19539,10 +19539,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Indemniser automatiquement les clients",
+       "label": "Indemniser automatiquement les clients piratés",
        "label_expert": "Indemnisation forfaitaire des victimes de fuites",
-       "plus": "Justice pour les clients.",
-       "minus": "Risque de recours en masse.",
+       "plus": "Les clients touchés sont dédommagés sans procès.",
+       "minus": "Des milliers de demandes à traiter, une charge pour les entreprises.",
        "budget": 0,
        "axes": {
         "eco": -1
@@ -20535,8 +20535,8 @@ const GAME = {
        "id": "a",
        "label": "Réduire l'avantage pour les grosses indemnités",
        "label_expert": "Assujettissement partiel des hautes indemnités",
-       "plus": "Plus juste.",
-       "minus": "Départs plus chers.",
+       "plus": "Seuls les plus gros chèques de départ paient plus.",
+       "minus": "Les départs négociés de cadres coûtent plus cher.",
        "budget": 0.2,
        "axes": {
         "eco": -1
@@ -20558,8 +20558,8 @@ const GAME = {
        "id": "b",
        "label": "Supprimer l'avantage pour toutes les indemnités",
        "label_expert": "Fin de l'exonération des indemnités de rupture",
-       "plus": "Recette plus forte.",
-       "minus": "Salariés modestes touchés.",
+       "plus": "Environ 600 millions de recettes en plus.",
+       "minus": "Les salariés modestes qui partent touchent moins.",
        "budget": 0.6,
        "axes": {
         "eco": -1
@@ -20582,8 +20582,8 @@ const GAME = {
        "id": "c",
        "label": "Ne rien changer",
        "label_expert": "Maintien du régime actuel",
-       "plus": "Règles stables.",
-       "minus": "Aucune recette.",
+       "plus": "Les règles restent les mêmes pour tous.",
+       "minus": "Aucune recette nouvelle pour l'État.",
        "budget": 0,
        "axes": {
         "eco": 1
@@ -20852,8 +20852,8 @@ const GAME = {
        "id": "a",
        "label": "Voter vite un budget à 5 % de déficit",
        "label_expert": "Adoption rapide d'un budget conforme à la trajectoire",
-       "plus": "Note probablement sauvée.",
-       "minus": "Économies douloureuses.",
+       "plus": "Les agences ont des raisons de ne pas baisser la note.",
+       "minus": "Environ 3 milliards d'économies de plus, douloureuses.",
        "budget": 3,
        "axes": {
         "eco": 1
@@ -20874,10 +20874,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Relancer l'économie d'abord",
+       "label": "Dépenser pour relancer l'économie d'abord",
        "label_expert": "Priorité à la croissance, consolidation reportée",
-       "plus": "Sortie de récession plus rapide.",
-       "minus": "Dégradation probable de la note.",
+       "plus": "Le pays sort plus vite de la récession.",
+       "minus": "La note risque fort de baisser, et les intérêts de monter.",
        "budget": -4,
        "axes": {
         "eco": -1
@@ -20904,10 +20904,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Engager de grandes réformes de long terme",
+       "label": "Lancer de grandes réformes (retraites, chômage, État)",
        "label_expert": "Réformes structurelles (marché du travail, retraites, État)",
-       "plus": "Crédibilité à long terme.",
-       "minus": "Conflits sociaux assurés.",
+       "plus": "Les prêteurs voient des économies pour l'avenir.",
+       "minus": "Des mois de grèves et de manifestations probables.",
        "budget": 1,
        "axes": {
         "eco": 2
@@ -22859,10 +22859,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Accélérer la mine",
+       "label": "Accélérer l'ouverture de la mine",
        "label_expert": "Accélération des autorisations du projet minier",
-       "plus": "Souveraineté industrielle.",
-       "minus": "Craintes locales.",
+       "plus": "Des emplois et du lithium français pour nos batteries.",
+       "minus": "Les habitants craignent pour l'eau et le paysage.",
        "budget": -0.05,
        "axes": {
         "eco": 1,
@@ -22885,10 +22885,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Conditionner à des garanties sur l'eau",
+       "label": "Ouvrir la mine avec des garanties strictes sur l'eau",
        "label_expert": "Autorisation sous conditions environnementales strictes",
-       "plus": "Compromis.",
-       "minus": "Retards et surcoûts.",
+       "plus": "Un compromis entre emplois et nature.",
+       "minus": "Des années de retard et des coûts en plus.",
        "budget": -0.05,
        "axes": {
         "env": 1
@@ -22909,10 +22909,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Renoncer et importer",
+       "label": "Renoncer et acheter le lithium à l'étranger",
        "label_expert": "Abandon du projet au profit des importations",
-       "plus": "Nature préservée ici.",
-       "minus": "Dépendance à l'étranger.",
+       "plus": "Pas de mine ni de travaux dans l'Allier.",
+       "minus": "La France dépend de la Chine et de l'Amérique du Sud.",
        "budget": 0,
        "axes": {
         "env": 1
@@ -23744,8 +23744,8 @@ const GAME = {
        "id": "a",
        "label": "Confisquer et détruire les véhicules",
        "label_expert": "Confiscation systématique des véhicules utilisés",
-       "plus": "Sanction concrète.",
-       "minus": "Contentieux nombreux.",
+       "plus": "Les auteurs perdent leur voiture ou leur moto.",
+       "minus": "Des recours en justice nombreux.",
        "budget": 0.02,
        "axes": {
         "soc": 2
@@ -23769,10 +23769,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Surveiller et retirer les vidéos",
+       "label": "Faire retirer les vidéos des réseaux sociaux",
        "label_expert": "Retrait des vidéos et poursuite de leurs auteurs",
-       "plus": "Coupe l'effet vitrine.",
-       "minus": "Moyens limités.",
+       "plus": "Les rodéos ne rapportent plus de « vues ».",
+       "minus": "Les plateformes et la police manquent de moyens.",
        "budget": -0.05,
        "axes": {
         "soc": 1
@@ -23792,10 +23792,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Prévention et terrains de moto encadrés",
+       "label": "Ouvrir des terrains de moto encadrés pour les jeunes",
        "label_expert": "Création de circuits et actions de prévention",
-       "plus": "Agit sur les causes.",
-       "minus": "Résultats lents.",
+       "plus": "Les jeunes passionnés roulent ailleurs que dans la rue.",
+       "minus": "Des terrains à trouver, des résultats lents.",
        "budget": -0.05,
        "axes": {
         "soc": -1
@@ -24198,8 +24198,8 @@ const GAME = {
        "id": "a",
        "label": "Suivre la démographie (9 600 postes)",
        "label_expert": "Ajustement proportionnel des effectifs",
-       "plus": "Économie d'environ 0,5 milliard.",
-       "minus": "Classes rurales fermées.",
+       "plus": "Environ 500 millions d'économies.",
+       "minus": "Des classes fermées, surtout dans les villages.",
        "budget": 0.3,
        "axes": {
         "eco": 1
@@ -24221,8 +24221,8 @@ const GAME = {
        "id": "b",
        "label": "Garder tous les postes pour des classes plus petites",
        "label_expert": "Maintien des effectifs enseignants",
-       "plus": "Plus d'attention par élève.",
-       "minus": "Pas d'économie.",
+       "plus": "Moins d'élèves par classe, plus d'attention pour chacun.",
+       "minus": "Aucune économie sur les salaires.",
        "budget": -0.2,
        "axes": {
         "eco": -1
@@ -24242,10 +24242,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Supprimer et mieux payer ceux qui restent",
+       "label": "Supprimer des postes et mieux payer les professeurs",
        "label_expert": "Redéploiement vers la revalorisation",
-       "plus": "Métier plus attractif.",
-       "minus": "Classes un peu plus chargées.",
+       "plus": "Le métier devient plus attirant.",
+       "minus": "Des classes un peu plus chargées.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -25358,10 +25358,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Un centre dans chaque département",
+       "label": "Un centre d'IVG dans chaque département",
        "label_expert": "Garantie d'au moins une structure IVG par département",
-       "plus": "Égalité territoriale.",
-       "minus": "Coût.",
+       "plus": "Plus personne n'a des centaines de kilomètres à faire.",
+       "minus": "Environ 100 millions à financer.",
        "budget": -0.1,
        "axes": {
         "soc": -1
@@ -25382,10 +25382,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Élargir le rôle des sages-femmes",
+       "label": "Laisser les sages-femmes pratiquer plus d'IVG",
        "label_expert": "IVG instrumentale ouverte aux sages-femmes",
-       "plus": "Plus de professionnels.",
-       "minus": "Réticences de médecins.",
+       "plus": "Plus de professionnels disponibles, des rendez-vous plus rapides.",
+       "minus": "Une partie des médecins y est réticente.",
        "budget": 0,
        "axes": {
         "soc": -1
@@ -25406,8 +25406,8 @@ const GAME = {
        "id": "c",
        "label": "Garder l'organisation actuelle",
        "label_expert": "Maintien de l'organisation des soins actuelle",
-       "plus": "Pas de chamboulement.",
-       "minus": "Délais persistants.",
+       "plus": "L'organisation des hôpitaux ne change pas.",
+       "minus": "Les délais pour un rendez-vous restent longs.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -25696,10 +25696,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Autoriser, volontariat et paiement double",
+       "label": "Autoriser, si le salarié est d'accord et payé double",
        "label_expert": "Dérogation pour les commerces de bouche, volontariat et salaire doublé",
-       "plus": "Plus de revenus et de service.",
-       "minus": "Pression possible sur les salariés.",
+       "plus": "Les commerces restent ouverts, les volontaires gagnent plus.",
+       "minus": "Certains salariés auront du mal à refuser.",
        "budget": 0.03,
        "axes": {
         "eco": 2
@@ -25720,10 +25720,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Laisser chaque branche négocier",
+       "label": "Laisser patrons et syndicats de chaque métier négocier",
        "label_expert": "Ouverture renvoyée à un accord de branche",
-       "plus": "Les partenaires sociaux décident.",
-       "minus": "Lent et inégal.",
+       "plus": "Les règles s'adaptent à chaque métier.",
+       "minus": "Des règles différentes d'un métier à l'autre.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -25743,10 +25743,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Garder le repos commun",
+       "label": "Garder les jours fériés chômés pour tous",
        "label_expert": "Maintien de l'interdiction actuelle",
-       "plus": "Repos commun protégé.",
-       "minus": "Petits commerçants mécontents.",
+       "plus": "Le repos reste commun à tous les salariés.",
+       "minus": "Les petits commerçants perdent des ventes.",
        "budget": 0,
        "axes": {
         "eco": -1,
@@ -25832,10 +25832,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Encadrer les loyers commerciaux",
+       "label": "Limiter la hausse des loyers des commerces",
        "label_expert": "Encadrement expérimental des loyers commerciaux",
-       "plus": "Charges allégées.",
-       "minus": "Propriétaires opposés.",
+       "plus": "Les librairies et cinémas paient moins de loyer.",
+       "minus": "Les propriétaires des murs y perdent.",
        "budget": 0,
        "axes": {
         "eco": -1
@@ -25855,10 +25855,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Aide d'urgence aux lieux culturels",
+       "label": "Une aide d'urgence aux librairies et cinémas",
        "label_expert": "Fonds de soutien aux librairies et cinémas indépendants",
-       "plus": "Sauve des lieux.",
-       "minus": "Coût public.",
+       "plus": "Des lieux de culture sauvés dans les petites villes.",
+       "minus": "Environ 100 millions d'argent public.",
        "budget": -0.1,
        "axes": {
         "eco": -1
@@ -25881,8 +25881,8 @@ const GAME = {
        "id": "c",
        "label": "Laisser le marché décider",
        "label_expert": "Pas d'aide spécifique au secteur",
-       "plus": "Égalité entre commerces.",
-       "minus": "Centres-villes appauvris.",
+       "plus": "Pas d'aide pour un commerce plutôt qu'un autre.",
+       "minus": "Des centres-villes sans librairie ni cinéma.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -25903,8 +25903,8 @@ const GAME = {
        "id": "d",
        "label": "Taxer les géants de la vente de livres en ligne",
        "label_expert": "Contribution des grandes plateformes de vente de livres en ligne",
-       "plus": "Finance les commerces de proximité.",
-       "minus": "Livres un peu plus chers en ligne.",
+       "plus": "L'argent finance les commerces de proximité.",
+       "minus": "Les livres commandés en ligne coûtent un peu plus cher.",
        "budget": 0.05,
        "budget_note": "Recette d'environ 0.05 Md€ par an : le déficit baisse.",
        "axes": {
@@ -26149,8 +26149,8 @@ const GAME = {
        "id": "a",
        "label": "Adopter la présomption",
        "label_expert": "Instauration de la présomption d'usage légal des armes",
-       "plus": "Agents mieux protégés.",
-       "minus": "Défiance d'une partie de la population.",
+       "plus": "Les policiers sont mieux protégés quand ils tirent.",
+       "minus": "Une partie de la population fait moins confiance à la police.",
        "budget": 0,
        "axes": {
         "soc": 2
@@ -26170,10 +26170,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Mieux former et équiper plutôt",
+       "label": "Mieux former et équiper les policiers à la place",
        "label_expert": "Formation au tir et caméras-piétons généralisées",
-       "plus": "Sécurité pour tous.",
-       "minus": "Coût.",
+       "plus": "Moins de situations où il faut tirer.",
+       "minus": "Environ 200 millions à financer.",
        "budget": -0.2,
        "axes": {
         "soc": 0
@@ -26200,8 +26200,8 @@ const GAME = {
        "id": "c",
        "label": "Garder le droit actuel",
        "label_expert": "Maintien du cadre légal actuel",
-       "plus": "Équilibre existant.",
-       "minus": "Policiers inquiets.",
+       "plus": "Le juge continue de vérifier chaque tir au cas par cas.",
+       "minus": "Des policiers se sentent peu soutenus.",
        "budget": 0,
        "axes": {
         "soc": -1
@@ -26220,10 +26220,10 @@ const GAME = {
       },
       {
        "id": "d",
-       "label": "Limiter le vote à un an d'essai",
+       "label": "Voter la loi pour un an, puis faire le bilan",
        "label_expert": "Expérimentation d'un an avec évaluation",
-       "plus": "On mesure les effets.",
-       "minus": "Débat repoussé.",
+       "plus": "On mesure ses effets avant de la garder.",
+       "minus": "Le débat reprend dans un an.",
        "budget": 0.01,
        "axes": {
         "soc": 1
@@ -26344,10 +26344,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Élargir la taxe aux placements financiers",
+       "label": "Taxer aussi les actions et placements gardés dans ces sociétés",
        "label_expert": "Extension de la taxe aux actifs financiers des holdings",
-       "plus": "Rapporte nettement plus.",
-       "minus": "Risque de départs de capitaux.",
+       "plus": "Environ 1,2 milliard de recettes en plus.",
+       "minus": "Des fortunes et leur argent peuvent partir à l'étranger.",
        "budget": 1.2,
        "axes": {
         "eco": -2
@@ -26370,8 +26370,8 @@ const GAME = {
        "id": "b",
        "label": "Garder la taxe telle qu'elle est",
        "label_expert": "Maintien de la taxe sur les seuls biens somptuaires",
-       "plus": "Stabilité fiscale.",
-       "minus": "Recette modeste.",
+       "plus": "Les règles ne changent plus.",
+       "minus": "La taxe rapporte peu, environ 100 millions.",
        "budget": 0.1,
        "axes": {
         "eco": 0
@@ -26394,8 +26394,8 @@ const GAME = {
        "id": "c",
        "label": "Supprimer la taxe",
        "label_expert": "Abrogation de la taxe sur les holdings patrimoniales",
-       "plus": "Rassure les investisseurs.",
-       "minus": "Message d'injustice.",
+       "plus": "Les investisseurs sont rassurés.",
+       "minus": "Les très riches gardent leur avantage fiscal.",
        "budget": -0.1,
        "axes": {
         "eco": 2
@@ -26478,10 +26478,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Grand plan de stations de pompage",
+       "label": "Construire des barrages qui stockent l'électricité",
        "label_expert": "Investissement massif dans le stockage hydraulique",
-       "plus": "Électricité stockée et renouvelable.",
-       "minus": "Travaux lourds.",
+       "plus": "On stocke l'électricité en trop pour les soirs d'hiver.",
+       "minus": "Environ 500 millions et de gros travaux en montagne.",
        "budget": -0.5,
        "axes": {
         "env": 1
@@ -26503,10 +26503,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Moderniser sans nouveaux ouvrages",
+       "label": "Moderniser les barrages existants seulement",
        "label_expert": "Rénovation des barrages existants uniquement",
-       "plus": "Nature préservée.",
-       "minus": "Gain limité.",
+       "plus": "Pas de nouvelle vallée noyée.",
+       "minus": "Peu d'électricité en plus.",
        "budget": -0.1,
        "axes": {
         "env": 2
@@ -26526,10 +26526,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Laisser investir les exploitants",
+       "label": "Laisser EDF et les exploitants décider",
        "label_expert": "Investissements laissés aux exploitants privés et publics",
-       "plus": "Pas de dépense publique.",
-       "minus": "Rythme incertain.",
+       "plus": "Aucune dépense publique.",
+       "minus": "Les investissements peuvent tarder.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -26910,10 +26910,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Plan de relance de 10 milliards",
+       "label": "Un plan de relance de 10 milliards",
        "label_expert": "Relance budgétaire de 0,3 point de PIB",
-       "plus": "Emplois et entreprises soutenus.",
-       "minus": "Dette et taux en hausse.",
+       "plus": "Les entreprises et les emplois sont soutenus.",
+       "minus": "10 milliards de dette en plus, et des taux qui montent.",
        "budget": -10,
        "axes": {
         "eco": -2
@@ -26940,10 +26940,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Aider seulement les secteurs en difficulté",
+       "label": "Aider seulement les secteurs qui souffrent (bâtiment, auto)",
        "label_expert": "Soutien ciblé (chômage partiel, prêts)",
-       "plus": "Coût limité.",
-       "minus": "Effet plus faible.",
+       "plus": "Un coût limité à environ 2 milliards.",
+       "minus": "Un effet plus faible sur l'ensemble du pays.",
        "budget": -2,
        "axes": {
         "eco": 0
@@ -26963,10 +26963,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Garder le cap des économies",
+       "label": "Continuer les économies prévues",
        "label_expert": "Maintien de la consolidation",
-       "plus": "Crédibilité auprès des prêteurs.",
-       "minus": "Chômage en hausse.",
+       "plus": "Les prêteurs restent confiants.",
+       "minus": "Le chômage monte pendant la récession.",
        "budget": 1,
        "axes": {
         "eco": 1
@@ -27235,10 +27235,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Commander 30 Rafale de plus",
+       "label": "Commander 30 Rafale de plus pour notre armée",
        "label_expert": "Commande supplémentaire de 30 Rafale pour les armées",
-       "plus": "Armée renforcée.",
-       "minus": "Plus de 3 Md€.",
+       "plus": "L'armée de l'Air retrouve assez d'avions.",
+       "minus": "Plus de 3 milliards à payer.",
        "budget": -0.8,
        "axes": {
         "soc": 1
@@ -27263,10 +27263,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Donner la priorité à l'export",
+       "label": "Livrer d'abord les pays qui achètent des Rafale",
        "label_expert": "Priorité aux livraisons à l'exportation",
-       "plus": "Recettes et emplois.",
-       "minus": "Armée en attente.",
+       "plus": "Des milliards de ventes et des emplois en France.",
+       "minus": "Notre armée attend ses avions plus longtemps.",
        "budget": 0.3,
        "axes": {
         "eco": 1
@@ -27287,10 +27287,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Lancer seul l'avion du futur",
+       "label": "Lancer seuls l'avion de combat du futur",
        "label_expert": "Programme national de chasseur de nouvelle génération",
-       "plus": "Indépendance.",
-       "minus": "Très coûteux.",
+       "plus": "Une armée indépendante pour les décennies à venir.",
+       "minus": "Des dizaines de milliards sur vingt ans.",
        "budget": -1,
        "axes": {
         "eu": -1
@@ -28843,8 +28843,8 @@ const GAME = {
        "id": "a",
        "label": "Recruter beaucoup plus d'inspecteurs",
        "label_expert": "Recrutement massif d'inspecteurs du permis de conduire",
-       "plus": "Délais raccourcis.",
-       "minus": "Coût pour l'État.",
+       "plus": "Les délais d'attente se raccourcissent.",
+       "minus": "Environ 60 millions par an pour l'État.",
        "budget": -0.06,
        "axes": {
         "eco": -1
@@ -28865,10 +28865,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Laisser des examinateurs privés agréés",
+       "label": "Laisser des examinateurs privés agréés faire passer le permis",
        "label_expert": "Externalisation de l'examen à des organismes agréés",
-       "plus": "Places d'examen vite disponibles.",
-       "minus": "Peur d'un examen à deux vitesses.",
+       "plus": "Des places d'examen disponibles très vite.",
+       "minus": "Peur d'un examen plus facile chez certains.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -28892,7 +28892,7 @@ const GAME = {
        "label": "Rappeler des inspecteurs retraités",
        "label_expert": "Recours temporaire à des inspecteurs retraités",
        "plus": "Rapide et peu coûteux.",
-       "minus": "Solution provisoire.",
+       "minus": "Une solution qui ne dure que quelques années.",
        "budget": -0.02,
        "axes": {
         "eco": 0
@@ -28979,8 +28979,8 @@ const GAME = {
        "id": "a",
        "label": "Maintenir la réforme",
        "label_expert": "Maintien du nouveau barème des avantages en nature",
-       "plus": "Plus de cotisations, plus d'électrique.",
-       "minus": "Hausse de coût pour entreprises et salariés.",
+       "plus": "Plus de cotisations, et les voitures électriques sont favorisées.",
+       "minus": "Les entreprises et les salariés concernés paient plus.",
        "budget": 0.3,
        "budget_note": "Recette ou économie : le déficit baisse un peu.",
        "axes": {
@@ -29005,8 +29005,8 @@ const GAME = {
        "id": "b",
        "label": "Revenir à l'ancien calcul",
        "label_expert": "Retour au barème antérieur des avantages en nature",
-       "plus": "Soulagement des entreprises.",
-       "minus": "Moins de recettes pour la Sécu.",
+       "plus": "Les entreprises et salariés retrouvent l'ancien coût.",
+       "minus": "Environ 300 millions de moins pour la Sécurité sociale.",
        "budget": -0.3,
        "budget_note": "Dépense : le déficit augmente un peu.",
        "axes": {
@@ -29028,10 +29028,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Appliquer la hausse progressivement",
+       "label": "Appliquer la hausse en plusieurs années",
        "label_expert": "Entrée en vigueur étalée sur trois ans",
-       "plus": "Temps d'adaptation.",
-       "minus": "Gain plus lent.",
+       "plus": "Les entreprises ont le temps de s'adapter.",
+       "minus": "Les recettes arrivent plus lentement.",
        "budget": 0.1,
        "budget_note": "Recette ou économie : le déficit baisse un peu.",
        "axes": {
@@ -29307,10 +29307,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Contrôles renforcés avant paiement",
+       "label": "Vérifier chaque dossier avant de payer l'aide",
        "label_expert": "Contrôle systématique des dossiers avant versement",
-       "plus": "Fraude réduite.",
-       "minus": "Délais plus longs.",
+       "plus": "Les escrocs sont repérés avant de toucher l'argent.",
+       "minus": "Les familles et salariés honnêtes attendent plus longtemps.",
        "budget": 0.3,
        "axes": {
         "soc": 1
@@ -29331,10 +29331,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Interdire le démarchage pour ces aides",
+       "label": "Interdire le démarchage par téléphone pour ces aides",
        "label_expert": "Interdiction du démarchage commercial sur les aides",
-       "plus": "Coupe les escrocs.",
-       "minus": "Artisans honnêtes touchés.",
+       "plus": "Les arnaqueurs ne peuvent plus appeler.",
+       "minus": "Les artisans honnêtes trouvent moins de clients.",
        "budget": 0.1,
        "axes": {
         "soc": 1
@@ -29356,8 +29356,8 @@ const GAME = {
        "id": "c",
        "label": "Supprimer les aides les plus fraudées",
        "label_expert": "Suppression des dispositifs les plus exposés",
-       "plus": "Économie immédiate.",
-       "minus": "Rénovations freinées.",
+       "plus": "Environ un milliard économisé tout de suite.",
+       "minus": "Moins de logements rénovés et de formations.",
        "budget": 1,
        "axes": {
         "eco": 2
@@ -29679,10 +29679,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Recruter greffiers et juges",
+       "label": "Recruter des greffiers et des juges",
        "label_expert": "Recrutement massif de greffiers et de magistrats",
-       "plus": "Délais réduits.",
-       "minus": "Coût durable.",
+       "plus": "Les salariés sont jugés en quelques mois.",
+       "minus": "Environ 300 millions par an.",
        "budget": -0.3,
        "axes": {
         "eco": -1
@@ -29702,10 +29702,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Médiation obligatoire avant le procès",
+       "label": "Obliger à tenter un accord avant le procès",
        "label_expert": "Tentative de médiation préalable obligatoire",
-       "plus": "Désengorge vite.",
-       "minus": "Pression sur les salariés.",
+       "plus": "Beaucoup de dossiers se règlent vite.",
+       "minus": "Le salarié peut être poussé à accepter moins.",
        "budget": 0,
        "axes": {
         "eco": 1
@@ -29726,10 +29726,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Audiences et dossiers numériques",
+       "label": "Passer les audiences et dossiers en numérique",
        "label_expert": "Dématérialisation des procédures judiciaires",
-       "plus": "Gain de temps.",
-       "minus": "Fracture numérique.",
+       "plus": "Moins de temps perdu, moins de papier.",
+       "minus": "Les personnes peu à l'aise avec internet sont gênées.",
        "budget": -0.1,
        "axes": {
         "eco": 0
@@ -29990,10 +29990,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Trois jours sans indemnité pour tous",
+       "label": "Trois jours non payés pour tout arrêt maladie",
        "label_expert": "Jours de carence non compensés généralisés",
-       "plus": "Moins d'arrêts courts.",
-       "minus": "Malades modestes pénalisés.",
+       "plus": "Moins d'arrêts courts, environ 500 millions économisés.",
+       "minus": "Les salariés modestes perdent trois jours de salaire quand ils sont malades.",
        "budget": 0.5,
        "axes": {
         "eco": 2
@@ -30014,10 +30014,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Contrôler mieux et lutter contre la fraude",
+       "label": "Contrôler plus et sanctionner les arrêts abusifs",
        "label_expert": "Contrôles ciblés des arrêts et des plateformes",
-       "plus": "Vise les abus.",
-       "minus": "Gain incertain.",
+       "plus": "Les abus sont repérés.",
+       "minus": "Les économies restent incertaines.",
        "budget": 0.3,
        "axes": {
         "eco": 0
@@ -30037,10 +30037,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Agir sur les causes : prévention au travail",
+       "label": "Améliorer les conditions de travail pour moins d'arrêts",
        "label_expert": "Plan de prévention de l'usure professionnelle",
-       "plus": "Moins de malades à terme.",
-       "minus": "Coûte avant de rapporter.",
+       "plus": "Moins de malades et d'accidents à terme.",
+       "minus": "Cela coûte d'abord, avant de rapporter.",
        "budget": -0.3,
        "axes": {
         "eco": -1
@@ -32447,10 +32447,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Durcir la taxe de départ (15 ans)",
+       "label": "Taxer pendant 15 ans les riches qui partent",
        "label_expert": "Rétablissement de l'ancienne exit tax plus stricte",
-       "plus": "Moins d'exil fiscal.",
-       "minus": "Entrepreneurs découragés.",
+       "plus": "Partir pour payer moins d'impôts devient inutile.",
+       "minus": "Des créateurs d'entreprise peuvent hésiter à s'installer en France.",
        "budget": 0.4,
        "axes": {
         "eco": -2
@@ -32471,10 +32471,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Négocier un impôt minimum européen",
+       "label": "Négocier un impôt minimum dans toute l'Europe",
        "label_expert": "Harmonisation fiscale européenne des grandes fortunes",
-       "plus": "Évite la concurrence entre voisins.",
-       "minus": "Long et incertain.",
+       "plus": "Les pays européens ne se font plus concurrence.",
+       "minus": "Des années de négociations, sans garantie.",
        "budget": 0.05,
        "axes": {
         "eu": 2
@@ -32496,8 +32496,8 @@ const GAME = {
        "id": "c",
        "label": "Ne rien changer",
        "label_expert": "Maintien du régime actuel de l'exit tax",
-       "plus": "Attractivité préservée.",
-       "minus": "Les départs continuent.",
+       "plus": "La France reste attirante pour les fortunes.",
+       "minus": "Les départs pour raisons fiscales continuent.",
        "budget": 0,
        "axes": {
         "eco": 2
@@ -33037,10 +33037,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Doubler l'effort à 5 milliards",
+       "label": "Demander 5 milliards aux communes et départements",
        "label_expert": "Contribution portée à 5 Md€",
-       "plus": "Déficit public réduit.",
-       "minus": "Services locaux coupés.",
+       "plus": "Le déficit public baisse de 2,5 milliards de plus.",
+       "minus": "Piscines, cantines ou aides locales risquent d'être réduites.",
        "budget": 2.5,
        "axes": {
         "eco": 1
@@ -33060,10 +33060,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Garder 2,5 milliards",
+       "label": "Garder l'effort de 2,5 milliards",
        "label_expert": "Maintien de la contribution à 2,5 Md€",
-       "plus": "Effort partagé.",
-       "minus": "Maires mécontents.",
+       "plus": "L'effort est partagé entre l'État et les collectivités.",
+       "minus": "Les maires protestent et peuvent augmenter les impôts locaux.",
        "budget": 0,
        "axes": {
         "eco": 0
@@ -33082,10 +33082,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Supprimer cet effort",
+       "label": "Ne rien demander aux collectivités",
        "label_expert": "Retrait de la contribution",
-       "plus": "Services locaux préservés.",
-       "minus": "2,5 milliards à trouver ailleurs.",
+       "plus": "Les services locaux sont préservés.",
+       "minus": "2,5 milliards à trouver ailleurs dans le budget.",
        "budget": -2.5,
        "axes": {
         "eco": -1
@@ -33353,10 +33353,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Réviser la Constitution pour durcir",
+       "label": "Changer la Constitution pour juger les mineurs plus vite",
        "label_expert": "Révision constitutionnelle permettant la comparution immédiate",
-       "plus": "Réponse plus rapide.",
-       "minus": "Rupture avec la tradition éducative.",
+       "plus": "Une réponse rapide et ferme aux récidivistes.",
+       "minus": "Rupture avec l'idée que l'on éduque d'abord un mineur.",
        "budget": 0,
        "axes": {
         "soc": 2
@@ -33375,10 +33375,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Plus de centres éducatifs fermés",
+       "label": "Ouvrir plus de centres éducatifs fermés",
        "label_expert": "Création de places en centres éducatifs fermés",
-       "plus": "Encadrement strict.",
-       "minus": "Coût élevé.",
+       "plus": "Les jeunes récidivistes sont encadrés jour et nuit.",
+       "minus": "Environ 300 millions par an.",
        "budget": -0.3,
        "axes": {
         "soc": 1
@@ -33398,10 +33398,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Miser sur la prévention et les familles",
+       "label": "Aider les familles et prévenir tôt",
        "label_expert": "Renforcement de la prévention et du soutien parental",
-       "plus": "Agit en amont.",
-       "minus": "Effets lents.",
+       "plus": "On agit avant que le jeune ne bascule.",
+       "minus": "Des effets qui se voient dans des années.",
        "budget": -0.2,
        "axes": {
         "soc": -1
@@ -33422,10 +33422,10 @@ const GAME = {
       },
       {
        "id": "d",
-       "label": "Juger plus vite sans changer les règles",
+       "label": "Juger plus vite avec les règles actuelles",
        "label_expert": "Audiences accélérées avec juges des enfants renforcés",
-       "plus": "Rapide et légal.",
-       "minus": "Besoin de magistrats.",
+       "plus": "Rapide et conforme à la Constitution.",
+       "minus": "Il faut plus de juges pour enfants.",
        "budget": 0.01,
        "axes": {
         "soc": 0
@@ -33542,10 +33542,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Obliger les messageries à coopérer",
+       "label": "Obliger les messageries à aider la police",
        "label_expert": "Obligations de coopération judiciaire des messageries chiffrées",
-       "plus": "Réseaux démantelés plus vite.",
-       "minus": "Atteinte possible à la vie privée.",
+       "plus": "Les recruteurs sont repérés et arrêtés plus vite.",
+       "minus": "Les messages de tous pourraient être surveillés.",
        "budget": 0,
        "axes": {
         "soc": 1
@@ -33565,10 +33565,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "Plus d'éducateurs pour sortir les jeunes",
+       "label": "Plus d'éducateurs dans les quartiers",
        "label_expert": "Renfort de la protection judiciaire de la jeunesse",
-       "plus": "Moins de récidive.",
-       "minus": "Coût.",
+       "plus": "Les jeunes ont une autre voie que le trafic.",
+       "minus": "Environ 200 millions par an.",
        "budget": -0.2,
        "axes": {
         "soc": -1
@@ -33589,10 +33589,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Saisir les biens des trafiquants",
+       "label": "Saisir l'argent et les biens des trafiquants",
        "label_expert": "Saisies et confiscations des avoirs criminels",
-       "plus": "Frappe le portefeuille.",
-       "minus": "Procédures longues.",
+       "plus": "Le trafic rapporte moins, et l'État récupère de l'argent.",
+       "minus": "Des procédures longues avant de saisir.",
        "budget": 0.3,
        "axes": {
         "soc": 1
@@ -34020,10 +34020,10 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Appliquer vite et largement",
+       "label": "Appliquer la loi tout de suite partout",
        "label_expert": "Publication rapide des décrets d'application",
-       "plus": "Droit effectif rapidement.",
-       "minus": "Inquiétudes éthiques.",
+       "plus": "Les malades qui le demandent y ont accès rapidement.",
+       "minus": "Des soignants et des familles restent inquiets.",
        "budget": 0,
        "axes": {
         "soc": -2
@@ -34042,10 +34042,10 @@ const GAME = {
       },
       {
        "id": "b",
-       "label": "D'abord des soins palliatifs partout",
+       "label": "D'abord des soins palliatifs dans chaque département",
        "label_expert": "Plan massif pour les soins palliatifs avant l'application",
-       "plus": "Accompagnement garanti.",
-       "minus": "Coût, droit retardé.",
+       "plus": "Chaque malade peut être soulagé et accompagné.",
+       "minus": "Environ 400 millions, et un droit qui arrive plus tard.",
        "budget": -0.4,
        "axes": {
         "soc": 1
@@ -34066,10 +34066,10 @@ const GAME = {
       },
       {
        "id": "c",
-       "label": "Encadrer très strictement",
+       "label": "Appliquer avec des contrôles très stricts",
        "label_expert": "Contrôle renforcé et commission d'évaluation",
-       "plus": "Protège les plus fragiles.",
-       "minus": "Procédure lourde.",
+       "plus": "Les personnes fragiles sont protégées des pressions.",
+       "minus": "Des démarches longues pour les malades.",
        "budget": -0.05,
        "axes": {
         "soc": 1
