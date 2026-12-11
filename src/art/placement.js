@@ -47,18 +47,28 @@ function placeRule(fx){
   if(t === 2) return null;          /* position explicitement hors de France (Bruxelles, pays voisins) */
   return 'land';
 }
+/* rien sur le corps d'une montagne (camion, usine, maison…) : seuls neige, forêt, pylône, troupeau, chalet y vont */
+var MT_OK = { avion:1, canadair:1, drone:1, neige:1, foret:1, pylone:1, troupeau:1, chalet:1, station_ski:1, incendie:1, tempete:1, orage:1, canicule:1, secheresse:1, label:1 }, MT_BOX = null, MT_CUR = null;
+function onMount(ux, uy){
+  if(!MT_BOX){ MT_BOX = (typeof sprItems === 'function' ? sprItems() : []).filter(function(it){ return /^(mt2_|massif|chaine|mt_|montagne|pic_)/.test(it.id); })
+    .map(function(it){ return [it.x - it.w * .4, it.y - it.h * .8, it.x + it.w * .4, it.y + it.h * .04]; }); }
+  for(var i = 0; i < MT_BOX.length; i++){ var b = MT_BOX[i]; if(ux > b[0] && ux < b[2] && uy > b[1] && uy < b[3]) return true; }
+  return false;
+}
 /* l'objet posé au point (x,y) (pied de l'objet, px du calque) respecte-t-il la règle ? */
 function footOK(rule, x, y, hw, hh){
   if(!rule) return true;
+  if(rule === 'land' && MT_CUR && !MT_OK[MT_CUR] && onMount(x / VBK + VBX, y / VBK + VBY)) return false;
   var pts = [[0, 0], [-hw * .8, 0], [hw * .8, 0], [0, -hh * .3]], need = rule === 'sea' ? 0 : 1;
   if(rule === 'land') pts = [[0, 0], [-hw * .6, 0], [hw * .6, 0], [0, .9 * VBK]];
   for(var i = 0; i < pts.length; i++){ if(terrainPx(x + pts[i][0], y + pts[i][1]) !== need) return false; }
   return true;
 }
-function validFor(rule, el){
+function validFor(rule, el, obj){
   if(!rule) return null;
   var hw = (el && el._pw ? el._pw / 2 : 2 * VBK), hh = (el && el._ph ? el._ph : 4 * VBK);
-  var f = function(x, y){ return footOK(rule, x, y, hw, hh); };
+  var o = obj || null;
+  var f = function(x, y){ MT_CUR = o; var r = footOK(rule, x, y, hw, hh); MT_CUR = null; return r; };
   f.rule = rule; return f;
 }
 /* point valide le plus proche (anneaux de plus en plus larges) */
@@ -163,7 +173,7 @@ function objEl(name, k, label, flip){
   var w = def.w || 24, h = def.h || 24, sc = LOCAL * k * (def.s || 1) * FX_BIG;
   var pw = w * sc, ph = h * sc;
   var spr0 = name === 'personnage' ? PERS_SPR[(PERS_I++) % PERS_SPR.length] : OBJ_SPR[name]; /* personnages variés */
-  if(spr0 && SPR_AR[spr0] && typeof VBK === 'number'){ var sw_ = Math.min(SPR_W[spr0] || 2.4, 3); pw = sw_ * VBK * (sw_ >= 2.6 ? 1.25 : 2) * FX_BIG; /* plafond : aucun objet animé géant ; FX_BIG : plus gros pendant une scène */ ph = pw * SPR_AR[spr0]; sc = pw / w; } /* même échelle que le décor (x2 pour la lisibilité) */
+  if(spr0 && SPR_AR[spr0] && typeof VBK === 'number'){ var sw_ = Math.min(SPR_W[spr0] || 2.4, 3); pw = sw_ * VBK * (sw_ >= 2.6 ? 1.75 : 2) * FX_BIG; /* plafond : aucun objet animé géant ; FX_BIG : plus gros pendant une scène */ ph = pw * SPR_AR[spr0]; sc = pw / w; } /* même échelle que le décor (x2 pour la lisibilité) */
   var el = document.createElement('div'); el.className = 'fx o-' + name; if(def.cat) el.setAttribute('data-cat', def.cat);
   var b = document.createElement('div'); b.className = 'fxb';
   b.style.cssText = 'width:' + F(pw) + 'px;height:' + F(ph) + 'px;left:' + F(-pw / 2) + 'px;top:' + F(-ph + 2 * sc) + 'px';
@@ -222,7 +232,7 @@ function spawnFx(fx, layer, opts){
   }
   var u0 = planche ? null : RP(fx.x, fx.y), p0 = opts.px || U2P(u0[0], u0[1]);
   var to = opts.toPx || (fx.to ? U2P(RP(fx.to.x, fx.to.y)[0], RP(fx.to.x, fx.to.y)[1]) : null);
-  var rule = planche ? null : placeRule(fx), probe = rule ? objEl(fx.obj, k, null, false) : null, valid = validFor(rule, probe);
+  var rule = planche ? null : placeRule(fx), probe = rule ? objEl(fx.obj, k, null, false) : null, valid = validFor(rule, probe, fx.obj);
   if(valid){ p0 = nearestValid(p0[0], p0[1], valid); if(to && fx.anim === 'move') to = nearestValid(to[0], to[1], valid); }
   if(to && fx.anim === 'move' && def.veh && !planche && !window.NO_DIAG){
     var L0 = Math.hypot(to[0] - p0[0], to[1] - p0[1]), sx0 = to[0] - p0[0] >= 0 ? 1 : -1;

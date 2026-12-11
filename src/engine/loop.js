@@ -253,7 +253,7 @@ function fxAudit(on, only){
       if(!rule) return;
       res.els.forEach(function(el){
         tot++;
-        var ok = footOK(rule, el._pos[0], el._pos[1], (el._pw || 4 * VBK) / 2, el._ph || 4 * VBK);
+        MT_CUR = fx.obj; var ok = footOK(rule, el._pos[0], el._pos[1], (el._pw || 4 * VBK) / 2, el._ph || 4 * VBK); MT_CUR = null;
         if(!ok){ bad++; byObj[fx.obj] = (byObj[fx.obj] || 0) + 1; if(det.length < 25) det.push(tag + ' ' + fx.obj + ' (' + rule + ') x=' + fx.x + ' y=' + fx.y); }
       });
     });

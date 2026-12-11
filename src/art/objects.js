@@ -187,6 +187,7 @@ var OBJ = {
   parlement:{ cat:'batiments', w:30, h:24, d:
     sh(13) + R_(-13, -2, 26, 2, '#E3DCD0', SK) + R_(-11, -11, 22, 9, CREAM, SK) + [-9.6, -6.4, -3.2, 0, 3.2, 6.4].map(function(x){ return R_(x + .3, -10.4, 1.4, 8.4, '#FBF8F1', SKT); }).join('') +
     P_('M-12,-11L0,-15.4L12,-11Z', '#EDE7DC', SK) + P_('M-4.4,-15.4Q-4.4,-21 0,-21Q4.4,-21 4.4,-15.4Z', 'var(--house-side)', SK) + P_('M0,-21V-23', 'none', LN) },
+  cathedrale:{ cat:'batiments', w:12, h:12, d:'' },
   musee:{ cat:'batiments', w:30, h:24, d:
     sh(13) + R_(-13, -2, 26, 2, '#E3DCD0', SK) + R_(-11, -10, 22, 8, CREAM, SK) +
     P_('M-6,-2L0,-11L6,-2Z', GLASS, SK) + P_('M-3,-2L0,-7L3,-2M-6,-2L0,-11', 'none', ' stroke="#FBF8F1" stroke-width=".35"') +
@@ -298,6 +299,39 @@ var OBJ = {
   livret:{ cat:'symboles', w:14, h:10, d:
     sh(5) + R_(-6, -6, 12, 8, 'var(--roof)', SK + ' rx="1"') + R_(-6, -4, 12, 2.4, 'var(--house)') + C_(3, -3, 1.6, 'var(--brass)', SK) },
   achats_publics:{ cat:'symboles', w:12, h:13, d:'' },
+  musee:{ cat:'batiments', w:12, h:12, d:'' },
+  bassine:{ cat:'nature', w:12, h:12, d:'' },
+  librairie:{ cat:'batiments', w:12, h:12, d:'' },
+  piscine:{ cat:'batiments', w:12, h:12, d:'' },
+  pharmacie:{ cat:'batiments', w:12, h:12, d:'' },
+  parasols:{ cat:'nature', w:12, h:12, d:'' },
+  universite:{ cat:'batiments', w:12, h:12, d:'' },
+  ehpad:{ cat:'batiments', w:12, h:12, d:'' },
+  creche:{ cat:'batiments', w:12, h:12, d:'' },
+  stade:{ cat:'batiments', w:12, h:12, d:'' },
+  gare:{ cat:'batiments', w:12, h:12, d:'' },
+  metro:{ cat:'transports', w:12, h:12, d:'' },
+  tram:{ cat:'transports', w:12, h:12, d:'' },
+  urne:{ cat:'symboles', w:12, h:12, d:'' },
+  billets:{ cat:'symboles', w:12, h:12, d:'' },
+  facture:{ cat:'symboles', w:12, h:12, d:'' },
+  camion_citerne:{ cat:'transports', w:12, h:12, d:'' },
+  canadair:{ cat:'transports', w:12, h:12, d:'' },
+  pompiers:{ cat:'transports', w:12, h:12, d:'' },
+  soldats:{ cat:'personnes', w:12, h:12, d:'' },
+  drone:{ cat:'transports', w:12, h:12, d:'' },
+  chalet:{ cat:'batiments', w:12, h:12, d:'' },
+  serre:{ cat:'nature', w:12, h:12, d:'' },
+  vignes:{ cat:'nature', w:12, h:12, d:'' },
+  moissonneuse:{ cat:'transports', w:12, h:12, d:'' },
+  thermometre:{ cat:'symboles', w:12, h:12, d:'' },
+  caddie:{ cat:'symboles', w:12, h:12, d:'' },
+  tour_bureaux:{ cat:'batiments', w:12, h:12, d:'' },
+  valise:{ cat:'symboles', w:12, h:12, d:'' },
+  smog:{ cat:'symboles', w:12, h:12, d:'' },
+  puits_petrole:{ cat:'energie', w:12, h:12, d:'' },
+  terminal_gnl:{ cat:'energie', w:12, h:12, d:'' },
+  peniche:{ cat:'transports', w:12, h:12, d:'' },
   crypto:{ cat:'symboles', w:10, h:14, d:
     sh(4) + C_(0, -6, 4.6, '#7B62C9', SK) + C_(0, -6, 3.2, 'none', ' stroke="#C9B8FF" stroke-width=".7"') + P_('M-1,-8V-4M1,-8V-4', 'none', ' stroke="#C9B8FF" stroke-width=".7"') },
   notation:{ cat:'symboles', w:10, h:15, d:
