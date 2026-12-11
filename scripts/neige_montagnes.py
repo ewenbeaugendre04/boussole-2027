@@ -44,7 +44,7 @@ for nom, part in ENNEIGEMENT.items():
     roche = rgb * np.array([.86, .9, .98], np.float32)
     out = roche * (1 - m[..., None]) + neige * m[..., None]
     # léger dégradé tout en bas des montagnes : un voile de neige fine qui rejoint le sol enneigé (faible)
-    pied = ((1 - lisse(alt, 0, .14)) * .28 * (1 - m))[..., None]
+    pied = ((1 - lisse(alt, 0, .07)) * .15 * (1 - m))[..., None]
     out = out * (1 - pied) + np.array([.86, .91, .98], np.float32) * pied
     # quelques reflets qui scintillent sur la neige au soleil
     eclats = (rng.random((h, w)) > .9975) & (m > .9) & (L > .6)
