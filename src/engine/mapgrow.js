@@ -30,7 +30,7 @@ function growObjFor(ev, c){
   return GROW_SECT[ev.sector] && GROW_KEYS[ev.sector] && GROW_KEYS[ev.sector].test(txt) ? GROW_SECT[ev.sector] : null;
 }
 var GROW_TXT = { champ:'de nouveaux champs', troupeau:'des troupeaux', ferme:'une ferme modernisée', ecole:'une école', cabinet_medical:'un centre de santé', hopital:'un hôpital rénové', commissariat:'un commissariat', immeuble:'des logements', usine:'une usine', usine_fermee:'une usine à l\'arrêt', centrale_nucleaire:'une centrale', eolienne:'des éoliennes', panneaux_solaires:'des panneaux solaires', pylone:'une ligne électrique', barrage:'des digues', antenne:'une antenne', entrepot:'un entrepôt de stocks', maison:'un centre d\'accueil' };
-function growToast(o){ var t = GROW_TXT[o]; if(t) setTimeout(function(){ toast('Sur votre carte : ' + t, 2600); }, 2600); }
+function growToast(o){ /* notification retirée : la carte change d'elle-même, sans message */ }
 function growTrim(){ /* pas plus d'une soixantaine d'objets ajoutés : les plus anciens s'effacent */
   var mine = S.stays.filter(function(s){ return /^(grow|rf):/.test(s.key); });
   while(mine.length > 60){ var old = mine.shift(); S.stays.splice(S.stays.indexOf(old), 1); }

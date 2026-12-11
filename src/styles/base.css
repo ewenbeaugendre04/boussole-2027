@@ -92,6 +92,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 #gauges.many .tr{height:6px}
 .gauge.bounce{animation:gbounce .6s cubic-bezier(.3,1.7,.5,1)}
 @keyframes gbounce{0%{transform:translateY(0)}30%{transform:translateY(-5px) scale(1.04)}100%{transform:none}}
+/* jauge qui monte : un reflet file sur la barre, le cadre s'illumine un instant */
+.gauge .fi::after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.85) 50%,transparent 80%);transform:translateX(-110%);opacity:0}
+.gauge.monte .fi::after{animation:gReflet .9s ease-out .25s both}
+.gauge.monte{animation:gbounce .6s cubic-bezier(.3,1.7,.5,1),gHalo 1.2s ease-out}
+@keyframes gReflet{0%{transform:translateX(-110%);opacity:1}100%{transform:translateX(110%);opacity:1}}
+@keyframes gHalo{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok,#1FBFAE) 55%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+/* passe les 70 : le cadre pulse plus fort, le nombre grossit, des étincelles partent */
+.gauge.sommet{animation:gSommet .8s cubic-bezier(.3,1.7,.5,1),gHalo 1.4s ease-out}
+.gauge.sommet .gv{animation:gNombre .8s cubic-bezier(.3,1.8,.5,1)}
+@keyframes gSommet{0%{transform:none}35%{transform:translateY(-6px) scale(1.08)}100%{transform:none}}
+@keyframes gNombre{0%{transform:none}40%{transform:scale(1.5)}100%{transform:none}}
+.gauge .etin{position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#FFC93C;pointer-events:none;z-index:3;animation:gEtin .9s cubic-bezier(.2,.8,.3,1) both}
+.gauge .etin:nth-child(even){background:#1FBFAE;width:5px;height:5px}
+@keyframes gEtin{0%{transform:translate(0,0) scale(.4);opacity:1}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.gauge.monte,.gauge.sommet,.gauge.sommet .gv,.gauge.monte .fi::after{animation:none}}
 
 /* ---------- Plateau ---------- */
 #board{position:relative;overflow:hidden;touch-action:none;min-height:0}

@@ -32,7 +32,7 @@
   decide = function(){
     var first = on(), r = _decide.apply(this, arguments);
     if(first){ S.coachDone = true; save(); hide();
-      setTimeout(function(){ toast('<b>Première décision prise !</b>&nbsp;Regardez les jauges en haut : elles ont bougé. La situation suivante arrive.', 5600); }, 1600); }
+      /* petite notification retirée (jugée inutile) */ }
     return r;
   };
 })();

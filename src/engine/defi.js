@@ -114,7 +114,7 @@ function defiExplain(q, ev, win){
     var nw = fetchStore('boussole27_news'), up = arr(G.updates)[0];
     if((up && (!nw || nw.id !== up.id)) || document.querySelector('.card') || document.body.classList.contains('touring') || RUN.busy){ if(++tries < 12) setTimeout(nudge, 8000); return; } /* jamais par-dessus une carte */
     o.nudged = k; store(DEFI_KEY, o);
-    toast('<b>Défi du jour</b> : 5 questions, une minute. Touchez la flamme en haut à gauche.');
+    /* plus de notification : la flamme suffit */
   }).call(null);
   }, 6000);
 })();

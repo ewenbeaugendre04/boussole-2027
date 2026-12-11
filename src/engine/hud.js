@@ -25,6 +25,22 @@ function renderBudget(){
   $('uDef').textContent = UNIT + ' par an'; $('uDebt').textContent = UNIT; $('uSolde').textContent = UNIT + ' cumulés';
   $('kSolde').textContent = 'Solde ponctuel';
 }
+/* le nombre d'une jauge défile de l'ancienne à la nouvelle valeur */
+function compteJauge(n, a, b){
+  var t0 = performance.now(), d = 650;
+  (function pas(t){ var k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); n.textContent = Math.round(a + (b - a) * e); if(k < 1) requestAnimationFrame(pas); })(t0);
+}
+/* petites étincelles quand une jauge passe les 70 */
+function etincelles(el){
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  for(var k = 0; k < 8; k++){
+    var e = document.createElement('i'); e.className = 'etin';
+    var a = k / 8 * 6.283, r = 26 + (k % 2) * 12;
+    e.style.setProperty('--dx', Math.round(Math.cos(a) * r) + 'px'); e.style.setProperty('--dy', Math.round(Math.sin(a) * r * .7) + 'px');
+    e.style.animationDelay = (k % 3) * 40 + 'ms';
+    el.appendChild(e); setTimeout(function(x){ return function(){ x.remove(); }; }(e), 1100);
+  }
+}
 function renderGauges(changed){
   var g = $('gauges');
   g.classList.toggle('many', INDS.length > 5);
@@ -33,14 +49,18 @@ function renderGauges(changed){
   }
   INDS.forEach(function(i){
     var el = g.querySelector('[data-ind="' + cssEsc(i.id) + '"]'); if(!el) return;
-    var v = S.ind[i.id];
+    var v = S.ind[i.id], avant = el._v;
     el.querySelector('.fi').style.width = v + '%';
-    el.querySelector('.gv').textContent = Math.round(v);
+    if(changed && changed[i.id] && avant != null) compteJauge(el.querySelector('.gv'), avant, v); else el.querySelector('.gv').textContent = Math.round(v);
+    el._v = v;
     el.setAttribute('aria-label', (i.label || i.id) + ' : ' + Math.round(v) + ' sur 100');
     if(changed && changed[i.id]){
       var a = el.querySelector('.ga'); a.textContent = (changed[i.id] > 0 ? '↑' : '↓') + Math.abs(changed[i.id]);
       a.classList.add('on'); clearTimeout(a._t); a._t = setTimeout(function(){ a.classList.remove('on'); }, 3000);
-      el.classList.remove('bounce'); void el.offsetWidth; el.classList.add('bounce');
+      el.classList.remove('bounce', 'monte', 'sommet'); void el.offsetWidth; el.classList.add('bounce');
+      if(changed[i.id] > 0) el.classList.add('monte');                                 /* reflet qui file sur la barre */
+      if(avant != null && avant < 70 && v >= 70){ el.classList.add('sommet'); etincelles(el); if(typeof vibe === 'function') vibe(25); }   /* passe les 70 */
+      clearTimeout(el._tm); el._tm = setTimeout(function(){ el.classList.remove('monte', 'sommet'); }, 1800);
     }
   });
 }

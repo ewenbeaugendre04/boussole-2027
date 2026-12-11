@@ -125,7 +125,7 @@ function forecastHtml(imp, ev, ch){
     var f = Math.round((.6 + Math.random() * .8) * 10) / 10;
     (S.echos = S.echos || []).push({ due:S.dayIdx + 1 + (Math.random() < .5 ? 0 : 1), t:choiceLabel(ch), f:f, ind:imp.ind || {}, budget:num(imp.budget, 0) });
   }
-  return '<div class="rp-why"><div class="rp-ek">Prévision</div><p class="fc">' + esc(out[0][1]) + '</p><small>Le résultat réel sera connu dans les prochaines semaines.</small></div>';
+  return '<div class="rp-why"><div class="rp-ek">Prévision</div><p class="prev">' + esc(out[0][1]) + '</p><small>Le résultat réel sera connu dans les prochaines semaines.</small></div>';
 }
 function revealEchos(){
   var due = (S.echos || []).filter(function(e){ return e.due <= S.dayIdx; }); if(!due.length) return;

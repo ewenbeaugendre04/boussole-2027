@@ -89,7 +89,7 @@ body{font-weight:600}
 .rp-why p.up{background:#E3F6EF;color:#0B6B5F}.rp-why p.down{background:#FCEBE6;color:#9A3B22}
 [data-theme="dark"] .rp-why p.up,.is-night .rp-why p.up{background:#1D4A44;color:#BFF0E5}[data-theme="dark"] .rp-why p.down,.is-night .rp-why p.down{background:#4A2A24;color:#FFD3C6}
 .card[data-multi] .choice .confirm,.choice[data-g] .confirm{display:none!important}
-.rp-why p.fc{background:#EEF5F4;color:var(--ink)}.rp-why small{color:var(--ink-3);font-weight:700}
+.rp-why p.prev{background:#EEF5F4;color:var(--ink)}.rp-why small{color:var(--ink-3);font-weight:700}
 .toast span{max-width:340px;line-height:1.35}
 /* guide de départ et pages légales */
 .guide{text-align:left}.g-scene{display:flex;align-items:flex-end;gap:6px;margin:4px 0 8px}
@@ -123,7 +123,7 @@ body.cinema .nuage{opacity:0!important}
 #sprl .relief-pied{position:absolute;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,#6FBF4E 62%,rgba(111,191,78,.55) 82%,transparent);box-shadow:inset 0 -3px 0 rgba(60,130,50,.35)}
 [data-theme=dark] #sprl .relief-pied{background:radial-gradient(closest-side,#3E4A6A 62%,rgba(62,74,106,.55) 82%,transparent)}
 
-[data-theme="dark"] .rp-why p.fc,.is-night .rp-why p.fc{background:#2F4A55;color:#E8F1F3}
+[data-theme="dark"] .rp-why p.prev,.is-night .rp-why p.prev{background:#2F4A55;color:#E8F1F3}
 .avion-vol{position:absolute;left:0;top:0;pointer-events:none;opacity:0;z-index:6;animation:avionVol 90s linear infinite}
 .avion-vol svg{width:100%;display:block;filter:drop-shadow(0 6px 3px rgba(0,0,0,.18))}
 .avion-trainee{position:absolute;right:50%;top:50%;width:300%;height:2px;margin-top:-1px;transform-origin:right center;background:linear-gradient(to left,rgba(255,255,255,.7),transparent)}
@@ -162,3 +162,14 @@ body.cinema .avion-vol{opacity:0!important}
 #caption .cap-title{display:block;font-size:16px;line-height:1.25;max-width:min(78vw,420px);white-space:normal}
 /* Safari coupe l'ombre/aura d'une image animée au bord de sa boîte : on agrandit la boîte sans changer la taille de l'image */
 .fxb.fxspr::before{content:"";position:absolute;left:14%;right:14%;bottom:-3%;height:14%;border-radius:50%;background:radial-gradient(closest-side,rgba(10,50,60,.28),rgba(10,50,60,0))} /* petite ombre au sol, sans filtre */
+
+/* ---------- Lisibilité : cadres mieux délimités, choix sélectionné en vert et texte blanc (11/12) ---------- */
+.st:not([aria-checked=true]){background:#fff;border-color:color-mix(in srgb,var(--ink) 18%,transparent);box-shadow:0 3px 0 color-mix(in srgb,var(--ink) 13%,transparent)}
+.choice{border-color:color-mix(in srgb,var(--ink) 20%,transparent);box-shadow:0 3px 0 color-mix(in srgb,var(--ink) 14%,transparent)}
+.choice[aria-expanded="true"],.choice.picked{background:#1FA58F!important;border-color:#14806F!important;color:#fff;box-shadow:0 4px 0 #0F6C5D!important;transform:translateY(-1px)}
+.choice[aria-expanded="true"] .det{color:#fff}
+.choice[aria-expanded="true"] .det :is(p,small,span,em,i,b,strong,div,label,li):not([class*=chip]):not([class*=chip] *):not([class*=pill]):not([class*=pill] *):not(.confirm):not(.confirm *){color:#fff!important;opacity:1}
+.choice[aria-expanded="true"] .det small,.choice[aria-expanded="true"] .det .lbl{color:rgba(255,255,255,.82)!important}
+.choice[aria-expanded="true"]::before,.choice.picked::before{border-color:#fff;background:radial-gradient(circle,#fff 0 4px,#1FA58F 5px)!important}
+.choice[aria-expanded="true"] .confirm,.choice.picked .confirm{background:#fff!important;color:#0F6C5D!important;border-color:#fff!important;box-shadow:0 3px 0 #0F6C5D!important}
+.is-night .choice[aria-expanded="true"],[data-theme="dark"] .choice[aria-expanded="true"]{background:#1A8A78!important}

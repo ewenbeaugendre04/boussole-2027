@@ -152,7 +152,7 @@ function applyProgram(id, card){
     var lft = reformsLeft();
     setTimeout(function(){ announce('Réforme lancée', p.label, { ind:p.ind, budget:p.budget, once:p.once, later:true }, 4200);
       var k = $('ann').querySelector('.ann-k'); if(k) k.textContent = 'Réforme lancée : effets attendus dans ' + progWeeks(p) + (progWeeks(p) > 1 ? ' semaines' : ' semaine'); }, 650);
-    if(lft) setTimeout(function(){ toast('<b>' + esc(nPossible(lft)) + '</b>&nbsp;encore cette semaine.', 2400); }, 5200);
+    /* notification « encore N possibles cette semaine » retirée */
   } else {
     S.reforms[id] = { status:'done', step:0, left:0, factor:1, start:S.dayIdx, doneDay:S.dayIdx };
     if(typeof growFromReform === 'function') try{ growFromReform(p); }catch(e){}
