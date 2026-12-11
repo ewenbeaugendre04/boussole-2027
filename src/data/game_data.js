@@ -4527,54 +4527,57 @@ const GAME = {
       ]
      },
      "camera": {
-      "region": "frontiere_est",
-      "x": 95.1,
-      "y": 14.2,
-      "zoom": 2
+      "region": "grand_est",
+      "x": 74.5,
+      "y": 25,
+      "zoom": 2.2
      },
      "fx": [
       {
-       "obj": "foule",
-       "x": 97.7,
-       "y": 12.3,
+       "obj": "gare",
+       "x": 76.4,
+       "y": 24.2,
        "anim": "appear"
       },
       {
        "obj": "train",
-       "x": 94.5,
-       "y": 16.3,
+       "x": 83,
+       "y": 22.4,
        "anim": "move",
        "to": {
-        "x": 80,
-        "y": 21
+        "x": 78.6,
+        "y": 24.6
        },
        "delay": 0.4
       },
       {
-       "obj": "bus",
-       "x": 96.2,
-       "y": 18.3,
-       "anim": "move",
-       "to": {
-        "x": 78,
-        "y": 24
-       },
-       "delay": 0.7
+       "obj": "foule",
+       "x": 79.6,
+       "y": 26.6,
+       "anim": "appear",
+       "delay": 0.9
       },
       {
        "obj": "etiquette",
-       "x": 92.1,
-       "y": 10.1,
+       "x": 74,
+       "y": 21.6,
        "anim": "appear",
        "label": "Protection temporaire",
-       "delay": 1
+       "delay": 1.1
       },
       {
        "obj": "bus",
-       "x": 93,
-       "y": 20.1,
+       "x": 75.4,
+       "y": 27.8,
        "anim": "appear",
-       "delay": 1.6
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 73.2,
+       "y": 25.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -4668,14 +4671,14 @@ const GAME = {
          "y": 4,
          "anim": "flow",
          "to": {
-          "x": 97,
-          "y": 13
+          "x": 78,
+          "y": 25
          }
         },
         {
          "obj": "drapeau_ue",
-         "x": 96,
-         "y": 14,
+         "x": 81,
+         "y": 24,
          "anim": "appear"
         }
        ]
@@ -4737,14 +4740,14 @@ const GAME = {
          "y": 4,
          "anim": "flow",
          "to": {
-          "x": 97,
-          "y": 13
+          "x": 78,
+          "y": 25
          }
         },
         {
          "obj": "drapeau_ue",
-         "x": 96,
-         "y": 14,
+         "x": 81,
+         "y": 24,
          "anim": "appear"
         }
        ],
