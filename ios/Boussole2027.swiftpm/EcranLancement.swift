@@ -1,7 +1,7 @@
 import SwiftUI
 import CoreText
 
-/// Écran de lancement, affiché juste le temps que le jeu se charge en arrière-plan (pas plus).
+/// Écran de lancement : l'animation se joue en entier, et l'écran reste jusqu'à ce que le jeu soit complètement chargé derrière.
 /// Fond blanc, police du jeu (Nunito), même style que le titre de la transition « nuages » :
 /// lettres blanches cerclées de bleu canard (sans ombre).
 /// 1. Quatre mots clés « tombent » l'un après l'autre, chacun à sa place, et restent (onde, secousse, retour haptique).
@@ -15,7 +15,7 @@ struct EcranLancement: View {
     static let canard = Color(red: 0.09, green: 0.34, blue: 0.42)   // #17566b, contour du titre dans le jeu
     /// Place de chaque mot (fractions de l'écran) et légère inclinaison ; le logo arrive au milieu.
     static let places: [(x: CGFloat, y: CGFloat, angle: Double)] = [(0.42, 0.19, -4), (0.58, 0.34, 3), (0.42, 0.66, 3), (0.58, 0.81, -3)]
-    private let parMot = 0.4
+    private let parMot = 0.6
 
     @State private var montres = [false, false, false, false]   // mots arrivés (ils restent jusqu'au logo)
     @State private var onde = -1                                  // mot qui vient de tomber (onde de choc)
@@ -24,6 +24,7 @@ struct EcranLancement: View {
     @State private var finale = false
     @State private var aiguille = -200.0
     @State private var termine = false
+    @State private var animFinie = false
     @Environment(\.accessibilityReduceMotion) private var reduire
 
     init(fini: @escaping () -> Void) { self.fini = fini; Polices.enregistrer() }
@@ -64,7 +65,7 @@ struct EcranLancement: View {
         .accessibilityLabel("Boussole France 2027. " + Self.mots.joined(separator: ", "))
         .task { await derouler() }
         .onReceive(NotificationCenter.default.publisher(for: Pont.jeuCharge)) { _ in terminer() }
-        .onAppear { if Pont.charge { terminer() } }
+
     }
 
     @MainActor private func derouler() async {
@@ -73,7 +74,6 @@ struct EcranLancement: View {
         func pause(_ s: Double) async { try? await Task.sleep(nanoseconds: UInt64(max(0, s) * 1e9)) }
         await pause(0.1)
         for i in Self.mots.indices {
-            if termine { return }
             withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) { montres[i] = true }
             await pause(0.12)                     // l'impact
             onde = i
@@ -81,17 +81,18 @@ struct EcranLancement: View {
             if !reduire { await secouer() }
             await pause(parMot - 0.12 - (reduire ? 0 : 0.12))
         }
-        if termine { return }
         finale = true
         withAnimation(.interpolatingSpring(stiffness: 120, damping: 11)) { visible = true }
         withAnimation(.interpolatingSpring(stiffness: 45, damping: 6)) { aiguille = 0 }
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
-        // puis on attend la fin du chargement (terminer → App.swift : fondu, les nuages s'écartent), sans durée minimale
+        await pause(1.3)                      // l'aiguille se cale
+        animFinie = true
+        if Pont.charge { terminer() }         // sinon : terminer() viendra quand le jeu aura fini de charger
     }
 
-    /// Juste le temps du chargement : dès que le jeu est prêt, on enchaîne sur les nuages, même au milieu des mots.
+    /// On enchaîne sur les nuages quand l'animation est finie ET que le jeu est complètement chargé.
     @MainActor private func terminer() {
-        guard !termine else { return }
+        guard !termine, animFinie, Pont.charge else { return }
         termine = true
         fini()
     }

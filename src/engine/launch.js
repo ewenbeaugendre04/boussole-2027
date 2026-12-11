@@ -104,7 +104,7 @@ function showNews(after){ if(after) after(); }
    puis s'écartent sur le jeu, comme à l'entrée en partie.
    - Appli iPhone : l'écran de lancement est natif ; à sa fin l'appli appelle boussoleOuvrir().
    - Site : l'écran de lancement est #lanceO (index.html, animations CSS) ; on enchaîne quand il est fini
-     dès que la page est chargée (juste le temps du chargement). */
+     quand l'animation est finie et que le jeu est complètement lancé. */
 (function(){
   var lance = document.getElementById('lanceO');
   if(!window.BOUSSOLE_APP && !lance) return;
@@ -117,10 +117,16 @@ function showNews(after){ if(after) after(); }
     setTimeout(function(){ o.remove(); }, 2800);
   };
   if(window.BOUSSOLE_APP){ setTimeout(window.boussoleOuvrir, 9000); return; }   /* secours si l'appli ne l'appelle pas */
-  /* juste le temps du chargement, pas plus : dès que la page est chargée, on enchaîne */
+  /* l'animation se joue en entier (environ 4 s), puis on attend que le jeu soit complètement lancé
+     (page chargée, puis deux images calmes) avant d'ouvrir les nuages */
+  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var reste = Math.max(0, (rm ? 900 : 4100) - (Date.now() - (window.LANCE_T0 || Date.now())));
   function finir(){
     lance.classList.add('fin');                                   /* le blanc s'efface sur les nuages */
     setTimeout(function(){ lance.remove(); window.boussoleOuvrir(); }, 450);
   }
-  if(document.readyState === 'complete') finir(); else window.addEventListener('load', finir, { once:true });
+  function calme(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ setTimeout(finir, 250); }); }); }
+  setTimeout(function(){
+    if(document.readyState === 'complete') calme(); else window.addEventListener('load', calme, { once:true });
+  }, reste);
 })();

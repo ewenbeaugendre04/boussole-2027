@@ -339,3 +339,4 @@
 - (11/12) Variante serif.html (build.py) : 100 % police de livre (Iowan Old Style, Charter, Georgia) dans toute l'appli (html[data-police=serif] dans recto.css). Chaque nouvelle semaine : plus de situation lancée seule après l'annonce (loop.js : awaitWeek), le joueur lance la semaine puis touche une balise.
 - (11/12) Le filet disparaît dès qu'une situation ou une conséquence se lance (flow.js : ferFilet dans playNext/playEvent/playNote).
 - (11/12) Fermer une carte en glissant : seulement en attrapant la barre du haut (.grab, zone élargie) et en tirant ≥ 160 px ; le glissement vers le bas sur le texte ne ferme plus (recto.js garde le glissement horizontal pour retourner).
+- (11/12) Lancement : l'animation se joue en entier (~4 s, mots toutes les 0,6 s puis logo) ET on attend que le jeu soit complètement chargé (site : load + 2 images + 250 ms ; appli : animFinie && Pont.charge).
