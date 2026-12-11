@@ -50,7 +50,7 @@ function openReform(id){
     '<div class="rf-pm' + (FL ? ' flash' : '') + '"><div><div class="pl"><span class="sg">+</span> Ce que ça apporte</div><ul>' + clampList(p.benefits, FL ? 1 : 3) + '</ul></div>' +
     '<div><div class="pl"><span class="sg">−</span> Ce qui peut coincer</div><ul>' + clampList(p.problems, FL ? 1 : 3) + '</ul></div></div>' +
     '<details class="ctx rf-more"><summary>Voir le détail</summary><div class="rf-d">' +
-      (FL ? '<ul class="lst">' + arr(p.benefits).slice(1, 3).concat(arr(p.problems).slice(1, 3)).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + (p.budget_note ? '<p class="muted">' + esc(p.budget_note) + '</p>' : '') : '') +
+      (FL ? '<ul class="rf-fl">' + arr(p.benefits).slice(1, 3).concat(arr(p.problems).slice(1, 3)).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' + (p.budget_note ? '<p class="muted">' + esc(p.budget_note) + '</p>' : '') : '') +
       (p.why_cost ? '<p><b>Pourquoi ça coûte :</b> ' + esc(p.why_cost) + '</p>' : '') +
       (p.why_gain ? '<p><b>Ce que ça rapporte, et quand :</b> ' + esc(p.why_gain) + '</p>' : '') +
       (indChips(p.ind) ? '<div class="chips" style="margin-bottom:8px">' + indChips(p.ind) + '</div>' : '') +

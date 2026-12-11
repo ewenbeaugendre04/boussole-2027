@@ -51,6 +51,44 @@
     bd.addEventListener('touchend', function(e){ if(x0 === null) return; var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
       if(Math.abs(dx) > 60 && Math.abs(dy) < Math.abs(dx) * .6){ flip(card, dx < 0 ? true : false); } }, { passive:true });   /* fermer : seulement par la barre du haut (modal.js swipeToClose) */
   }
+  /* Propositions : même carte recto verso. Verso = les vrais chiffres (coût, ce que ça rapporte, à long terme) et les sources. */
+  function versoProg(p){
+    var src = arr(p.sources).filter(function(x){ return x && (x.url || x.label); }), lt = p.long_term;
+    var b = num(p.budget), o = num(p.once);
+    var chif = [b ? 'Effet sur le déficit : ' + (b > 0 ? '−' : '+') + f1(Math.abs(b)) + ' ' + UNIT + ' par an' : '', o ? 'Une fois : dette ' + (o > 0 ? '−' : '+') + f1(Math.abs(o)) + ' ' + UNIT : ''].filter(Boolean).join(' · ');
+    return '<div class="vs-h"><span class="vs-k">Les vrais chiffres</span><span class="vs-d">' + esc(p.origin || '') + '</span></div>' +
+      '<h3 class="vs-t">' + esc(p.term || p.label) + '</h3>' +
+      (p.expert ? '<ol class="frise"><li><p>' + esc(p.expert) + '</p></li></ol>' : '') +
+      (chif ? '<div class="vs-fig"><span>Dans le jeu</span>' + esc(chif) + (p.budget_note ? '<small style="display:block;font-weight:400;margin-top:4px">' + esc(p.budget_note) + '</small>' : '') + '</div>' : '') +
+      (p.why_cost ? '<div class="vs-ctx"><span>Combien ça coûte</span><p>' + esc(p.why_cost) + '</p></div>' : '') +
+      (p.why_gain ? '<div class="vs-ctx"><span>Ce que ça rapporte, et quand</span><p>' + esc(p.why_gain) + '</p></div>' : '') +
+      (lt && lt.text ? '<div class="vs-ctx"><span>À long terme' + (lt.horizon ? ' (' + esc(lt.horizon) + ')' : '') + '</span><p>' + esc(lt.text) + '</p></div>' : '') +
+      (src.length ? '<div class="vs-src"><span>Sources</span>' + src.map(function(x){ return x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(x.label || x.url) + '</a>' : '<em>' + esc(x.label) + '</em>'; }).join('') + '</div>' : '') +
+      '<p class="fiab-note">Chiffres sourcés ; les estimations du jeu sont des ordres de grandeur. <a href="#" data-fiab>En savoir plus</a></p>' +
+      '<button class="btn wide pressable vs-back" type="button">Revenir à la proposition</button>';
+  }
+  if(typeof openReform === 'function'){
+    var _openR = openReform;
+    openReform = function(id){
+      var r = _openR.apply(this, arguments);
+      var p = arr(GAME.programs).find(function(x){ return x.id === id; });
+      var card = document.querySelector('#layer .card.rfsheet'), bd = card && card.querySelector('.cbody');
+      if(!p || !bd || bd.querySelector('.rv') || !(arr(p.sources).length || p.why_cost)) return r;
+      var txt = bd.querySelector('.rf-txt');
+      if(txt) txt.insertAdjacentHTML('afterend', '<button class="rv-turn pressable" type="button"><span class="rv-ic" aria-hidden="true">↻</span><span>Les vrais chiffres et les sources</span><small>Touchez ou glissez la carte</small></button>');
+      var w = document.createElement('div'); w.className = 'rv';
+      var re = document.createElement('div'); re.className = 'rv-recto';
+      while(bd.firstChild) re.appendChild(bd.firstChild);
+      var ve = document.createElement('div'); ve.className = 'rv-verso'; ve.innerHTML = versoProg(p);
+      w.appendChild(re); w.appendChild(ve); bd.appendChild(w);
+      card.classList.add('rvcard', 'lect-' + depthOf());
+      card.querySelectorAll('[data-fiab]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); if(typeof openLegal === 'function') openLegal('fiab'); }); });
+      var bt = card.querySelector('.rv-turn'); if(bt) bt.addEventListener('click', function(){ flip(card, true); });
+      var bk = card.querySelector('.vs-back'); if(bk) bk.addEventListener('click', function(){ flip(card, false); });
+      gestures(card);
+      return r;
+    };
+  }
   var _open = openEvent;
   openEvent = function(ev){
     var r = _open.apply(this, arguments);
