@@ -70,7 +70,7 @@ function playEvent(ev){ ferFilet();
    toucher la carte pour explorer met l'ouverture automatique en pause */
 var AUTO_T = 0;
 function autoOpen(ev){
-  clearTimeout(AUTO_T); var b = $('answerBtn'), ms = isFast() ? 6500 : 8000; /* le temps de bien voir la scène (demande d'Ewen) */
+  clearTimeout(AUTO_T); var b = $('answerBtn'), ms = isFast() ? 5500 : 7000; /* le temps de bien voir la scène (demande d'Ewen) */
   if(b){ b.style.setProperty('--auto', ms + 'ms'); b.classList.remove('auto'); void b.offsetWidth; b.classList.add('auto'); }
   AUTO_T = setTimeout(function(){ if(RUN.pending === ev) openPending(); }, ms);
 }
