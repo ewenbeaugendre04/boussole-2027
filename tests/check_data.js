@@ -173,7 +173,7 @@ GAME.days.forEach((d, di) => {
         if (large && c.zoom > 1.3) warn(w + ' : zoom > 1,3 pour un sujet national ou européen');
         if (!large && (c.zoom < 1.6 || c.zoom > 2.8)) warn(w + ' : zoom hors 1,6-2,8 pour un lieu précis');
       }
-      checkFx(e.fx, w, 3, 6);
+      checkFx(e.fx, w, 3, 8);
       scanDates(e, w);
       if (V21 && e.kind === 'majeur' && !e.choices.some(c => leverChoice(c) >= 0.01)) (V22 ? err : warn)(w + ' : aucun choix qui améliore le solde');
       const n = e.choices.map(ch => (ch.fx || []).length);

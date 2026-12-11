@@ -59,7 +59,7 @@ function showLevel(){
     c.innerHTML = '<b class="su-t">' + esc(ev.title) + '</b><p>' + boldNums(esc(t)) + '</p>' +
       (dep >= 1 && r.figures ? '<div class="su-kpi"><span>Le chiffre</span><b>' + esc(String(r.figures).replace(/\s*\([^)]*\)/g, '').split(/[.;:]/)[0]) + '</b></div>' : '') +
       (dep === 2 ? (lvl < 3 && ev.expert ? '<div class="su-ctx"><span>Pour comprendre</span>' + esc(shortText(ev.expert)) + '</div>' : '') + '<div class="su-pm"><i class="p">+ Avantages et inconvénients de chaque réponse</i><i class="p">+ Ce que chaque réponse a donné en vrai</i></div>' : '') +
-      (dep >= 1 ? '<div class="su-turn">↻ Ce qui s\'est vraiment passé</div>' : '<div class="su-pills"><i>🏥 ▲</i><i>🤝 ▲</i><i class="neg">€ déficit ▲</i></div>');
+      (dep >= 1 ? '<div class="su-turn">↻ Ce qui s\'est vraiment passé</div>' : '<div class="su-pills"><i>🏥 ▲</i><i>🤝 ▲</i><i class="neg">Déficit +2 Md€</i></div>');
   }
   function pick(sel, val){
     s.querySelectorAll(sel).forEach(function(x){ x.setAttribute('aria-checked', String(+x.getAttribute(sel === '.st-lv' ? 'data-lvl' : 'data-d') === val)); });

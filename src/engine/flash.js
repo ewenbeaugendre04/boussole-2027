@@ -3,12 +3,12 @@
    - les effets de chaque choix visibles d'un coup d'œil sur le bouton (flèches vertes/rouges), sans ouvrir ;
    - « Le saviez-vous ? » : un seul chiffre réel en une ligne ;
    - les détails restent à un toucher. */
-var FL_ICO = { pouvoir_achat:'€', emploi:'⚒', co2:'🌿', cohesion:'🤝', souverainete:'🛡', services:'🏥' };
+var FL_ICO = { pouvoir_achat:'🛒', emploi:'⚒', co2:'🌿', cohesion:'🤝', souverainete:'🛡', services:'🏥' };
 function flashEffects(ch){
   var out = [];
   Object.keys(ch.ind || {}).forEach(function(k){ var v = num(ch.ind[k]); if(!v || !INDL[k]) return;
     out.push('<span class="fe ' + (v > 0 ? 'up' : 'down') + '" title="' + esc(INDL[k]) + '">' + (FL_ICO[k] || '•') + (v > 0 ? '▲' : '▼') + '</span>'); });
-  var b = num(ch.budget); if(b) out.push('<span class="fe ' + (b > 0 ? 'up' : 'down') + '" title="Déficit">€ ' + (b > 0 ? 'déficit ▼' : 'déficit ▲') + '</span>');
+  var b = num(ch.budget); if(b) out.push('<span class="fe ' + (b > 0 ? 'up' : 'down') + '" title="Déficit">Déficit ' + (b > 0 ? '−' : '+') + esc(montant(b)) + '</span>');
   return out.length ? '<span class="fes">' + out.join('') + '</span>' : '';
 }
 function flashFact(ev){

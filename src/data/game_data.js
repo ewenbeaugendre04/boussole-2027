@@ -451,6 +451,20 @@ const GAME = {
        "anim": "appear",
        "label": "Nuits à 25 °C",
        "delay": 1.3
+      },
+      {
+       "obj": "ambulance",
+       "x": 50.2,
+       "y": 23.4,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "personnage",
+       "x": 53.8,
+       "y": 26.2,
+       "anim": "appear",
+       "delay": 2.2
       }
      ],
      "choices": [
@@ -763,6 +777,20 @@ const GAME = {
        "anim": "appear",
        "label": "On ne peut plus faire le plein",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 43.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "manifestants",
+       "x": 61.8,
+       "y": 56.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -1035,6 +1063,20 @@ const GAME = {
        "anim": "appear",
        "label": "7 minutes",
        "delay": 1.1
+      },
+      {
+       "obj": "camion",
+       "x": 51.4,
+       "y": 26.2,
+       "anim": "appear",
+       "delay": 1.4
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 25.6,
+       "anim": "appear",
+       "delay": 2
       }
      ],
      "choices": [
@@ -1298,6 +1340,20 @@ const GAME = {
        "anim": "appear",
        "label": "350 tracteurs dans Paris",
        "delay": 1.3
+      },
+      {
+       "obj": "camion",
+       "x": 43.2,
+       "y": 34.4,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "tracteur",
+       "x": 41.8,
+       "y": 31.8,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -1334,7 +1390,7 @@ const GAME = {
         {
          "obj": "tracteur",
          "x": 52,
-         "y": 24,
+         "y": 34,
          "anim": "move",
          "to": {
           "x": 46,
@@ -1601,6 +1657,20 @@ const GAME = {
        "y": 49.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -1764,6 +1834,20 @@ const GAME = {
        "y": 25,
        "anim": "rise",
        "delay": 1.1
+      },
+      {
+       "obj": "foule",
+       "x": 53,
+       "y": 27.5,
+       "anim": "appear",
+       "delay": 1.4
+      },
+      {
+       "obj": "pieces",
+       "x": 50.8,
+       "y": 26.8,
+       "anim": "appear",
+       "delay": 1.7
       }
      ],
      "choices": [
@@ -1989,6 +2073,20 @@ const GAME = {
        "y": 42.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "eleves",
+       "x": 36.2,
+       "y": 41.9,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "pieces",
+       "x": 23.8,
+       "y": 41.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -2130,6 +2228,20 @@ const GAME = {
         "x": 67.7,
         "y": 60.4
        }
+      },
+      {
+       "obj": "troupeau",
+       "x": 75.2,
+       "y": 57.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 65.3,
+       "y": 58.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -2619,6 +2731,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -2813,6 +2939,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -2961,6 +3101,13 @@ const GAME = {
        "anim": "appear",
        "label": "Piscines fermées",
        "delay": 1
+      },
+      {
+       "obj": "foule",
+       "x": 70.2,
+       "y": 57.4,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -3456,6 +3603,13 @@ const GAME = {
        "y": 23,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 25.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -3886,6 +4040,13 @@ const GAME = {
        "y": 22.2,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 56.3,
+       "y": 27.8,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -4053,6 +4214,13 @@ const GAME = {
        "y": 8.5,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 65.9,
+       "y": 6.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -4214,6 +4382,20 @@ const GAME = {
         "x": 50,
         "y": 42.8
        }
+      },
+      {
+       "obj": "file_attente",
+       "x": 55.2,
+       "y": 43.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 43.3,
+       "y": 43.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -4390,6 +4572,13 @@ const GAME = {
        "anim": "appear",
        "label": "Protection temporaire",
        "delay": 1
+      },
+      {
+       "obj": "bus",
+       "x": 93,
+       "y": 20.1,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -4647,6 +4836,20 @@ const GAME = {
        "anim": "blink",
        "label": "Rupture",
        "delay": 1.2
+      },
+      {
+       "obj": "file_attente",
+       "x": 70.2,
+       "y": 43.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 66.8,
+       "y": 47.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -4906,6 +5109,13 @@ const GAME = {
        "anim": "appear",
        "label": "46 °C",
        "delay": 1
+      },
+      {
+       "obj": "eleves",
+       "x": 65.9,
+       "y": 81.4,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "recall": [
@@ -5150,6 +5360,13 @@ const GAME = {
        "anim": "appear",
        "label": "Remontées à l'arrêt",
        "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 76.4,
+       "y": 59.4,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -5339,6 +5556,27 @@ const GAME = {
        "y": 53,
        "anim": "appear",
        "delay": 0.9
+      },
+      {
+       "obj": "voiture",
+       "x": 67.1,
+       "y": 57.2,
+       "anim": "appear",
+       "delay": 1.2
+      },
+      {
+       "obj": "bus",
+       "x": 62.8,
+       "y": 54.8,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 71.7,
+       "y": 60.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -5600,6 +5838,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -5743,6 +5995,20 @@ const GAME = {
        "anim": "fade",
        "count": 3,
        "delay": 1.3
+      },
+      {
+       "obj": "ambulance",
+       "x": 50.2,
+       "y": 31.4,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "personnage",
+       "x": 55.6,
+       "y": 56.3,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -6060,6 +6326,20 @@ const GAME = {
         "x": 50,
         "y": 41.5
        }
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 39.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture_police",
+       "x": 43.3,
+       "y": 42.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -6195,6 +6475,20 @@ const GAME = {
        "y": 27.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "file_attente",
+       "x": 52.2,
+       "y": 26.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 48.8,
+       "y": 29.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -6355,6 +6649,27 @@ const GAME = {
        "anim": "appear",
        "label": "Une station sur trois à sec",
        "delay": 1
+      },
+      {
+       "obj": "voiture",
+       "x": 54,
+       "y": 24.9,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "camion",
+       "x": 38.9,
+       "y": 23,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "personnage",
+       "x": 45,
+       "y": 21.4,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -6552,6 +6867,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -6720,6 +7049,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.5,
+       "y": 51.1,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -6881,6 +7217,20 @@ const GAME = {
        "anim": "appear",
        "label": "Plusieurs nuits de violences",
        "delay": 1.3
+      },
+      {
+       "obj": "voiture",
+       "x": 52.4,
+       "y": 23.9,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "voiture_police",
+       "x": 43.4,
+       "y": 23.7,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -7207,6 +7557,13 @@ const GAME = {
        "y": 26,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 80.4,
+       "y": 25.1,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -7357,6 +7714,13 @@ const GAME = {
        "y": 83.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.4,
+       "y": 83.1,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -7499,6 +7863,20 @@ const GAME = {
        "y": 47.5,
        "anim": "appear",
        "delay": 0.9
+      },
+      {
+       "obj": "camion",
+       "x": 49.2,
+       "y": 50.4,
+       "anim": "appear",
+       "delay": 1.2
+      },
+      {
+       "obj": "file_attente",
+       "x": 45.8,
+       "y": 49.3,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -7690,6 +8068,13 @@ const GAME = {
        "anim": "appear",
        "label": "Immeubles évacués",
        "delay": 1
+      },
+      {
+       "obj": "foule",
+       "x": 66.8,
+       "y": 81.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -8142,6 +8527,20 @@ const GAME = {
        "y": 31.1,
        "anim": "pulse",
        "delay": 1
+      },
+      {
+       "obj": "policiers",
+       "x": 52.3,
+       "y": 32.1,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "voiture_police",
+       "x": 61.4,
+       "y": 57.2,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -8570,6 +8969,20 @@ const GAME = {
        "anim": "appear",
        "label": "Lots retirés",
        "delay": 1
+      },
+      {
+       "obj": "camion",
+       "x": 31.2,
+       "y": 39,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 30.1,
+       "y": 34.1,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "recall": [
@@ -8824,6 +9237,20 @@ const GAME = {
         "y": 54.2
        },
        "delay": 1.2
+      },
+      {
+       "obj": "foule",
+       "x": 25.2,
+       "y": 57,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 20.8,
+       "y": 55.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "recall": [
@@ -9065,6 +9492,20 @@ const GAME = {
         "x": 46.3,
         "y": 41.1
        }
+      },
+      {
+       "obj": "eleves",
+       "x": 51.2,
+       "y": 40.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "bus",
+       "x": 39.6,
+       "y": 41.9,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -9200,6 +9641,13 @@ const GAME = {
        "y": 28,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 57.4,
+       "y": 27.1,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -9355,6 +9803,20 @@ const GAME = {
        "anim": "appear",
        "label": "629 emplois",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 72.5,
+       "y": 21.5,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 61,
+       "y": 23.7,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -9671,6 +10133,20 @@ const GAME = {
        "anim": "appear",
        "label": "Rayons vides",
        "delay": 1
+      },
+      {
+       "obj": "camion",
+       "x": 66.2,
+       "y": 43.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 71,
+       "y": 40.6,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -9861,6 +10337,20 @@ const GAME = {
        "anim": "appear",
        "label": "900 € ?",
        "delay": 0.8
+      },
+      {
+       "obj": "eleves",
+       "x": 57.2,
+       "y": 26.4,
+       "anim": "appear",
+       "delay": 1.1
+      },
+      {
+       "obj": "manifestants",
+       "x": 46.8,
+       "y": 26.8,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -10093,6 +10583,20 @@ const GAME = {
        "y": 25,
        "anim": "pulse",
        "delay": 1.3
+      },
+      {
+       "obj": "camion",
+       "x": 51.2,
+       "y": 24.4,
+       "anim": "appear",
+       "delay": 1.6
+      },
+      {
+       "obj": "personnage",
+       "x": 49.9,
+       "y": 27.1,
+       "anim": "appear",
+       "delay": 2.2
       }
      ],
      "choices": [
@@ -10269,6 +10773,20 @@ const GAME = {
        "y": 22,
        "anim": "appear",
        "delay": 1
+      },
+      {
+       "obj": "troupeau",
+       "x": 36.1,
+       "y": 23,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "file_attente",
+       "x": 38.8,
+       "y": 23.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -10491,6 +11009,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -10671,6 +11203,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.5,
+       "y": 51.1,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -10832,6 +11371,13 @@ const GAME = {
        "anim": "appear",
        "label": "1,2 million de foyers sans courant",
        "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 13,
+       "y": 34.1,
+       "anim": "appear",
+       "delay": 2
       }
      ],
      "multi": {
@@ -10891,8 +11437,8 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 23,
-         "y": 30.4,
+         "x": 28,
+         "y": 36,
          "anim": "move",
          "to": {
           "x": 8,
@@ -11287,6 +11833,20 @@ const GAME = {
        "y": 49.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -11449,6 +12009,13 @@ const GAME = {
        "anim": "appear",
        "label": "Fusion refusée",
        "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 84.4,
+       "y": 38.6,
+       "anim": "appear",
+       "delay": 2
       }
      ],
      "recall": [
@@ -11708,6 +12275,13 @@ const GAME = {
        "anim": "appear",
        "label": "Digue rompue",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 28.1,
+       "y": 49.3,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -12004,6 +12578,20 @@ const GAME = {
         "x": 77.3,
         "y": 79.1
        }
+      },
+      {
+       "obj": "policiers",
+       "x": 82.2,
+       "y": 78.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture_police",
+       "x": 70.6,
+       "y": 79.9,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -12157,6 +12745,13 @@ const GAME = {
        "anim": "appear",
        "label": "Groupes de niveau",
        "delay": 1
+      },
+      {
+       "obj": "eleves",
+       "x": 54.2,
+       "y": 31.5,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -12400,6 +12995,20 @@ const GAME = {
        "anim": "appear",
        "label": "151 zones rouges",
        "delay": 1
+      },
+      {
+       "obj": "file_attente",
+       "x": 52,
+       "y": 44.2,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 38.8,
+       "y": 45.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -12630,6 +13239,13 @@ const GAME = {
        "anim": "appear",
        "label": "Stations éteintes",
        "delay": 1
+      },
+      {
+       "obj": "foule",
+       "x": 57.2,
+       "y": 26.4,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -12810,6 +13426,13 @@ const GAME = {
        "y": 28,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.2,
+       "y": 29.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -12963,6 +13586,13 @@ const GAME = {
        "y": 94.6,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "policiers",
+       "x": 6,
+       "y": 95.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -13135,6 +13765,20 @@ const GAME = {
        "anim": "appear",
        "label": "Maternité fermée",
        "delay": 1
+      },
+      {
+       "obj": "manifestants",
+       "x": 47.2,
+       "y": 48.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "ambulance",
+       "x": 38.8,
+       "y": 50.7,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "recall": [
@@ -13512,6 +14156,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -13797,6 +14455,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "pieces",
+       "x": 55.4,
+       "y": 50.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -13969,6 +14641,20 @@ const GAME = {
         "x": 48.5,
         "y": 50.8
        }
+      },
+      {
+       "obj": "personnage",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture_police",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -14123,6 +14809,13 @@ const GAME = {
        "y": 10.2,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.4,
+       "y": 10.4,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -14393,6 +15086,13 @@ const GAME = {
        "anim": "appear",
        "label": "Trains à l'arrêt",
        "delay": 1
+      },
+      {
+       "obj": "manifestants",
+       "x": 55.7,
+       "y": 27,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -14625,6 +15325,20 @@ const GAME = {
        "anim": "appear",
        "label": "Gaz toxique",
        "delay": 1
+      },
+      {
+       "obj": "troupeau",
+       "x": 18.2,
+       "y": 30.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "tracteur",
+       "x": 11.1,
+       "y": 29.3,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -14884,6 +15598,13 @@ const GAME = {
        "anim": "appear",
        "label": "État d'urgence",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 12.2,
+       "y": 95.1,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -15228,6 +15949,13 @@ const GAME = {
        "anim": "appear",
        "label": "Habitat détruit",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 4.6,
+       "y": 96.4,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -15500,6 +16228,20 @@ const GAME = {
        "y": 27.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "foule",
+       "x": 58.2,
+       "y": 26.9,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 48.8,
+       "y": 29.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -15650,6 +16392,13 @@ const GAME = {
        "anim": "appear",
        "label": "Dossiers en attente",
        "delay": 1
+      },
+      {
+       "obj": "foule",
+       "x": 52.1,
+       "y": 32.6,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -15908,6 +16657,13 @@ const GAME = {
         "x": 48.5,
         "y": 50.8
        }
+      },
+      {
+       "obj": "voiture",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -16044,6 +16800,20 @@ const GAME = {
        "y": 49.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "colis",
+       "x": 48.6,
+       "y": 48.6,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 61,
+       "y": 49.9,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -16174,6 +16944,13 @@ const GAME = {
        "y": 29.5,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 25.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -16331,6 +17108,13 @@ const GAME = {
        "anim": "appear",
        "label": "Eau un jour sur trois",
        "delay": 1
+      },
+      {
+       "obj": "foule",
+       "x": 6.6,
+       "y": 95.6,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "multi": {
@@ -16618,6 +17402,20 @@ const GAME = {
        "y": 10.2,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 58.2,
+       "y": 10.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 42.2,
+       "y": 12,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "recall": [
@@ -16856,6 +17654,20 @@ const GAME = {
        "y": 64,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 67.2,
+       "y": 62.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "eleves",
+       "x": 63.8,
+       "y": 65.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -16995,6 +17807,20 @@ const GAME = {
        "y": 25,
        "anim": "appear",
        "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 54.2,
+       "y": 24.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "file_attente",
+       "x": 44.3,
+       "y": 26.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -17181,6 +18007,20 @@ const GAME = {
        "y": 34.6,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 51.2,
+       "y": 37.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 41,
+       "y": 35.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "recall": [
@@ -17409,6 +18249,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -17544,6 +18398,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "tracteur",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "troupeau",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -17865,6 +18733,13 @@ const GAME = {
        "y": 8,
        "anim": "blink",
        "delay": 0.7
+      },
+      {
+       "obj": "policiers",
+       "x": 55.2,
+       "y": 10.7,
+       "anim": "appear",
+       "delay": 1
       }
      ],
      "choices": [
@@ -18059,6 +18934,13 @@ const GAME = {
         "x": 51.7,
         "y": 78.7
        }
+      },
+      {
+       "obj": "tracteur",
+       "x": 58.4,
+       "y": 79.1,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -18215,6 +19097,20 @@ const GAME = {
         "y": 31
        },
        "delay": 0.8
+      },
+      {
+       "obj": "ambulance",
+       "x": 29.8,
+       "y": 31.4,
+       "anim": "appear",
+       "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 27.1,
+       "y": 34.8,
+       "anim": "appear",
+       "delay": 1.7
       }
      ],
      "recall": [
@@ -18456,6 +19352,20 @@ const GAME = {
        "anim": "appear",
        "label": "Territoire bloqué",
        "delay": 1
+      },
+      {
+       "obj": "manifestants",
+       "x": 14.2,
+       "y": 87.6,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "voiture",
+       "x": 7,
+       "y": 88.5,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -18678,6 +19588,13 @@ const GAME = {
        "y": 57.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "colis",
+       "x": 68,
+       "y": 66.9,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -18844,6 +19761,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -19199,6 +20130,20 @@ const GAME = {
        "y": 12.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 59.2,
+       "y": 10.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "policiers",
+       "x": 49.8,
+       "y": 11.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -19338,6 +20283,20 @@ const GAME = {
        "y": 12.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "voiture",
+       "x": 59.2,
+       "y": 10.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 55.8,
+       "y": 12.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -19487,6 +20446,13 @@ const GAME = {
        "y": 13,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 58.4,
+       "y": 11.2,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -19649,6 +20615,13 @@ const GAME = {
        "y": 52,
        "anim": "appear",
        "delay": 1.4
+      },
+      {
+       "obj": "manifestants",
+       "x": 55.2,
+       "y": 27.2,
+       "anim": "appear",
+       "delay": 1.7
       }
      ],
      "choices": [
@@ -19972,6 +20945,13 @@ const GAME = {
        "anim": "appear",
        "label": "Plus de pain au village",
        "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 55.2,
+       "y": 34.4,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -20394,6 +21374,20 @@ const GAME = {
        "y": 21.2,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "foule",
+       "x": 51.2,
+       "y": 25.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 41.6,
+       "y": 23,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -20528,6 +21522,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -20681,6 +21689,13 @@ const GAME = {
        "y": 22.3,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 78.4,
+       "y": 21.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -20845,6 +21860,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.5,
+       "y": 51.1,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -21022,6 +22044,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -21209,6 +22238,20 @@ const GAME = {
        "anim": "appear",
        "label": "Réserve d'eau agricole",
        "delay": 1.1
+      },
+      {
+       "obj": "manifestants",
+       "x": 32.8,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.4
+      },
+      {
+       "obj": "voiture_police",
+       "x": 33.2,
+       "y": 51.9,
+       "anim": "appear",
+       "delay": 1.7
       }
      ],
      "choices": [
@@ -21469,6 +22512,20 @@ const GAME = {
        "y": 20.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "voiture_police",
+       "x": 86.4,
+       "y": 24.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 75,
+       "y": 26.2,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -21674,6 +22731,20 @@ const GAME = {
        "y": 55.5,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 71.2,
+       "y": 60.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 66.3,
+       "y": 57.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -21807,6 +22878,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -21955,6 +23033,20 @@ const GAME = {
        "y": 40,
        "anim": "appear",
        "delay": 0.8
+      },
+      {
+       "obj": "policiers",
+       "x": 31.2,
+       "y": 41.4,
+       "anim": "appear",
+       "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 28.8,
+       "y": 41.8,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -22153,6 +23245,13 @@ const GAME = {
        "y": 37.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 57.2,
+       "y": 27.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -22322,6 +23421,13 @@ const GAME = {
         "x": 49.8,
         "y": 23
        }
+      },
+      {
+       "obj": "voiture",
+       "x": 50.6,
+       "y": 26.9,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -22475,6 +23581,13 @@ const GAME = {
        "anim": "appear",
        "label": "PFAS dans les œufs",
        "delay": 1.1
+      },
+      {
+       "obj": "personnage",
+       "x": 68.4,
+       "y": 58.6,
+       "anim": "appear",
+       "delay": 2
       }
      ],
      "choices": [
@@ -22718,6 +23831,13 @@ const GAME = {
        "y": 80.3,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 51.2,
+       "y": 80.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -22854,6 +23974,13 @@ const GAME = {
        "y": 63.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "camion",
+       "x": 73.2,
+       "y": 62.9,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -22999,6 +24126,20 @@ const GAME = {
        "anim": "appear",
        "label": "Arrosage interdit",
        "delay": 1
+      },
+      {
+       "obj": "camion",
+       "x": 75.2,
+       "y": 43.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 83.2,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "recall": [
@@ -23246,6 +24387,13 @@ const GAME = {
        "anim": "appear",
        "label": "Panache de 22 km",
        "delay": 1.1
+      },
+      {
+       "obj": "troupeau",
+       "x": 41.2,
+       "y": 20.4,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "recall": [
@@ -23737,6 +24885,20 @@ const GAME = {
        "y": 80.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "voiture",
+       "x": 82.2,
+       "y": 78.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture_police",
+       "x": 78.8,
+       "y": 80.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -23893,6 +25055,20 @@ const GAME = {
         "x": 52.3,
         "y": 43.1
        }
+      },
+      {
+       "obj": "eleves",
+       "x": 55.2,
+       "y": 41.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "file_attente",
+       "x": 50.8,
+       "y": 42.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -24030,6 +25206,27 @@ const GAME = {
         "x": 48.8,
         "y": 50.7
        }
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
+      },
+      {
+       "obj": "file_attente",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -24191,6 +25388,20 @@ const GAME = {
         "x": 48.8,
         "y": 50.7
        }
+      },
+      {
+       "obj": "eleves",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "bus",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -24346,6 +25557,20 @@ const GAME = {
        "y": 7.8,
        "anim": "blink",
        "delay": 0.8
+      },
+      {
+       "obj": "policiers",
+       "x": 47.9,
+       "y": 10.7,
+       "anim": "appear",
+       "delay": 1.1
+      },
+      {
+       "obj": "foule",
+       "x": 41.6,
+       "y": 10.6,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -24566,6 +25791,13 @@ const GAME = {
        "y": 23,
        "anim": "appear",
        "delay": 0.7
+      },
+      {
+       "obj": "policiers",
+       "x": 71.2,
+       "y": 24.4,
+       "anim": "appear",
+       "delay": 1
       }
      ],
      "choices": [
@@ -24761,6 +25993,20 @@ const GAME = {
         "x": 15.7,
         "y": 32.1
        }
+      },
+      {
+       "obj": "tracteur",
+       "x": 22.4,
+       "y": 32.5,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 18.4,
+       "y": 31.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -24916,6 +26162,13 @@ const GAME = {
        "anim": "appear",
        "label": "La Seine monte",
        "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 56.5,
+       "y": 27.1,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -25164,6 +26417,20 @@ const GAME = {
         "y": 31.9
        },
        "delay": 0.9
+      },
+      {
+       "obj": "foule",
+       "x": 55.2,
+       "y": 27.1,
+       "anim": "appear",
+       "delay": 1.2
+      },
+      {
+       "obj": "voiture_police",
+       "x": 40.5,
+       "y": 35.9,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -25353,6 +26620,20 @@ const GAME = {
         "x": 46.5,
         "y": 85
        }
+      },
+      {
+       "obj": "file_attente",
+       "x": 50.2,
+       "y": 82.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 46.8,
+       "y": 85.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -25508,6 +26789,13 @@ const GAME = {
        "anim": "appear",
        "label": "Malus",
        "delay": 0.7
+      },
+      {
+       "obj": "colis",
+       "x": 59.2,
+       "y": 11.4,
+       "anim": "appear",
+       "delay": 1
       }
      ],
      "choices": [
@@ -25691,6 +26979,20 @@ const GAME = {
        "y": 32.3,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 22.3,
+       "y": 32.6,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 9.6,
+       "y": 34.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -25827,6 +27129,13 @@ const GAME = {
        "y": 33.9,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 21.2,
+       "y": 32.9,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -25987,6 +27296,20 @@ const GAME = {
         "x": 53,
         "y": 24.3
        }
+      },
+      {
+       "obj": "foule",
+       "x": 57.2,
+       "y": 26.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture_police",
+       "x": 53.3,
+       "y": 25.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -26142,6 +27465,20 @@ const GAME = {
         "x": 48.5,
         "y": 28.8
        }
+      },
+      {
+       "obj": "policiers",
+       "x": 55.2,
+       "y": 25.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "manifestants",
+       "x": 45.8,
+       "y": 26.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -26339,6 +27676,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -26772,6 +28123,20 @@ const GAME = {
        "y": 47.3,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 56.2,
+       "y": 47.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 53.4,
+       "y": 49.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -26905,6 +28270,13 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "foule",
+       "x": 55.5,
+       "y": 51.1,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -27045,6 +28417,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "personnage",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "pieces",
+       "x": 55.4,
+       "y": 50.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -27230,6 +28616,20 @@ const GAME = {
        "y": 65.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 35.2,
+       "y": 64.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 40.4,
+       "y": 65.1,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -27399,6 +28799,20 @@ const GAME = {
        "y": 21.6,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "colis",
+       "x": 55.2,
+       "y": 25.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "camion",
+       "x": 46.5,
+       "y": 26.9,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -27538,6 +28952,20 @@ const GAME = {
         "x": 45.7,
         "y": 36.7
        }
+      },
+      {
+       "obj": "file_attente",
+       "x": 51.2,
+       "y": 40.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 46,
+       "y": 37.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -27690,6 +29118,13 @@ const GAME = {
        "y": 14.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "conteneurs",
+       "x": 40.2,
+       "y": 21.4,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "choices": [
@@ -27871,6 +29306,13 @@ const GAME = {
        "anim": "blink",
        "label": "Facture × 2 ?",
        "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.2
       }
      ],
      "choices": [
@@ -28208,6 +29650,20 @@ const GAME = {
         "x": 78.9,
         "y": 27.3
        }
+      },
+      {
+       "obj": "voiture",
+       "x": 81.4,
+       "y": 29.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "bus",
+       "x": 78.3,
+       "y": 32,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -28405,6 +29861,20 @@ const GAME = {
        "anim": "appear",
        "label": "+15 %",
        "delay": 0.7
+      },
+      {
+       "obj": "conteneurs",
+       "x": 31.8,
+       "y": 58.8,
+       "anim": "appear",
+       "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 35.4,
+       "y": 61.6,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -28614,6 +30084,20 @@ const GAME = {
        "anim": "appear",
        "label": "Rançon demandée",
        "delay": 1
+      },
+      {
+       "obj": "ambulance",
+       "x": 54.2,
+       "y": 29.8,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "file_attente",
+       "x": 53.3,
+       "y": 26.3,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -28836,6 +30320,20 @@ const GAME = {
         "x": 57.1,
         "y": 11
        }
+      },
+      {
+       "obj": "voiture",
+       "x": 56.4,
+       "y": 10.6,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "file_attente",
+       "x": 55,
+       "y": 9.7,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -28857,7 +30355,7 @@ const GAME = {
         {
          "obj": "personnage",
          "x": 55,
-         "y": 11,
+         "y": 15,
          "anim": "pulse"
         }
        ],
@@ -28972,6 +30470,20 @@ const GAME = {
        "y": 19.5,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "voiture",
+       "x": 52.2,
+       "y": 23.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "voiture",
+       "x": 47.8,
+       "y": 24.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -29128,6 +30640,20 @@ const GAME = {
        "y": 25.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "policiers",
+       "x": 79.2,
+       "y": 24.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 68.8,
+       "y": 24.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -29302,6 +30828,20 @@ const GAME = {
        "y": 49.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 48.6,
+       "y": 48.6,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -29434,6 +30974,13 @@ const GAME = {
        "anim": "appear",
        "label": "60 millions sans courant",
        "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 36.4,
+       "y": 96.6,
+       "anim": "appear",
+       "delay": 1.9
       }
      ],
      "choices": [
@@ -29674,6 +31221,20 @@ const GAME = {
         "x": 48.5,
         "y": 28.8
        }
+      },
+      {
+       "obj": "file_attente",
+       "x": 58.2,
+       "y": 26.9,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 45.8,
+       "y": 26.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -29812,6 +31373,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 55.4,
+       "y": 50.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -29985,6 +31560,27 @@ const GAME = {
         "x": 48.8,
         "y": 50.7
        }
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
+      },
+      {
+       "obj": "file_attente",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -30162,6 +31758,13 @@ const GAME = {
        "anim": "appear",
        "label": "Sols pollués",
        "delay": 1
+      },
+      {
+       "obj": "manifestants",
+       "x": 5.6,
+       "y": 87.2,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
@@ -30391,6 +31994,13 @@ const GAME = {
        "y": 86.4,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "manifestants",
+       "x": 5.1,
+       "y": 89,
+       "anim": "appear",
+       "delay": 1.5
       }
      ],
      "recall": [
@@ -30635,6 +32245,20 @@ const GAME = {
        "anim": "appear",
        "label": "Repas à 1 €",
        "delay": 1
+      },
+      {
+       "obj": "file_attente",
+       "x": 51.7,
+       "y": 26.1,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "eleves",
+       "x": 62.8,
+       "y": 55.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -31344,6 +32968,20 @@ const GAME = {
         "x": 32,
         "y": 40
        }
+      },
+      {
+       "obj": "eleves",
+       "x": 35.2,
+       "y": 41.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "bus",
+       "x": 32.3,
+       "y": 40.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -31498,6 +33136,20 @@ const GAME = {
        "y": 76,
        "anim": "appear",
        "delay": 0.8
+      },
+      {
+       "obj": "camion",
+       "x": 54.1,
+       "y": 79.4,
+       "anim": "appear",
+       "delay": 1.1
+      },
+      {
+       "obj": "manifestants",
+       "x": 48.8,
+       "y": 77.8,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "recall": [
@@ -31726,6 +33378,20 @@ const GAME = {
        "y": 86.2,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "foule",
+       "x": 22.5,
+       "y": 88.3,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 16.2,
+       "y": 87.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -31957,6 +33623,20 @@ const GAME = {
        "y": 37.5,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "tracteur",
+       "x": 49,
+       "y": 42.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "troupeau",
+       "x": 48.3,
+       "y": 39.3,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -32159,6 +33839,20 @@ const GAME = {
        "y": 22,
        "anim": "pulse",
        "delay": 1
+      },
+      {
+       "obj": "personnage",
+       "x": 54.2,
+       "y": 25.4,
+       "anim": "appear",
+       "delay": 1.3
+      },
+      {
+       "obj": "personnage",
+       "x": 45.8,
+       "y": 25.8,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
@@ -32442,6 +34136,20 @@ const GAME = {
        "y": 49.8,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -32602,6 +34310,20 @@ const GAME = {
         "x": 78.7,
         "y": 81
        }
+      },
+      {
+       "obj": "foule",
+       "x": 79.2,
+       "y": 81.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "policiers",
+       "x": 75.8,
+       "y": 80.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -32739,6 +34461,20 @@ const GAME = {
        "y": 42.9,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "colis",
+       "x": 55.4,
+       "y": 46.5,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "file_attente",
+       "x": 47,
+       "y": 48.9,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -32896,6 +34632,20 @@ const GAME = {
         "x": 52.4,
         "y": 43.3
        }
+      },
+      {
+       "obj": "personnage",
+       "x": 53.2,
+       "y": 47.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 45.7,
+       "y": 44.1,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -33032,6 +34782,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 54.4,
+       "y": 46.6,
+       "anim": "appear",
+       "delay": 2.1
       }
      ],
      "choices": [
@@ -33165,6 +34929,20 @@ const GAME = {
        "y": 49.7,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "pieces",
+       "x": 55.2,
+       "y": 46.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "personnage",
+       "x": 49.1,
+       "y": 51.5,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -33348,6 +35126,20 @@ const GAME = {
         "x": 46.5,
         "y": 85
        }
+      },
+      {
+       "obj": "policiers",
+       "x": 56.2,
+       "y": 82.9,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "eleves",
+       "x": 43.8,
+       "y": 82.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -33537,6 +35329,20 @@ const GAME = {
         "x": 75.5,
         "y": 81.8
        }
+      },
+      {
+       "obj": "personnage",
+       "x": 82.2,
+       "y": 78.4,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "policiers",
+       "x": 72.8,
+       "y": 79.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -33671,6 +35477,20 @@ const GAME = {
        "y": 43.4,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "file_attente",
+       "x": 53,
+       "y": 48.5,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "foule",
+       "x": 45.8,
+       "y": 45.2,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -33829,6 +35649,20 @@ const GAME = {
        "y": 79,
        "anim": "appear",
        "delay": 1.2
+      },
+      {
+       "obj": "voiture_police",
+       "x": 77.8,
+       "y": 77.5,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "policiers",
+       "x": 75.4,
+       "y": 80.8,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -34015,6 +35849,20 @@ const GAME = {
         "x": 48.5,
         "y": 50.8
        }
+      },
+      {
+       "obj": "soignants",
+       "x": 61.8,
+       "y": 49.7,
+       "anim": "appear",
+       "delay": 1.5
+      },
+      {
+       "obj": "ambulance",
+       "x": 48.8,
+       "y": 51.6,
+       "anim": "appear",
+       "delay": 1.8
       }
      ],
      "choices": [
@@ -34148,6 +35996,20 @@ const GAME = {
        "anim": "appear",
        "label": "Accord ?",
        "delay": 0.7
+      },
+      {
+       "obj": "manifestants",
+       "x": 14.9,
+       "y": 95.4,
+       "anim": "appear",
+       "delay": 1
+      },
+      {
+       "obj": "policiers",
+       "x": 7.1,
+       "y": 96.4,
+       "anim": "appear",
+       "delay": 1.3
       }
      ],
      "choices": [
