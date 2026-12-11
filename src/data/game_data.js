@@ -1334,7 +1334,7 @@ const GAME = {
        "delay": 0.9
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 52.2,
        "y": 20.6,
        "anim": "appear",
@@ -1877,7 +1877,7 @@ const GAME = {
          }
         },
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 21,
          "anim": "appear",
@@ -2004,7 +2004,7 @@ const GAME = {
          }
         },
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 21,
          "anim": "appear",
@@ -3748,7 +3748,7 @@ const GAME = {
        }
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 56,
        "y": 28,
        "anim": "appear",
@@ -5577,7 +5577,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 65,
          "y": 58,
          "anim": "appear",
@@ -7319,59 +7319,43 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "voiture",
-       "x": 49.2,
-       "y": 22.5,
-       "anim": "smoke",
-       "count": 3
+       "obj": "mairie",
+       "x": 52,
+       "y": 24.4,
+       "anim": "shake"
       },
       {
-       "obj": "mairie",
-       "x": 53.2,
-       "y": 23.9,
-       "anim": "shake",
+       "obj": "etiquette",
+       "x": 52,
+       "y": 19.6,
+       "anim": "appear",
+       "label": "Plusieurs nuits de violences",
        "delay": 0.4
       },
       {
-       "obj": "voiture_police",
-       "x": 45.1,
-       "y": 21.5,
-       "anim": "move",
-       "to": {
-        "x": 50.2,
-        "y": 24
-       },
-       "count": 3,
+       "obj": "voiture",
+       "x": 46.4,
+       "y": 24.8,
+       "anim": "smoke",
        "delay": 0.7
       },
       {
-       "obj": "foule",
-       "x": 51.7,
-       "y": 26.5,
-       "anim": "appear",
+       "obj": "voiture_police",
+       "x": 59,
+       "y": 28.4,
+       "anim": "move",
+       "to": {
+        "x": 56.6,
+        "y": 26.4
+       },
        "delay": 1
       },
       {
-       "obj": "panneau",
-       "x": 49.9,
-       "y": 19.9,
+       "obj": "foule",
+       "x": 47.6,
+       "y": 28,
        "anim": "appear",
-       "label": "Plusieurs nuits de violences",
-       "delay": 1.3
-      },
-      {
-       "obj": "voiture",
-       "x": 48,
-       "y": 25.2,
-       "anim": "appear",
-       "delay": 1.6
-      },
-      {
-       "obj": "voiture_police",
-       "x": 43.2,
-       "y": 24,
-       "anim": "appear",
-       "delay": 1.9
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -8638,7 +8622,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 50.8,
        "y": 39.5,
        "anim": "appear",
@@ -8794,10 +8778,10 @@ const GAME = {
          "anim": "appear"
         },
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 51.2,
          "y": 33.9,
-         "anim": "fade",
+         "anim": "appear",
          "label": "Urgence attentat"
         }
        ]
@@ -9714,7 +9698,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 44,
          "y": 37,
          "anim": "appear",
@@ -11008,7 +10992,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 41,
          "y": 17,
          "anim": "appear",
@@ -12559,7 +12543,7 @@ const GAME = {
        "delay": 0.9
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 27.6,
        "y": 43,
        "anim": "appear",
@@ -12673,7 +12657,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 26,
          "y": 44,
          "anim": "appear",
@@ -12755,7 +12739,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 26,
          "y": 44,
          "anim": "appear",
@@ -13902,7 +13886,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 2.8,
          "y": 93.6,
          "anim": "appear",
@@ -14594,7 +14578,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 68,
        "y": 57,
        "anim": "appear",
@@ -15886,7 +15870,7 @@ const GAME = {
        "delay": 0.8
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 11,
        "y": 92.2,
        "anim": "appear",
@@ -16237,7 +16221,7 @@ const GAME = {
        "delay": 0.9
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 2.4,
        "y": 92.6,
        "anim": "appear",
@@ -16934,7 +16918,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 45.4,
        "y": 47.2,
        "anim": "appear",
@@ -18908,7 +18892,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 30,
          "y": 55,
          "anim": "appear",
@@ -19215,7 +19199,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 51,
        "y": 76,
        "anim": "appear",
@@ -20329,7 +20313,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 30,
          "anim": "appear",
@@ -20576,7 +20560,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 53,
        "y": 10,
        "anim": "appear",
@@ -21722,7 +21706,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 49,
          "y": 23,
          "anim": "appear",
@@ -23657,7 +23641,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 60,
          "y": 55,
          "anim": "appear",
@@ -23718,7 +23702,7 @@ const GAME = {
        "delay": 0.2
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 51,
        "y": 23,
        "anim": "appear",
@@ -24125,7 +24109,7 @@ const GAME = {
        "anim": "pulse"
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 52,
        "y": 77,
        "anim": "appear",
@@ -24193,10 +24177,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 77,
-         "anim": "grow",
+         "anim": "appear",
          "label": "Carte dès 5 €"
         }
        ]
@@ -25352,7 +25336,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 50,
        "y": 39,
        "anim": "appear",
@@ -26593,7 +26577,7 @@ const GAME = {
        "budget_note": "Indemnités garanties par l'État en baisse : le déficit baisse un peu.",
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 27,
          "anim": "appear",
@@ -27280,7 +27264,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 13,
        "y": 29,
        "anim": "appear",
@@ -27374,7 +27358,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 13,
          "y": 29,
          "anim": "appear",
@@ -28318,7 +28302,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 49,
          "y": 41,
          "anim": "appear",
@@ -29257,7 +29241,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 44,
        "y": 37,
        "anim": "appear",
@@ -29546,7 +29530,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 30,
          "anim": "appear",
@@ -29662,7 +29646,7 @@ const GAME = {
        "real_note": "Choix fait : 26,3 Md€ bruts, 20,4 Md€ nets en deux ans selon la CRE ; le jeu compte une année, puis le reversement des renouvelables.",
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 41,
          "anim": "appear",
@@ -30625,7 +30609,7 @@ const GAME = {
        "delay": 0.3
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 56.8,
        "y": 12.8,
        "anim": "appear",
@@ -30874,7 +30858,7 @@ const GAME = {
        "ind": {},
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 48,
          "y": 23,
          "anim": "appear",
@@ -33181,7 +33165,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 52,
          "y": 38,
          "anim": "appear",
@@ -34148,7 +34132,7 @@ const GAME = {
        }
       },
       {
-       "obj": "panneau",
+       "obj": "etiquette",
        "x": 53,
        "y": 21.3,
        "anim": "appear",
@@ -34200,7 +34184,7 @@ const GAME = {
          "count": 3
         },
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 55,
          "y": 23,
          "anim": "appear",
@@ -34271,7 +34255,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 53,
          "y": 20.2,
          "anim": "blink",
@@ -34309,7 +34293,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 53,
          "y": 22,
          "anim": "blink",
@@ -34689,10 +34673,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "panneau",
+         "obj": "etiquette",
          "x": 78,
          "y": 81,
-         "anim": "grow",
+         "anim": "appear",
          "label": "Espace sans tabac"
         }
        ],

@@ -87,7 +87,9 @@ function pinHtml(kind, id, type, p, obj){
   } else if(kind === 'banal'){
     o += '<ellipse cx="0" cy=".1" rx="1.8" ry=".6" fill="var(--shadow)" opacity=".2"/><g class="bob"><circle class="tok" cx="0" cy="-3.8" r="2.7"/><g transform="translate(0,-3.8)">' + pinIco(obj.sector, 3.3) + '</g></g>';
   } else if(kind === 'note'){
-    o += '<ellipse cx="0" cy=".1" rx="1.8" ry=".6" fill="var(--shadow)" opacity=".2"/><g class="bob" style="animation-duration:3.2s"><path class="tok" d="M-2.8,-6.4h5.6v4.1h-5.6z"/><path d="M-2.8,-6.4 0,-4.2 2.8,-6.4" fill="none" stroke="var(--line)" stroke-width=".4" stroke-linejoin="round"/><circle cx="2.8" cy="-6.6" r=".9" fill="var(--brass)" stroke="var(--line)" stroke-width=".3"/></g>';
+    /* conséquence à venir : un jeton rond avec l'icône du domaine et un petit sablier (avant : une enveloppe vide, peu lisible) */
+    o += '<ellipse cx="0" cy=".1" rx="1.5" ry=".5" fill="var(--shadow)" opacity=".2"/><g class="bob" style="animation-duration:3.2s"><circle class="tok" cx="0" cy="-3.4" r="2.3"/><g transform="translate(0,-3.4)">' + pinIco(obj.sector, 2.8) + '</g>' +
+         '<circle cx="1.9" cy="-5.2" r=".95" fill="var(--brass)" stroke="#fff" stroke-width=".3"/><path d="M1.5,-5.75h.8l-.8,1.1h.8z" fill="none" stroke="#fff" stroke-width=".22" stroke-linejoin="round"/></g>';
   } else {
     var sm = kind === 'past' ? .75 : 1;
     o += '<g transform="scale(' + sm + ')"><ellipse cx="0" cy=".1" rx="1.2" ry=".4" fill="var(--shadow)" opacity=".25"/><path d="M0,0V-4.6" stroke="var(--line)" stroke-width=".4"/><path class="flag" d="M0,-4.6h2.6l-.7,.9.7,.9H0z"/></g>';
