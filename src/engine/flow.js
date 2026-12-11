@@ -24,7 +24,9 @@ function nextInQueue(){
   var ev = remaining()[0];
   return ev ? { ev:ev } : null;
 }
-function playNext(){
+/* dès qu'une situation (ou une conséquence) se lance, le filet d'information disparaît */
+function ferFilet(){ var f = document.getElementById('filet'); if(f) f.remove(); }
+function playNext(){ ferFilet();
   if(!S || S._preview || RUN.busy || S.finished || layer.classList.contains('on')) return;
   if(!S.started[S.dayIdx]){ S.started[S.dayIdx] = true; save(); }
   renderLaunch();
@@ -40,7 +42,7 @@ function eventZoom(ev, z){
   arr(ev.choices).forEach(function(ch){ if(arr(ch.fx).length) best = Math.max(best, crowdZoom(arr(ev.fx).concat(ch.fx), z)); });
   return clamp(best, 1, 3);
 }
-function playEvent(ev){
+function playEvent(ev){ ferFilet();
   if(RUN.busy) return;
   setBusy(true, ev);
   $('dayIntro').classList.remove('on');
@@ -164,7 +166,7 @@ function showResult(ev, ch){
   go.addEventListener('click', function(){ leave(true); });
   var bb = p.querySelector('#rpBoard'); if(bb) bb.addEventListener('click', function(){ leave(false); });
 }
-function playNote(n){
+function playNote(n){ ferFilet();
   if(RUN.busy) return;
   setBusy(true, null);
   var r = REG[n.region] || REG[nationalRegion()] || { x:50, y:45 };
