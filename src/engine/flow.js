@@ -42,7 +42,7 @@ function eventZoom(ev, z){
   arr(ev.choices).forEach(function(ch){ if(arr(ch.fx).length) best = Math.max(best, crowdZoom(arr(ev.fx).concat(ch.fx), z)); });
   return clamp(best, 1, 3);
 }
-function playEvent(ev){ ferFilet();
+function playEvent(ev){ ferFilet(); if(ev){ SCENE_SECTOR = ev.sector || ''; PERS_I = 0; }
   if(RUN.busy) return;
   setBusy(true, ev);
   $('dayIntro').classList.remove('on');

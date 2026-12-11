@@ -5929,66 +5929,64 @@ const GAME = {
      },
      "camera": {
       "region": "national",
-      "x": 55,
-      "y": 45,
-      "zoom": 1.1
+      "x": 53,
+      "y": 42,
+      "zoom": 1.3
      },
      "fx": [
       {
        "obj": "hopital",
-       "x": 51.7,
-       "y": 26.4,
+       "x": 53,
+       "y": 40,
        "anim": "blink"
       },
       {
-       "obj": "commerce",
-       "x": 30,
-       "y": 42,
-       "anim": "close",
-       "count": 3,
-       "delay": 0.3
-      },
-      {
-       "obj": "ambulance",
-       "x": 47,
-       "y": 30,
-       "anim": "move",
-       "to": {
-        "x": 52,
-        "y": 26
-       },
-       "count": 3,
-       "delay": 0.6
-      },
-      {
        "obj": "etiquette",
-       "x": 53.5,
-       "y": 32.1,
+       "x": 53,
+       "y": 34.6,
        "anim": "appear",
        "label": "Réanimations pleines",
-       "delay": 1
-      },
-      {
-       "obj": "personnage",
-       "x": 58.8,
-       "y": 54.5,
-       "anim": "fade",
-       "count": 3,
-       "delay": 1.3
+       "delay": 0.5
       },
       {
        "obj": "ambulance",
-       "x": 50.6,
-       "y": 31.6,
-       "anim": "appear",
-       "delay": 1.6
+       "x": 62,
+       "y": 46,
+       "anim": "move",
+       "to": {
+        "x": 58,
+        "y": 42.6
+       },
+       "delay": 0.8
       },
       {
-       "obj": "personnage",
-       "x": 55.6,
-       "y": 56.3,
+       "obj": "soignants",
+       "x": 47.6,
+       "y": 41.6,
        "anim": "appear",
-       "delay": 1.9
+       "delay": 1.1
+      },
+      {
+       "obj": "commerce",
+       "x": 43,
+       "y": 46.4,
+       "anim": "close",
+       "delay": 1.4
+      },
+      {
+       "obj": "cadenas",
+       "x": 43,
+       "y": 43.2,
+       "anim": "shake",
+       "delay": 1.8
+      },
+      {
+       "obj": "maison",
+       "x": 63,
+       "y": 50.6,
+       "anim": "appear",
+       "delay": 2.1,
+       "label": "Restez chez vous"
       }
      ],
      "choices": [

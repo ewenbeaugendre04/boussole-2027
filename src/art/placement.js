@@ -164,7 +164,9 @@ function findSpot(x, y, w, h, up, occ, sf, ignore, rel, valid, again){
   }
   return best;
 }
-var PERS_SPR = ['personnage', 'personne_1', 'personne_2', 'personne_3', 'personne_4'], PERS_I = 0;
+var PERS_SPR = ['personnage', 'personne_1'], PERS_I = 0, SCENE_SECTOR = '';
+/* le passant correspond au sujet : agricultrice pour l'agriculture, ouvrier pour l'emploi et l'énergie, retraité pour les retraites et la santé */
+var PERS_BY = { agriculture:['personne_4', 'personnage'], salaires:['personne_3', 'personne_1'], energie:['personne_3', 'personnage'], logement:['personne_1', 'personne_3'], retraites:['personne_2', 'personne_1'], sante:['personne_2', 'personne_1'] };
 /* taille des dessins d'une scène (calque #fxl) : nettement plus gros, compensé par le zoom pour rester lisibles */
 var FX_BIG = 1;
 function objEl(name, k, label, flip){
@@ -172,7 +174,7 @@ function objEl(name, k, label, flip){
   if(!OBJ[name]) label = label || String(name).replace(/_/g, ' ');
   var w = def.w || 24, h = def.h || 24, sc = LOCAL * k * (def.s || 1) * FX_BIG;
   var pw = w * sc, ph = h * sc;
-  var spr0 = name === 'personnage' ? PERS_SPR[(PERS_I++) % PERS_SPR.length] : OBJ_SPR[name]; /* personnages variés */
+  var spr0 = name === 'personnage' ? (PERS_BY[SCENE_SECTOR] || PERS_SPR)[(PERS_I++) % 2] : OBJ_SPR[name]; /* personnages variés */
   if(spr0 && SPR_AR[spr0] && typeof VBK === 'number'){ var sw_ = Math.min(SPR_W[spr0] || 2.4, 3); pw = sw_ * VBK * (sw_ >= 2.6 ? 1.75 : 2) * FX_BIG * (SPR_AR[spr0] < .7 ? 1.35 : 1) * (name === 'foret' ? .7 : 1); /* objets plats (piscine…) un peu plus larges ; plafond : aucun objet animé géant ; FX_BIG : plus gros pendant une scène */ ph = pw * SPR_AR[spr0]; sc = pw / w; } /* même échelle que le décor (x2 pour la lisibilité) */
   var el = document.createElement('div'); el.className = 'fx o-' + name; if(def.cat) el.setAttribute('data-cat', def.cat);
   var b = document.createElement('div'); b.className = 'fxb';
@@ -222,7 +224,7 @@ function spawnFx(fx, layer, opts){
   opts = opts || {};
   FX_BIG = layer && layer.id === 'fxl' && !opts.px ? 1.5 * clamp(2.2 / (CAM.z || 1), .85, 1.25) : 1;
   var om = !opts.px && inInset(fx); /* outre-mer : objets plus petits (îles miniatures), posés exactement sur l'île */
-  var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : 12), def = OBJ[fx.obj] || OBJ.etiquette;
+  var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : /^(personnage|colis|pieces|champ|foret|maison)$/.test(fx.obj) ? 4 : 2) /* au plus 2 gros objets identiques : 4 ambulances en file, on ne comprenait plus */, def = OBJ[fx.obj] || OBJ.etiquette;
   var ds = opts.delayScale == null ? 1 : opts.delayScale;
   var a = opts.still ? (fx.anim === 'close' ? 'closed' : 'still') : (fx.anim || 'appear');
   var planche = !!opts.px;
@@ -286,6 +288,7 @@ function spawnFx(fx, layer, opts){
     } }
     if(fx.stay){ el.setAttribute('data-stay', '1'); if(!opts.still) el.classList.add('fresh'); }
     layer.appendChild(el);
+    capSize(el);
     var b = el.firstChild, dl = delay + (moving ? i * .3 : (a === 'rise' || a === 'grow' || a === 'appear') ? i * .14 : 0);
     b.style.animationDelay = F(dl) + 's';
     var lp = placeLabel(el, x, y, labLayer, sf, rc, opts.labPx || (planche ? 11 : labPx()), planche);
@@ -406,13 +409,19 @@ function addSmoke(el, n){
   });
 }
 
+/* garde-fou : aucun dessin animé ne dépasse un quart de la largeur de l'écran (sinon il couvre tout, flou) */
+function capSize(el){
+  var go = function(){ var b = el.querySelector('.fxb') || el, r = b.getBoundingClientRect(), mx = window.innerWidth * .26;
+    if(r.width > mx && !el._capped){ el._capped = 1; b.style.scale = String(Math.max(.25, mx / r.width)); } };
+  requestAnimationFrame(go); setTimeout(go, 900);
+}
 function flowParticles(el, fx, dx, dy, k, dl){
   var n = 5, len = Math.hypot(dx, dy);
   var track = document.createElement('i'); track.className = 'track';
   track.style.width = F(len) + 'px'; track.style.transform = 'rotate(' + F(Math.atan2(dy, dx) * 180 / Math.PI) + 'deg)';
   el.insertBefore(track, el.firstChild);
   for(var i = 0; i < n; i++){
-    var p = objEl(fx.obj, k * .45, null, dx < 0 && (OBJ[fx.obj] || {}).veh); p.className += ' part'; p.style.left = '0px'; p.style.top = '0px';
+    var p = objEl(fx.obj, k * .45, null, dx < 0 && (OBJ[fx.obj] || {}).veh); p.className += ' part'; p.style.left = '0px'; p.style.top = '0px'; if(p.querySelector('img')) p.style.scale = '.45'; /* un dessin (pièces…) ignorait k : 5 piles énormes qui glissaient */
     el.appendChild(p);
     p.animate([{ transform:'translate3d(0,0,0)', opacity:0 }, { opacity:1, offset:.15 }, { opacity:1, offset:.85 }, { transform:'translate3d(' + F(dx) + 'px,' + F(dy) + 'px,0)', opacity:0 }],
       { duration:3000, delay:(dl + .4) * 1000 + i * 600, iterations:Infinity, easing:'linear', fill:'backwards' });
