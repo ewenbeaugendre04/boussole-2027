@@ -88,3 +88,8 @@ html[data-theme=dark] .rv-verso{background:#24221E;color:#EFE9DD}
 .fiab-note{margin:8px 4px 4px;font-size:12px;line-height:1.4;color:var(--ink-2);opacity:.85}
 .rv-verso .fiab-note{color:#7A6E5C}
 .fiab-note a{color:inherit;text-decoration:underline}
+
+/* Variante sans.html : une seule police partout (Nunito, comme l'interface), pour comparer */
+html[data-police=sans] .ctitle,html[data-police=sans] .vs-t,html[data-police=sans] .su-card .su-t,html[data-police=sans] .kpi.big b{font-family:var(--f-display);font-weight:900;letter-spacing:-.01em}
+html[data-police=sans] .ctext,html[data-police=sans] .frise p,html[data-police=sans] .vs-ctx p,html[data-police=sans] .cu-box p,html[data-police=sans] .su-card p,html[data-police=sans] .cu-pm i,html[data-police=sans] .vs-fig,html[data-police=sans] .vs-notes li span{font-family:var(--f-body);font-weight:500;line-height:1.55;letter-spacing:0}
+html[data-police=sans] .ctext strong,html[data-police=sans] .frise strong,html[data-police=sans] .vs-ctx strong,html[data-police=sans] .cu-box strong,html[data-police=sans] .su-card strong,html[data-police=sans] .vs-fig{font-weight:800}
