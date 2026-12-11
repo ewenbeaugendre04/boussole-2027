@@ -40,8 +40,7 @@
     var bd = card.querySelector('.cbody'), x0 = null, y0 = 0;
     bd.addEventListener('touchstart', function(e){ var t = e.touches[0]; x0 = t.clientX; y0 = t.clientY; }, { passive:true });
     bd.addEventListener('touchend', function(e){ if(x0 === null) return; var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
-      if(Math.abs(dx) > 60 && Math.abs(dy) < Math.abs(dx) * .6){ flip(card, dx < 0 ? true : false); return; }
-      if(dy > 110 && Math.abs(dx) < 50 && bd.scrollTop <= 2){ closeCard(); } }, { passive:true });
+      if(Math.abs(dx) > 60 && Math.abs(dy) < Math.abs(dx) * .6){ flip(card, dx < 0 ? true : false); } }, { passive:true });   /* fermer : seulement par la barre du haut (modal.js swipeToClose) */
   }
   var _open = openEvent;
   openEvent = function(ev){

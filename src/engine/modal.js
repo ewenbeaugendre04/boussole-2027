@@ -52,12 +52,15 @@ function closeCard(instant){
   card.classList.remove('risein', 'flipin'); card.classList.add('leave');
   setTimeout(done, 340);
 }
+/* Fermer en glissant vers le bas : seulement en attrapant la petite barre du haut (.grab),
+   et en tirant franchement (beaucoup moins sensible qu'avant, demande d'Ewen). */
 function swipeToClose(card){
-  var sy = null, dy = 0;
-  card.addEventListener('pointerdown', function(e){ var bd = card.querySelector('.cbody'); if((bd && bd.scrollTop > 2) || e.target.closest('button,a,summary,input')) return; sy = e.clientY; dy = 0; });
-  card.addEventListener('pointermove', function(e){ if(sy === null) return; dy = Math.max(0, e.clientY - sy); if(dy > 4){ card.style.transform = 'translateY(' + dy + 'px)'; card.style.transition = 'none'; } });
-  function end(){ if(sy === null) return; sy = null; card.style.transition = 'transform .25s'; if(dy > 90){ closeCard(); } else { card.style.transform = ''; } }
-  card.addEventListener('pointerup', end); card.addEventListener('pointercancel', end);
+  var sy = null, dy = 0, grab = card.querySelector('.grab');
+  if(!grab) return;
+  grab.addEventListener('pointerdown', function(e){ sy = e.clientY; dy = 0; try{ grab.setPointerCapture(e.pointerId); }catch(_){} e.preventDefault(); });
+  grab.addEventListener('pointermove', function(e){ if(sy === null) return; dy = Math.max(0, e.clientY - sy); if(dy > 6){ card.style.transform = 'translateY(' + Math.round(dy * .8) + 'px)'; card.style.transition = 'none'; } });
+  function end(){ if(sy === null) return; sy = null; card.style.transition = 'transform .25s'; if(dy > 160){ closeCard(); } else { card.style.transform = ''; } }
+  grab.addEventListener('pointerup', end); grab.addEventListener('pointercancel', end);
 }
 $('scrim').addEventListener('click', function(){ if(cardWrap.firstChild && !cardWrap.firstChild.hasAttribute('data-locked')) closeCard(); });
 document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && layer.classList.contains('on')) closeCard(); });
