@@ -224,7 +224,7 @@ function spawnFx(fx, layer, opts){
   opts = opts || {};
   FX_BIG = layer && layer.id === 'fxl' && !opts.px ? 1.5 * clamp(2.2 / (CAM.z || 1), .85, 1.25) : layer && layer.id === 'stayl' ? (/^(champ|vignes|serre|solaire|panneaux_solaires|bassine|piscine)$/.test(fx.obj) ? .5 : .65) : 1; /* ce qui reste sur la carte : un peu plus petit que le décor des villes */
   var om = !opts.px && inInset(fx); /* outre-mer : objets plus petits (îles miniatures), posés exactement sur l'île */
-  var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : /^(personnage|colis|pieces|champ|foret|maison)$/.test(fx.obj) ? 4 : 2) /* au plus 2 gros objets identiques : 4 ambulances en file, on ne comprenait plus */, def = OBJ[fx.obj] || OBJ.etiquette;
+  var k = (opts.k || fxK()) * (om && !/etiquette|bulle/.test(fx.obj) ? .55 : 1), n = clamp(Math.round(num(fx.count, 1)), 1, om ? 2 : /^(champ|foret|vignes)$/.test(fx.obj) ? 3 : 2) /* au plus 2 gros objets identiques : 4 ambulances en file, on ne comprenait plus */, def = OBJ[fx.obj] || OBJ.etiquette;
   var ds = opts.delayScale == null ? 1 : opts.delayScale;
   var a = opts.still ? (fx.anim === 'close' ? 'closed' : 'still') : (fx.anim || 'appear');
   var planche = !!opts.px;
@@ -363,7 +363,7 @@ function keepLabelsOnScreen(){
 function addRing(el){ var ring = document.createElement('i'); ring.className = 'ring'; ring.style.width = ring.style.height = F(el._def.w * el._sc * .9) + 'px'; el.insertBefore(ring, el.firstChild); }
 /* une conséquence qui vise un objet déjà présent l'anime au lieu d'en dessiner un second */
 function reuseFx(fx){
-  var a = fx.anim || 'appear', n = clamp(Math.round(num(fx.count, 1)), 1, 12);
+  var a = fx.anim || 'appear', n = clamp(Math.round(num(fx.count, 1)), 1, 2);
   var hits = SCENE.live.filter(function(o){ return o.obj === fx.obj && o.el.isConnected && Math.hypot(o.ux - num(fx.x), o.uy - num(fx.y)) < 4; });
   if(!hits.length || a === 'flow' || a === 'rise' || a === 'grow') return null;
   if(a === 'move'){ a = 'pulse'; fx = Object.assign({}, fx, { to:null }); }

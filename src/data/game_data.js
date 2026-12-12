@@ -422,19 +422,15 @@ const GAME = {
        "x": 51.4,
        "y": 24.6,
        "anim": "shake",
-       "count": 3,
+       "count": 2,
        "delay": 0.3
       },
       {
        "obj": "ambulance",
-       "x": 41.5,
-       "y": 22,
-       "anim": "move",
-       "to": {
-        "x": 52,
-        "y": 25
-       },
-       "count": 3,
+       "x": 52,
+       "y": 25,
+       "anim": "appear",
+       "count": 2,
        "delay": 0.7
       },
       {
@@ -454,7 +450,7 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 56.8,
+       "x": 67.8,
        "y": 21.9,
        "anim": "appear",
        "delay": 1.6
@@ -494,12 +490,8 @@ const GAME = {
          "obj": "personnage",
          "x": 51,
          "y": 25,
-         "anim": "move",
-         "to": {
-          "x": 56,
-          "y": 25
-         },
-         "count": 3
+         "anim": "appear",
+         "count": 2
         },
         {
          "obj": "antenne",
@@ -541,7 +533,7 @@ const GAME = {
          "x": 52,
          "y": 24,
          "anim": "rise",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "etiquette",
@@ -614,7 +606,7 @@ const GAME = {
          "x": 53,
          "y": 26,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "hopital",
@@ -658,7 +650,7 @@ const GAME = {
          "x": 53,
          "y": 26,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "hopital",
@@ -745,7 +737,7 @@ const GAME = {
        "x": 40,
        "y": 45,
        "anim": "appear",
-       "count": 3,
+       "count": 2,
        "label": "Gilets jaunes"
       },
       {
@@ -760,7 +752,7 @@ const GAME = {
        "x": 43.8,
        "y": 47.5,
        "anim": "shake",
-       "count": 4,
+       "count": 2,
        "delay": 0.6
       },
       {
@@ -844,14 +836,14 @@ const GAME = {
          "x": 45,
          "y": 48,
          "anim": "rise",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "maison",
          "x": 40,
          "y": 50,
          "anim": "pulse",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "manifestants",
@@ -927,7 +919,7 @@ const GAME = {
          "x": 52,
          "y": 25,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "pieces",
@@ -940,7 +932,7 @@ const GAME = {
          "x": 45,
          "y": 48,
          "anim": "shake",
-         "count": 3
+         "count": 2
         }
        ],
        "budget_note": "Hausse de taxe encaissée en entier : le déficit baisse."
@@ -964,14 +956,14 @@ const GAME = {
          "x": 45,
          "y": 45,
          "anim": "grow",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "personnage",
          "x": 46.5,
          "y": 46.5,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "bulle",
@@ -1035,11 +1027,7 @@ const GAME = {
        "obj": "camion",
        "x": 47,
        "y": 27.4,
-       "anim": "move",
-       "to": {
-        "x": 57,
-        "y": 27.6
-       },
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -1297,26 +1285,18 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 40,
-       "y": 33,
-       "anim": "move",
-       "to": {
-        "x": 53,
-        "y": 25
-       },
+       "x": 53,
+       "y": 25,
+       "anim": "appear",
        "label": "Viande importée",
        "delay": 0.6
       },
       {
        "obj": "tracteur",
-       "x": 45,
-       "y": 30,
-       "anim": "move",
-       "to": {
-        "x": 52,
-        "y": 24
-       },
-       "count": 6,
+       "x": 52,
+       "y": 24,
+       "anim": "appear",
+       "count": 2,
        "delay": 0.9
       },
       {
@@ -1375,14 +1355,10 @@ const GAME = {
         },
         {
          "obj": "tracteur",
-         "x": 52,
-         "y": 34,
-         "anim": "move",
-         "to": {
-          "x": 46,
-          "y": 30
-         },
-         "count": 3
+         "x": 46,
+         "y": 30,
+         "anim": "appear",
+         "count": 2
         }
        ]
       },
@@ -1411,11 +1387,7 @@ const GAME = {
          "obj": "cargo",
          "x": 15,
          "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
+         "anim": "appear"
         },
         {
          "obj": "loupe",
@@ -1493,11 +1465,7 @@ const GAME = {
          "obj": "cargo",
          "x": 15,
          "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
+         "anim": "appear"
         },
         {
          "obj": "pieces",
@@ -1535,11 +1503,7 @@ const GAME = {
          "obj": "cargo",
          "x": 15,
          "y": 52,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 60
-         }
+         "anim": "appear"
         },
         {
          "obj": "loupe",
@@ -1801,7 +1765,7 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 49.8,
+       "x": 44.3,
        "y": 26.1,
        "anim": "appear",
        "delay": 0.4
@@ -1816,20 +1780,20 @@ const GAME = {
       },
       {
        "obj": "pieces",
-       "x": 54,
+       "x": 59.5,
        "y": 25,
        "anim": "rise",
        "delay": 1.1
       },
       {
-       "obj": "foule",
-       "x": 53.4,
+       "obj": "billets",
+       "x": 58.9,
        "y": 27.7,
        "anim": "appear",
        "delay": 1.4
       },
       {
-       "obj": "pieces",
+       "obj": "file_attente",
        "x": 50.8,
        "y": 26.8,
        "anim": "appear",
@@ -1856,11 +1820,7 @@ const GAME = {
          "obj": "foule",
          "x": 52,
          "y": 27,
-         "anim": "move",
-         "to": {
-          "x": 53.6,
-          "y": 22.3
-         }
+         "anim": "appear"
         },
         {
          "obj": "etiquette",
@@ -1894,7 +1854,7 @@ const GAME = {
         },
         {
          "obj": "pieces",
-         "x": 54,
+         "x": 59.5,
          "y": 25,
          "anim": "rise"
         }
@@ -1983,11 +1943,7 @@ const GAME = {
          "obj": "foule",
          "x": 52,
          "y": 27,
-         "anim": "move",
-         "to": {
-          "x": 53.6,
-          "y": 22.3
-         }
+         "anim": "appear"
         },
         {
          "obj": "etiquette",
@@ -2195,25 +2151,17 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 67.6,
-       "y": 56.4,
-       "anim": "move",
-       "to": {
-        "x": 72.7,
-        "y": 55.9
-       },
+       "x": 72.7,
+       "y": 55.9,
+       "anim": "appear",
        "delay": 0.6
       },
       {
        "obj": "tracteur",
        "x": 70.5,
        "y": 59.7,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 67,
-        "y": 60.4
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "troupeau",
@@ -2472,11 +2420,7 @@ const GAME = {
        "obj": "bateau_peche",
        "x": 32,
        "y": 9,
-       "anim": "move",
-       "to": {
-        "x": 27,
-        "y": 9.5
-       },
+       "anim": "appear",
        "count": 2
       },
       {
@@ -2719,15 +2663,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "notation",
        "x": 61.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 49.1,
+       "obj": "billets",
+       "x": 43.6,
        "y": 51.5,
        "anim": "appear",
        "delay": 1.8
@@ -2927,18 +2871,19 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "billets",
        "x": 61.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "bulle",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
-       "delay": 1.8
+       "delay": 1.8,
+       "label": "Qui rembourse ?"
       }
      ],
      "choices": [
@@ -3243,7 +3188,7 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 71.6,
+       "x": 82.6,
        "y": 59.6,
        "anim": "appear",
        "delay": 1.6
@@ -3420,13 +3365,9 @@ const GAME = {
       },
       {
        "obj": "canadair",
-       "x": 53.9,
-       "y": 80.6,
-       "anim": "move",
-       "to": {
-        "x": 44.9,
-        "y": 85.6
-       },
+       "x": 39.4,
+       "y": 85.6,
+       "anim": "appear",
        "label": "Bombardier d'eau",
        "delay": 0.9
       },
@@ -3465,13 +3406,9 @@ const GAME = {
         },
         {
          "obj": "avion",
-         "x": 52.5,
-         "y": 80.4,
-         "anim": "move",
-         "to": {
-          "x": 46,
-          "y": 85
-         },
+         "x": 46,
+         "y": 85,
+         "anim": "appear",
          "count": 2
         },
         {
@@ -3501,13 +3438,9 @@ const GAME = {
        "fx": [
         {
          "obj": "avion",
-         "x": 38,
-         "y": 97,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 85
-         },
+         "x": 51,
+         "y": 85,
+         "anim": "appear",
          "label": "Renfort européen"
         },
         {
@@ -3546,17 +3479,13 @@ const GAME = {
          "x": 43.8,
          "y": 83.5,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "tracteur",
          "x": 46.2,
          "y": 84.5,
-         "anim": "move",
-         "to": {
-          "x": 50.4,
-          "y": 87.1
-         }
+         "anim": "appear"
         },
         {
          "obj": "incendie",
@@ -3880,11 +3809,7 @@ const GAME = {
        "obj": "train",
        "x": 49.9,
        "y": 23.2,
-       "anim": "move",
-       "to": {
-        "x": 84,
-        "y": 76
-       }
+       "anim": "appear"
       },
       {
        "obj": "etiquette",
@@ -3896,7 +3821,7 @@ const GAME = {
       },
       {
        "obj": "gare",
-       "x": 50.6,
+       "x": 56.1,
        "y": 26.4,
        "anim": "appear",
        "delay": 0.8
@@ -3904,7 +3829,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 68.2,
-       "y": 59.3,
+       "y": 18.7,
        "anim": "appear",
        "label": "12 h de trajet",
        "delay": 1.1
@@ -3936,11 +3861,7 @@ const GAME = {
          "obj": "train",
          "x": 51.4,
          "y": 23.8,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 76
-         }
+         "anim": "appear"
         },
         {
          "obj": "euro_flux",
@@ -3974,21 +3895,13 @@ const GAME = {
          "obj": "avion",
          "x": 52.6,
          "y": 24.3,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 76
-         }
+         "anim": "appear"
         },
         {
          "obj": "voiture",
          "x": 56.4,
          "y": 32.4,
-         "anim": "move",
-         "to": {
-          "x": 76.4,
-          "y": 64.4
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Plus de subvention à verser : le déficit baisse un peu."
@@ -4012,11 +3925,7 @@ const GAME = {
          "obj": "train",
          "x": 51.7,
          "y": 23.9,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 76
-         }
+         "anim": "appear"
         },
         {
          "obj": "loupe",
@@ -4076,11 +3985,7 @@ const GAME = {
          "obj": "train",
          "x": 51.9,
          "y": 23.9,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 76
-         }
+         "anim": "appear"
         },
         {
          "obj": "euro_flux",
@@ -4509,14 +4414,10 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 46.5,
-       "y": 41.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 50,
-        "y": 42.8
-       }
+       "x": 50,
+       "y": 42.8,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "file_attente",
@@ -4687,42 +4588,8 @@ const GAME = {
        "x": 2.2,
        "y": 94.8,
        "anim": "shake",
-       "count": 4,
+       "count": 2,
        "delay": 0.3
-      },
-      {
-       "obj": "pylone",
-       "x": 4.2,
-       "y": 93.6,
-       "anim": "close",
-       "delay": 0.6
-      },
-      {
-       "obj": "ferry",
-       "x": 0.8,
-       "y": 96.3,
-       "anim": "move",
-       "to": {
-        "x": 2.1,
-        "y": 95
-       },
-       "label": "Secours et eau",
-       "delay": 0.9
-      },
-      {
-       "obj": "etiquette",
-       "x": 2.4,
-       "y": 92.6,
-       "anim": "appear",
-       "label": "Habitat détruit",
-       "delay": 1.2
-      },
-      {
-       "obj": "personnage",
-       "x": 4.6,
-       "y": 96.4,
-       "anim": "appear",
-       "delay": 2.1
       }
      ],
      "choices": [
@@ -4755,7 +4622,7 @@ const GAME = {
          "x": 3,
          "y": 95.6,
          "anim": "grow",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "euro_flux",
@@ -4835,13 +4702,9 @@ const GAME = {
         },
         {
          "obj": "bateau_peche",
-         "x": 0.2,
-         "y": 96.9,
-         "anim": "move",
-         "to": {
-          "x": 1,
-          "y": 95.7
-         }
+         "x": 1,
+         "y": 95.7,
+         "anim": "appear"
         },
         {
          "obj": "policiers",
@@ -4919,7 +4782,7 @@ const GAME = {
          "x": 2.9,
          "y": 95.6,
          "anim": "grow",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "euro_flux",
@@ -5014,13 +4877,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 68,
-       "y": 50,
-       "anim": "move",
-       "to": {
-        "x": 64.4,
-        "y": 47.6
-       },
+       "x": 64.4,
+       "y": 47.6,
+       "anim": "appear",
        "label": "Médicaments importés",
        "delay": 1.6
       }
@@ -5052,13 +4911,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 69.4,
-         "y": 42.5,
-         "anim": "move",
-         "to": {
-          "x": 66,
-          "y": 40
-         }
+         "x": 66,
+         "y": 40,
+         "anim": "appear"
         }
        ],
        "budget_note": "Subventions ponctuelles aux usines : le déficit augmente une fois."
@@ -5089,7 +4944,7 @@ const GAME = {
          "x": 64.9,
          "y": 41.5,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "file_attente",
@@ -5160,13 +5015,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 69.2,
-         "y": 42.5,
-         "anim": "move",
-         "to": {
-          "x": 66,
-          "y": 40
-         }
+         "x": 66,
+         "y": 40,
+         "anim": "appear"
         }
        ],
        "once": -0.3,
@@ -5580,12 +5431,8 @@ const GAME = {
          "obj": "velo",
          "x": 76.1,
          "y": 56.3,
-         "anim": "move",
-         "count": 2,
-         "to": {
-          "x": 80.7,
-          "y": 56.9
-         }
+         "anim": "appear",
+         "count": 2
         },
         {
          "obj": "maison",
@@ -5696,12 +5543,8 @@ const GAME = {
        "obj": "voiture",
        "x": 63.9,
        "y": 55.8,
-       "anim": "move",
-       "to": {
-        "x": 69,
-        "y": 56
-       },
-       "count": 3,
+       "anim": "appear",
+       "count": 2,
        "delay": 0.3
       },
       {
@@ -5793,11 +5636,7 @@ const GAME = {
          "obj": "bus",
          "x": 68,
          "y": 56,
-         "anim": "move",
-         "to": {
-          "x": 63.8,
-          "y": 53.2
-         }
+         "anim": "appear"
         },
         {
          "obj": "foule",
@@ -5865,11 +5704,7 @@ const GAME = {
          "obj": "voiture",
          "x": 64,
          "y": 56,
-         "anim": "move",
-         "to": {
-          "x": 69,
-          "y": 56
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -6001,14 +5836,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "livret",
        "x": 55.2,
        "y": 46.4,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "billets",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
@@ -6131,13 +5966,9 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 62,
-       "y": 46,
-       "anim": "move",
-       "to": {
-        "x": 58,
-        "y": 42.6
-       },
+       "x": 58,
+       "y": 42.6,
+       "anim": "appear",
        "delay": 0.8
       },
       {
@@ -6207,7 +6038,7 @@ const GAME = {
          "x": 30,
          "y": 42,
          "anim": "pulse",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "hopital",
@@ -6371,7 +6202,7 @@ const GAME = {
          "x": 30,
          "y": 42,
          "anim": "pulse",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "hopital",
@@ -6477,14 +6308,10 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 45.7,
-       "y": 40.6,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 49.2,
-        "y": 41.5
-       }
+       "x": 49.2,
+       "y": 41.5,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "pieces",
@@ -6781,7 +6608,7 @@ const GAME = {
        "x": 50.8,
        "y": 23.5,
        "anim": "appear",
-       "count": 4
+       "count": 2
       },
       {
        "obj": "station_service",
@@ -6792,13 +6619,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 41.7,
-       "y": 22.5,
-       "anim": "move",
-       "to": {
-        "x": 52.1,
-        "y": 24.6
-       },
+       "x": 52.1,
+       "y": 24.6,
+       "anim": "appear",
        "delay": 0.6
       },
       {
@@ -6854,13 +6677,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 38.4,
-         "y": 19.4,
-         "anim": "move",
-         "to": {
-          "x": 50,
-          "y": 24
-         },
+         "x": 50,
+         "y": 24,
+         "anim": "appear",
          "count": 2
         }
        ]
@@ -6917,13 +6736,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 46.2,
-         "y": 22.5,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 24
-         }
+         "x": 51,
+         "y": 24,
+         "anim": "appear"
         }
        ]
       },
@@ -6946,12 +6761,8 @@ const GAME = {
          "obj": "voiture",
          "x": 46,
          "y": 28,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 24
-         },
-         "count": 3
+         "anim": "appear",
+         "count": 2
         },
         {
          "obj": "pieces",
@@ -7028,15 +6839,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "notation",
        "x": 55.2,
        "y": 46.4,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 49.1,
+       "obj": "billets",
+       "x": 38.1,
        "y": 51.5,
        "anim": "appear",
        "delay": 1.8
@@ -7522,13 +7333,9 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 59,
-       "y": 28.4,
-       "anim": "move",
-       "to": {
-        "x": 56.6,
-        "y": 26.4
-       },
+       "x": 56.6,
+       "y": 26.4,
+       "anim": "appear",
        "delay": 1
       },
       {
@@ -7560,17 +7367,13 @@ const GAME = {
          "x": 51,
          "y": 24,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "voiture_police",
-         "x": 53,
-         "y": 26.8,
-         "anim": "move",
-         "to": {
-          "x": 50.1,
-          "y": 22.7
-         }
+         "x": 50.1,
+         "y": 22.7,
+         "anim": "appear"
         },
         {
          "obj": "voiture",
@@ -7606,13 +7409,9 @@ const GAME = {
         },
         {
          "obj": "bus",
-         "x": 47.2,
-         "y": 25.6,
-         "anim": "move",
-         "to": {
-          "x": 53,
-          "y": 26
-         }
+         "x": 53,
+         "y": 26,
+         "anim": "appear"
         },
         {
          "obj": "chantier_grue",
@@ -8002,15 +7801,11 @@ const GAME = {
        "obj": "avion_chasse",
        "x": 50,
        "y": 80,
-       "anim": "move",
-       "to": {
-        "x": 54,
-        "y": 80.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "usine",
-       "x": 53.4,
+       "x": 58.9,
        "y": 81.7,
        "anim": "smoke",
        "delay": 0.3
@@ -8024,14 +7819,14 @@ const GAME = {
       },
       {
        "obj": "char",
-       "x": 50,
+       "x": 55.5,
        "y": 83.8,
        "anim": "appear",
        "delay": 1.2
       },
       {
        "obj": "soldats",
-       "x": 56.3,
+       "x": 67.3,
        "y": 83.8,
        "anim": "appear",
        "delay": 2.1
@@ -8104,11 +7899,7 @@ const GAME = {
          "obj": "avion_chasse",
          "x": 52,
          "y": 78.5,
-         "anim": "move",
-         "to": {
-          "x": 56,
-          "y": 79.1
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -8162,13 +7953,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 46,
-       "y": 49,
-       "anim": "move",
-       "to": {
-        "x": 51,
-        "y": 46.5
-       },
+       "x": 51,
+       "y": 46.5,
+       "anim": "appear",
        "delay": 0.6
       },
       {
@@ -8240,13 +8027,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 48,
-         "y": 47,
-         "anim": "move",
-         "to": {
-          "x": 52,
-          "y": 45
-         }
+         "x": 52,
+         "y": 45,
+         "anim": "appear"
         }
        ]
       },
@@ -8374,28 +8157,6 @@ const GAME = {
        "y": 85.7,
        "anim": "close",
        "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 11,
-       "y": 83,
-       "anim": "appear",
-       "label": "Territoire bloqué",
-       "delay": 1
-      },
-      {
-       "obj": "manifestants",
-       "x": 14.2,
-       "y": 87.6,
-       "anim": "appear",
-       "delay": 1.3
-      },
-      {
-       "obj": "voiture",
-       "x": 7,
-       "y": 88.5,
-       "anim": "appear",
-       "delay": 1.6
       }
      ],
      "choices": [
@@ -8448,12 +8209,8 @@ const GAME = {
          "obj": "voiture_police",
          "x": 10.7,
          "y": 86,
-         "anim": "move",
-         "count": 2,
-         "to": {
-          "x": 12.4,
-          "y": 86.5
-         }
+         "anim": "appear",
+         "count": 2
         },
         {
          "obj": "commissariat",
@@ -8837,11 +8594,7 @@ const GAME = {
        "obj": "voiture_police",
        "x": 64.6,
        "y": 55.4,
-       "anim": "move",
-       "to": {
-        "x": 69,
-        "y": 57
-       },
+       "anim": "appear",
        "delay": 0.7
       },
       {
@@ -9101,7 +8854,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 82.9,
-       "y": 31.8,
+       "y": 28,
        "anim": "appear",
        "delay": 0.6,
        "label": "Démantèlement"
@@ -9270,11 +9023,7 @@ const GAME = {
        "obj": "camion",
        "x": 28,
        "y": 37.6,
-       "anim": "move",
-       "to": {
-        "x": 35,
-        "y": 32
-       },
+       "anim": "appear",
        "count": 2,
        "delay": 0.3
       },
@@ -9362,13 +9111,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture",
-         "x": 33.9,
-         "y": 33.2,
-         "anim": "move",
-         "to": {
-          "x": 29,
-          "y": 34
-         }
+         "x": 29,
+         "y": 34,
+         "anim": "appear"
         },
         {
          "obj": "usine",
@@ -9552,13 +9297,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 25.3,
-       "y": 52.8,
-       "anim": "move",
-       "to": {
-        "x": 21.6,
-        "y": 54.2
-       },
+       "x": 21.6,
+       "y": 54.2,
+       "anim": "appear",
        "delay": 1.2
       },
       {
@@ -9653,11 +9394,7 @@ const GAME = {
          "obj": "bateau_peche",
          "x": 13,
          "y": 55,
-         "anim": "move",
-         "to": {
-          "x": 10.2,
-          "y": 59.2
-         }
+         "anim": "appear"
         },
         {
          "obj": "antenne",
@@ -9719,11 +9456,7 @@ const GAME = {
          "obj": "bateau_peche",
          "x": 13,
          "y": 55,
-         "anim": "move",
-         "to": {
-          "x": 10.2,
-          "y": 59.2
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -9807,14 +9540,10 @@ const GAME = {
       },
       {
        "obj": "bus",
-       "x": 42.8,
-       "y": 40.1,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 46.3,
-        "y": 41.1
-       }
+       "x": 46.3,
+       "y": 41.1,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "eleves",
@@ -10109,13 +9838,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 64.2,
+       "x": 72.2,
        "y": 21.9,
-       "anim": "move",
-       "to": {
-        "x": 72.2,
-        "y": 21.9
-       },
+       "anim": "appear",
        "label": "Acier importé",
        "delay": 0.8
       },
@@ -10220,12 +9945,8 @@ const GAME = {
          "obj": "personnage",
          "x": 73.2,
          "y": 20,
-         "anim": "move",
-         "to": {
-          "x": 78.2,
-          "y": 20
-         },
-         "count": 3
+         "anim": "appear",
+         "count": 2
         }
        ]
       },
@@ -10258,11 +9979,7 @@ const GAME = {
          "obj": "cargo",
          "x": 40,
          "y": 7,
-         "anim": "move",
-         "to": {
-          "x": 32,
-          "y": 7
-         }
+         "anim": "appear"
         },
         {
          "obj": "pieces",
@@ -10343,12 +10060,8 @@ const GAME = {
          "obj": "personnage",
          "x": 73.2,
          "y": 20,
-         "anim": "move",
-         "to": {
-          "x": 78.2,
-          "y": 20
-         },
-         "count": 3
+         "anim": "appear",
+         "count": 2
         }
        ],
        "budget_note": "Aides récupérées (estimation du jeu) : le déficit baisse un peu."
@@ -10439,20 +10152,16 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 63,
-       "y": 42,
-       "anim": "move",
-       "to": {
-        "x": 69,
-        "y": 34
-       },
+       "x": 69,
+       "y": 34,
+       "anim": "appear",
        "label": "Graines du Canada",
        "delay": 0.6
       },
       {
        "obj": "etiquette",
        "x": 69,
-       "y": 36,
+       "y": 34.5,
        "anim": "appear",
        "label": "Rayons vides",
        "delay": 1
@@ -10525,13 +10234,9 @@ const GAME = {
         },
         {
          "obj": "cargo",
-         "x": 6,
-         "y": 55,
-         "anim": "move",
-         "to": {
-          "x": 12,
-          "y": 47
-         }
+         "x": 12,
+         "y": 47,
+         "anim": "appear"
         }
        ]
       },
@@ -10559,7 +10264,7 @@ const GAME = {
         {
          "obj": "etiquette",
          "x": 69,
-         "y": 36,
+         "y": 34.5,
          "anim": "appear",
          "label": "Graines françaises"
         }
@@ -10591,11 +10296,7 @@ const GAME = {
          "obj": "camion",
          "x": 70.9,
          "y": 40.3,
-         "anim": "move",
-         "to": {
-          "x": 65.9,
-          "y": 39.5
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -10656,7 +10357,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 53,
-       "y": 22,
+       "y": 19.5,
        "anim": "appear",
        "label": "900 € ?",
        "delay": 0.8
@@ -10729,7 +10430,7 @@ const GAME = {
         {
          "obj": "etiquette",
          "x": 53,
-         "y": 22,
+         "y": 19.5,
          "anim": "appear",
          "label": "+ modéré"
         }
@@ -10891,13 +10592,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 42.5,
-       "y": 22.8,
-       "anim": "move",
-       "to": {
-        "x": 50.1,
-        "y": 24.5
-       },
+       "x": 50.1,
+       "y": 24.5,
+       "anim": "appear",
        "delay": 1
       },
       {
@@ -11131,13 +10828,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 36,
-         "y": 23,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
+         "x": 41,
+         "y": 20,
+         "anim": "appear"
         },
         {
          "obj": "pieces",
@@ -11222,13 +10915,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 75,
-         "y": 22,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
+         "x": 41,
+         "y": 20,
+         "anim": "appear"
         },
         {
          "obj": "drapeau_ue",
@@ -11255,13 +10944,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 36,
-         "y": 23,
-         "anim": "move",
-         "to": {
-          "x": 41,
-          "y": 20
-         }
+         "x": 41,
+         "y": 20,
+         "anim": "appear"
         },
         {
          "obj": "pieces",
@@ -11334,15 +11019,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
-       "x": 61.8,
+       "obj": "facture",
+       "x": 67.3,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 49.1,
+       "obj": "tour_bureaux",
+       "x": 43.6,
        "y": 51.5,
        "anim": "appear",
        "delay": 1.8
@@ -11833,7 +11518,7 @@ const GAME = {
        "x": 9.8,
        "y": 33.4,
        "anim": "close",
-       "count": 3,
+       "count": 2,
        "delay": 0.8
       },
       {
@@ -11909,14 +11594,10 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 28,
-         "y": 36,
-         "anim": "move",
-         "to": {
-          "x": 8,
-          "y": 28.4
-         },
-         "count": 3
+         "x": 8,
+         "y": 28.4,
+         "anim": "appear",
+         "count": 2
         }
        ]
       },
@@ -11943,13 +11624,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 22.9,
-         "y": 30.5,
-         "anim": "move",
-         "to": {
-          "x": 7.9,
-          "y": 28.5
-         }
+         "x": 7.9,
+         "y": 28.5,
+         "anim": "appear"
         }
        ]
       },
@@ -12108,13 +11785,9 @@ const GAME = {
      "fx": [
       {
        "obj": "avion_chasse",
-       "x": 68,
-       "y": 91,
-       "anim": "move",
-       "to": {
-        "x": 68.4,
-        "y": 77.2
-       }
+       "x": 68.4,
+       "y": 77.2,
+       "anim": "appear"
       },
       {
        "obj": "etiquette",
@@ -12184,11 +11857,7 @@ const GAME = {
          "obj": "avion_chasse",
          "x": 68,
          "y": 78,
-         "anim": "move",
-         "to": {
-          "x": 72,
-          "y": 60
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Moins de déploiements lointains : le déficit baisse un peu."
@@ -12424,21 +12093,6 @@ const GAME = {
        "y": 85.1,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "camion_citerne",
-       "x": 18.2,
-       "y": 85.5,
-       "anim": "appear",
-       "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 20.6,
-       "y": 81.9,
-       "anim": "appear",
-       "label": "Eau coupée à tour de rôle",
-       "delay": 1
       }
      ],
      "choices": [
@@ -12837,18 +12491,14 @@ const GAME = {
        "x": 25.7,
        "y": 47.7,
        "anim": "shake",
-       "count": 4,
+       "count": 2,
        "delay": 0.6
       },
       {
        "obj": "bateau_peche",
-       "x": 12,
-       "y": 47,
-       "anim": "move",
-       "to": {
-        "x": 16,
-        "y": 48
-       },
+       "x": 16,
+       "y": 48,
+       "anim": "appear",
        "label": "Secours",
        "delay": 0.9
       },
@@ -12890,7 +12540,7 @@ const GAME = {
          "x": 25.4,
          "y": 46.8,
          "anim": "fade",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "champ",
@@ -12902,11 +12552,7 @@ const GAME = {
          "obj": "camion",
          "x": 27.1,
          "y": 49.3,
-         "anim": "move",
-         "to": {
-          "x": 29.8,
-          "y": 44
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Rachat des maisons par l'État : le déficit augmente une fois.",
@@ -13021,7 +12667,7 @@ const GAME = {
          "x": 25.8,
          "y": 47.3,
          "anim": "grow",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "chantier_grue",
@@ -13158,14 +12804,10 @@ const GAME = {
       },
       {
        "obj": "pompiers",
-       "x": 73.8,
-       "y": 78.1,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 77.3,
-        "y": 79.1
-       }
+       "x": 77.3,
+       "y": 79.1,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "policiers",
@@ -13176,7 +12818,7 @@ const GAME = {
       },
       {
        "obj": "pompiers",
-       "x": 70.6,
+       "x": 65.1,
        "y": 79.9,
        "anim": "appear",
        "delay": 1.8
@@ -13560,13 +13202,9 @@ const GAME = {
       },
       {
        "obj": "soignants",
-       "x": 42,
-       "y": 44,
-       "anim": "move",
-       "to": {
-        "x": 46,
-        "y": 41
-       },
+       "x": 46,
+       "y": 41,
+       "anim": "appear",
        "delay": 0.7
       },
       {
@@ -13611,13 +13249,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture",
-         "x": 52,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 46,
-          "y": 40
-         }
+         "x": 46,
+         "y": 40,
+         "anim": "appear"
         },
         {
          "obj": "cabinet_medical",
@@ -13797,7 +13431,7 @@ const GAME = {
        "x": 52,
        "y": 24,
        "anim": "close",
-       "count": 3
+       "count": 2
       },
       {
        "obj": "foule",
@@ -13909,7 +13543,7 @@ const GAME = {
          "x": 52,
          "y": 24,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "pieces",
@@ -14139,13 +13773,9 @@ const GAME = {
      "fx": [
       {
        "obj": "bateau_peche",
-       "x": 1,
-       "y": 95,
-       "anim": "move",
-       "to": {
-        "x": 2.4,
-        "y": 94.3
-       }
+       "x": 2.4,
+       "y": 94.3,
+       "anim": "appear"
       },
       {
        "obj": "policiers",
@@ -14153,27 +13783,6 @@ const GAME = {
        "y": 93.8,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "maison",
-       "x": 4.1,
-       "y": 95.4,
-       "anim": "pulse",
-       "delay": 0.6
-      },
-      {
-       "obj": "douane",
-       "x": 6.8,
-       "y": 94.6,
-       "anim": "appear",
-       "delay": 1.2
-      },
-      {
-       "obj": "policiers",
-       "x": 7,
-       "y": 96.3,
-       "anim": "appear",
-       "delay": 1.5
       }
      ],
      "choices": [
@@ -14332,11 +13941,7 @@ const GAME = {
        "obj": "ambulance",
        "x": 41.6,
        "y": 49.3,
-       "anim": "move",
-       "to": {
-        "x": 46.6,
-        "y": 44
-       },
+       "anim": "appear",
        "delay": 0.7
       },
       {
@@ -14569,7 +14174,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 46,
-       "y": 17,
+       "y": 10,
        "anim": "appear",
        "delay": 0.8,
        "label": "6 + 8 réacteurs"
@@ -14739,14 +14344,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "facture",
        "x": 61.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "billets",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
@@ -14887,21 +14492,17 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 68,
-       "y": 57,
+       "y": 53.1,
        "anim": "appear",
        "label": "Vols suspendus",
        "delay": 0.5
       },
       {
        "obj": "drone",
-       "x": 65.7,
-       "y": 54.1,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 62.2,
-        "y": 55.1
-       }
+       "x": 62.2,
+       "y": 55.1,
+       "anim": "appear",
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -15042,15 +14643,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "livret",
        "x": 55.6,
        "y": 46.6,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "pieces",
-       "x": 55.4,
+       "obj": "facture",
+       "x": 66.4,
        "y": 50.1,
        "anim": "appear",
        "delay": 1.8
@@ -15220,12 +14821,8 @@ const GAME = {
        "obj": "voiture_police",
        "x": 52,
        "y": 49.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.5,
-        "y": 50.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "personnage",
@@ -15451,13 +15048,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 50,
-         "y": 10,
-         "anim": "move",
-         "to": {
-          "x": 54.5,
-          "y": 7.8
-         }
+         "x": 54.5,
+         "y": 7.8,
+         "anim": "appear"
         },
         {
          "obj": "ambulance",
@@ -15656,12 +15249,8 @@ const GAME = {
        "obj": "velo",
        "x": 48,
        "y": 28,
-       "anim": "move",
-       "to": {
-        "x": 52,
-        "y": 25
-       },
-       "count": 3,
+       "anim": "appear",
+       "count": 2,
        "delay": 0.6
       },
       {
@@ -15700,11 +15289,7 @@ const GAME = {
          "obj": "tgv",
          "x": 46,
          "y": 36,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 26
-         }
+         "anim": "appear"
         },
         {
          "obj": "manifestants",
@@ -15772,11 +15357,7 @@ const GAME = {
          "obj": "tgv",
          "x": 48.5,
          "y": 30.3,
-         "anim": "move",
-         "to": {
-          "x": 53.5,
-          "y": 20.3
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -15799,11 +15380,7 @@ const GAME = {
          "obj": "bus",
          "x": 46,
          "y": 30,
-         "anim": "move",
-         "to": {
-          "x": 51,
-          "y": 25
-         },
+         "anim": "appear",
          "count": 2
         },
         {
@@ -15896,11 +15473,7 @@ const GAME = {
        "obj": "tracteur",
        "x": 13.8,
        "y": 26.4,
-       "anim": "move",
-       "to": {
-        "x": 9,
-        "y": 26.4
-       },
+       "anim": "appear",
        "delay": 0.6
       },
       {
@@ -15946,22 +15519,14 @@ const GAME = {
          "obj": "tracteur",
          "x": 14.6,
          "y": 27.7,
-         "anim": "move",
-         "to": {
-          "x": 9.8,
-          "y": 26.4
-         },
+         "anim": "appear",
          "count": 2
         },
         {
          "obj": "camion",
          "x": 17.1,
          "y": 28.7,
-         "anim": "move",
-         "to": {
-          "x": 19.9,
-          "y": 32.8
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -16163,33 +15728,6 @@ const GAME = {
        "y": 95.1,
        "anim": "appear",
        "delay": 0.4
-      },
-      {
-       "obj": "avion",
-       "x": 19,
-       "y": 97.5,
-       "anim": "move",
-       "to": {
-        "x": 11,
-        "y": 94.3
-       },
-       "label": "Renforts",
-       "delay": 0.8
-      },
-      {
-       "obj": "etiquette",
-       "x": 11,
-       "y": 92.2,
-       "anim": "appear",
-       "label": "État d'urgence",
-       "delay": 1.2
-      },
-      {
-       "obj": "personnage",
-       "x": 14.6,
-       "y": 95.1,
-       "anim": "appear",
-       "delay": 2.1
       }
      ],
      "choices": [
@@ -16215,7 +15753,7 @@ const GAME = {
          "x": 11,
          "y": 94.3,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "barrage_agricole",
@@ -16225,13 +15763,9 @@ const GAME = {
         },
         {
          "obj": "voiture_police",
-         "x": 9.5,
-         "y": 95.8,
-         "anim": "move",
-         "to": {
-          "x": 11.4,
-          "y": 94
-         }
+         "x": 11.4,
+         "y": 94,
+         "anim": "appear"
         }
        ],
        "budget_note": "Envoi et séjour des renforts : le déficit augmente une fois.",
@@ -16259,7 +15793,7 @@ const GAME = {
          "x": 11,
          "y": 94.3,
          "anim": "appear",
-         "count": 3,
+         "count": 2,
          "label": "Dialogue"
         },
         {
@@ -16383,7 +15917,7 @@ const GAME = {
          "x": 11,
          "y": 94.3,
          "anim": "appear",
-         "count": 3,
+         "count": 2,
          "label": "Nouveau statut"
         },
         {
@@ -16498,13 +16032,9 @@ const GAME = {
       },
       {
        "obj": "train",
-       "x": 83,
-       "y": 22.4,
-       "anim": "move",
-       "to": {
-        "x": 78.6,
-        "y": 24.6
-       },
+       "x": 78.6,
+       "y": 24.6,
+       "anim": "appear",
        "delay": 0.4
       },
       {
@@ -16595,13 +16125,9 @@ const GAME = {
         },
         {
          "obj": "personnage",
-         "x": 78,
-         "y": 27.2,
-         "anim": "move",
-         "to": {
-          "x": 75.1,
-          "y": 28.4
-         }
+         "x": 75.1,
+         "y": 28.4,
+         "anim": "appear"
         }
        ]
       },
@@ -16665,13 +16191,9 @@ const GAME = {
         },
         {
          "obj": "personnage",
-         "x": 78,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 74.5,
-          "y": 27.5
-         }
+         "x": 74.5,
+         "y": 27.5,
+         "anim": "appear"
         }
        ]
       },
@@ -16773,18 +16295,19 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "foule",
-       "x": 59,
+       "obj": "urne",
+       "x": 64.5,
        "y": 27.3,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "bulle",
        "x": 48.8,
        "y": 29.6,
        "anim": "appear",
-       "delay": 1.8
+       "delay": 1.8,
+       "label": "Nos pistes"
       }
      ],
      "choices": [
@@ -16931,7 +16454,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 52,
-       "y": 26,
+       "y": 24.3,
        "anim": "appear",
        "label": "Dossiers en attente",
        "delay": 1
@@ -17169,11 +16692,7 @@ const GAME = {
        "obj": "voiture",
        "x": 52,
        "y": 45,
-       "anim": "move",
-       "to": {
-        "x": 56,
-        "y": 45.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "usine",
@@ -17194,12 +16713,8 @@ const GAME = {
        "obj": "file_attente",
        "x": 52,
        "y": 49.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.5,
-        "y": 50.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "voiture",
@@ -17227,13 +16742,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture",
-         "x": 50,
-         "y": 43.5,
-         "anim": "move",
-         "to": {
-          "x": 54,
-          "y": 44.1
-         }
+         "x": 54,
+         "y": 44.1,
+         "anim": "appear"
         }
        ]
       },
@@ -17632,32 +17143,6 @@ const GAME = {
        "y": 94.2,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "camion_citerne",
-       "x": 1.1,
-       "y": 95,
-       "anim": "move",
-       "to": {
-        "x": 2.4,
-        "y": 94.3
-       },
-       "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 2.4,
-       "y": 91.1,
-       "anim": "appear",
-       "label": "Eau un jour sur trois",
-       "delay": 1
-      },
-      {
-       "obj": "foule",
-       "x": 6.6,
-       "y": 95.6,
-       "anim": "appear",
-       "delay": 1.3
       }
      ],
      "multi": {
@@ -17741,13 +17226,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 1.4,
-         "y": 95,
-         "anim": "move",
-         "to": {
-          "x": 2.8,
-          "y": 94
-         }
+         "x": 2.8,
+         "y": 94,
+         "anim": "appear"
         },
         {
          "obj": "foule",
@@ -17932,11 +17413,7 @@ const GAME = {
        "obj": "cargo",
        "x": 38,
        "y": 7,
-       "anim": "move",
-       "to": {
-        "x": 34,
-        "y": 6
-       },
+       "anim": "appear",
        "delay": 0.7
       },
       {
@@ -17947,7 +17424,7 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "manifestants",
+       "obj": "camion",
        "x": 60,
        "y": 11.3,
        "anim": "appear",
@@ -18177,11 +17654,7 @@ const GAME = {
        "obj": "avion",
        "x": 70.9,
        "y": 61.8,
-       "anim": "move",
-       "to": {
-        "x": 74.7,
-        "y": 62.1
-       },
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -18256,11 +17729,7 @@ const GAME = {
          "obj": "avion",
          "x": 67,
          "y": 58,
-         "anim": "move",
-         "to": {
-          "x": 71,
-          "y": 59.1
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Coût d'environ 0.3 Md€ par an : le déficit augmente."
@@ -18537,11 +18006,7 @@ const GAME = {
        "obj": "camion",
        "x": 42.9,
        "y": 33.7,
-       "anim": "move",
-       "to": {
-        "x": 38.7,
-        "y": 32.1
-       },
+       "anim": "appear",
        "delay": 0.6
       },
       {
@@ -18794,14 +18259,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "manifestants",
+       "obj": "hopital",
        "x": 55.3,
        "y": 46.5,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "foule",
+       "obj": "soignants",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
@@ -19088,11 +18553,7 @@ const GAME = {
        "obj": "avion",
        "x": 40,
        "y": 45,
-       "anim": "move",
-       "to": {
-        "x": 30,
-        "y": 35
-       }
+       "anim": "appear"
       },
       {
        "obj": "bulle",
@@ -19205,13 +18666,9 @@ const GAME = {
        "fx": [
         {
          "obj": "avion",
-         "x": 25,
-         "y": 45,
-         "anim": "move",
-         "to": {
-          "x": 45,
-          "y": 40
-         }
+         "x": 45,
+         "y": 40,
+         "anim": "appear"
         }
        ],
        "budget_note": "Évacuation et aide : le déficit augmente un peu."
@@ -19473,14 +18930,10 @@ const GAME = {
       },
       {
        "obj": "tracteur",
-       "x": 55.8,
-       "y": 77.3,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 52.2,
-        "y": 78.7
-       }
+       "x": 52.2,
+       "y": 78.7,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "tracteur",
@@ -19636,13 +19089,9 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 26.6,
-       "y": 30,
-       "anim": "move",
-       "to": {
-        "x": 22,
-        "y": 31
-       },
+       "x": 22,
+       "y": 31,
+       "anim": "appear",
        "delay": 0.8
       },
       {
@@ -19887,18 +19336,14 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 66.4,
-       "y": 77.6,
-       "anim": "move",
-       "to": {
-        "x": 67.4,
-        "y": 78.4
-       },
+       "x": 67.4,
+       "y": 78.4,
+       "anim": "appear",
        "delay": 0.9
       },
       {
        "obj": "foule",
-       "x": 73.8,
+       "x": 84.8,
        "y": 76.2,
        "anim": "appear",
        "delay": 1.3
@@ -20020,11 +19465,7 @@ const GAME = {
          "obj": "bus",
          "x": 72.2,
          "y": 80.9,
-         "anim": "move",
-         "to": {
-          "x": 65.8,
-          "y": 79.6
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -20093,13 +19534,9 @@ const GAME = {
      "fx": [
       {
        "obj": "avion",
-       "x": 55,
-       "y": 50,
-       "anim": "move",
-       "to": {
-        "x": 68,
-        "y": 66
-       }
+       "x": 68,
+       "y": 66,
+       "anim": "appear"
       },
       {
        "obj": "colis",
@@ -20152,11 +19589,7 @@ const GAME = {
          "obj": "char",
          "x": 64,
          "y": 64,
-         "anim": "move",
-         "to": {
-          "x": 68,
-          "y": 64.6
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Opération militaire : le déficit augmente un peu."
@@ -20297,15 +19730,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
-       "x": 61.8,
+       "obj": "facture",
+       "x": 72.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 49.1,
+       "obj": "billets",
+       "x": 43.6,
        "y": 51.5,
        "anim": "appear",
        "delay": 1.8
@@ -20447,11 +19880,7 @@ const GAME = {
        "obj": "avion_chasse",
        "x": 60,
        "y": 25,
-       "anim": "move",
-       "to": {
-        "x": 95,
-        "y": 10
-       }
+       "anim": "appear"
       },
       {
        "obj": "bulle",
@@ -20518,11 +19947,7 @@ const GAME = {
          "obj": "camion",
          "x": 70,
          "y": 18,
-         "anim": "move",
-         "to": {
-          "x": 95,
-          "y": 8
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Matériel et formation : le déficit augmente."
@@ -20798,11 +20223,7 @@ const GAME = {
        "obj": "voiture",
        "x": 56,
        "y": 9,
-       "anim": "move",
-       "to": {
-        "x": 60,
-        "y": 9.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "ambulance",
@@ -20828,7 +20249,7 @@ const GAME = {
       },
       {
        "obj": "voiture",
-       "x": 62.3,
+       "x": 67.8,
        "y": 8.6,
        "anim": "appear",
        "delay": 1.5
@@ -20858,13 +20279,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture_police",
-         "x": 54,
-         "y": 7.5,
-         "anim": "move",
-         "to": {
-          "x": 58,
-          "y": 8.1
-         }
+         "x": 58,
+         "y": 8.1,
+         "anim": "appear"
         }
        ],
        "budget_note": "Recette ou économie d'environ 0.01 Md€ par an : le déficit baisse."
@@ -21188,11 +20605,7 @@ const GAME = {
          "obj": "camion",
          "x": 64,
          "y": 50,
-         "anim": "move",
-         "to": {
-          "x": 70,
-          "y": 54
-         }
+         "anim": "appear"
         },
         {
          "obj": "centrale_nucleaire",
@@ -21267,7 +20680,7 @@ const GAME = {
          "x": 30,
          "y": 40,
          "anim": "grow",
-         "count": 4,
+         "count": 2,
          "stay": true
         },
         {
@@ -21459,18 +20872,14 @@ const GAME = {
        "x": 47.2,
        "y": 32.2,
        "anim": "appear",
-       "count": 4,
+       "count": 2,
        "delay": 0.4
       },
       {
        "obj": "personnage",
        "x": 52,
        "y": 33,
-       "anim": "move",
-       "to": {
-        "x": 49.8,
-        "y": 28.5
-       },
+       "anim": "appear",
        "delay": 0.8
       },
       {
@@ -21482,7 +20891,7 @@ const GAME = {
        "delay": 1.1
       },
       {
-       "obj": "personnage",
+       "obj": "caddie",
        "x": 55.6,
        "y": 34.6,
        "anim": "appear",
@@ -21561,11 +20970,7 @@ const GAME = {
          "obj": "personnage",
          "x": 52,
          "y": 33,
-         "anim": "move",
-         "to": {
-          "x": 49.8,
-          "y": 28.5
-         },
+         "anim": "appear",
          "count": 2
         },
         {
@@ -21633,13 +21038,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 45.5,
-         "y": 33.4,
-         "anim": "move",
-         "to": {
-          "x": 55,
-          "y": 30
-         },
+         "x": 55,
+         "y": 30,
+         "anim": "appear",
          "label": "Pain"
         },
         {
@@ -21647,7 +21048,7 @@ const GAME = {
          "x": 54,
          "y": 30.4,
          "anim": "pulse",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "personnage",
@@ -21744,7 +21145,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 45,
-       "y": 17,
+       "y": 10,
        "anim": "appear",
        "delay": 0.6,
        "label": "Livret A"
@@ -21893,38 +21294,6 @@ const GAME = {
        "y": 87.1,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "ambulance",
-       "x": 17.1,
-       "y": 85.9,
-       "anim": "move",
-       "to": {
-        "x": 19.8,
-        "y": 86.4
-       },
-       "delay": 0.6
-      },
-      {
-       "obj": "soignants",
-       "x": 14.4,
-       "y": 86.3,
-       "anim": "appear",
-       "delay": 1.2
-      },
-      {
-       "obj": "foule",
-       "x": 22.5,
-       "y": 88.3,
-       "anim": "appear",
-       "delay": 1.5
-      },
-      {
-       "obj": "ambulance",
-       "x": 16.2,
-       "y": 87.8,
-       "anim": "appear",
-       "delay": 1.8
       }
      ],
      "choices": [
@@ -21947,13 +21316,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 18.9,
-         "y": 87.2,
-         "anim": "move",
-         "to": {
-          "x": 20.1,
-          "y": 86
-         }
+         "x": 20.1,
+         "y": 86,
+         "anim": "appear"
         },
         {
          "obj": "foule",
@@ -22151,15 +21516,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
-       "x": 61.8,
+       "obj": "tour_bureaux",
+       "x": 72.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "foule",
-       "x": 49.1,
+       "obj": "billets",
+       "x": 43.6,
        "y": 51.5,
        "anim": "appear",
        "delay": 1.8
@@ -22290,11 +21655,7 @@ const GAME = {
        "obj": "char",
        "x": 71.8,
        "y": 22.9,
-       "anim": "move",
-       "to": {
-        "x": 77,
-        "y": 22
-       }
+       "anim": "appear"
       },
       {
        "obj": "usine",
@@ -22834,13 +22195,9 @@ const GAME = {
       },
       {
        "obj": "manifestants",
-       "x": 29.4,
-       "y": 49.9,
-       "anim": "move",
-       "to": {
-        "x": 34,
-        "y": 51.4
-       },
+       "x": 34,
+       "y": 51.4,
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -22853,7 +22210,7 @@ const GAME = {
       },
       {
        "obj": "champ",
-       "x": 36,
+       "x": 41.5,
        "y": 53,
        "anim": "appear",
        "delay": 0.8
@@ -22961,7 +22318,7 @@ const GAME = {
        "fx": [
         {
          "obj": "champ",
-         "x": 36,
+         "x": 41.5,
          "y": 53,
          "anim": "grow"
         },
@@ -23023,12 +22380,8 @@ const GAME = {
          "obj": "voiture_police",
          "x": 36.1,
          "y": 51,
-         "anim": "move",
-         "count": 2,
-         "to": {
-          "x": 41,
-          "y": 51.8
-         }
+         "anim": "appear",
+         "count": 2
         },
         {
          "obj": "barrage",
@@ -23117,13 +22470,9 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 78.2,
-       "y": 24.4,
-       "anim": "move",
-       "to": {
-        "x": 83,
-        "y": 23
-       },
+       "x": 83,
+       "y": 23,
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -23175,13 +22524,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture_police",
-         "x": 77.8,
-         "y": 25.4,
-         "anim": "move",
-         "to": {
-          "x": 81.8,
-          "y": 26
-         }
+         "x": 81.8,
+         "y": 26,
+         "anim": "appear"
         },
         {
          "obj": "commissariat",
@@ -23210,11 +22555,7 @@ const GAME = {
          "obj": "voiture_police",
          "x": 82.2,
          "y": 22.9,
-         "anim": "move",
-         "to": {
-          "x": 77.2,
-          "y": 23.1
-         }
+         "anim": "appear"
         },
         {
          "obj": "voiture_police",
@@ -23265,11 +22606,7 @@ const GAME = {
          "obj": "bus",
          "x": 80.7,
          "y": 23.8,
-         "anim": "move",
-         "to": {
-          "x": 85.1,
-          "y": 21.4
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -23293,11 +22630,7 @@ const GAME = {
          "obj": "camion",
          "x": 80,
          "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 84,
-          "y": 24.6
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -23360,7 +22693,7 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "tour_bureaux",
        "x": 73.1,
        "y": 61.2,
        "anim": "appear",
@@ -24021,33 +23354,25 @@ const GAME = {
       },
       {
        "obj": "voiture",
-       "x": 46.8,
-       "y": 25.9,
-       "anim": "move",
-       "to": {
-        "x": 50.4,
-        "y": 22.1
-       },
+       "x": 50.4,
+       "y": 22.1,
+       "anim": "appear",
        "delay": 0.2
       },
       {
        "obj": "etiquette",
        "x": 51,
-       "y": 23,
+       "y": 19.5,
        "anim": "appear",
        "label": "Tunnel fermé",
        "delay": 0.5
       },
       {
        "obj": "camion",
-       "x": 46.3,
-       "y": 22,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 49.8,
-        "y": 23
-       }
+       "x": 49.8,
+       "y": 23,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "voiture",
@@ -24098,13 +23423,9 @@ const GAME = {
        "fx": [
         {
          "obj": "train",
-         "x": 45.6,
-         "y": 23.6,
-         "anim": "move",
-         "to": {
-          "x": 52,
-          "y": 24
-         }
+         "x": 52,
+         "y": 24,
+         "anim": "appear"
         }
        ],
        "budget_note": "Trains et bus en plus : faible coût, le déficit augmente très peu."
@@ -24440,7 +23761,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 52,
-       "y": 77,
+       "y": 75.4,
        "anim": "appear",
        "label": "Carte dès 5 €",
        "delay": 0.3
@@ -24508,7 +23829,7 @@ const GAME = {
         {
          "obj": "etiquette",
          "x": 52,
-         "y": 77,
+         "y": 75.4,
          "anim": "appear",
          "label": "Carte dès 5 €"
         }
@@ -24581,11 +23902,7 @@ const GAME = {
        "obj": "camion",
        "x": 70.4,
        "y": 61.7,
-       "anim": "move",
-       "to": {
-        "x": 74.6,
-        "y": 62.1
-       },
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -24679,11 +23996,7 @@ const GAME = {
          "obj": "camion",
          "x": 69,
          "y": 58.5,
-         "anim": "move",
-         "to": {
-          "x": 73,
-          "y": 59.1
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -24729,13 +24042,9 @@ const GAME = {
       },
       {
        "obj": "camion_citerne",
-       "x": 66.5,
-       "y": 42,
-       "anim": "move",
-       "to": {
-        "x": 78,
-        "y": 45
-       },
+       "x": 78,
+       "y": 45,
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -24749,14 +24058,14 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 78,
-       "y": 40,
+       "y": 39,
        "anim": "appear",
        "label": "Arrosage interdit",
        "delay": 1
       },
       {
        "obj": "camion_citerne",
-       "x": 75.6,
+       "x": 81.1,
        "y": 43.6,
        "anim": "appear",
        "delay": 1.3
@@ -24823,13 +24132,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 72,
-         "y": 42,
-         "anim": "move",
-         "to": {
-          "x": 78,
-          "y": 45
-         }
+         "x": 78,
+         "y": 45,
+         "anim": "appear"
         }
        ]
       },
@@ -24887,13 +24192,9 @@ const GAME = {
         },
         {
          "obj": "camion",
-         "x": 72,
-         "y": 42,
-         "anim": "move",
-         "to": {
-          "x": 78,
-          "y": 45
-         }
+         "x": 78,
+         "y": 45,
+         "anim": "appear"
         }
        ]
       },
@@ -25017,7 +24318,7 @@ const GAME = {
       },
       {
        "obj": "pompiers",
-       "x": 44,
+       "x": 55,
        "y": 21.1,
        "anim": "appear",
        "delay": 1.4
@@ -25080,13 +24381,9 @@ const GAME = {
         },
         {
          "obj": "voiture",
-         "x": 47.1,
-         "y": 20,
-         "anim": "move",
-         "to": {
-          "x": 43,
-          "y": 19
-         }
+         "x": 43,
+         "y": 19,
+         "anim": "appear"
         }
        ]
       },
@@ -25207,11 +24504,7 @@ const GAME = {
          "obj": "camion",
          "x": 42.5,
          "y": 20.1,
-         "anim": "move",
-         "to": {
-          "x": 47,
-          "y": 21
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -25482,26 +24775,18 @@ const GAME = {
        "obj": "voiture",
        "x": 79,
        "y": 77,
-       "anim": "move",
-       "to": {
-        "x": 83,
-        "y": 77.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "voiture_police",
        "x": 83.6,
        "y": 80.4,
-       "anim": "move",
-       "to": {
-        "x": 86.6,
-        "y": 79.1
-       },
+       "anim": "appear",
        "delay": 0.3
       },
       {
        "obj": "antenne",
-       "x": 75.1,
+       "x": 69.6,
        "y": 78.3,
        "anim": "pulse",
        "delay": 0.6
@@ -25545,13 +24830,9 @@ const GAME = {
        "fx": [
         {
          "obj": "voiture_police",
-         "x": 77,
-         "y": 75.5,
-         "anim": "move",
-         "to": {
-          "x": 81,
-          "y": 76.1
-         }
+         "x": 81,
+         "y": 76.1,
+         "anim": "appear"
         }
        ],
        "budget_note": "Recette ou économie d'environ 0.02 Md€ par an : le déficit baisse."
@@ -25674,14 +24955,10 @@ const GAME = {
       },
       {
        "obj": "bus",
-       "x": 48.8,
-       "y": 42.1,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 52.3,
-        "y": 43.1
-       }
+       "x": 52.3,
+       "y": 43.1,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "eleves",
@@ -25827,12 +25104,8 @@ const GAME = {
        "obj": "ambulance",
        "x": 52.3,
        "y": 49.7,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.8,
-        "y": 50.7
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "pieces",
@@ -26009,12 +25282,8 @@ const GAME = {
        "obj": "bus",
        "x": 52.3,
        "y": 49.7,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.8,
-        "y": 50.7
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "eleves",
@@ -26158,11 +25427,7 @@ const GAME = {
        "obj": "bateau_peche",
        "x": 36,
        "y": 7,
-       "anim": "move",
-       "to": {
-        "x": 30,
-        "y": 5
-       }
+       "anim": "appear"
       },
       {
        "obj": "policiers",
@@ -26612,14 +25877,10 @@ const GAME = {
       },
       {
        "obj": "tracteur",
-       "x": 19.9,
-       "y": 31.3,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 16.4,
-        "y": 32.1
-       }
+       "x": 16.4,
+       "y": 32.1,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "tracteur",
@@ -26679,13 +25940,9 @@ const GAME = {
        "fx": [
         {
          "obj": "camion",
-         "x": 20,
-         "y": 32,
-         "anim": "move",
-         "to": {
-          "x": 16,
-          "y": 30
-         }
+         "x": 16,
+         "y": 30,
+         "anim": "appear"
         }
        ]
       },
@@ -27036,13 +26293,9 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 49.2,
-       "y": 34.1,
-       "anim": "move",
-       "to": {
-        "x": 48.2,
-        "y": 31.9
-       },
+       "x": 48.2,
+       "y": 31.9,
+       "anim": "appear",
        "delay": 0.9
       },
       {
@@ -27117,11 +26370,7 @@ const GAME = {
          "obj": "tgv",
          "x": 48,
          "y": 30,
-         "anim": "move",
-         "to": {
-          "x": 44,
-          "y": 36
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -27241,26 +26490,8 @@ const GAME = {
        "obj": "ambulance",
        "x": 50,
        "y": 84,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 46.5,
-        "y": 85
-       }
-      },
-      {
-       "obj": "file_attente",
-       "x": 54.7,
-       "y": 84.5,
        "anim": "appear",
-       "delay": 1.5
-      },
-      {
-       "obj": "ambulance",
-       "x": 46.8,
-       "y": 85.8,
-       "anim": "appear",
-       "delay": 1.8
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -27400,19 +26631,15 @@ const GAME = {
       },
       {
        "obj": "avion",
-       "x": 64.9,
-       "y": 8.7,
-       "anim": "move",
-       "to": {
-        "x": 51.9,
-        "y": 10.7
-       },
+       "x": 51.9,
+       "y": 10.7,
+       "anim": "appear",
        "delay": 0.5
       },
       {
        "obj": "etiquette",
        "x": 55,
-       "y": 9,
+       "y": 7,
        "anim": "appear",
        "label": "Malus",
        "delay": 0.7
@@ -27445,7 +26672,7 @@ const GAME = {
         {
          "obj": "etiquette",
          "x": 55,
-         "y": 9,
+         "y": 7,
          "anim": "grow",
          "label": "Malus"
         }
@@ -27608,8 +26835,8 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
-       "x": 23.3,
+       "obj": "caddie",
+       "x": 28.8,
        "y": 33.1,
        "anim": "appear",
        "delay": 1.5
@@ -27915,14 +27142,10 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 57,
-       "y": 23,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 53.5,
-        "y": 24.3
-       }
+       "x": 53.5,
+       "y": 24.3,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "foule",
@@ -28086,12 +27309,8 @@ const GAME = {
        "obj": "voiture_police",
        "x": 52,
        "y": 27.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.5,
-        "y": 28.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "policiers",
@@ -28151,11 +27370,7 @@ const GAME = {
          "obj": "voiture_police",
          "x": 52,
          "y": 22.5,
-         "anim": "move",
-         "to": {
-          "x": 56,
-          "y": 23.1
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Coût d'environ 0.2 Md€ par an : le déficit augmente."
@@ -28305,14 +27520,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "loupe",
        "x": 55.2,
        "y": 46.4,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "billets",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
@@ -28568,7 +27783,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 52,
-       "y": 38,
+       "y": 37,
        "anim": "appear",
        "delay": 0.5,
        "label": "Centre de retour"
@@ -29054,14 +28269,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "personnage",
+       "obj": "livret",
        "x": 55.6,
        "y": 46.6,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "pieces",
+       "obj": "facture",
        "x": 55.4,
        "y": 50.1,
        "anim": "appear",
@@ -29225,15 +28440,11 @@ const GAME = {
        "obj": "avion_chasse",
        "x": 35,
        "y": 62,
-       "anim": "move",
-       "to": {
-        "x": 39,
-        "y": 62.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "usine",
-       "x": 38.4,
+       "x": 43.9,
        "y": 63.7,
        "anim": "smoke",
        "delay": 0.3
@@ -29254,7 +28465,7 @@ const GAME = {
       },
       {
        "obj": "pieces",
-       "x": 35.2,
+       "x": 40.7,
        "y": 64.4,
        "anim": "appear",
        "delay": 1.5
@@ -29285,13 +28496,9 @@ const GAME = {
        "fx": [
         {
          "obj": "avion_chasse",
-         "x": 33,
-         "y": 60.5,
-         "anim": "move",
-         "to": {
-          "x": 37,
-          "y": 61.1
-         }
+         "x": 37,
+         "y": 61.1,
+         "anim": "appear"
         }
        ],
        "budget_note": "Coût d'environ 0.8 Md€ par an : le déficit augmente."
@@ -29411,25 +28618,21 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 48.5,
-       "y": 25.7,
-       "anim": "move",
-       "to": {
-        "x": 53.4,
-        "y": 24
-       },
+       "x": 53.4,
+       "y": 24,
+       "anim": "appear",
        "delay": 0.3
       },
       {
        "obj": "etiquette",
        "x": 53,
-       "y": 22,
+       "y": 21,
        "anim": "appear",
        "label": "+2 €",
        "delay": 0.5
       },
       {
-       "obj": "foule",
+       "obj": "douane",
        "x": 48.4,
        "y": 21.6,
        "anim": "appear",
@@ -29469,7 +28672,7 @@ const GAME = {
         {
          "obj": "etiquette",
          "x": 53,
-         "y": 22,
+         "y": 21,
          "anim": "grow",
          "label": "+2 €"
         }
@@ -29572,21 +28775,17 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 44,
-       "y": 37,
+       "y": 34.4,
        "anim": "appear",
        "label": "Rupture",
        "delay": 0.5
       },
       {
        "obj": "ambulance",
-       "x": 49.5,
-       "y": 35.6,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 46.3,
-        "y": 36.7
-       }
+       "x": 46.3,
+       "y": 36.7,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "file_attente",
@@ -29810,11 +29009,7 @@ const GAME = {
          "obj": "avion",
          "x": 52,
          "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 63,
-          "y": 6
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Mission militaire : le déficit augmente un peu."
@@ -29931,7 +29126,7 @@ const GAME = {
        "x": 52,
        "y": 45,
        "anim": "appear",
-       "count": 4,
+       "count": 2,
        "delay": 1
       },
       {
@@ -29996,7 +29191,7 @@ const GAME = {
          "x": 52,
          "y": 45,
          "anim": "pulse",
-         "count": 4
+         "count": 2
         }
        ],
        "budget_note": "L'État paie la hausse à la place de tous : le déficit augmente très fortement.",
@@ -30277,14 +29472,10 @@ const GAME = {
       },
       {
        "obj": "tram",
-       "x": 82.4,
-       "y": 26.3,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 78.9,
-        "y": 27.3
-       }
+       "x": 78.9,
+       "y": 27.3,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "voiture",
@@ -30352,11 +29543,7 @@ const GAME = {
          "obj": "voiture",
          "x": 79,
          "y": 28,
-         "anim": "move",
-         "to": {
-          "x": 83.5,
-          "y": 25.8
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -30379,11 +29566,7 @@ const GAME = {
          "obj": "bus",
          "x": 81,
          "y": 29,
-         "anim": "move",
-         "to": {
-          "x": 76.8,
-          "y": 26.2
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -30482,31 +29665,27 @@ const GAME = {
        "obj": "cargo",
        "x": 14,
        "y": 58,
-       "anim": "move",
-       "to": {
-        "x": 5,
-        "y": 55
-       },
+       "anim": "appear",
        "delay": 0.5
       },
       {
        "obj": "etiquette",
        "x": 34,
-       "y": 58,
+       "y": 55.5,
        "anim": "appear",
        "label": "+15 %",
        "delay": 0.7
       },
       {
        "obj": "conteneurs",
-       "x": 32.9,
+       "x": 27.4,
        "y": 57.3,
        "anim": "appear",
        "delay": 1
       },
       {
        "obj": "personnage",
-       "x": 36,
+       "x": 41.5,
        "y": 62,
        "anim": "appear",
        "delay": 1.6
@@ -30584,11 +29763,7 @@ const GAME = {
          "obj": "cargo",
          "x": 12,
          "y": 60,
-         "anim": "move",
-         "to": {
-          "x": 2,
-          "y": 70
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Promotion à l'export : faible coût, le déficit augmente très peu."
@@ -30705,11 +29880,7 @@ const GAME = {
        "obj": "ambulance",
        "x": 51,
        "y": 28.4,
-       "anim": "move",
-       "to": {
-        "x": 48,
-        "y": 25
-       },
+       "anim": "appear",
        "delay": 0.6
       },
       {
@@ -30791,11 +29962,7 @@ const GAME = {
          "obj": "ambulance",
          "x": 51.1,
          "y": 27.9,
-         "anim": "move",
-         "to": {
-          "x": 48,
-          "y": 25
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -30922,13 +30089,9 @@ const GAME = {
      "fx": [
       {
        "obj": "voiture",
-       "x": 53.2,
-       "y": 9.2,
-       "anim": "move",
-       "to": {
-        "x": 59,
-        "y": 10
-       }
+       "x": 59,
+       "y": 10,
+       "anim": "appear"
       },
       {
        "obj": "file_attente",
@@ -30940,21 +30103,17 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 56.8,
-       "y": 12.8,
+       "y": 7.1,
        "anim": "appear",
        "label": "Attente : 8 mois",
        "delay": 0.6
       },
       {
        "obj": "personnage",
-       "x": 60.8,
-       "y": 10.1,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 57.6,
-        "y": 11
-       }
+       "x": 57.6,
+       "y": 11,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "voiture",
@@ -31451,14 +30610,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "cadenas",
        "x": 48.6,
        "y": 48.6,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "facture",
        "x": 48.8,
        "y": 51.6,
        "anim": "appear",
@@ -31578,12 +30737,12 @@ const GAME = {
        "x": 34,
        "y": 95,
        "anim": "close",
-       "count": 3,
+       "count": 2,
        "delay": 0.4
       },
       {
        "obj": "train",
-       "x": 42,
+       "x": 53,
        "y": 95,
        "anim": "shake",
        "delay": 0.7
@@ -31598,7 +30757,7 @@ const GAME = {
       },
       {
        "obj": "personnage",
-       "x": 37,
+       "x": 20.5,
        "y": 97,
        "anim": "appear",
        "delay": 1.9
@@ -31625,7 +30784,7 @@ const GAME = {
          "x": 52,
          "y": 50,
          "anim": "appear",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "maison",
@@ -31836,12 +30995,8 @@ const GAME = {
        "obj": "voiture_police",
        "x": 52,
        "y": 27.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.5,
-        "y": 28.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "file_attente",
@@ -31996,14 +31151,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "manifestants",
+       "obj": "parlement",
        "x": 55.3,
        "y": 46.5,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "livret",
        "x": 56.3,
        "y": 50.6,
        "anim": "appear",
@@ -32175,12 +31330,8 @@ const GAME = {
        "obj": "ambulance",
        "x": 52.3,
        "y": 49.7,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.8,
-        "y": 50.7
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "pieces",
@@ -32364,28 +31515,6 @@ const GAME = {
        "y": 87.8,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "manifestants",
-       "x": 2.8,
-       "y": 84.8,
-       "anim": "appear",
-       "delay": 0.6
-      },
-      {
-       "obj": "etiquette",
-       "x": 2.4,
-       "y": 83.3,
-       "anim": "appear",
-       "label": "Sols pollués",
-       "delay": 1
-      },
-      {
-       "obj": "manifestants",
-       "x": 6.3,
-       "y": 86.9,
-       "anim": "appear",
-       "delay": 1.3
       }
      ],
      "choices": [
@@ -32437,11 +31566,7 @@ const GAME = {
          "obj": "tracteur",
          "x": 2,
          "y": 86.5,
-         "anim": "move",
-         "to": {
-          "x": 3.5,
-          "y": 86.7
-         }
+         "anim": "appear"
         },
         {
          "obj": "cabinet_medical",
@@ -32601,27 +31726,6 @@ const GAME = {
        "y": 87.6,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "pieces",
-       "x": 2.8,
-       "y": 85.8,
-       "anim": "rise",
-       "delay": 0.6
-      },
-      {
-       "obj": "foule",
-       "x": 7,
-       "y": 86.4,
-       "anim": "appear",
-       "delay": 1.2
-      },
-      {
-       "obj": "manifestants",
-       "x": 5.1,
-       "y": 89,
-       "anim": "appear",
-       "delay": 1.5
       }
      ],
      "recall": [
@@ -32729,13 +31833,9 @@ const GAME = {
        "fx": [
         {
          "obj": "cargo",
-         "x": 0.9,
-         "y": 87.6,
-         "anim": "move",
-         "to": {
-          "x": 2.2,
-          "y": 86.3
-         }
+         "x": 2.2,
+         "y": 86.3,
+         "anim": "appear"
         },
         {
          "obj": "commerce",
@@ -33092,7 +32192,7 @@ const GAME = {
        "x": 48,
        "y": 38,
        "anim": "appear",
-       "count": 3
+       "count": 2
       },
       {
        "obj": "pylone",
@@ -33581,14 +32681,10 @@ const GAME = {
       },
       {
        "obj": "bus",
-       "x": 36.1,
-       "y": 38.5,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 32.5,
-        "y": 40
-       }
+       "x": 32.5,
+       "y": 40,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "eleves",
@@ -33822,11 +32918,7 @@ const GAME = {
          "obj": "voiture",
          "x": 53.4,
          "y": 76.8,
-         "anim": "move",
-         "to": {
-          "x": 57,
-          "y": 75
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -33879,11 +32971,7 @@ const GAME = {
          "obj": "voiture",
          "x": 53.2,
          "y": 76.9,
-         "anim": "move",
-         "to": {
-          "x": 58.1,
-          "y": 77.8
-         }
+         "anim": "appear"
         }
        ]
       },
@@ -34007,14 +33095,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "foule",
-       "x": 51.6,
+       "obj": "urne",
+       "x": 57.1,
        "y": 25.6,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "facture",
        "x": 41.6,
        "y": 23,
        "anim": "appear",
@@ -34140,11 +33228,7 @@ const GAME = {
        "obj": "tracteur",
        "x": 45.5,
        "y": 42.7,
-       "anim": "move",
-       "to": {
-        "x": 43.7,
-        "y": 36.4
-       },
+       "anim": "appear",
        "delay": 0.3
       },
       {
@@ -34350,17 +33434,13 @@ const GAME = {
        "x": 51,
        "y": 24,
        "anim": "appear",
-       "count": 5
+       "count": 2
       },
       {
        "obj": "personnage",
-       "x": 46.6,
+       "x": 53.4,
        "y": 24,
-       "anim": "move",
-       "to": {
-        "x": 53.4,
-        "y": 24
-       }
+       "anim": "appear"
       },
       {
        "obj": "etiquette",
@@ -34372,7 +33452,7 @@ const GAME = {
       },
       {
        "obj": "parasols",
-       "x": 49.7,
+       "x": 44.2,
        "y": 21.4,
        "anim": "pulse",
        "delay": 1
@@ -34383,13 +33463,6 @@ const GAME = {
        "y": 25.6,
        "anim": "appear",
        "delay": 1.3
-      },
-      {
-       "obj": "personnage",
-       "x": 45.4,
-       "y": 26.6,
-       "anim": "appear",
-       "delay": 1.6
       }
      ],
      "choices": [
@@ -34412,7 +33485,7 @@ const GAME = {
          "x": 54,
          "y": 25,
          "anim": "pulse",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "etiquette",
@@ -34462,11 +33535,7 @@ const GAME = {
          "obj": "fleche",
          "x": 51,
          "y": 26,
-         "anim": "move",
-         "to": {
-          "x": 53.2,
-          "y": 21.5
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Gros travaux d'assainissement aidés par l'État : le déficit augmente un peu."
@@ -34497,7 +33566,7 @@ const GAME = {
          "x": 51,
          "y": 24,
          "anim": "fade",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "loupe",
@@ -34535,7 +33604,7 @@ const GAME = {
          "x": 51,
          "y": 24,
          "anim": "fade",
-         "count": 3
+         "count": 2
         },
         {
          "obj": "loupe",
@@ -34580,11 +33649,7 @@ const GAME = {
          "obj": "fleche",
          "x": 51,
          "y": 26,
-         "anim": "move",
-         "to": {
-          "x": 53.2,
-          "y": 21.5
-         }
+         "anim": "appear"
         }
        ],
        "budget_note": "Travaux d'assainissement aidés par l'État (estimation du jeu) : le déficit augmente."
@@ -34646,11 +33711,7 @@ const GAME = {
        "obj": "avion",
        "x": 52,
        "y": 45,
-       "anim": "move",
-       "to": {
-        "x": 56,
-        "y": 45.6
-       }
+       "anim": "appear"
       },
       {
        "obj": "pieces",
@@ -34675,15 +33736,15 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
-       "x": 61.8,
+       "obj": "valise",
+       "x": 72.8,
        "y": 49.7,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 48.8,
+       "obj": "billets",
+       "x": 43.3,
        "y": 51.6,
        "anim": "appear",
        "delay": 1.8
@@ -34755,11 +33816,7 @@ const GAME = {
          "obj": "avion",
          "x": 54,
          "y": 43.5,
-         "anim": "move",
-         "to": {
-          "x": 58,
-          "y": 44.1
-         }
+         "anim": "appear"
         }
        ]
       }
@@ -34839,25 +33896,21 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 82.6,
-       "y": 80.2,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 79.3,
-        "y": 81
-       }
+       "x": 84.8,
+       "y": 81,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "foule",
-       "x": 81.7,
+       "x": 92.7,
        "y": 82.9,
        "anim": "appear",
        "delay": 1.5
       },
       {
        "obj": "policiers",
-       "x": 73.6,
+       "x": 62.6,
        "y": 82,
        "anim": "appear",
        "delay": 1.8
@@ -35147,7 +34200,7 @@ const GAME = {
       {
        "obj": "etiquette",
        "x": 54.2,
-       "y": 42.4,
+       "y": 42,
        "anim": "appear",
        "label": "Soda +",
        "delay": 0.3
@@ -35161,14 +34214,10 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 48.9,
-       "y": 42.3,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 52.4,
-        "y": 43.3
-       }
+       "x": 52.4,
+       "y": 43.3,
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "personnage",
@@ -35468,14 +34517,14 @@ const GAME = {
        "delay": 1.2
       },
       {
-       "obj": "pieces",
+       "obj": "notation",
        "x": 55.2,
        "y": 46.4,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
+       "obj": "billets",
        "x": 49.1,
        "y": 51.5,
        "anim": "appear",
@@ -35657,16 +34706,12 @@ const GAME = {
        "obj": "voiture_police",
        "x": 50,
        "y": 84,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 46.5,
-        "y": 85
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "policiers",
-       "x": 57.4,
+       "x": 68.4,
        "y": 83.5,
        "anim": "appear",
        "delay": 1.5
@@ -35844,7 +34889,7 @@ const GAME = {
       },
       {
        "obj": "antenne",
-       "x": 82.4,
+       "x": 87.9,
        "y": 78.7,
        "anim": "pulse",
        "delay": 0.3
@@ -35860,12 +34905,8 @@ const GAME = {
        "obj": "voiture_police",
        "x": 79,
        "y": 80.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 75.5,
-        "y": 81.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "personnage",
@@ -35876,7 +34917,7 @@ const GAME = {
       },
       {
        "obj": "policiers",
-       "x": 72.1,
+       "x": 66.6,
        "y": 80.3,
        "anim": "appear",
        "delay": 1.8
@@ -36017,7 +35058,7 @@ const GAME = {
       },
       {
        "obj": "caddie",
-       "x": 53.3,
+       "x": 58.8,
        "y": 49.3,
        "anim": "appear",
        "delay": 1.5
@@ -36158,17 +35199,13 @@ const GAME = {
      "fx": [
       {
        "obj": "voiture_police",
-       "x": 74.6,
-       "y": 76.1,
-       "anim": "move",
-       "to": {
-        "x": 75.1,
-        "y": 81.1
-       }
+       "x": 75.1,
+       "y": 81.1,
+       "anim": "appear"
       },
       {
        "obj": "immeuble",
-       "x": 76.7,
+       "x": 87.7,
        "y": 81.9,
        "anim": "pulse",
        "delay": 0.3
@@ -36196,7 +35233,7 @@ const GAME = {
       },
       {
        "obj": "policiers",
-       "x": 75.4,
+       "x": 53.4,
        "y": 79.6,
        "anim": "appear",
        "delay": 1.8
@@ -36380,12 +35417,8 @@ const GAME = {
        "obj": "ambulance",
        "x": 52,
        "y": 49.8,
-       "anim": "move",
-       "delay": 1.2,
-       "to": {
-        "x": 48.5,
-        "y": 50.8
-       }
+       "anim": "appear",
+       "delay": 1.2
       },
       {
        "obj": "soignants",
@@ -36518,35 +35551,6 @@ const GAME = {
        "y": 93.3,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "policiers",
-       "x": 8.7,
-       "y": 95.3,
-       "anim": "appear",
-       "delay": 0.5
-      },
-      {
-       "obj": "bulle",
-       "x": 11,
-       "y": 91.1,
-       "anim": "appear",
-       "label": "Accord ?",
-       "delay": 0.7
-      },
-      {
-       "obj": "manifestants",
-       "x": 14.9,
-       "y": 95.4,
-       "anim": "appear",
-       "delay": 1
-      },
-      {
-       "obj": "policiers",
-       "x": 6.8,
-       "y": 96.6,
-       "anim": "appear",
-       "delay": 1.3
       }
      ],
      "choices": [
