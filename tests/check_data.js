@@ -225,6 +225,7 @@ if (V27) {
       nMulti++;
       const m = e.multi;
       if (m.max !== 2) err(w + ' : multi.max doit valoir 2');
+      if (e.choices.some(c => c.terme)) ['court', 'long'].forEach(t => { if (e.choices.filter(c => (c.terme || 'court') === t).length < 2) err(w + ' : multi, au moins 2 réponses « ' + t + ' » (sinon la question n\'a qu\'un choix)'); });
       if (!m.hint || m.hint.length > 120) err(w + ' : multi.hint manquant ou trop long');
       if (!Array.isArray(m.pairs) || !m.pairs.length) err(w + ' : multi.pairs vide');
       else { const seen = new Set(); m.pairs.forEach(pr => {

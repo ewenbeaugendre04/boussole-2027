@@ -93,8 +93,8 @@ function budgetChips(b, once, note, short){
 
 /* ---------- v2.8 : réponses combinées, rappels, effets annoncés ---------- */
 var RPW = Math.max(1, Math.round(num(G.rules && G.rules.reforms_per_week, 2)));
-/* bonus : une proposition de plus la semaine où une jauge passe 70 */
-function rpw(){ return RPW + (S && S.bonusRf && S.bonusRf[S.dayIdx] ? 1 : 0); }
+/* bonus : une proposition de plus par étoile gagnée cette semaine (65, 75, 85 : etoiles.js) */
+function rpw(){ return RPW + (S && S.bonusRf ? Math.min(3, Math.round(num(S.bonusRf[S.dayIdx], 0))) : 0); }
 function sumObj(list, key){ var o = {}; list.forEach(function(c){ var x = c[key] || {}; Object.keys(x).forEach(function(k){ o[k] = (o[k] || 0) + num(x[k]); }); }); return o; }
 function mergeChoices(parts){
   if(parts.length === 1) return parts[0];

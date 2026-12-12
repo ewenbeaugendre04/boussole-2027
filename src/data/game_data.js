@@ -12231,57 +12231,47 @@ const GAME = {
       ]
      },
      "camera": {
-      "region": "bruxelles",
-      "x": 63,
-      "y": 8,
-      "zoom": 1.2
+      "region": "bourgogne_franche_comte",
+      "x": 75.5,
+      "y": 35.5,
+      "zoom": 2.2
      },
      "fx": [
       {
-       "obj": "batiment_ue",
-       "x": 63,
-       "y": 3,
-       "anim": "appear"
-      },
-      {
-       "obj": "drapeau_ue",
-       "x": 66,
-       "y": 3,
+       "obj": "usine",
+       "x": 76.2,
+       "y": 36.6,
        "anim": "pulse",
-       "delay": 0.3
+       "label": "Usine de trains"
       },
       {
        "obj": "tgv",
-       "x": 70,
-       "y": 28,
-       "anim": "move",
-       "to": {
-        "x": 80,
-        "y": 35
-       },
-       "delay": 0.6
+       "x": 70.4,
+       "y": 37.4,
+       "anim": "appear",
+       "delay": 0.4
       },
       {
-       "obj": "usine",
-       "x": 82,
-       "y": 37,
-       "anim": "appear",
-       "delay": 0.8
+       "obj": "drapeau_ue",
+       "x": 81.6,
+       "y": 33.8,
+       "anim": "pulse",
+       "delay": 0.7
       },
       {
        "obj": "etiquette",
-       "x": 63,
-       "y": 9,
+       "x": 76,
+       "y": 31.6,
        "anim": "appear",
-       "label": "Fusion refusée",
-       "delay": 1.1
+       "label": "Fusion refusée par Bruxelles",
+       "delay": 1
       },
       {
        "obj": "personnage",
-       "x": 85,
-       "y": 39,
+       "x": 80.4,
+       "y": 39.4,
        "anim": "appear",
-       "delay": 2
+       "delay": 1.4
       }
      ],
      "recall": [
@@ -12331,20 +12321,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "batiment_ue",
-         "x": 63,
-         "y": 3,
-         "anim": "pulse"
-        },
-        {
          "obj": "tgv",
-         "x": 70,
-         "y": 28,
-         "anim": "move",
-         "to": {
-          "x": 80,
-          "y": 35
-         }
+         "x": 70.4,
+         "y": 37.4,
+         "anim": "pulse"
         }
        ]
       },
@@ -12364,15 +12344,9 @@ const GAME = {
        "fx": [
         {
          "obj": "drapeau_ue",
-         "x": 66,
-         "y": 3,
+         "x": 81.6,
+         "y": 33.8,
          "anim": "pulse"
-        },
-        {
-         "obj": "parlement",
-         "x": 60,
-         "y": 6,
-         "anim": "appear"
         }
        ]
       },
@@ -12395,14 +12369,14 @@ const GAME = {
        "fx": [
         {
          "obj": "pieces",
-         "x": 80,
-         "y": 35,
+         "x": 76.2,
+         "y": 34.4,
          "anim": "rise"
         },
         {
          "obj": "usine",
-         "x": 82,
-         "y": 37,
+         "x": 76.2,
+         "y": 36.6,
          "anim": "pulse"
         }
        ]
@@ -12425,19 +12399,15 @@ const GAME = {
        "fx": [
         {
          "obj": "tgv",
-         "x": 76,
-         "y": 32,
-         "anim": "move",
-         "to": {
-          "x": 80,
-          "y": 32.6
-         }
+         "x": 70.4,
+         "y": 37.4,
+         "anim": "pulse"
         },
         {
          "obj": "usine",
-         "x": 82,
-         "y": 37,
-         "anim": "appear"
+         "x": 76.2,
+         "y": 36.6,
+         "anim": "pulse"
         }
        ]
       },
@@ -12459,15 +12429,9 @@ const GAME = {
        "fx": [
         {
          "obj": "pieces",
-         "x": 63,
-         "y": 6,
+         "x": 76.2,
+         "y": 34.4,
          "anim": "rise"
-        },
-        {
-         "obj": "usine",
-         "x": 82,
-         "y": 37,
-         "anim": "appear"
         }
        ]
       }
@@ -12592,7 +12556,7 @@ const GAME = {
         }
        ],
        "budget_note": "Rachat des maisons par l'État : le déficit augmente une fois.",
-       "terme": "long"
+       "terme": "court"
       },
       {
        "id": "b",
@@ -12760,18 +12724,22 @@ const GAME = {
       "pairs": [
        [
         "a",
-        "d"
-       ],
-       [
-        "b",
-        "d"
-       ],
-       [
-        "c",
-        "d"
+        "b"
        ],
        [
         "a",
+        "c"
+       ],
+       [
+        "a",
+        "e"
+       ],
+       [
+        "d",
+        "b"
+       ],
+       [
+        "d",
         "c"
        ],
        [

@@ -72,6 +72,12 @@ function boldNums(h){ return String(h).split(/(&#?\w+;|<[^>]+>)/).map(function(p
 function shortText(t){ /* mode Flash : une phrase entière (deux si la première est courte), jamais coupée au milieu par « … » */
   t = String(t || '').trim(); var m = t.match(/^[^.!?]+[.!?]/), s = m ? m[0] : t;
   var m2 = m && s.length < 100 && t.slice(s.length).match(/^\s*[^.!?]+[.!?]/); if(m2 && !/\?\s*$/.test(m2[0]) && s.length + m2[0].length <= 200) s += m2[0];
+  /* « Les uns… » ne s'arrête jamais avant « …les autres » : les deux points de vue, ou aucun (neutralité) */
+  var uns = /(^|[.!?]\s+)(Les uns|Pour les uns|Certains|D'un côté|Pour certains)\b[^.!?]*[.!?]\s*$/;
+  if(uns.test(s) && /\b(les autres|d'autres|de l'autre)\b/i.test(s.match(uns)[0])) return s;
+  if(uns.test(s)){ var m3 = t.slice(s.length).match(/^\s*[^.!?]+[.!?]/);
+    if(m3 && s.length + m3[0].length <= 300) return s + m3[0];
+    var w = s.replace(uns, '$1').trim(); if(w) s = w; }
   if(s.length > 170){ /* trop long : on s'arrête à la fin d'une idée (deux-points, point-virgule, puis virgule) */
     var cut = -1, rx = [/\s[:;]\s/g, /,\s/g];
     for(var k = 0; k < rx.length && cut < 0; k++){ var mm, last = -1; rx[k].lastIndex = 0; while((mm = rx[k].exec(s)) && mm.index <= 165){ if(mm.index >= 45) last = mm.index; } cut = last; }
@@ -170,6 +176,7 @@ function applyInd(ind){
   Object.keys(ind || {}).forEach(function(k){
     if(!(k in S.ind)) return;
     var d = num(ind[k]); if(!d) return;
+    if(d < 0 && typeof starShield === 'function') d = starShield(k, d); if(!d) return;   /* étoiles : la jauge résiste mieux aux coups durs */
     S.ind[k] = clamp(S.ind[k] + d, 0, 100); S.last[k] = d; changed[k] = d;
   });
   return changed;

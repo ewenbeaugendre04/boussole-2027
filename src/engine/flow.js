@@ -61,7 +61,7 @@ function playEvent(ev){ ferFilet(); if(ev){ SCENE_SECTOR = ev.sector || ''; PERS
   camTo(c.x, c.y, c.zoom, 850);
   beginScene();
   var tEv = playFxList(ev.fx, 'ev:' + ev.id, true, { delayScale:.5 });
-  setTimeout(settleScene, Math.min(3200, tEv * 1000 + 250)); setTimeout(keepLabelsOnScreen, 120); setTimeout(keepLabelsOnScreen, 1300);
+  setTimeout(settleScene, Math.min(3200, tEv * 1000 + 250)); setTimeout(keepLabelsOnScreen, 120);
   RUN.pending = ev; document.body.classList.add('cinema');
   clearTimeout(OPEN_T);
   OPEN_T = setTimeout(function(){ if(RUN.pending === ev){ showAnswerBtn(true); autoOpen(ev); } }, reduceMotion ? 200 : 900);

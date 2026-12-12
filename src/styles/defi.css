@@ -40,3 +40,27 @@
 .defi-end{display:flex;align-items:baseline;gap:10px;margin:10px 0}.defi-end b{font-family:var(--f-display);font-size:34px}.defi-end span{font-weight:700;color:var(--ink-2)}
 .fc.rejouer{cursor:pointer}.fc.rejouer:active{transform:scale(.92)}
 .defi-rej{display:block;font-size:12.5px;color:var(--ink-2);margin:2px 0 6px;font-weight:500}
+
+/* étoiles des jauges (65, 75, 85) : la fête */
+#starF{position:fixed;inset:0;z-index:100050;display:grid;place-items:center;padding:20px;background:rgba(20,40,50,0);transition:background .3s}
+#starF.on{background:rgba(20,40,50,.45)}
+#starF .sf-card{position:relative;overflow:hidden;width:min(360px,100%);background:var(--card,#fffdf7);color:var(--ink,#16323a);border-radius:26px;padding:26px 20px 18px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25);transform:scale(.6) translateY(30px);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .25s}
+#starF.on .sf-card{transform:none;opacity:1}
+.sf-rays{position:absolute;left:50%;top:62px;width:420px;height:420px;margin:-210px 0 0 -210px;background:repeating-conic-gradient(rgba(233,168,18,.16) 0 9deg,transparent 9deg 22deg);border-radius:50%;animation:sfSpin 14s linear infinite;pointer-events:none}
+.sf-stars{position:relative;display:flex;justify-content:center;gap:6px;height:70px;align-items:center}
+.sf-s{font-style:normal;font-size:44px;line-height:1;color:#d9dde0;transform:scale(.3);opacity:.6;animation:sfDim .4s var(--d) both}
+.sf-s.on{color:#E9A812;text-shadow:0 2px 0 #b7820a,0 0 18px rgba(233,168,18,.6);animation:sfPop .7s cubic-bezier(.3,1.9,.5,1) var(--d) both}
+.sf-s:nth-child(2){font-size:56px}
+#starF h3{position:relative;margin:8px 0 4px;font-size:22px}
+.sf-sub{position:relative;margin:0 0 12px;font-size:15px;opacity:.85}
+.sf-l{position:relative;list-style:none;margin:0 0 14px;padding:0;text-align:left;font-size:14px;line-height:1.35}
+.sf-l li{display:flex;gap:10px;align-items:flex-start;padding:7px 10px;border-radius:12px;opacity:.55}
+.sf-l li.ok{opacity:1}
+.sf-l li.now{background:rgba(233,168,18,.16)}
+.sf-n{flex:0 0 46px;color:#E9A812;letter-spacing:-1px}
+.sf-ok{position:relative;width:100%}
+html[data-theme=dark] #starF .sf-card{background:#1f2a30;color:#eef3f4}
+@keyframes sfPop{0%{transform:scale(.2) rotate(-40deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes sfDim{to{transform:scale(.8);opacity:.7}}
+@keyframes sfSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.sf-rays,.sf-s,.sf-s.on{animation:none;transform:none;opacity:1}#starF .sf-card{transition:none}}

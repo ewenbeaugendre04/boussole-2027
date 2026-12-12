@@ -64,7 +64,7 @@ function renderGauges(changed){
     el._v = v;
     /* palier des 70 : suivi dans la sauvegarde (avant, un rafraîchissement sans « changed » le faisait rater) */
     S.p70 = S.p70 || {};
-    if(v >= 70 && !S.p70[i.id]){ S.p70[i.id] = S.dayIdx + 1; if(avant != null || changed) palier70(el, i); }
+    if(v >= 70 && !S.p70[i.id]){ S.p70[i.id] = S.dayIdx + 1; /* la fête est désormais faite par les étoiles (etoiles.js : 65, 75, 85) */ }
     else if(v < 65 && S.p70[i.id]) delete S.p70[i.id];   /* redescendu nettement : on pourra fêter à nouveau */
     el.setAttribute('aria-label', (i.label || i.id) + ' : ' + Math.round(v) + ' sur 100');
     if(changed && changed[i.id]){

@@ -241,7 +241,8 @@ function spawnFx(fx, layer, opts){
     p0 = [to[0] - sx0 * L0 * .894, to[1] - L0 * .447]; /* le dessin regarde vers le bas : on garde l'arrivée et on part d'en haut, à gauche ou à droite */
     if(valid) p0 = nearestValid(p0[0], p0[1], valid);
   }
-  if(opts.still && a !== 'closed' && to && fx.anim === 'move'){ p0 = to; to = null; }
+  /* plus aucune translation d'objet (demande d'Ewen, 12/12/2026) : ce qui « roule » apparaît directement à son point d'arrivée et n'en bouge plus */
+  if(a !== 'closed' && to && fx.anim === 'move'){ p0 = to; to = null; if(a === 'move') a = 'appear'; }
   var moving = a === 'move' && to;
   var dx = to ? to[0] - p0[0] : 0, dy = to ? to[1] - p0[1] : 0, dist = Math.hypot(dx, dy) || 1;
   var spread = (def.spread || (def.w > 24 ? 1.8 : 1)) * k;
@@ -312,7 +313,8 @@ function spawnFx(fx, layer, opts){
   return { els:els, t:fxDuration(fx, n, ds) };
 }
 /* passe de rangement : écarte ce qui se chevauche encore une fois les animations posées */
-function settleScene(){
+/* plus de rangement tardif : tout est placé une fois pour toutes à l'apparition (rien ne saute à la fin de l'animation) */
+function settleScene(){ return;
   if(!$('board').classList.contains('zoomed')) return;
   keepLabelsOnScreen();
   var sf = safeRect();
@@ -364,6 +366,7 @@ function reuseFx(fx){
   var a = fx.anim || 'appear', n = clamp(Math.round(num(fx.count, 1)), 1, 12);
   var hits = SCENE.live.filter(function(o){ return o.obj === fx.obj && o.el.isConnected && Math.hypot(o.ux - num(fx.x), o.uy - num(fx.y)) < 4; });
   if(!hits.length || a === 'flow' || a === 'rise' || a === 'grow') return null;
+  if(a === 'move'){ a = 'pulse'; fx = Object.assign({}, fx, { to:null }); }
   hits = hits.slice(0, n);
   var mvOff = [0, 0];
   if(a === 'move' && fx.to){
