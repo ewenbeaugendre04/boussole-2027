@@ -3956,12 +3956,12 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « Les données de millions de demandeurs d'emploi volées », « Bruxelles et les six nouveaux réacteurs » et « Fauteuils roulants : le remboursement à 100 % peine à s'appliquer ».",
    "offer": [
-    "renovation_massive",
+    "tva_un_point",
     "referendum_immigration",
     "interets_emprunt_deductibles",
     "reseaux_sociaux_15",
     "simplification_normes",
-    "baisse_cotisations_net"
+    "abattement_retraites"
    ],
    "events": [
     {
@@ -4795,7 +4795,7 @@ const GAME = {
    "intro": "Au programme : « Pas d'antibiotique pour les enfants », « Une maladie de la peau frappe les vaches des Alpes » et « Faute de neige, la station de ski ferme pour de bon ».",
    "offer": [
     "prix_planchers_agricoles",
-    "recrutements_publics",
+    "dutreil_recentre",
     "regulation_installation_medecins",
     "sortie_pesticides",
     "abroger_reformes_chomage",
@@ -6587,8 +6587,8 @@ const GAME = {
     "fusion_agences",
     "leasing_electrique",
     "taxe_billets_premium",
-    "service_militaire",
-    "tva_energie_5_5"
+    "gel_point_indice",
+    "aides_entreprises_revue"
    ],
    "events": [
     {
@@ -9070,7 +9070,7 @@ const GAME = {
     "participation_detenus_frais",
     "renationaliser_autoroutes",
     "conge_aidants",
-    "secu_100",
+    "cir_recentre",
     "annulation_dette_bce",
     "jour_ferie_travaille"
    ],
@@ -9906,7 +9906,7 @@ const GAME = {
    "offer": [
     "regularisation_metiers_tension",
     "fin_35_heures",
-    "reduction_impot_familles",
+    "credit_domicile_40",
     "semaine_4_jours",
     "interdire_licenciements_boursiers",
     "csg_progressive"
@@ -10881,10 +10881,10 @@ const GAME = {
    "intro": "Au programme : « Plus de beurre au supermarché », « 470 avantages fiscaux qui coûtent plus de 90 milliards » et « Vos cryptomonnaies désormais signalées au fisc ».",
    "offer": [
     "tva_sociale",
-    "vols_courts_train",
+    "tva_un_point",
     "sortie_otan",
     "supprimer_ame",
-    "alleger_succession",
+    "abattement_retraites",
     "privatiser_france_travail"
    ],
    "events": [
@@ -12243,7 +12243,7 @@ const GAME = {
     "encadrement_loyers",
     "investissements_verts_hors_deficit",
     "plan_economies_200",
-    "capitalisation_complement"
+    "dutreil_recentre"
    ],
    "events": [
     {
@@ -12955,7 +12955,7 @@ const GAME = {
    "offer": [
     "pass_rail",
     "aah_seuil_pauvrete",
-    "recrutements_publics",
+    "aides_entreprises_revue",
     "interdire_jets_prives",
     "cotisation_revenus_financiers",
     "tenue_unique"
@@ -16556,7 +16556,7 @@ const GAME = {
    "intro": "Au programme : « Une nouvelle plateforme trie les futurs étudiants », « Des airbags dangereux : 1,7 million de voitures à l'arrêt » et « Un seul chargeur pour tous les ordinateurs ».",
    "offer": [
     "taxe_kerosene_train",
-    "service_militaire",
+    "gel_point_indice",
     "renationaliser_autoroutes",
     "reseaux_sociaux_15",
     "proportionnelle_legislatives",
@@ -17270,7 +17270,7 @@ const GAME = {
     "sortie_nucleaire",
     "sortie_marche_electricite",
     "plafonner_allegements",
-    "baisse_cotisations_net",
+    "cir_recentre",
     "abroger_reformes_chomage",
     "aucun_nouvel_impot"
    ],
@@ -18732,7 +18732,7 @@ const GAME = {
    "intro": "Au programme : « Les États-Unis capturent le président du Venezuela », « Londres paie, Paris surveille : à quel prix » et « Record d'animaux abandonnés pendant l'été ».",
    "offer": [
     "referendum_immigration",
-    "plan_chomage_jeunes",
+    "credit_domicile_40",
     "assurance_chomage",
     "defense_europeenne_emprunt",
     "prix_planchers_agricoles",
@@ -19261,7 +19261,7 @@ const GAME = {
    "weather": "vent",
    "intro": "Au programme : « Une ville de l'Ouest les pieds dans l'eau », « Deux immeubles s'effondrent au cœur de la ville » et « Gaza : envoyer des soldats, de l'aide ou de l'argent ».",
    "offer": [
-    "interets_emprunt_deductibles",
+    "gel_prestations",
     "recrutement_justice",
     "requisition_logements_vacants",
     "rsa_suspendu_condamnes",
@@ -20769,7 +20769,7 @@ const GAME = {
    "offer": [
     "fusion_agences",
     "taxe_superprofits",
-    "tva_energie_5_5",
+    "fin_subventions_presse_syndicats",
     "blocage_prix_essentiels",
     "reduction_impot_familles",
     "travail_dimanche"
@@ -21937,7 +21937,7 @@ const GAME = {
     "autoroute_110",
     "huit_epr2",
     "taxe_hauts_patrimoines",
-    "revalorisation_enseignants",
+    "abattement_retraites",
     "peines_planchers"
    ],
    "events": [
@@ -23281,8 +23281,8 @@ const GAME = {
    "weather": "neige",
    "intro": "Au programme : « De retour de vacances, sa maison est occupée », « La France a reconnu l'État de Palestine : et maintenant » et « Le tunnel de l'A13 fermé neuf mois ».",
    "offer": [
-    "rsa_jeunes",
-    "alleger_succession",
+    "redeploiement_terrain",
+    "tva_un_point",
     "regle_or",
     "taxe_billets_premium",
     "motion_defiance_constructive",
@@ -23832,7 +23832,7 @@ const GAME = {
    "weather": "pluie",
    "intro": "Au programme : « Des « polluants éternels » dans les œufs du sud de Lyon », « Une boulangère refuse la carte sous 5 € » et « Ouvrir une mine de lithium en France ».",
    "offer": [
-    "recrutements_publics",
+    "dutreil_recentre",
     "allocation_sociale_unique",
     "tenue_unique",
     "cantine_bio_locale",
@@ -24628,10 +24628,10 @@ const GAME = {
    "intro": "Au programme : « Une usine chimique brûle en pleine ville », « Le nouveau réacteur normand est enfin raccordé » et « Refus d'obtempérer et rodéos filmés pour les réseaux ».",
    "offer": [
     "retraite_points",
-    "pass_rail",
+    "aides_entreprises_revue",
     "immigration_selon_chomage",
     "privatiser_france_travail",
-    "point_indice_inflation",
+    "cannabis_legal",
     "majorite_penale_16"
    ],
    "events": [
@@ -25306,7 +25306,7 @@ const GAME = {
     "sortie_pesticides",
     "cessions_actifs",
     "ir_14_tranches",
-    "tva_premiere_necessite",
+    "gel_point_indice",
     "leasing_electrique"
    ],
    "events": [
@@ -25804,7 +25804,7 @@ const GAME = {
     "capitalisation_complement",
     "interdire_jets_prives",
     "part_fiscale_2e_enfant",
-    "smic_hausse",
+    "cir_recentre",
     "jour_ferie_travaille",
     "succession_1m_exoneree"
    ],
@@ -26415,9 +26415,9 @@ const GAME = {
     "participation_detenus_frais",
     "vols_courts_train",
     "demi_part_veufs",
-    "renationaliser_autoroutes",
+    "tranche_60",
     "interets_emprunt_deductibles",
-    "renovation_massive"
+    "credit_domicile_40"
    ],
    "events": [
     {
@@ -27033,7 +27033,7 @@ const GAME = {
    "intro": "Au programme : « Une loi contre la mode à tout petit prix », « Ouvrir les boulangeries les jours fériés et le dimanche » et « Librairies et cinémas indépendants ferment ».",
    "offer": [
     "sortie_marche_electricite",
-    "retraite_60",
+    "cotisation_revenus_financiers",
     "report_age_65",
     "relance_nucleaire",
     "reseaux_sociaux_15",
@@ -28872,7 +28872,7 @@ const GAME = {
     "peines_planchers",
     "regulation_installation_medecins",
     "service_militaire",
-    "abroger_reformes_chomage",
+    "privatiser_audiovisuel",
     "csg_progressive"
    ],
    "events": [
@@ -29375,7 +29375,7 @@ const GAME = {
    "offer": [
     "defense_europeenne_emprunt",
     "taxe_kerosene_train",
-    "tva_energie_5_5",
+    "temps_travail_fonction_publique",
     "plan_chomage_jeunes",
     "leasing_electrique",
     "travail_dimanche"
@@ -30112,7 +30112,7 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Les vins de Bordeaux taxés à 15 % aux États-Unis », « Des pirates paralysent un hôpital et demandent une rançon » et « Des mois d'attente pour passer le permis ».",
    "offer": [
-    "huit_epr2",
+    "gel_prestations",
     "sortie_pesticides",
     "prix_planchers_agricoles",
     "ir_14_tranches",
@@ -31999,7 +31999,7 @@ const GAME = {
    "weather": "soleil",
    "intro": "Au programme : « Un pesticide interdit a contaminé les Antilles », « Des barrages contre le prix des courses » et « Des étudiants font la queue pour manger ».",
    "offer": [
-    "secu_100",
+    "fin_subventions_presse_syndicats",
     "fin_35_heures",
     "conge_aidants",
     "pub_polluants",
@@ -32736,8 +32736,8 @@ const GAME = {
    "offer": [
     "fauteuils_libre_choix",
     "cessions_actifs",
-    "revalorisation_enseignants",
-    "cantine_bio_locale",
+    "plafond_heritage",
+    "redeploiement_terrain",
     "referendum_immigration",
     "sortie_otan"
    ],
@@ -33379,10 +33379,10 @@ const GAME = {
    "intro": "Au programme : « La justice arrête une autoroute à moitié construite », « Le budget sera-t-il adopté sans vote » et « Une loi agricole rouvre la porte à un pesticide interdit ».",
    "offer": [
     "privatiser_france_travail",
-    "reduction_impot_familles",
+    "big_bang_fiscal",
     "taxe_billets_premium",
     "aah_seuil_pauvrete",
-    "rsa_jeunes",
+    "cannabis_legal",
     "pass_rail"
    ],
    "events": [
@@ -35282,7 +35282,7 @@ const GAME = {
    "offer": [
     "interdire_jets_prives",
     "quotas_etudiants",
-    "smic_hausse",
+    "pfu_bareme",
     "supprimer_ame",
     "tenue_unique",
     "contribution_ue"
@@ -35808,7 +35808,7 @@ const GAME = {
     "plan_economies_200",
     "retraite_points",
     "vols_courts_train",
-    "retraite_60"
+    "regle_desendettement"
    ],
    "events": [
     {
@@ -45389,6 +45389,565 @@ const GAME = {
     {
      "label": "Poligraph : mesures des programmes 2027 (mise à jour du 7 décembre 2026)",
      "url": "https://poligraph.fr/elections/presidentielle-2027"
+    }
+   ]
+  },
+  {
+   "id": "abattement_retraites",
+   "label": "Supprimer l'abattement fiscal de 10 % des retraités",
+   "term": "Suppression de l'abattement de 10 % sur les pensions",
+   "sector": "retraites",
+   "origin": "Piste du Conseil d'orientation des retraites et de la Cour des comptes",
+   "simple": "Les retraités qui paient l'impôt sur le revenu ne déduisent plus 10 % de leur pension, comme s'ils avaient des frais de travail.",
+   "expert": "Suppression de l'abattement de 10 % pour frais professionnels appliqué aux pensions (plafonné autour de 4 400 € par foyer), en place depuis plus de quarante ans.",
+   "budget": 4.5,
+   "once": 0,
+   "budget_note": "Plus d'impôt payé par les retraités imposables : le déficit baisse.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "pouvoir_achat": -2,
+    "cohesion": -1
+   },
+   "why_cost": "Les retraités imposables paient plus d'impôt ; les plus modestes, non imposables, ne sont pas touchés.",
+   "why_gain": "4,5 Md€ par an selon la Cour des comptes ; le ministère des Comptes publics avance 6 Md€.",
+   "benefits": [
+    "Environ 4,5 milliards par an, sans toucher les petites pensions.",
+    "Aligne la règle sur la situation réelle : un retraité n'a pas de frais de travail.",
+    "Mesure simple à appliquer."
+   ],
+   "problems": [
+    "Hausse d'impôt pour des millions de retraités imposables.",
+    "Les associations de retraités y voient une perte de revenu.",
+    "Déjà rejetée une fois par le Parlement."
+   ],
+   "later": [
+    {
+     "in": 2,
+     "text": "Les associations de retraités manifestent contre la fin de l'abattement.",
+     "ind": {
+      "cohesion": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une majorité de députés refuse de faire payer plus les retraités.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retirer l'article du projet de loi de finances",
+      "outcome": "abandon",
+      "plus": "Le calme revient, pas de passage en force.",
+      "minus": "Rien ne change, le déficit reste le même.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Article 49.3 sur la première partie du projet de loi de finances",
+      "outcome": "pass",
+      "plus": "La mesure s'applique entièrement et vite.",
+      "minus": "Débat écourté, colère et risque de censure.",
+      "ind": {
+       "cohesion": -4
+      },
+      "axes": {
+       "soc": 2
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : abattement plafonné plus bas au lieu de supprimé",
+      "label_expert": "Amendement de compromis en séance",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Une majorité se forme, la mesure passe.",
+      "minus": "Elle rapporte deux fois moins, chacun a dû céder.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "OFCE : impact de la suppression de l'abattement de 10 % (4,5 Md€ selon la Cour des comptes)",
+     "url": "https://www.ofce.sciences-po.fr/blog2024/fr/2025/20250109_PM/"
+    }
+   ]
+  },
+  {
+   "id": "tva_un_point",
+   "label": "Augmenter la TVA d'un point",
+   "term": "Hausse d'un point de tous les taux de TVA",
+   "sector": "fiscalite",
+   "origin": "Piste débattue dans plusieurs programmes et par le patronat",
+   "simple": "Tous les prix augmentent un peu, car la taxe sur ce qu'on achète passe par exemple de 20 % à 21 %.",
+   "expert": "Relèvement d'un point de l'ensemble des taux de TVA (20 → 21 %, 10 → 11 %, 5,5 → 6,5 %), sans baisse de cotisations en contrepartie.",
+   "budget": 11.4,
+   "once": 0,
+   "budget_note": "La taxe la plus rentable : le déficit baisse nettement.",
+   "axes": {
+    "eco": 1
+   },
+   "ind": {
+    "pouvoir_achat": -4,
+    "cohesion": -1
+   },
+   "why_cost": "Les prix montent : les ménages modestes, qui consomment presque tout leur revenu, sont les plus touchés.",
+   "why_gain": "11,4 Md€ par an pour un point sur tous les taux selon la direction générale du Trésor.",
+   "benefits": [
+    "Plus de 11 milliards par an, tout de suite.",
+    "Payée aussi sur les produits importés.",
+    "Base très large : un petit taux rapporte beaucoup."
+   ],
+   "problems": [
+    "Les prix augmentent pour tout le monde.",
+    "Pèse plus sur les ménages modestes, en part de leur revenu.",
+    "Peut freiner la consommation."
+   ],
+   "later": [
+    {
+     "in": 2,
+     "text": "Les prix en magasin augmentent : la consommation ralentit un peu.",
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Une partie des députés refuse une hausse d'impôt payée par tous les consommateurs.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retirer l'article du projet de loi de finances",
+      "outcome": "abandon",
+      "plus": "Le calme revient, pas de passage en force.",
+      "minus": "Rien ne change, le déficit reste le même.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Article 49.3 sur la première partie du projet de loi de finances",
+      "outcome": "pass",
+      "plus": "La mesure s'applique entièrement et vite.",
+      "minus": "Débat écourté, colère et risque de censure.",
+      "ind": {
+       "cohesion": -4
+      },
+      "axes": {
+       "soc": 2
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : un point sur le taux normal seulement, pas sur l'alimentation",
+      "label_expert": "Amendement de compromis en séance",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Une majorité se forme, la mesure passe.",
+      "minus": "Elle rapporte deux fois moins, chacun a dû céder.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Economie Matin : un point de TVA rapporte 11,4 Md€ selon le Trésor",
+     "url": "https://www.economiematin.fr/tva-sociale-450-euros-salaire-croissanceplus-2027"
+    },
+    {
+     "label": "IPP : effets d'une hausse d'un point de TVA",
+     "url": "https://www.ipp.eu/wp-content/uploads/2025/07/chapitre_fiscalite-5.pdf"
+    }
+   ]
+  },
+  {
+   "id": "dutreil_recentre",
+   "label": "Réduire l'avantage fiscal sur la transmission d'entreprises",
+   "term": "Recentrage du pacte Dutreil",
+   "sector": "fiscalite",
+   "origin": "Recommandation de la Cour des comptes",
+   "simple": "Quand on hérite d'une entreprise familiale, on paie aujourd'hui des droits sur seulement 25 % de sa valeur. Cet avantage serait réduit.",
+   "expert": "Baisse du taux d'exonération de 75 % et exclusion des biens sans lien avec l'activité (holdings patrimoniales), selon les pistes de la Cour des comptes.",
+   "budget": 2.7,
+   "once": 0,
+   "budget_note": "Moins de droits de succession effacés : le déficit baisse.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "cohesion": 1,
+    "emploi": -1
+   },
+   "why_cost": "Les familles qui transmettent une entreprise paient plus de droits ; certaines craignent de devoir vendre.",
+   "why_gain": "L'avantage coûte plus de 5,5 Md€ par an selon le dernier chiffrage de la Cour des comptes ; ses pistes « diviseraient par plus de deux » ce coût.",
+   "benefits": [
+    "Environ 2,7 milliards par an, la moitié du coût actuel.",
+    "La Cour des comptes ne trouve pas d'effet économique clair à l'avantage actuel.",
+    "Réduit l'optimisation fiscale des grandes fortunes."
+   ],
+   "problems": [
+    "Les entreprises familiales craignent de devoir vendre pour payer.",
+    "Le patronat conteste le chiffrage de la Cour.",
+    "Recettes irrégulières : elles dépendent des grosses successions."
+   ],
+   "later": [
+    {
+     "in": 3,
+     "text": "Des chefs d'entreprise annoncent vendre plutôt que transmettre à leurs enfants.",
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Vie publique : pacte Dutreil, un dispositif fiscal coûteux (Cour des comptes, 18/11/2025)",
+     "url": "https://www.vie-publique.fr/en-bref/300952-pacte-dutreil-un-dispositif-fiscal-couteux"
+    }
+   ]
+  },
+  {
+   "id": "aides_entreprises_revue",
+   "label": "Couper 10 % des aides aux entreprises",
+   "term": "Revue des aides publiques aux entreprises",
+   "sector": "fiscalite",
+   "origin": "Piste du Sénat et du Haut-commissariat au Plan",
+   "simple": "L'État verse plus de 100 milliards par an d'aides aux entreprises. On supprime celles qui servent le moins.",
+   "expert": "Réduction de 10 % du périmètre des aides (subventions, niches fiscales et sociales) après évaluation, sur la base des 112 Md€ recensés par le Haut-commissariat au Plan.",
+   "budget": 9,
+   "once": 0,
+   "budget_note": "Moins d'argent public versé aux entreprises : le déficit baisse.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "emploi": -2,
+    "souverainete": -1
+   },
+   "why_cost": "Des entreprises perdent une aide : certaines investissent ou embauchent moins.",
+   "why_gain": "Les aides atteignent 112 Md€ (Haut-commissariat au Plan) à 211 Md€ par an (Sénat, sens large) : 10 % du plus petit chiffre, c'est environ 11 Md€ ; le jeu retient 9 Md€.",
+   "benefits": [
+    "Environ 9 milliards par an.",
+    "Force à évaluer des aides jamais contrôlées.",
+    "Idée soutenue sur plusieurs bancs."
+   ],
+   "problems": [
+    "Chaque aide a ses défenseurs : difficile de choisir lesquelles couper.",
+    "Moins d'investissement ou d'embauches dans certains secteurs.",
+    "Les entreprises perdent en visibilité."
+   ],
+   "later": [
+    {
+     "in": 3,
+     "text": "Des secteurs privés d'aide reportent des investissements.",
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": true
+    }
+   ],
+   "block": {
+    "title": "Blocage à l'Assemblée",
+    "text": "Les députés s'opposent sur les aides à couper : chaque secteur a ses défenseurs.",
+    "choices": [
+     {
+      "id": "abandon",
+      "label": "Abandonner la réforme",
+      "label_expert": "Retirer l'article du projet de loi de finances",
+      "outcome": "abandon",
+      "plus": "Le calme revient, pas de passage en force.",
+      "minus": "Rien ne change, le déficit reste le même.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     },
+     {
+      "id": "493",
+      "label": "Passer en force avec le 49.3",
+      "label_expert": "Article 49.3 sur la première partie du projet de loi de finances",
+      "outcome": "pass",
+      "plus": "La mesure s'applique entièrement et vite.",
+      "minus": "Débat écourté, colère et risque de censure.",
+      "ind": {
+       "cohesion": -4
+      },
+      "axes": {
+       "soc": 2
+      }
+     },
+     {
+      "id": "compromis",
+      "label": "Compromis : 5 % au lieu de 10 %, les PME épargnées",
+      "label_expert": "Amendement de compromis en séance",
+      "outcome": "amend",
+      "factor": 0.5,
+      "plus": "Une majorité se forme, la mesure passe.",
+      "minus": "Elle rapporte deux fois moins, chacun a dû céder.",
+      "ind": {
+       "cohesion": 1
+      },
+      "axes": {
+       "soc": -1
+      }
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Vie publique : aides publiques aux entreprises, 112 ou 211 Md€ ?",
+     "url": "https://www.vie-publique.fr/en-bref/299624-aides-publiques-aux-entreprises-combien-selevent-elles"
+    }
+   ]
+  },
+  {
+   "id": "gel_point_indice",
+   "label": "Geler le salaire de base des fonctionnaires un an de plus",
+   "term": "Gel de la valeur du point d'indice",
+   "sector": "salaires",
+   "origin": "Mesure du projet de budget du gouvernement",
+   "simple": "Le salaire de base des fonctionnaires n'augmente pas cette année, même si les prix montent. Les avancements d'échelon continuent.",
+   "expert": "Maintien de la valeur du point d'indice de la fonction publique (environ 4,92 € brut par mois et par point), hors mesures catégorielles et avancements.",
+   "budget": 2,
+   "once": 0,
+   "budget_note": "Pas de hausse générale des salaires publics : le déficit baisse un peu.",
+   "axes": {
+    "eco": 1
+   },
+   "ind": {
+    "services": -2,
+    "pouvoir_achat": -1
+   },
+   "why_cost": "Les fonctionnaires perdent du pouvoir d'achat quand les prix montent ; recruter devient plus difficile.",
+   "why_gain": "Environ 2 Md€ d'économies selon le Premier ministre ; une hausse de 1 % du point coûterait 2,4 Md€ par an.",
+   "benefits": [
+    "Environ 2 milliards d'économies par an.",
+    "Mesure immédiate, sans loi complexe.",
+    "Les avancements individuels continuent."
+   ],
+   "problems": [
+    "Les fonctionnaires perdent du pouvoir d'achat avec l'inflation.",
+    "Plus de difficultés à recruter enseignants et soignants.",
+    "Colère des syndicats, grèves probables."
+   ],
+   "later": [
+    {
+     "in": 1,
+     "text": "Grève dans la fonction publique contre le gel des salaires.",
+     "ind": {
+      "services": -1,
+      "cohesion": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Economie Matin : gel du point d'indice, 1 % de hausse coûte 2,4 Md€",
+     "url": "https://www.economiematin.fr/fonction-publique-gouvernement-point-indice-2027"
+    },
+    {
+     "label": "LCP : le gel du point d'indice, censé dégager 2 Md€",
+     "url": "https://lcp.fr/actualites/greve-du-29-septembre-pourquoi-les-fonctionnaires-reclament-une-hausse-des-salaires"
+    }
+   ]
+  },
+  {
+   "id": "cir_recentre",
+   "label": "Réduire le crédit d'impôt recherche des grandes entreprises",
+   "term": "Recentrage du crédit d'impôt recherche",
+   "sector": "fiscalite",
+   "origin": "Piste de la Cour des comptes et de députés de plusieurs bords",
+   "simple": "L'État rembourse aux entreprises une partie de leurs dépenses de recherche. On limite cette aide pour les très grandes entreprises.",
+   "expert": "Calcul du crédit au niveau du groupe et non de chaque filiale, et baisse du taux au-delà d'un seuil de dépenses, pour un rendement d'environ un quart du coût.",
+   "budget": 2,
+   "once": 0,
+   "budget_note": "Moins de crédit d'impôt versé aux grands groupes : le déficit baisse.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "emploi": -1,
+    "souverainete": -1
+   },
+   "why_cost": "Des groupes peuvent faire leur recherche ailleurs ; la France perd en attractivité pour les laboratoires privés.",
+   "why_gain": "Le crédit d'impôt recherche coûte plus de 8 Md€ par an selon la Cour des comptes, la plus chère des niches fiscales ; le jeu retient 2 Md€ d'économie.",
+   "benefits": [
+    "Environ 2 milliards par an.",
+    "Vise les très grands groupes, pas les PME.",
+    "La Cour des comptes juge l'aide mal ciblée."
+   ],
+   "problems": [
+    "Risque de délocaliser des centres de recherche.",
+    "Moins d'attractivité face à l'Allemagne et aux États-Unis.",
+    "Les entreprises perdent en visibilité."
+   ],
+   "later": [
+    {
+     "in": 3,
+     "text": "Un grand groupe annonce déplacer un laboratoire à l'étranger.",
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "Economie Matin : la Cour des comptes demande de mieux cibler plus de 8 Md€",
+     "url": "https://www.economiematin.fr/credit-impot-recherche-rapport-cour-comptes-decembre-2026"
+    }
+   ]
+  },
+  {
+   "id": "credit_domicile_40",
+   "label": "Baisser l'aide fiscale pour l'emploi à domicile",
+   "term": "Crédit d'impôt emploi à domicile ramené de 50 % à 40 %",
+   "sector": "fiscalite",
+   "origin": "Amendement adopté en commission des finances de l'Assemblée",
+   "simple": "Quand on paie un ménage, une garde d'enfant ou du jardinage à domicile, l'État rembourse 50 % ; il ne rembourserait plus que 40 %.",
+   "expert": "Taux du crédit d'impôt pour l'emploi d'un salarié à domicile abaissé de 50 % à 40 %, plafond de 12 000 € inchangé.",
+   "budget": 1.4,
+   "once": 0,
+   "budget_note": "Un crédit d'impôt moins généreux : le déficit baisse.",
+   "axes": {
+    "eco": -1
+   },
+   "ind": {
+    "pouvoir_achat": -1,
+    "emploi": -1
+   },
+   "why_cost": "Les services à domicile coûtent plus cher aux familles ; une partie peut repasser au travail non déclaré.",
+   "why_gain": "Le crédit coûte environ 7 Md€ par an ; baisser le taux d'un cinquième rapporte de l'ordre de 1,4 Md€.",
+   "benefits": [
+    "Environ 1,4 milliard par an.",
+    "Les ménages aisés en profitent le plus aujourd'hui.",
+    "Garde un soutien de 40 %."
+   ],
+   "problems": [
+    "Hausse du coût pour les familles et les personnes âgées.",
+    "Risque de retour du travail au noir.",
+    "Emplois menacés dans les services à la personne."
+   ],
+   "later": [
+    {
+     "in": 2,
+     "text": "Les entreprises de services à domicile signalent moins de commandes.",
+     "ind": {
+      "emploi": -1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "label": "Inscription dans le projet de budget",
+     "weeks": 1
+    },
+    {
+     "label": "Vote du budget au Parlement",
+     "weeks": 1,
+     "block": false
+    }
+   ],
+   "sources": [
+    {
+     "label": "LCP : des députés ciblent le crédit d'impôt emploi à domicile (7 Md€)",
+     "url": "https://lcp.fr/actualites/credit-d-impot-pour-l-emploi-a-domicile-des-deputes-ciblent-le-dispositif-pour-faire-des"
+    },
+    {
+     "label": "Selectra : l'amendement 50 % → 40 % adopté en commission",
+     "url": "https://selectra.info/finance/actualites/marche/credit-impot-emploi-domicile-40-pourcent-rabot"
     }
    ]
   }

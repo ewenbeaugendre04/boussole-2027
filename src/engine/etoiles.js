@@ -1,14 +1,14 @@
 /* Étoiles et badges : une étoile sur une jauge qui monte très haut (75 et plus), un badge si le déficit baisse nettement.
    Gagnés une fois par partie (S.stars, S.badges), affichés sur les jauges et annoncés par un petit message. */
 var STAR_AT = 75;   /* ancien seuil unique (sauvegardes d'avant le 12/12/2026) */
-/* trois paliers : chaque étoile donne une proposition de plus la semaine où elle est gagnée ; dès 2 étoiles, la jauge résiste aux coups durs */
+/* trois paliers : la jauge résiste aux coups durs (1 et 2 étoiles), puis une seule proposition de plus (3 étoiles) ; jamais plus de 3 propositions par semaine */
 var STAR_T = [
-  { at:65, gain:'Une proposition de plus cette semaine.' },
-  { at:75, gain:'Encore une proposition de plus, et chaque baisse de cette jauge perd 1 point de moins.' },
-  { at:85, gain:'Encore une proposition de plus, et les baisses de cette jauge sont divisées par deux.' }
+  { at:65, gain:'La jauge tient mieux : chaque baisse lui fait perdre 1 point de moins.' },
+  { at:75, gain:'La jauge tient très bien : les baisses sont divisées par deux.' },
+  { at:85, gain:'Vous avez la confiance du pays : une proposition de plus, une seule fois, la semaine où vous l\'obtenez.' }
 ];
 function starLvOf(id){ return S && S.starLv ? num(S.starLv[id], 0) : 0; }
-function starShield(id, d){ var lv = starLvOf(id); if(lv >= 3) return -Math.floor(-d / 2); if(lv >= 2) return Math.min(0, d + 1); return d; }
+function starShield(id, d){ var lv = starLvOf(id); if(lv >= 2) return -Math.floor(-d / 2); if(lv >= 1) return Math.min(0, d + 1); return d; }
 var BADGES = [
   { id:'def15', label:'Gardien du budget', text:'Le déficit a baissé de 15 milliards par rapport au départ.', test:function(){ var st = S.start || {}; return num(st.def, BASE_DEF) - curDeficit() >= 15; } },
   { id:'def3', label:'Sous les 3 %', text:'Le déficit passe sous 3 % de la richesse produite, la règle européenne.', test:function(){ return curDeficit() <= num(B.pib, 2990) * .03; } },
@@ -20,7 +20,7 @@ function starsCheck(){
   if(!S.starLv){ S.starLv = {}; Object.keys(S.stars).forEach(function(k){ S.starLv[k] = 2; }); }   /* migration : l'ancienne étoile (75) vaut 2 étoiles, sans nouvelle fête */
   INDS.forEach(function(i){
     var v = S.ind[i.id], lv = STAR_T.filter(function(t){ return v >= t.at; }).length, old = starLvOf(i.id);
-    if(lv > old){ S.starLv[i.id] = lv; S.stars[i.id] = S.dayIdx; S.bonusRf = S.bonusRf || {}; S.bonusRf[S.dayIdx] = num(S.bonusRf[S.dayIdx], 0) + (lv - old); starFete(i, lv, lv - old); }
+    if(lv > old){ S.starLv[i.id] = lv; S.stars[i.id] = S.dayIdx; if(lv >= 3 && old < 3){ S.bonusRf = S.bonusRf || {}; S.bonusRf[S.dayIdx] = 1; } starFete(i, lv, lv - old); }
   });
   BADGES.forEach(function(b){ if(S.badges[b.id] == null && b.test()){ S.badges[b.id] = S.dayIdx; won.push('<b>Badge « ' + esc(b.label) + ' »</b> : ' + esc(b.text)); } });
   if(won.length){ snd('win'); vibe(20); won.forEach(function(w){ toast('<span class="star-t">★</span> ' + w); }); }
@@ -40,7 +40,7 @@ function starNext(){
   var rows = STAR_T.map(function(t, k){ return '<li class="' + (k < lv ? 'ok' : '') + (k === lv - 1 ? ' now' : '') + '"><span class="sf-n">' + '★★★'.slice(0, k + 1) + '</span><span><b>' + t.at + '</b> · ' + esc(t.gain) + '</span></li>'; }).join('');
   var d = document.createElement('div'); d.id = 'starF'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Étoile gagnée');
   d.innerHTML = '<div class="sf-card"><div class="sf-rays"></div><div class="sf-stars">' + stars + '</div>' +
-    '<h3>' + esc(nm) + ' : ' + lv + (lv > 1 ? ' étoiles' : ' étoile') + '</h3><p class="sf-sub">La jauge dépasse ' + STAR_T[lv - 1].at + '. Bonus : ' + (it[2] > 1 ? it[2] + ' propositions' : 'une proposition') + ' de plus cette semaine.</p>' +
+    '<h3>' + esc(nm) + ' : ' + lv + (lv > 1 ? ' étoiles' : ' étoile') + '</h3><p class="sf-sub">La jauge dépasse ' + STAR_T[lv - 1].at + '. ' + esc(STAR_T[lv - 1].gain) + '</p>' +
     '<ul class="sf-l">' + rows + '</ul><button class="btn brass pressable sf-ok">Continuer</button></div>';
   document.body.appendChild(d);
   snd('win'); vibe(30);

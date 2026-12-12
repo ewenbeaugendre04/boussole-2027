@@ -179,7 +179,9 @@ function filetSemaine(){
 $('deckBtn').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); $('deckBtn').classList.remove('hint'); openDeck(); } });
 $('ann').addEventListener('click', function(){ clearTimeout(ANN_T); hideAnn(); });
 $('launch').addEventListener('click', function(){ snd('tap'); vibe(10); document.body.classList.remove('await-week'); playFirst(); });
-function awaitWeek(){ document.body.classList.add('await-week'); renderDock(); }
+/* nouvelle semaine : le bandeau défile tout de suite, plus de bouton « Lancer la semaine » à toucher avant (demande d'Ewen, 12/12/2026) ;
+   ensuite le joueur lance lui-même la première situation */
+function awaitWeek(){ document.body.classList.remove('await-week'); renderDock(); setTimeout(function(){ if(S && !S._preview && !RUN.busy) playFirst(); }, 700); }
 $('orientBtn').addEventListener('click', function(){ document.body.classList.remove('focus-orient'); if(S && !S._preview){ snd('tap'); openOrientation(); } });
 $('menuBtn').addEventListener('click', function(){ snd('tap'); openMenu(); });
 $('plate').addEventListener('click', function(){ if(S && !S._preview){ snd('tap'); openBudget(); } });

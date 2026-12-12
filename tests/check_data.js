@@ -381,6 +381,7 @@ if (V27) {
   FAMILLES.gauche.push('pfu_bareme'); FAMILLES.droite.push('regle_desendettement'); FAMILLES.centre.push('loi_integrale_vss');
   /* propositions des programmes ajoutées le 10/12/2026 (classement interne, jamais affiché) */
   FAMILLES.gauche.push('service_public_autonomie'); FAMILLES.droite.push('moratoire_passoires'); FAMILLES.centre.push('vote_16_ans'); FAMILLES.souverainiste.push('banque_france_pret_etat');
+  FAMILLES.gauche.push('dutreil_recentre', 'aides_entreprises_revue'); FAMILLES.droite.push('tva_un_point'); FAMILLES.centre.push('abattement_retraites', 'credit_domicile_40'); FAMILLES.droite.push('gel_point_indice'); FAMILLES.gauche.push('cir_recentre'); /* 12/12/2026 : déficit */
 
 }
 const classes = Object.values(FAMILLES).flat();
