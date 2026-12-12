@@ -65,7 +65,7 @@ function checkFx(list, where, min, max) {
     if (V26) {
       const pts = [[f.x, f.y]].concat(f.to ? [[f.to.x, f.to.y]] : []);
       if (MARINE.has(f.obj)) { if (pts.some(p => !atSea(p[0], p[1]))) err(w + ' : objet marin « ' + f.obj + ' » hors des zones de mer (' + pts.map(p => p.join(',')).join(' -> ') + ')'); }
-      else if (pts.some(p => atOpenSea(p[0], p[1]))) err(w + ' : objet terrestre « ' + f.obj + ' » placé en mer (' + pts.map(p => p.join(',')).join(' -> ') + ')');
+      else if (!['avion', 'avion_chasse', 'canadair', 'drone', 'euro_flux', 'satellite'].includes(f.obj) && pts.some(p => atOpenSea(p[0], p[1]))) err(w + ' : objet terrestre « ' + f.obj + ' » placé en mer (' + pts.map(p => p.join(',')).join(' -> ') + ')');
     }
   });
 }

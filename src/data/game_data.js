@@ -11906,43 +11906,43 @@ const GAME = {
       ]
      },
      "camera": {
-      "region": "national",
-      "x": 40,
-      "y": 80,
-      "zoom": 1.2
+      "region": "paca",
+      "x": 70,
+      "y": 77.5,
+      "zoom": 2
      },
      "fx": [
       {
        "obj": "avion_chasse",
-       "x": 46,
-       "y": 62,
+       "x": 68,
+       "y": 91,
        "anim": "move",
        "to": {
-        "x": 61,
-        "y": 27
+        "x": 68.4,
+        "y": 77.2
        }
       },
       {
-       "obj": "drapeau_ue",
-       "x": 51,
-       "y": 54.5,
-       "anim": "blink",
-       "delay": 0.3
-      },
-      {
-       "obj": "bulle",
-       "x": 40,
-       "y": 85,
+       "obj": "etiquette",
+       "x": 70,
+       "y": 72.6,
        "anim": "appear",
-       "label": "Afrique",
+       "label": "Retour des soldats",
        "delay": 0.5
       },
       {
-       "obj": "char",
-       "x": 45.7,
-       "y": 70.2,
+       "obj": "soldats",
+       "x": 73.6,
+       "y": 78.2,
        "anim": "appear",
-       "delay": 1.2
+       "delay": 1
+      },
+      {
+       "obj": "char",
+       "x": 63.6,
+       "y": 77.6,
+       "anim": "appear",
+       "delay": 1.4
       }
      ],
      "choices": [
@@ -11963,9 +11963,9 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "bulle",
-         "x": 40,
-         "y": 85,
+         "obj": "etiquette",
+         "x": 70.4,
+         "y": 74.4,
          "anim": "grow",
          "label": "Partenariat"
         }
@@ -11988,12 +11988,12 @@ const GAME = {
        "fx": [
         {
          "obj": "avion_chasse",
-         "x": 45,
-         "y": 60,
+         "x": 68,
+         "y": 78,
          "anim": "move",
          "to": {
-          "x": 80,
-          "y": 15
+          "x": 72,
+          "y": 60
          }
         }
        ],
@@ -12015,8 +12015,8 @@ const GAME = {
        "fx": [
         {
          "obj": "soldats",
-         "x": 42,
-         "y": 80,
+         "x": 73,
+         "y": 80.2,
          "anim": "pulse"
         }
        ],
@@ -12039,12 +12039,12 @@ const GAME = {
        "fx": [
         {
          "obj": "euro_flux",
-         "x": 50,
-         "y": 50,
+         "x": 70,
+         "y": 78,
          "anim": "flow",
          "to": {
-          "x": 40,
-          "y": 85
+          "x": 66,
+          "y": 92
          }
         }
        ],
@@ -12088,43 +12088,31 @@ const GAME = {
        "obj": "cadenas",
        "x": 52,
        "y": 45,
-       "anim": "pulse"
+       "anim": "pulse",
+       "label": "Réserves de l'État"
       },
       {
        "obj": "crypto",
        "x": 58.6,
-       "y": 48.3,
-       "anim": "rise",
-       "delay": 0.3
-      },
-      {
-       "obj": "bulle",
-       "x": 45.4,
-       "y": 47.2,
+       "y": 47.6,
        "anim": "appear",
-       "delay": 0.6,
-       "label": "Bitcoin ?"
-      },
-      {
-       "obj": "personnage",
-       "x": 52,
-       "y": 49.8,
-       "anim": "appear",
-       "delay": 1.2
+       "delay": 0.4,
+       "label": "Bitcoin"
       },
       {
        "obj": "pieces",
-       "x": 61.8,
-       "y": 49.7,
+       "x": 45.6,
+       "y": 47.4,
        "anim": "appear",
-       "delay": 1.5
+       "delay": 0.7,
+       "label": "Or"
       },
       {
        "obj": "personnage",
-       "x": 48.8,
-       "y": 51.6,
+       "x": 52.4,
+       "y": 50.6,
        "anim": "appear",
-       "delay": 1.8
+       "delay": 1.2
       }
      ],
      "choices": [
@@ -12144,9 +12132,9 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "cadenas",
-         "x": 50,
-         "y": 43.5,
+         "obj": "crypto",
+         "x": 58.6,
+         "y": 47.6,
          "anim": "pulse"
         }
        ],
@@ -12167,10 +12155,10 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "crypto",
-         "x": 52,
-         "y": 43.5,
-         "anim": "rise"
+         "obj": "pieces",
+         "x": 45.6,
+         "y": 47.4,
+         "anim": "pulse"
         }
        ]
       },
