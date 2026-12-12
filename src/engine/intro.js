@@ -9,9 +9,9 @@ var INTRO = [
 function introVisual(v){
   var I = function(n, c){ return '<img class="iv-' + (c || n) + '" src="' + sprUrl(n) + '" alt="">'; };
   if(v === 'cal') return '<div class="iv iv-cal">' + [1,2,3,4,5,6,7].map(function(w){ return '<span class="' + (w < 4 ? 'past' : w === 4 ? 'now' : '') + '">' + (w === 4 ? '<i class="pawn"></i>' : '') + '<b>' + w + '</b></span>'; }).join('') + '<em>… jusqu\'au 2 mai</em></div>';
-  if(v === 'pins') return '<div class="iv iv-pins"><span class="ip" style="--d:0s">🌪️</span><span class="ip" style="--d:.25s">🏥</span><span class="ip" style="--d:.5s">💶</span>' + I('tracteur') + '</div>';
+  if(v === 'pins') return '<div class="iv iv-pins"><span class="ip" style="--d:0s">' + emoH('🌪️') + '</span><span class="ip" style="--d:.25s">' + emoH('🏥') + '</span><span class="ip" style="--d:.5s">' + emoH('💶') + '</span>' + I('tracteur') + '</div>';
   if(v === 'gauges') return '<div class="iv iv-g">' + [['Pouvoir d\'achat', 64, '#E8A23A'], ['Emploi', 41, '#4C9A3D'], ['Climat', 72, '#3FA5A0']].map(function(g, i){ return '<div class="ig"><span>' + g[0] + '</span><i><b style="--w:' + g[1] + '%;--c:' + g[2] + ';--d:' + (.2 + i * .25) + 's"></b></i></div>'; }).join('') + '<div class="ig-def">Déficit <b>152 Md€</b></div></div>';
-  return '<div class="iv iv-trust"><span>⚖️<small>Neutre</small></span><span>🔍<small>Sourcé</small></span><span>🔒<small>Privé</small></span></div>';
+  return '<div class="iv iv-trust"><span>' + emoH('⚖️') + '<small>Neutre</small></span><span>' + emoH('🔍') + '<small>Sourcé</small></span><span>' + emoH('🔒') + '<small>Privé</small></span></div>';
 }
 openGuide = function(after){
   var i = 0, o = document.createElement('div'); o.id = 'introO'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Présentation du jeu');

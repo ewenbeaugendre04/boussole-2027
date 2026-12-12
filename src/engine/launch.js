@@ -41,7 +41,7 @@ function showLevel(){
   /* Écran de départ : deux choix en une touche chacun, avec un aperçu en direct de la carte de situation */
   var LV = [[1, '🌱', 'Découverte', 'On vous explique chaque mot.'], [2, '🔎', 'Curieux', 'Vous suivez l\'actualité de temps en temps.'], [3, '🎓', 'Expert', 'Les vrais termes, sans rien simplifier.']];
   var MD = [[0, '⚡', 'Flash', '≈ 30 s', 'L\'essentiel en deux lignes, les effets en icônes.'], [1, '📖', 'Normal', '≈ 1 min', 'Un court résumé, les chiffres clés, et ce qui s\'est vraiment passé.'], [2, '🏛️', 'Culture', '≈ 3 min', 'Toute l\'histoire : contexte, décisions réelles et sources.']];
-  function tile(cls, k, ic, name, sub){ return '<button class="st ' + cls + ' pressable" data-' + (cls === 'st-lv' ? 'lvl' : 'd') + '="' + k + '" role="radio" aria-checked="false"><span class="st-ic" aria-hidden="true">' + ic + '</span><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; }
+  function tile(cls, k, ic, name, sub){ return '<button class="st ' + cls + ' pressable" data-' + (cls === 'st-lv' ? 'lvl' : 'd') + '="' + k + '" role="radio" aria-checked="false"><span class="st-ic" aria-hidden="true">' + emoH(ic) + '</span><b>' + name + '</b>' + (sub ? '<small>' + sub + '</small>' : '') + '</button>'; }
   var html = '<div class="setup">' +
     '<div class="su-top">' + capImg('su-cap', 2) + '<div><b>Votre partie, en deux touches</b><p>Vous pourrez tout changer ensuite dans les réglages.</p></div></div>' +
     '<section class="su-sec"><h3>Ce que vous savez déjà</h3><div class="su-row" role="radiogroup" aria-label="Votre niveau">' + LV.map(function(o){ return tile('st-lv', o[0], o[1], o[2]); }).join('') + '</div><p class="su-desc" id="suLv" aria-live="polite"></p></section>' +
@@ -59,7 +59,7 @@ function showLevel(){
     c.innerHTML = '<b class="su-t">' + esc(ev.title) + '</b><p>' + boldNums(esc(t)) + '</p>' +
       (dep >= 1 && r.figures ? '<div class="su-kpi"><span>Le chiffre</span><b>' + esc(String(r.figures).replace(/\s*\([^)]*\)/g, '').split(/[.;:]/)[0]) + '</b></div>' : '') +
       (dep === 2 ? (lvl < 3 && ev.expert ? '<div class="su-ctx"><span>Pour comprendre</span>' + esc(shortText(ev.expert)) + '</div>' : '') + '<div class="su-pm"><i class="p">+ Avantages et inconvénients de chaque réponse</i><i class="p">+ Ce que chaque réponse a donné en vrai</i></div>' : '') +
-      (dep >= 1 ? '<div class="su-turn">↻ Ce qui s\'est vraiment passé</div>' : '<div class="su-pills"><i>🏥 ▲</i><i>🤝 ▲</i><i class="neg">Déficit +2 Md€</i></div>');
+      (dep >= 1 ? '<div class="su-turn">↻ Ce qui s\'est vraiment passé</div>' : '<div class="su-pills"><i>' + emoH('🏥') + ' ▲</i><i>' + emoH('🤝') + ' ▲</i><i class="neg">Déficit +2 Md€</i></div>');
   }
   function pick(sel, val){
     s.querySelectorAll(sel).forEach(function(x){ x.setAttribute('aria-checked', String(+x.getAttribute(sel === '.st-lv' ? 'data-lvl' : 'data-d') === val)); });

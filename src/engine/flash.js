@@ -7,7 +7,7 @@ var FL_ICO = { pouvoir_achat:'🛒', emploi:'⚒', co2:'🌿', cohesion:'🤝', 
 function flashEffects(ch){
   var out = [];
   Object.keys(ch.ind || {}).forEach(function(k){ var v = num(ch.ind[k]); if(!v || !INDL[k]) return;
-    out.push('<span class="fe ' + (v > 0 ? 'up' : 'down') + '" title="' + esc(INDL[k]) + '">' + (FL_ICO[k] || '•') + (v > 0 ? '▲' : '▼') + '</span>'); });
+    out.push('<span class="fe ' + (v > 0 ? 'up' : 'down') + '" title="' + esc(INDL[k]) + '">' + (FL_ICO[k] ? emoH(FL_ICO[k]) : '•') + (v > 0 ? '▲' : '▼') + '</span>'); });
   var b = num(ch.budget); if(b) out.push('<span class="fe ' + (b > 0 ? 'up' : 'down') + '" title="Déficit">Déficit ' + (b > 0 ? '−' : '+') + esc(montant(b)) + '</span>');
   return out.length ? '<span class="fes">' + out.join('') + '</span>' : '';
 }

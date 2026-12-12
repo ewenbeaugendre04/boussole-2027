@@ -404,3 +404,4 @@
 6. Avant les stores : mentions légales (éditeur, hébergeur, contact) ; pubs plein écran espacées aux pauses (pas de bannières, voir 30/11).
 7. Plus tard : partage « Votre France », plus de défis, onglet Vérif.
 - Recraft : 3 crédits (4 par image) : dessiner en SVG à la main ou demander à Ewen de recharger.
+- 12/12/2026 (soir) : Xcode refusait le manifeste (appCategory doit venir après supportedInterfaceOrientations) : corrigé. Emojis : sur le simulateur iOS, points d'interrogation et décalages → remplacés par les dessins Twemoji (CC-BY 4.0, crédit dans « À propos ») : src/art/emojis.js (emoSvg dans les dessins SVG, emoH dans le texte), produit depuis le paquet npm @twemoji/svg (28 emojis : thèmes des balises, réglage de départ, Flash, guide, retours de bâton). Restent en texte : ★ ✦ ✓ ▲ ↻ (à vérifier sur iPhone). Pour un nouvel emoji : ajouter son SVG Twemoji dans EMO_SVG.

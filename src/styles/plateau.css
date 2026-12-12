@@ -242,3 +242,5 @@ body.dt-on #hud,body.dt-on #dock,body.dt-on #ribbon,body.dt-on #launch,body.dt-o
 #sprz img{position:absolute;pointer-events:none;user-select:none}#sprz{pointer-events:none}
 /* ce qui vole passe toujours au-dessus des arbres et des bâtiments */
 #fxl .fx.o-canadair,#fxl .fx.o-avion,#fxl .fx.o-avion_chasse,#fxl .fx.o-drone,#fxl .fx.o-helico,#fxl .fx.o-satellite{z-index:99999!important}
+.emj{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;flex:none}
+.emjs{pointer-events:none;overflow:visible}

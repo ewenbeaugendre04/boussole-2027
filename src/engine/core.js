@@ -267,7 +267,6 @@ function iconKey(id, label){
 }
 /* une image simple par thème, plus parlante qu'un pictogramme (demande d'Ewen) */
 var SECT_EMO = { sante:'🏥', fiscalite:'💶', securite:'🚓', agriculture:'🚜', transports:'🚆', salaires:'💼', ecole:'🎒', defense:'🪖', numerique:'💻', energie:'⚡', immigration:'🛂', logement:'🏠', europe:'🇪🇺', retraites:'👵' };
-function emoSvg(e, fs){ return '<text class="emo" x="0" y="' + (fs * .36).toFixed(2) + '" font-size="' + fs + '" text-anchor="middle">' + e + '</text>'; }
 function iconSvg(sector, label){
   if(SECT_EMO[sector] && !label) return emoSvg(SECT_EMO[sector], 3.7);
   var k = iconKey(sector, label || sectorLabel(sector));

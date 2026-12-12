@@ -37,7 +37,7 @@
 .su-sec h3{margin:0 2px 8px;font-family:var(--f-display);font-size:16px;font-weight:900;color:var(--ink)}
 .su-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .st{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px 9px;border-radius:16px;border:2.5px solid var(--line,#d9e3e3);background:var(--paper-2,#f6f3ea);font:inherit;color:var(--ink);transition:transform .15s,background .15s,border-color .15s;min-height:92px;justify-content:center}
-.st .st-ic{font-size:30px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.st .st-ic{font-size:30px;line-height:1}
 .st b{font-family:var(--f-display);font-size:15.5px;font-weight:900}
 .st small{font-size:12px;font-weight:800;color:var(--ink-2)}
 .st[aria-checked=true]{background:#1FA58F;border-color:#14806F;color:#fff;transform:translateY(-2px);box-shadow:0 4px 0 #0F6C5D}

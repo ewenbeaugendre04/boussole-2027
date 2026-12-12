@@ -49,7 +49,7 @@ function playCsq(n){
 }
 function openCsq(c, n){
   var neg = c.tone === 'neg', r = c.real;
-  var html = '<div class="csq-band ' + c.tone + '"><span class="csq-ico" aria-hidden="true">' + (neg ? '⚡' : '✦') + '</span>' + (neg ? 'Retour de bâton' : 'Bonne nouvelle') + '</div>' +
+  var html = '<div class="csq-band ' + c.tone + '"><span class="csq-ico" aria-hidden="true">' + (neg ? emoH('⚡') : '✦') + '</span>' + (neg ? 'Retour de bâton' : 'Bonne nouvelle') + '</div>' +
     '<h2 class="ctitle csq-t">' + esc(c.title) + '</h2><p class="ctext">' + esc(c.text) + '</p>' +
     (n.src ? '<p class="csq-src">Il y a ' + n.since + ' semaine' + (n.since > 1 ? 's' : '') + ', vous aviez choisi : <b>« ' + esc(n.src) + ' »</b></p>' : '') +
     '<div class="chips">' + (num(c.once) ? '<span class="chip money">' + esc(onceText(c.once)) + '</span>' : '') + indChips(c.ind) + '</div>' +

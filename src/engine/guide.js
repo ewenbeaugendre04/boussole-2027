@@ -71,7 +71,7 @@ var LEGAL = {
     'Selon la réglementation (RGPD, directive ePrivacy), un éventuel ciblage publicitaire nécessiterait votre consentement explicite, que vous pourrez refuser sans perdre l\'accès au jeu.']],
   mentions:['À propos et mentions', [
     '2027 : jeu politique — projet indépendant, sans lien avec un parti, un candidat ou une administration.',
-    'Code source public : github.com/ewenbeaugendre04/boussole-2027. Illustrations générées avec Recraft (IA), retouchées pour le jeu.',
+    'Code source public : github.com/ewenbeaugendre04/boussole-2027. Illustrations générées avec Recraft (IA), retouchées pour le jeu. Emojis : Twemoji (© Twitter et contributeurs, licence CC-BY 4.0).',
     'Sources des chiffres : Insee, Cour des comptes, ministères, presse ; chaque événement cite les siennes.',
     'Éditeur, contact et hébergeur : à compléter avant publication sur les magasins d\'applications.']]
 };
