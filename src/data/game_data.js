@@ -427,7 +427,7 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 47,
+       "x": 41.5,
        "y": 22,
        "anim": "move",
        "to": {
@@ -454,7 +454,7 @@ const GAME = {
       },
       {
        "obj": "ambulance",
-       "x": 51.3,
+       "x": 56.8,
        "y": 21.9,
        "anim": "appear",
        "delay": 1.6
@@ -777,20 +777,6 @@ const GAME = {
        "anim": "appear",
        "label": "On ne peut plus faire le plein",
        "delay": 1.2
-      },
-      {
-       "obj": "manifestants",
-       "x": 44.2,
-       "y": 44.8,
-       "anim": "appear",
-       "delay": 1.5
-      },
-      {
-       "obj": "manifestants",
-       "x": 61.8,
-       "y": 56.8,
-       "anim": "appear",
-       "delay": 1.8
       }
      ],
      "choices": [
@@ -1304,7 +1290,7 @@ const GAME = {
       },
       {
        "obj": "drapeau_ue",
-       "x": 60,
+       "x": 65.5,
        "y": 12,
        "anim": "pulse",
        "delay": 0.3
@@ -3592,7 +3578,7 @@ const GAME = {
       },
       {
        "obj": "parlement",
-       "x": 52,
+       "x": 59,
        "y": 24,
        "anim": "pulse",
        "delay": 0.5
@@ -10697,7 +10683,7 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 48,
+       "x": 42.5,
        "y": 22.8,
        "anim": "move",
        "to": {
@@ -10715,7 +10701,7 @@ const GAME = {
       },
       {
        "obj": "camion",
-       "x": 51.5,
+       "x": 57,
        "y": 24.3,
        "anim": "appear",
        "delay": 1.6
@@ -12964,13 +12950,6 @@ const GAME = {
        "y": 46,
        "anim": "appear",
        "delay": 0.3
-      },
-      {
-       "obj": "ecole",
-       "x": 64,
-       "y": 56,
-       "anim": "appear",
-       "delay": 0.6
       },
       {
        "obj": "etiquette",
@@ -20846,13 +20825,6 @@ const GAME = {
        "delay": 0.6
       },
       {
-       "obj": "centrale_nucleaire",
-       "x": 56,
-       "y": 10,
-       "anim": "pulse",
-       "delay": 0.8
-      },
-      {
        "obj": "manifestants",
        "x": 52,
        "y": 25.8,
@@ -21950,8 +21922,8 @@ const GAME = {
       },
       {
        "obj": "soldats",
-       "x": 79,
-       "y": 22,
+       "x": 70.6,
+       "y": 19.2,
        "anim": "appear",
        "delay": 2.1
       }
@@ -22985,7 +22957,7 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 69.5,
+       "x": 75,
        "y": 55.5,
        "anim": "appear",
        "delay": 1.2
@@ -22999,7 +22971,7 @@ const GAME = {
       },
       {
        "obj": "foule",
-       "x": 65.1,
+       "x": 59.6,
        "y": 55.1,
        "anim": "appear",
        "delay": 1.8
@@ -24360,7 +24332,7 @@ const GAME = {
       },
       {
        "obj": "camion_citerne",
-       "x": 72,
+       "x": 66.5,
        "y": 42,
        "anim": "move",
        "to": {
@@ -25121,8 +25093,8 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 82.4,
-       "y": 78.7,
+       "x": 83.6,
+       "y": 80.4,
        "anim": "move",
        "to": {
         "x": 86.6,
@@ -25153,7 +25125,7 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 77.7,
+       "x": 70.7,
        "y": 80.5,
        "anim": "appear",
        "delay": 1.8
@@ -25797,15 +25769,15 @@ const GAME = {
       },
       {
        "obj": "policiers",
-       "x": 44.7,
-       "y": 9.3,
+       "x": 44,
+       "y": 11.6,
        "anim": "appear",
        "delay": 0.3
       },
       {
        "obj": "foule",
-       "x": 45.2,
-       "y": 6.6,
+       "x": 51.5,
+       "y": 9.5,
        "anim": "pulse",
        "delay": 0.5
       },
@@ -26667,7 +26639,7 @@ const GAME = {
       },
       {
        "obj": "voiture_police",
-       "x": 43.7,
+       "x": 49.2,
        "y": 34.1,
        "anim": "move",
        "to": {
@@ -30736,20 +30708,6 @@ const GAME = {
        "y": 19.5,
        "anim": "appear",
        "delay": 1.2
-      },
-      {
-       "obj": "voiture",
-       "x": 56.7,
-       "y": 24.4,
-       "anim": "appear",
-       "delay": 1.5
-      },
-      {
-       "obj": "voiture",
-       "x": 47.8,
-       "y": 24.8,
-       "anim": "appear",
-       "delay": 1.8
       }
      ],
      "choices": [
