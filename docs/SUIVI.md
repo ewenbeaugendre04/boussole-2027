@@ -384,3 +384,23 @@
 - 12/12/2026 : 2 situations d'actualité : « En Guadeloupe, le robinet reste sec » (semaine 14, ~40 % des usagers en tours d'eau, Outremers 360 / RCI) et « Les prix des produits de base vont remonter » (semaine 3, inflation +3,2 % selon l'indice UFC-Que Choisir, hausses attendues après les négociations commerciales).
 - 12/12/2026 : passage qualité des scènes (balayage Playwright de toutes les situations) : 24 scènes génériques précisées (billets, facture, notation, livret, urne, valise, tour de bureaux… au lieu de pièces/passants en double), au plus 2 exemplaires d'un même objet (code + données, 53 réductions), 185 « move » devenus fixes au bout du trajet le plus proche de la caméra, 124 recouvrements corrigés en 2 passages (objets écartés de 5,5, étiquettes 4,5 au-dessus, outre-mer limité à 2-3 dessins ; check_data accepte 2 en outre-mer). Recraft sans crédits (3 restants, 4 par image).
 - 12/12/2026 : appli iPhone plus « native » : retour haptique sur chaque bouton, musique d'ambiance (fichier à fournir, Réglages > Musique), rappels espacés (flamme en jeu ou un jour sur trois), état envoyé au widget ; code du widget prêt dans ios/WidgetBoussole (à brancher dans un projet Xcode). Rien de tout cela n'a pu être compilé ici.
+
+## Passage de relais du 12/12/2026 (à lire en premier à la prochaine session)
+**État** : version 0.2.7, 50 semaines, 178 situations, 125 propositions, 74 défis, 29 candidats. Branche à jour avec main (dernier commit « Appli : le dossier web et l'icône sont dans le dépôt »). Contrôles du 12/12 au soir : check_data OK (avertissements seulement), check_assets OK (211 sprites), build OK (dist 2 057 Ko), smoke OK (0 objet mal placé, 0 erreur, 393×852 et 360×740).
+- Ici, `tests/smoke.py` demande `pip install playwright` puis le Chromium préinstallé : lancer avec `executable_path="/opt/pw-browsers/chromium"` (ne pas modifier le fichier du dépôt, juste le temps du test).
+
+**Fait le 12/12** (détail dans les lignes ci-dessus) : étoiles 65/75/85 ; 7 propositions d'économies et ≥ 2 économies par semaine ; candidats notés sur 5 (secteurs équilibrés, mesures déjà présentées seulement) ; « Les mots à connaître » ; scènes (objets précis, ≤ 2 identiques, plus de translations, recouvrements corrigés) ; outre-mer plus tôt ; traîneau toutes les 25 min ; 2 situations d'actualité (eau en Guadeloupe, prix des produits de base) ; appli iPhone : haptique, musique, rappels de flamme, widget.
+
+**Non vérifié (à tester par Ewen)** :
+1. Appli iPhone : rien de Swift n'a été compilé (Rappels.swift, haptique, musique, widget `ios/WidgetBoussole` à brancher dans un projet Xcode, pubs `Pubs/` éteintes par défaut). Vérifier dans Xcode puis sur iPhone.
+2. Rythme des 50 semaines et lisibilité des scènes sur un vrai iPhone ; affichage des emojis.
+
+**Prochaines étapes, par priorité** :
+1. `GAME.updates` (carte « Nouveautés ») s'arrête au 10/12 : ajouter une entrée « 2026-12-12 » (étoiles, candidats sur 5, mots à connaître, économies, actualité).
+2. Actualité à suivre : dette T3 (Insee 18/12), issue du 49.3 et des motions de censure / adoption du budget visée le 19/12 (sinon loi spéciale), manifestation du 19/12, Livret A au 1/2, décision de cassation début janvier (ne pas nommer).
+3. Avertissements de check_data : budget_note incohérents (ex. requisition_logements_vacants), longueurs inégales block/abandon, aucune proposition « forte » la dernière semaine.
+4. « En savoir plus » pour les autres situations santé/environnement/sciences (canicules, covid, Lactalis, lithium, tabac, sodas, médicaments).
+5. Lenteurs : zoom encore lourd (232 images, 916 ellipses), démarrage (cuisson du décor). Ne pas remonter la qualité (« ça bug trop », 10/12).
+6. Avant les stores : mentions légales (éditeur, hébergeur, contact) ; pubs plein écran espacées aux pauses (pas de bannières, voir 30/11).
+7. Plus tard : partage « Votre France », plus de défis, onglet Vérif.
+- Recraft : 3 crédits (4 par image) : dessiner en SVG à la main ou demander à Ewen de recharger.
