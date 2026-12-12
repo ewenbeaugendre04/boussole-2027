@@ -265,3 +265,4 @@ body.focus-orient #deckBtn::after{display:none}
 .cd-leg{display:flex;align-items:center;gap:6px;font-size:13px;margin:0 0 6px;color:var(--ink-2)}
 .cd-leg .knob{position:static;display:inline-block;width:14px;height:14px;margin:0 2px 0 8px;border-width:2px}
 .cd-leg .knob:first-child{margin-left:0}
+body:has(#layer.on) #pic{visibility:hidden;pointer-events:none}

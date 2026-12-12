@@ -46,6 +46,7 @@ struct JeuView: UIViewRepresentable {
                      decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             if let url = action.request.url, url.scheme == FichiersDuJeu.schema, url.host == "action" {
                 if url.path == "/choix-pub" { Task { @MainActor in Consentement.shared.modifierChoix() } }
+                if url.path.hasPrefix("/defi-etat/") { Rappels.etat(fait: url.lastPathComponent == "1") }
                 decisionHandler(.cancel)
                 return
             }

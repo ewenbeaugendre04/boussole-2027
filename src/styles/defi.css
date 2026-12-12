@@ -38,3 +38,5 @@
 .defi-dots i.cur{background:#FFD9A8}.defi-dots i.ok{background:#3F8F3A;border-color:#3F8F3A}.defi-dots i.ko{background:#C9432F;border-color:#C9432F}
 .defi-step{font-size:12.5px;font-weight:800;color:var(--ink-3)}
 .defi-end{display:flex;align-items:baseline;gap:10px;margin:10px 0}.defi-end b{font-family:var(--f-display);font-size:34px}.defi-end span{font-weight:700;color:var(--ink-2)}
+.fc.rejouer{cursor:pointer}.fc.rejouer:active{transform:scale(.92)}
+.defi-rej{display:block;font-size:12.5px;color:var(--ink-2);margin:2px 0 6px;font-weight:500}
