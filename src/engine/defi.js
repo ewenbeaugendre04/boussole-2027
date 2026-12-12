@@ -12,7 +12,7 @@ function defiStreak(o){
 }
 var DEFI_N = 5;
 /* dans l'appli iPhone : prévient l'appli si le défi du jour est fait, pour le rappel de 19 h (Rappels.swift) */
-function defiPing(fait){ if(!window.BOUSSOLE_APP) return; try{ location.href = 'jeu://action/defi-etat/' + (fait ? '1' : '0'); }catch(e){} }
+function defiPing(fait){ if(!window.BOUSSOLE_APP) return; try{ location.href = 'jeu://action/defi-etat/' + (fait ? '1' : '0'); }catch(e){} if(typeof widgetSync === 'function') widgetSync(); }
 function defiSet(key){ /* 5 questions différentes par jour, mêmes pour tout le monde ce jour-là */
   var r = rng(hash('set' + key)), idx = DAILY.map(function(_, i){ return i; });
   for(var i = idx.length - 1; i > 0; i--){ var j = Math.floor(r() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; }

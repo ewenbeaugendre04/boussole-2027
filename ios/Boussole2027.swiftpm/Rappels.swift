@@ -3,11 +3,13 @@ import UserNotifications
 
 /// Rappel quotidien de la flamme du défi du jour (demande d'Ewen : « rappeler chaque jour de conserver ses flammes »).
 /// Le jeu prévient l'appli par « jeu://action/defi-etat/0 » (pas encore fait aujourd'hui) ou « …/1 » (fait).
-/// On programme un rappel à 19 h pour les 7 prochains jours, sans celui d'aujourd'hui si le défi est déjà fait.
+/// Pas trop souvent (demande d'Ewen) : un rappel à 19 h les jours où une flamme d'au moins 2 jours est en jeu (2 jours de suite au plus),
+/// sinon un rappel tous les 3 jours ; jamais aujourd'hui si le défi est déjà fait, jamais plus d'un par jour.
 /// L'autorisation n'est demandée qu'après un premier défi réussi, jamais au lancement.
 enum Rappels {
     static let heure = 19
     static let prefixe = "flamme-"
+    static var flamme = 0   // jours de flamme en cours (envoyé par le jeu)
 
     static func etat(fait: Bool) {
         let centre = UNUserNotificationCenter.current()
@@ -33,12 +35,14 @@ enum Rappels {
         let maintenant = Date()
         for j in 0..<7 {
             if j == 0 && faitAujourdhui { continue }
+            let enJeu = flamme >= 2 && j <= 1          // une flamme à perdre : rappel aujourd'hui et demain
+            if !enJeu && j % 3 != 0 { continue }        // sinon : un jour sur trois
             guard let jour = cal.date(byAdding: .day, value: j, to: maintenant),
                   let quand = cal.date(bySettingHour: heure, minute: 0, second: 0, of: jour),
                   quand > maintenant else { continue }
             let contenu = UNMutableNotificationContent()
             contenu.title = "Gardez votre flamme"
-            contenu.body = "Le défi du jour vous attend : 5 questions sur l'actualité, avant minuit."
+            contenu.body = enJeu ? "Votre flamme de \(flamme) jours s'éteint à minuit : 5 questions sur l'actualité pour la garder." : "Le défi du jour vous attend : 5 questions sur l'actualité."
             contenu.sound = .default
             let declencheur = UNCalendarNotificationTrigger(
                 dateMatching: cal.dateComponents([.year, .month, .day, .hour, .minute], from: quand), repeats: false)

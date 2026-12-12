@@ -16,6 +16,7 @@ struct JeuView: UIViewRepresentable {
         // Signale au jeu qu'il tourne dans l'appli (affiche « Mes choix publicitaires » dans le menu si les pubs sont actives)
         let drapeau = "window.BOUSSOLE_APP = { pubs: \(ReglagesPubs.actives && PubsDisponibles.sdk) };"
         config.userContentController.addUserScript(WKUserScript(source: drapeau, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        config.userContentController.add(context.coordinator.messager, name: "boussole")   // vibrations, musique, widget (Natif.swift)
 
         let web = WKWebView(frame: .zero, configuration: config)
         web.navigationDelegate = context.coordinator
@@ -35,6 +36,7 @@ struct JeuView: UIViewRepresentable {
 
     /// Les liens vers l'extérieur (sources, articles) s'ouvrent dans Safari, pas dans le jeu.
     final class Liens: NSObject, WKNavigationDelegate {
+        let messager = Messager()
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
             Task { @MainActor in
                 Pont.charge = true                                                    // le jeu est prêt

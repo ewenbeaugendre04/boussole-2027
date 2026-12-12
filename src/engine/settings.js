@@ -13,6 +13,7 @@ function openMenu(){
     '<div class="mrow"><b>Taille du texte</b><div class="seg" data-k="font"><button aria-pressed="' + (PREF.font !== 'big') + '" data-v="normal">Normal</button><button aria-pressed="' + (PREF.font === 'big') + '" data-v="big">Grand</button></div></div>' +
     '<div class="mrow"><b>Sons</b><div class="seg" data-k="sound"><button aria-pressed="' + !PREF.sound + '" data-v="0">Coupés</button><button aria-pressed="' + !!PREF.sound + '" data-v="1">Activés</button></div></div>' +
     '<div class="mrow"><b>Vibrations</b><div class="seg" data-k="vib"><button aria-pressed="' + !PREF.vib + '" data-v="0">Coupées</button><button aria-pressed="' + !!PREF.vib + '" data-v="1">Activées</button></div></div>' +
+    (window.BOUSSOLE_APP ? '<div class="mrow"><b>Musique</b><div class="seg" data-k="music"><button aria-pressed="' + !PREF.music + '" data-v="0">Coupée</button><button aria-pressed="' + !!PREF.music + '" data-v="1">Activée</button></div></div>' : '') +
     '<div class="mrow" style="margin-top:18px">' + '<button class="btn wide pressable" id="mBudget">Voir le budget détaillé</button><button class="btn wide pressable" id="mNew">Nouvelle partie</button></div>' +
     '<p class="muted" style="margin-top:14px">La partie est sauvegardée automatiquement sur ce téléphone. Rien n\'est envoyé nulle part.</p>';
   var card = openCard(html, { label:'Réglages' });
@@ -25,6 +26,7 @@ function openMenu(){
       if(k === 'font'){ PREF.font = v; applyFont(); }
       if(k === 'sound'){ PREF.sound = v === '1'; snd('tap'); }
       if(k === 'vib'){ PREF.vib = v === '1'; vibe(20); }
+      if(k === 'music'){ PREF.music = v === '1'; if(typeof musicSync === 'function') musicSync(); }
       if(k === 'noel' && (v === '1') !== (window.SEASON_BUILD === 'noel')){ try{ localStorage.setItem('boussole27_noel', v); }catch(err){} setTimeout(function(){ location.reload(); }, 250); return; } /* la carte est redessinée avec ou sans neige */
       if(k === 'level' && S){ S.level = +v; save(); }
       if(k === 'depth' && S){ S.depth = +v; save(); }

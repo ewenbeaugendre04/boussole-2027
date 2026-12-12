@@ -131,7 +131,7 @@ function snd(kind){
     else if(kind === 'win'){ tone(659, 0, .12, 'triangle', .05); tone(880, .1, .14, 'triangle', .05); tone(1175, .22, .3, 'triangle', .05); }
   }catch(e){}
 }
-function vibe(p){ if(!PREF.vib) return; try{ if(navigator.vibrate) navigator.vibrate(p); }catch(e){} }
+function vibe(p){ if(!PREF.vib) return; if(window.BOUSSOLE_APP && typeof haptic === 'function'){ haptic(p >= 30 ? 'succes' : p >= 18 ? 'moyen' : 'leger'); return; } try{ if(navigator.vibrate) navigator.vibrate(p); }catch(e){} }
 
 /* ---------- État de la partie ---------- */
 var S = null;
@@ -145,7 +145,7 @@ function freshState(level){
     finished:false, introShown:-1, stays:[], blockLog:[], reformNews:[], started:{}, unlockSeen:{}, results:[], start:{ ind:JSON.parse(JSON.stringify(ind)), def:BASE_DEF, dette:num(B.dette, 0) }, hist:[{ d:0, def:BASE_DEF, dette:num(B.dette,0) }]
   };
 }
-function save(){ if(S) store(KEY, S); }
+function save(){ if(S){ store(KEY, S); if(typeof widgetSync === 'function') widgetSync(); } }
 function loadSave(){
   var s = fetchStore(KEY);
   if(!s || typeof s !== 'object' || s.v !== 1 || typeof s.dayIdx !== 'number') return null;

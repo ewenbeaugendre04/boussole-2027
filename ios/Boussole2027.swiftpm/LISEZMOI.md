@@ -17,3 +17,12 @@ Le jeu (le même que le site) est embarqué dans une petite appli SwiftUI : tout
 - `Assets.xcassets/AppIcon` : l'icône (1024 × 1024).
 
 Remarque : la carte reste affichée par le moteur web de l'iPhone. Pour une carte vraiment fluide et nette, la prochaine étape est de la redessiner avec un moteur de jeu (PixiJS), sans rien changer à cette appli.
+
+## Natif (12/12/2026)
+- `Natif.swift` : le jeu parle à l'appli par `window.webkit.messageHandlers.boussole` (src/engine/natif.js).
+  Retour haptique au toucher de chaque bouton (léger), sur une décision (moyen), sur une étoile (succès) ; réglable dans Réglages > Vibrations.
+- Musique d'ambiance : déposer `Son/musique.m4a` (boucle, libre de droits pour une appli). Catégorie « ambient » : se mêle à la musique
+  du téléphone, se tait en mode silencieux, s'arrête en arrière-plan. Réglages > Musique (affiché seulement dans l'appli).
+- Rappels moins fréquents (Rappels.swift) : 19 h aujourd'hui et demain si une flamme d'au moins 2 jours est en jeu, sinon un jour sur trois.
+- Widget : `ios/WidgetBoussole/WidgetBoussole.swift` (semaine, flamme, défi du jour). Il demande un vrai projet Xcode (une extension
+  ne se fait pas dans un .swiftpm) : File > New > Target > Widget Extension, puis App Groups « group.fr.boussole2027.jeu » dans les deux cibles.
