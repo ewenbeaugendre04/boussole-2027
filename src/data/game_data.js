@@ -4492,252 +4492,294 @@ const GAME = {
      ]
     },
     {
-     "id": "v26_ukraine",
+     "id": "v22_chido",
      "kind": "majeur",
-     "region": "frontiere_est",
-     "sector": "immigration",
-     "title": "Des familles fuient la guerre en Ukraine",
-     "simple": "La guerre a éclaté aux portes de l'Europe. Des millions de femmes et d'enfants fuient l'Ukraine. Des milliers arrivent en France, souvent avec une seule valise. Comment les accueillir ?",
-     "expert": "Activation par le Conseil de l'UE de la directive de protection temporaire : droit au séjour, accès au marché du travail, aux soins et à l'allocation pour demandeur d'asile. Enjeux : capacités d'hébergement, répartition sur le territoire, dépense non prévue en loi de finances.",
-     "context": "La protection temporaire évite à chacun une longue demande d'asile. Elle est accordée pour un an, renouvelable. Les pays voisins de l'Ukraine, comme la Pologne, ont accueilli bien plus de personnes que la France.",
+     "region": "outre_mer",
+     "sector": "logement",
+     "title": "Un cyclone ravage Mayotte",
+     "simple": "Un cyclone d'une violence jamais vue depuis près d'un siècle frappe Mayotte. Les quartiers de tôle sont rasés, l'eau et l'électricité coupées. Il y a des dizaines de morts et des milliers de blessés.",
+     "expert": "Cyclone tropical intense sur un territoire très pauvre : destruction massive de l'habitat précaire, des réseaux et des écoles ; loi d'urgence pour la reconstruction (établissement public, dérogations aux règles d'urbanisme et de marchés publics).",
+     "context": "Une grande partie des habitants de Mayotte vit dans des logements précaires. La question de l'immigration irrégulière y est très présente dans le débat public.",
      "real": {
-      "date": "4 mars 2022 (protection temporaire activée) ; mars 2023 (bilan de la Cour des comptes)",
-      "place": "Frontières de l'Ukraine, puis grandes villes et régions de l'est de la France",
-      "fact": "Après l'invasion de l'Ukraine, l'Union européenne a activé pour la première fois la protection temporaire : séjour, droit au travail et aides pour les personnes déplacées. En France, une grande partie de l'accueil a reposé sur des particuliers.",
-      "figures": "Environ 115 000 personnes arrivées en France, surtout des femmes et des enfants ; 87 000 places d'hébergement créées ; l'accueil chez des particuliers représentait 43 % des solutions à la fin de l'été ; environ 634 M€ dépensés la première année par l'État et la Sécurité sociale.",
+      "date": "14 décembre 2024 (cyclone) ; 24 février 2025 (loi d'urgence)",
+      "place": "Mayotte",
+      "fact": "Le cyclone Chido a dévasté Mayotte. Une loi d'urgence a créé un établissement public chargé de la reconstruction et assoupli temporairement les règles de construction.",
+      "figures": "39 morts et 4 466 blessés selon le ministère de l'Intérieur ; coût du sinistre estimé à environ 2 Md€ ; réduction d'impôt de 75 % pour les dons, dans la limite de 2 000 €.",
       "sources": [
        {
-        "label": "Maire-info : accueil des réfugiés ukrainiens, le bilan de la Cour des comptes",
-        "url": "https://www.maire-info.com/guerre-en-ukraine/accueil-des-refugies-ukrainiens-la-cour-des-comptes-fait-le-bilan-et-demande-%C3%A0-l'%C3%89tat-de-mieux-anticiper--article-27258"
+        "label": "Sénat : l'essentiel du projet de loi d'urgence pour Mayotte",
+        "url": "https://senat.fr/lessentiel/pjl24-260.pdf"
+       },
+       {
+        "label": "Vie publique : loi d'urgence pour Mayotte",
+        "url": "https://www.vie-publique.fr/loi/296777-loi-durgence-pour-mayotte-24-fevrier-2025"
        }
       ]
      },
      "camera": {
-      "region": "grand_est",
-      "x": 74.5,
-      "y": 25,
-      "zoom": 2.2
+      "region": "outre_mer",
+      "x": 2.4,
+      "y": 94.3,
+      "zoom": 2.6
      },
      "fx": [
       {
-       "obj": "gare",
-       "x": 76.4,
-       "y": 24.2,
-       "anim": "appear"
+       "obj": "tempete",
+       "x": 1.5,
+       "y": 93.6,
+       "anim": "spin"
       },
       {
-       "obj": "train",
-       "x": 83,
-       "y": 22.4,
+       "obj": "maison",
+       "x": 2.2,
+       "y": 94.8,
+       "anim": "shake",
+       "count": 4,
+       "delay": 0.3
+      },
+      {
+       "obj": "pylone",
+       "x": 4.2,
+       "y": 93.6,
+       "anim": "close",
+       "delay": 0.6
+      },
+      {
+       "obj": "ferry",
+       "x": 0.8,
+       "y": 96.3,
        "anim": "move",
        "to": {
-        "x": 78.6,
-        "y": 24.6
+        "x": 2.1,
+        "y": 95
        },
-       "delay": 0.4
-      },
-      {
-       "obj": "foule",
-       "x": 79.6,
-       "y": 26.6,
-       "anim": "appear",
+       "label": "Secours et eau",
        "delay": 0.9
       },
       {
        "obj": "etiquette",
-       "x": 74,
-       "y": 21.6,
+       "x": 2.4,
+       "y": 92.6,
        "anim": "appear",
-       "label": "Protection temporaire",
-       "delay": 1.1
-      },
-      {
-       "obj": "bus",
-       "x": 75.4,
-       "y": 27.8,
-       "anim": "appear",
-       "delay": 1.5
+       "label": "Habitat détruit",
+       "delay": 1.2
       },
       {
        "obj": "personnage",
-       "x": 72.6,
-       "y": 25.7,
+       "x": 4.6,
+       "y": 96.4,
        "anim": "appear",
-       "delay": 1.8
+       "delay": 2.1
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Accueillir largement, avec logement et allocation",
-       "label_expert": "Protection temporaire : séjour, allocation pour demandeur d'asile, hébergement",
-       "plus": "Les familles sont protégées dès leur arrivée.",
-       "minus": "Plus d'un demi-milliard, et peu de places libres.",
-       "budget": -0.6,
+       "label": "Voter une loi d'urgence qui accélère les chantiers",
+       "label_expert": "Loi d'urgence dérogeant aux règles d'urbanisme et de commande publique",
+       "plus": "Chantiers rapides, règles allégées deux ans.",
+       "minus": "Plus d'un milliard, contrôles plus légers.",
+       "budget": 0,
+       "once": -1,
        "axes": {
-        "soc": -1,
-        "eu": -1
+        "eco": -1
        },
        "ind": {
-        "cohesion": 1,
-        "services": -1
+        "services": 2,
+        "cohesion": 1
        },
-       "budget_note": "Allocations et hébergement payés par l'État : le déficit augmente.",
-       "real_note": "La France a appliqué la protection temporaire, avec allocation et hébergement d'urgence.",
+       "real_note": "Choix fait : loi d'urgence avec un établissement public de reconstruction et des dérogations temporaires.",
        "fx": [
         {
-         "obj": "immeuble",
-         "x": 78,
-         "y": 24,
-         "anim": "grow"
+         "obj": "chantier_grue",
+         "x": 2.5,
+         "y": 93.9,
+         "anim": "grow",
+         "stay": true
         },
         {
-         "obj": "foule",
-         "x": 80,
-         "y": 22,
-         "anim": "appear"
+         "obj": "maison",
+         "x": 3,
+         "y": 95.6,
+         "anim": "grow",
+         "count": 3
+        },
+        {
+         "obj": "euro_flux",
+         "x": 18.2,
+         "y": 80.3,
+         "anim": "flow",
+         "to": {
+          "x": 2.4,
+          "y": 94.3
+         }
         }
-       ]
+       ],
+       "budget_note": "Reconstruction financée par l'État : le déficit augmente une fois."
       },
       {
        "id": "b",
-       "label": "Loger les familles chez des habitants volontaires",
-       "label_expert": "Hébergement citoyen indemnisé, coordonné par les préfectures",
-       "plus": "Un accueil moins cher et plus chaleureux.",
-       "minus": "Les hôtes s'épuisent, l'accueil reste fragile.",
-       "budget": -0.2,
+       "label": "Reconstruire en dur et résorber les bidonvilles",
+       "label_expert": "Résorption de l'habitat insalubre et reconstruction en dur",
+       "plus": "Des logements qui résistent au prochain cyclone.",
+       "minus": "Long et cher, des habitants sans solution d'ici là.",
+       "budget": -0.05,
+       "once": -0.5,
        "axes": {
-        "soc": -1,
-        "eco": 1
+        "soc": 1
        },
        "ind": {
-        "cohesion": 2
+        "services": 2,
+        "cohesion": -1
        },
-       "budget_note": "Indemnités aux familles qui hébergent : le déficit augmente un peu.",
        "fx": [
         {
+         "obj": "immeuble",
+         "x": 2.9,
+         "y": 94.3,
+         "anim": "grow",
+         "count": 2,
+         "stay": true
+        },
+        {
          "obj": "maison",
-         "x": 76,
-         "y": 26,
-         "anim": "appear",
+         "x": 0.6,
+         "y": 95.3,
+         "anim": "fade",
          "count": 2
         },
         {
-         "obj": "personnage",
-         "x": 78,
-         "y": 27.2,
-         "anim": "move",
-         "to": {
-          "x": 75.1,
-          "y": 28.4
-         }
-        }
-       ]
-      },
-      {
-       "id": "c",
-       "label": "Aider surtout les pays voisins de l'Ukraine",
-       "label_expert": "Financer l'accueil en Pologne et en Moldavie via le budget de l'UE",
-       "plus": "L'aide va là où arrivent la plupart des réfugiés.",
-       "minus": "Moins de places en France, voisins débordés.",
-       "budget": -0.1,
-       "axes": {
-        "soc": 1,
-        "eu": -1
-       },
-       "ind": {
-        "cohesion": -1,
-        "souverainete": 1
-       },
-       "budget_note": "Contribution française à l'aide européenne : le déficit augmente un peu.",
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 63,
-         "y": 4,
-         "anim": "flow",
-         "to": {
-          "x": 78,
-          "y": 25
-         }
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 81,
-         "y": 24,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Accueillir en misant sur le travail plutôt que les allocations",
-       "label_expert": "Accès immédiat à l'emploi et allocation plafonnée dans le temps",
-       "plus": "Les réfugiés travaillent et paient des cotisations.",
-       "minus": "Des familles sans emploi vite à court d'argent.",
-       "budget": 0.05,
-       "axes": {
-        "eco": 1,
-        "soc": 1
-       },
-       "ind": {
-        "emploi": 1,
-        "cohesion": -1
-       },
-       "budget_note": "Cotisations des réfugiés au travail et aides plus courtes : le déficit baisse un peu.",
-       "fx": [
-        {
-         "obj": "usine",
-         "x": 76,
-         "y": 26,
-         "anim": "pulse"
-        },
-        {
-         "obj": "personnage",
-         "x": 78,
-         "y": 24,
-         "anim": "move",
-         "to": {
-          "x": 74.5,
-          "y": 27.5
-         }
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Payer l'aide avec les revenus des avoirs russes gelés",
-       "label_expert": "Affecter les revenus des avoirs russes immobilisés à l'aide",
-       "plus": "L'agresseur paie, pas le contribuable.",
-       "minus": "Base juridique fragile, risques financiers.",
-       "budget": 0.1,
-       "axes": {
-        "eu": -1,
-        "soc": 1
-       },
-       "ind": {
-        "souverainete": 1,
-        "cohesion": 1
-       },
-       "fx": [
-        {
-         "obj": "euro_flux",
-         "x": 63,
-         "y": 4,
-         "anim": "flow",
-         "to": {
-          "x": 78,
-          "y": 25
-         }
-        },
-        {
-         "obj": "drapeau_ue",
-         "x": 81,
-         "y": 24,
+         "obj": "chantier_grue",
+         "x": 1.8,
+         "y": 92.7,
          "anim": "appear"
         }
        ],
-       "budget_note": "Une part de l'aide est financée sans impôt : le déficit baisse un peu."
+       "budget_note": "Logements construits puis entretenus : le déficit augmente."
+      },
+      {
+       "id": "c",
+       "label": "Durcir les règles d'entrée et d'accès à la nationalité sur l'île",
+       "label_expert": "Restreindre le droit du sol dans le régime propre à Mayotte",
+       "plus": "Une réponse à la pression migratoire locale.",
+       "minus": "Débat juridique et inquiétude des associations.",
+       "budget": -0.05,
+       "axes": {
+        "soc": 2,
+        "eu": 1
+       },
+       "ind": {
+        "souverainete": 2,
+        "cohesion": -2
+       },
+       "fx": [
+        {
+         "obj": "douane",
+         "x": 1.4,
+         "y": 95,
+         "anim": "appear",
+         "stay": true
+        },
+        {
+         "obj": "bateau_peche",
+         "x": 0.2,
+         "y": 96.9,
+         "anim": "move",
+         "to": {
+          "x": 1,
+          "y": 95.7
+         }
+        },
+        {
+         "obj": "policiers",
+         "x": 2.6,
+         "y": 93.4,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Contrôles et procédures en plus : le déficit augmente un peu."
+      },
+      {
+       "id": "d",
+       "label": "Demander le fonds de solidarité de l'Union européenne",
+       "label_expert": "Mobiliser le Fonds de solidarité de l'Union européenne",
+       "plus": "L'Europe paie une partie de la reconstruction.",
+       "minus": "Délais d'instruction, montant limité.",
+       "budget": 0,
+       "once": 0.1,
+       "axes": {
+        "eu": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "fx": [
+        {
+         "obj": "batiment_ue",
+         "x": 22,
+         "y": 63.9,
+         "anim": "pulse"
+        },
+        {
+         "obj": "euro_flux",
+         "x": 22,
+         "y": 63.9,
+         "anim": "flow",
+         "to": {
+          "x": 2.4,
+          "y": 94.3
+         }
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 3.1,
+         "y": 93.6,
+         "anim": "appear"
+        }
+       ],
+       "budget_note": "Argent versé par l'Union européenne : le déficit baisse une fois."
+      },
+      {
+       "id": "e",
+       "label": "Réduire les impôts de ceux qui investissent dans la reconstruction",
+       "label_expert": "Créer une défiscalisation pour l'investissement productif à Mayotte",
+       "plus": "Les entreprises reviennent vite.",
+       "minus": "Avantage fiscal, effets mal contrôlés.",
+       "budget": -0.1,
+       "axes": {
+        "eco": 2
+       },
+       "ind": {
+        "emploi": 2,
+        "cohesion": -1
+       },
+       "fx": [
+        {
+         "obj": "chantier_grue",
+         "x": 2.7,
+         "y": 93.9,
+         "anim": "grow",
+         "stay": true
+        },
+        {
+         "obj": "maison",
+         "x": 2.9,
+         "y": 95.6,
+         "anim": "grow",
+         "count": 3
+        },
+        {
+         "obj": "euro_flux",
+         "x": 18.2,
+         "y": 80.3,
+         "anim": "flow",
+         "to": {
+          "x": 2.4,
+          "y": 94.3
+         }
+        }
+       ],
+       "budget_note": "Impôts en moins (estimation du jeu) : le déficit augmente."
       }
      ]
     }
@@ -8114,10 +8156,10 @@ const GAME = {
   {
    "day": 10,
    "season": "automne",
-   "title": "Logement, europe et sécurité",
+   "title": "Sécurité, europe et énergie",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « Deux immeubles s'effondrent au cœur de la ville », « La Grèce au bord de la sortie de l'euro » et « Le pays passe en alerte maximale ».",
+   "intro": "Au programme : « La Guyane bloquée par un grand mouvement social », « La Grèce au bord de la sortie de l'euro » et « Le pays passe en alerte maximale ».",
    "offer": [
     "requisition_logements_vacants",
     "retraite_60",
@@ -8128,220 +8170,233 @@ const GAME = {
    ],
    "events": [
     {
-     "id": "v27_rue_aubagne",
+     "id": "v27_guyane",
      "kind": "majeur",
-     "region": "paca",
-     "sector": "logement",
-     "title": "Deux immeubles s'effondrent au cœur de la ville",
-     "simple": "Deux vieux immeubles insalubres s'écroulent dans un quartier populaire de Marseille. Huit habitants meurent. Des milliers de personnes sont ensuite évacuées d'immeubles jugés dangereux.",
-     "expert": "Effondrement d'immeubles relevant de l'habitat indigne : défaillance des procédures de péril, copropriétés dégradées, marchands de sommeil, évacuations massives et procès pour homicides involontaires.",
-     "context": "En France, des centaines de milliers de logements sont jugés indignes. Les mairies peuvent ordonner des travaux ou interdire l'accès. Certains propriétaires louent cher des logements dangereux.",
+     "region": "outre_mer",
+     "sector": "securite",
+     "title": "La Guyane bloquée par un grand mouvement social",
+     "simple": "Barrages sur les routes, écoles et commerces fermés : la Guyane se soulève contre l'insécurité et le manque d'hôpitaux et d'écoles. Les collectifs demandent des milliards à l'État.",
+     "expert": "Mouvement social porté par des collectifs citoyens : blocage du territoire pendant plus d'un mois, revendications sur la sécurité, la santé, l'éducation et le foncier ; accord avec un plan d'urgence d'environ un milliard d'euros.",
+     "context": "La Guyane a une population jeune qui augmente vite. Le chômage, l'insécurité et l'orpaillage illégal y sont élevés. Les équipements publics y sont moins nombreux qu'en métropole.",
      "real": {
-      "date": "5 novembre 2018",
-      "place": "Rue d'Aubagne, quartier de Noailles, Marseille",
-      "fact": "Deux immeubles se sont effondrés rue d'Aubagne, faisant huit morts. Dans les mois suivants, des milliers d'habitants ont été évacués d'immeubles menacés.",
-      "figures": "8 morts ; plus de 3 000 personnes évacuées dans les mois suivants.",
+      "date": "Mars à avril 2017",
+      "place": "Guyane (Cayenne, Kourou, Saint-Laurent-du-Maroni)",
+      "fact": "Un mouvement social a bloqué la Guyane pendant plus d'un mois. Il s'est terminé par l'accord de Guyane, avec un plan d'urgence d'un peu plus d'un milliard d'euros et la prise en compte de demandes supplémentaires.",
+      "figures": "Plan d'urgence d'environ 1,08 Md€ ; 2,1 Md€ de mesures supplémentaires demandées par les collectifs.",
       "sources": [
        {
-        "label": "Wikipédia (en) : effondrement d'immeubles à Marseille",
-        "url": "https://en.wikipedia.org/wiki/2018_Marseille_building_collapse"
+        "label": "Maire-info : Guyane, fin du conflit après plus d'un mois de blocage",
+        "url": "https://maire-info.com/guyane-fin-du-conflit-apres-plus-dun-mois-de-blocage-article2-20683"
        },
        {
-        "label": "Maire-info : le procès du logement indigne s'ouvre à Marseille",
-        "url": "https://www.maire-info.com/logement/effondrements-de-la-rue-daubagne-le-proces-du-logement-indigne-souvre-%EF%BF%BD-marseille-article-29093"
+        "label": "Banque des Territoires : ce que le gouvernement propose à la Guyane",
+        "url": "https://www.banquedesterritoires.fr/plan-durgence-accords-thematiques-plan-de-convergence-ce-que-le-gouvernement-propose-la-guyane"
        }
       ]
      },
      "camera": {
-      "region": "paca",
-      "x": 70.6,
-      "y": 78,
-      "zoom": 2.4
+      "region": "outre_mer",
+      "x": 11,
+      "y": 86.2,
+      "zoom": 2.6
      },
      "fx": [
       {
-       "obj": "immeuble",
-       "x": 69.6,
-       "y": 76.8,
-       "anim": "shake"
+       "obj": "manifestants",
+       "x": 11,
+       "y": 86.2,
+       "anim": "appear"
       },
       {
-       "obj": "etiquette",
-       "x": 69.6,
-       "y": 72.6,
-       "anim": "appear",
-       "label": "Immeubles évacués",
+       "obj": "voiture",
+       "x": 9,
+       "y": 87.4,
+       "anim": "close",
+       "count": 2,
+       "delay": 0.3
+      },
+      {
+       "obj": "ecole",
+       "x": 13.7,
+       "y": 85.7,
+       "anim": "close",
        "delay": 0.6
       },
       {
-       "obj": "ambulance",
-       "x": 66.4,
-       "y": 77.6,
-       "anim": "move",
-       "to": {
-        "x": 67.4,
-        "y": 78.4
-       },
-       "delay": 0.9
+       "obj": "etiquette",
+       "x": 11,
+       "y": 83,
+       "anim": "appear",
+       "label": "Territoire bloqué",
+       "delay": 1
       },
       {
-       "obj": "foule",
-       "x": 73.8,
-       "y": 76.2,
+       "obj": "manifestants",
+       "x": 14.2,
+       "y": 87.6,
        "anim": "appear",
        "delay": 1.3
+      },
+      {
+       "obj": "voiture",
+       "x": 7,
+       "y": 88.5,
+       "anim": "appear",
+       "delay": 1.6
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Lancer un grand plan de rénovation des quartiers anciens",
-       "label_expert": "Opération de requalification financée par l'État et la ville",
-       "plus": "Des logements sûrs pour des milliers de familles.",
-       "minus": "Des centaines de millions sur des années.",
-       "budget": -0.2,
+       "label": "Signer un grand plan d'urgence",
+       "label_expert": "Accord prévoyant un plan d'urgence d'environ un milliard d'euros",
+       "plus": "Hôpitaux, écoles et police renforcés.",
+       "minus": "Une facture lourde pour l'État.",
+       "budget": -0.3,
        "axes": {
         "eco": -1
        },
        "ind": {
-        "cohesion": 1,
+        "cohesion": 2,
         "services": 1
        },
-       "budget_note": "Subventions de rénovation : le déficit augmente (estimation du jeu).",
+       "budget_note": "Investissements et postes en Guyane : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "chantier_grue",
-         "x": 73.5,
-         "y": 80.7,
+         "obj": "hopital",
+         "x": 11,
+         "y": 85.8,
          "anim": "grow"
         },
         {
-         "obj": "immeuble",
-         "x": 72.6,
-         "y": 83.2,
+         "obj": "ecole",
+         "x": 13.2,
+         "y": 86.9,
          "anim": "grow"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Sanctionner durement les marchands de sommeil",
-       "label_expert": "Confiscation des biens et interdiction d'acheter pour les marchands de sommeil",
-       "plus": "Les propriétaires voyous sont arrêtés.",
-       "minus": "Des contrôles lourds, peu de résultats rapides.",
-       "budget": 0.02,
+       "label": "Envoyer des renforts de police et de gendarmerie",
+       "label_expert": "Renforts d'escadrons et lutte contre l'orpaillage illégal",
+       "plus": "L'insécurité recule rapidement.",
+       "minus": "Les autres demandes restent sans réponse.",
+       "budget": -0.05,
        "axes": {
         "soc": 2
        },
        "ind": {
-        "cohesion": 1
+        "cohesion": -1
        },
-       "budget_note": "Biens confisqués et amendes : recette, le déficit baisse un peu (estimation du jeu).",
+       "budget_note": "Renforts des forces de l'ordre : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "commissariat",
-         "x": 71.4,
-         "y": 79,
-         "anim": "grow"
+         "obj": "voiture_police",
+         "x": 10.7,
+         "y": 86,
+         "anim": "move",
+         "count": 2,
+         "to": {
+          "x": 12.4,
+          "y": 86.5
+         }
         },
         {
-         "obj": "voiture_police",
-         "x": 72.5,
-         "y": 82,
+         "obj": "commissariat",
+         "x": 12.3,
+         "y": 87.4,
          "anim": "appear"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Obliger un diagnostic de solidité avant chaque location",
-       "label_expert": "Permis de louer et diagnostic structurel obligatoire",
-       "plus": "Les logements dangereux sont repérés.",
-       "minus": "Les loyers montent, les bailleurs protestent.",
+       "label": "Refuser de céder sous la pression des barrages",
+       "label_expert": "Exiger la levée des blocages avant toute négociation",
+       "plus": "Aucune promesse qu'on ne pourra pas tenir.",
+       "minus": "Le blocage dure, l'économie s'effondre.",
        "budget": 0,
        "axes": {
         "soc": 1,
-        "eco": -1
+        "eco": 1
        },
        "ind": {
-        "pouvoir_achat": -1,
-        "services": 1
+        "cohesion": -2,
+        "emploi": -1
        },
        "fx": [
         {
-         "obj": "immeuble",
-         "x": 72,
-         "y": 81,
-         "anim": "pulse"
+         "obj": "manifestants",
+         "x": 11,
+         "y": 86.2,
+         "anim": "shake"
         },
         {
-         "obj": "maison",
-         "x": 70,
-         "y": 79.4,
-         "anim": "appear"
+         "obj": "voiture",
+         "x": 8.9,
+         "y": 87.4,
+         "anim": "close"
         }
        ]
       },
       {
        "id": "d",
-       "label": "Reloger les familles évacuées à l'hôtel aux frais de l'État",
-       "label_expert": "Hébergement d'urgence financé par l'État pour les évacués",
-       "plus": "Personne ne reste à la rue.",
-       "minus": "Coûteux et sans solution durable.",
-       "budget": 0,
-       "once": -0.05,
+       "label": "Donner plus d'autonomie à la collectivité de Guyane",
+       "label_expert": "Évolution statutaire avec compétences et fiscalité propres",
+       "plus": "Des décisions prises sur place.",
+       "minus": "Moins de solidarité nationale à terme.",
+       "budget": 0.05,
        "axes": {
-        "eco": -1
+        "soc": -1,
+        "eco": 1
        },
        "ind": {
         "cohesion": 1
        },
-       "budget_note": "Nuits d'hôtel payées par l'État : le déficit augmente une fois (estimation du jeu).",
+       "budget_note": "Transfert de compétences avec recettes locales : le déficit de l'État baisse un peu (estimation du jeu).",
        "fx": [
         {
-         "obj": "immeuble",
-         "x": 67.8,
-         "y": 79.4,
-         "anim": "appear"
+         "obj": "mairie",
+         "x": 11,
+         "y": 86.2,
+         "anim": "grow"
         },
         {
-         "obj": "bus",
-         "x": 72.2,
-         "y": 80.9,
-         "anim": "move",
-         "to": {
-          "x": 65.8,
-          "y": 79.6
-         }
+         "obj": "parlement",
+         "x": 11.9,
+         "y": 84.5,
+         "anim": "appear"
         }
        ]
       },
       {
        "id": "e",
-       "label": "Taxer davantage les logements vides et dégradés",
-       "label_expert": "Majoration de la taxe sur les logements vacants et insalubres",
-       "plus": "Les propriétaires sont poussés à rénover.",
-       "minus": "De petits propriétaires sont pénalisés.",
-       "budget": 0.03,
+       "label": "Conditionner l'aide à une meilleure gestion locale",
+       "label_expert": "Contrat de redressement des finances locales en échange des aides",
+       "plus": "L'argent public est mieux suivi.",
+       "minus": "Les élus locaux dénoncent une tutelle.",
+       "budget": 0.05,
        "axes": {
-        "eco": -1
+        "eco": 1,
+        "soc": 1
        },
        "ind": {
-        "services": 1
+        "cohesion": -1
        },
-       "budget_note": "Recette de la taxe majorée : le déficit baisse un peu (estimation du jeu).",
+       "budget_note": "Aides réduites et mieux ciblées : le déficit baisse un peu (estimation du jeu).",
        "fx": [
         {
-         "obj": "pieces",
-         "x": 72,
-         "y": 81,
-         "anim": "rise"
+         "obj": "mairie",
+         "x": 11,
+         "y": 86.2,
+         "anim": "pulse"
         },
         {
-         "obj": "immeuble",
-         "x": 72,
-         "y": 81,
-         "anim": "pulse"
+         "obj": "pieces",
+         "x": 11.4,
+         "y": 86.6,
+         "anim": "rise"
         }
        ]
       }
@@ -15741,10 +15796,10 @@ const GAME = {
   {
    "day": 20,
    "season": "automne",
-   "title": "Sécurité, logement et fiscalité & budget",
+   "title": "Sécurité, immigration et fiscalité & budget",
    "mood": "tendu",
    "weather": "pluie",
-   "intro": "Au programme : « La Nouvelle-Calédonie s'embrase », « Un cyclone ravage Mayotte » et « 150 citoyens tirés au sort pour réduire le déficit ».",
+   "intro": "Au programme : « La Nouvelle-Calédonie s'embrase », « Des familles fuient la guerre en Ukraine » et « 150 citoyens tirés au sort pour réduire le déficit ».",
    "offer": [
     "baisse_impots_production",
     "lutte_fraude",
@@ -16095,294 +16150,252 @@ const GAME = {
      ]
     },
     {
-     "id": "v22_chido",
+     "id": "v26_ukraine",
      "kind": "majeur",
-     "region": "outre_mer",
-     "sector": "logement",
-     "title": "Un cyclone ravage Mayotte",
-     "simple": "Un cyclone d'une violence jamais vue depuis près d'un siècle frappe Mayotte. Les quartiers de tôle sont rasés, l'eau et l'électricité coupées. Il y a des dizaines de morts et des milliers de blessés.",
-     "expert": "Cyclone tropical intense sur un territoire très pauvre : destruction massive de l'habitat précaire, des réseaux et des écoles ; loi d'urgence pour la reconstruction (établissement public, dérogations aux règles d'urbanisme et de marchés publics).",
-     "context": "Une grande partie des habitants de Mayotte vit dans des logements précaires. La question de l'immigration irrégulière y est très présente dans le débat public.",
+     "region": "frontiere_est",
+     "sector": "immigration",
+     "title": "Des familles fuient la guerre en Ukraine",
+     "simple": "La guerre a éclaté aux portes de l'Europe. Des millions de femmes et d'enfants fuient l'Ukraine. Des milliers arrivent en France, souvent avec une seule valise. Comment les accueillir ?",
+     "expert": "Activation par le Conseil de l'UE de la directive de protection temporaire : droit au séjour, accès au marché du travail, aux soins et à l'allocation pour demandeur d'asile. Enjeux : capacités d'hébergement, répartition sur le territoire, dépense non prévue en loi de finances.",
+     "context": "La protection temporaire évite à chacun une longue demande d'asile. Elle est accordée pour un an, renouvelable. Les pays voisins de l'Ukraine, comme la Pologne, ont accueilli bien plus de personnes que la France.",
      "real": {
-      "date": "14 décembre 2024 (cyclone) ; 24 février 2025 (loi d'urgence)",
-      "place": "Mayotte",
-      "fact": "Le cyclone Chido a dévasté Mayotte. Une loi d'urgence a créé un établissement public chargé de la reconstruction et assoupli temporairement les règles de construction.",
-      "figures": "39 morts et 4 466 blessés selon le ministère de l'Intérieur ; coût du sinistre estimé à environ 2 Md€ ; réduction d'impôt de 75 % pour les dons, dans la limite de 2 000 €.",
+      "date": "4 mars 2022 (protection temporaire activée) ; mars 2023 (bilan de la Cour des comptes)",
+      "place": "Frontières de l'Ukraine, puis grandes villes et régions de l'est de la France",
+      "fact": "Après l'invasion de l'Ukraine, l'Union européenne a activé pour la première fois la protection temporaire : séjour, droit au travail et aides pour les personnes déplacées. En France, une grande partie de l'accueil a reposé sur des particuliers.",
+      "figures": "Environ 115 000 personnes arrivées en France, surtout des femmes et des enfants ; 87 000 places d'hébergement créées ; l'accueil chez des particuliers représentait 43 % des solutions à la fin de l'été ; environ 634 M€ dépensés la première année par l'État et la Sécurité sociale.",
       "sources": [
        {
-        "label": "Sénat : l'essentiel du projet de loi d'urgence pour Mayotte",
-        "url": "https://senat.fr/lessentiel/pjl24-260.pdf"
-       },
-       {
-        "label": "Vie publique : loi d'urgence pour Mayotte",
-        "url": "https://www.vie-publique.fr/loi/296777-loi-durgence-pour-mayotte-24-fevrier-2025"
+        "label": "Maire-info : accueil des réfugiés ukrainiens, le bilan de la Cour des comptes",
+        "url": "https://www.maire-info.com/guerre-en-ukraine/accueil-des-refugies-ukrainiens-la-cour-des-comptes-fait-le-bilan-et-demande-%C3%A0-l'%C3%89tat-de-mieux-anticiper--article-27258"
        }
       ]
      },
      "camera": {
-      "region": "outre_mer",
-      "x": 2.4,
-      "y": 94.3,
-      "zoom": 2.6
+      "region": "grand_est",
+      "x": 74.5,
+      "y": 25,
+      "zoom": 2.2
      },
      "fx": [
       {
-       "obj": "tempete",
-       "x": 1.5,
-       "y": 93.6,
-       "anim": "spin"
+       "obj": "gare",
+       "x": 76.4,
+       "y": 24.2,
+       "anim": "appear"
       },
       {
-       "obj": "maison",
-       "x": 2.2,
-       "y": 94.8,
-       "anim": "shake",
-       "count": 4,
-       "delay": 0.3
-      },
-      {
-       "obj": "pylone",
-       "x": 4.2,
-       "y": 93.6,
-       "anim": "close",
-       "delay": 0.6
-      },
-      {
-       "obj": "ferry",
-       "x": 0.8,
-       "y": 96.3,
+       "obj": "train",
+       "x": 83,
+       "y": 22.4,
        "anim": "move",
        "to": {
-        "x": 2.1,
-        "y": 95
+        "x": 78.6,
+        "y": 24.6
        },
-       "label": "Secours et eau",
+       "delay": 0.4
+      },
+      {
+       "obj": "foule",
+       "x": 79.6,
+       "y": 26.6,
+       "anim": "appear",
        "delay": 0.9
       },
       {
        "obj": "etiquette",
-       "x": 2.4,
-       "y": 92.6,
+       "x": 74,
+       "y": 21.6,
        "anim": "appear",
-       "label": "Habitat détruit",
-       "delay": 1.2
+       "label": "Protection temporaire",
+       "delay": 1.1
+      },
+      {
+       "obj": "bus",
+       "x": 75.4,
+       "y": 27.8,
+       "anim": "appear",
+       "delay": 1.5
       },
       {
        "obj": "personnage",
-       "x": 4.6,
-       "y": 96.4,
+       "x": 72.6,
+       "y": 25.7,
        "anim": "appear",
-       "delay": 2.1
+       "delay": 1.8
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Voter une loi d'urgence qui accélère les chantiers",
-       "label_expert": "Loi d'urgence dérogeant aux règles d'urbanisme et de commande publique",
-       "plus": "Chantiers rapides, règles allégées deux ans.",
-       "minus": "Plus d'un milliard, contrôles plus légers.",
-       "budget": 0,
-       "once": -1,
+       "label": "Accueillir largement, avec logement et allocation",
+       "label_expert": "Protection temporaire : séjour, allocation pour demandeur d'asile, hébergement",
+       "plus": "Les familles sont protégées dès leur arrivée.",
+       "minus": "Plus d'un demi-milliard, et peu de places libres.",
+       "budget": -0.6,
        "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "services": 2,
-        "cohesion": 1
-       },
-       "real_note": "Choix fait : loi d'urgence avec un établissement public de reconstruction et des dérogations temporaires.",
-       "fx": [
-        {
-         "obj": "chantier_grue",
-         "x": 2.5,
-         "y": 93.9,
-         "anim": "grow",
-         "stay": true
-        },
-        {
-         "obj": "maison",
-         "x": 3,
-         "y": 95.6,
-         "anim": "grow",
-         "count": 3
-        },
-        {
-         "obj": "euro_flux",
-         "x": 18.2,
-         "y": 80.3,
-         "anim": "flow",
-         "to": {
-          "x": 2.4,
-          "y": 94.3
-         }
-        }
-       ],
-       "budget_note": "Reconstruction financée par l'État : le déficit augmente une fois."
-      },
-      {
-       "id": "b",
-       "label": "Reconstruire en dur et résorber les bidonvilles",
-       "label_expert": "Résorption de l'habitat insalubre et reconstruction en dur",
-       "plus": "Des logements qui résistent au prochain cyclone.",
-       "minus": "Long et cher, des habitants sans solution d'ici là.",
-       "budget": -0.05,
-       "once": -0.5,
-       "axes": {
-        "soc": 1
-       },
-       "ind": {
-        "services": 2,
-        "cohesion": -1
-       },
-       "fx": [
-        {
-         "obj": "immeuble",
-         "x": 2.9,
-         "y": 94.3,
-         "anim": "grow",
-         "count": 2,
-         "stay": true
-        },
-        {
-         "obj": "maison",
-         "x": 0.6,
-         "y": 95.3,
-         "anim": "fade",
-         "count": 2
-        },
-        {
-         "obj": "chantier_grue",
-         "x": 1.8,
-         "y": 92.7,
-         "anim": "appear"
-        }
-       ],
-       "budget_note": "Logements construits puis entretenus : le déficit augmente."
-      },
-      {
-       "id": "c",
-       "label": "Durcir les règles d'entrée et d'accès à la nationalité sur l'île",
-       "label_expert": "Restreindre le droit du sol dans le régime propre à Mayotte",
-       "plus": "Une réponse à la pression migratoire locale.",
-       "minus": "Débat juridique et inquiétude des associations.",
-       "budget": -0.05,
-       "axes": {
-        "soc": 2,
-        "eu": 1
-       },
-       "ind": {
-        "souverainete": 2,
-        "cohesion": -2
-       },
-       "fx": [
-        {
-         "obj": "douane",
-         "x": 1.4,
-         "y": 95,
-         "anim": "appear",
-         "stay": true
-        },
-        {
-         "obj": "bateau_peche",
-         "x": 0.2,
-         "y": 96.9,
-         "anim": "move",
-         "to": {
-          "x": 1,
-          "y": 95.7
-         }
-        },
-        {
-         "obj": "policiers",
-         "x": 2.6,
-         "y": 93.4,
-         "anim": "appear"
-        }
-       ],
-       "budget_note": "Contrôles et procédures en plus : le déficit augmente un peu."
-      },
-      {
-       "id": "d",
-       "label": "Demander le fonds de solidarité de l'Union européenne",
-       "label_expert": "Mobiliser le Fonds de solidarité de l'Union européenne",
-       "plus": "L'Europe paie une partie de la reconstruction.",
-       "minus": "Délais d'instruction, montant limité.",
-       "budget": 0,
-       "once": 0.1,
-       "axes": {
+        "soc": -1,
         "eu": -1
        },
        "ind": {
-        "services": 1
+        "cohesion": 1,
+        "services": -1
        },
+       "budget_note": "Allocations et hébergement payés par l'État : le déficit augmente.",
+       "real_note": "La France a appliqué la protection temporaire, avec allocation et hébergement d'urgence.",
        "fx": [
         {
-         "obj": "batiment_ue",
-         "x": 22,
-         "y": 63.9,
-         "anim": "pulse"
+         "obj": "immeuble",
+         "x": 78,
+         "y": 24,
+         "anim": "grow"
         },
         {
+         "obj": "foule",
+         "x": 80,
+         "y": 22,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "b",
+       "label": "Loger les familles chez des habitants volontaires",
+       "label_expert": "Hébergement citoyen indemnisé, coordonné par les préfectures",
+       "plus": "Un accueil moins cher et plus chaleureux.",
+       "minus": "Les hôtes s'épuisent, l'accueil reste fragile.",
+       "budget": -0.2,
+       "axes": {
+        "soc": -1,
+        "eco": 1
+       },
+       "ind": {
+        "cohesion": 2
+       },
+       "budget_note": "Indemnités aux familles qui hébergent : le déficit augmente un peu.",
+       "fx": [
+        {
+         "obj": "maison",
+         "x": 76,
+         "y": 26,
+         "anim": "appear",
+         "count": 2
+        },
+        {
+         "obj": "personnage",
+         "x": 78,
+         "y": 27.2,
+         "anim": "move",
+         "to": {
+          "x": 75.1,
+          "y": 28.4
+         }
+        }
+       ]
+      },
+      {
+       "id": "c",
+       "label": "Aider surtout les pays voisins de l'Ukraine",
+       "label_expert": "Financer l'accueil en Pologne et en Moldavie via le budget de l'UE",
+       "plus": "L'aide va là où arrivent la plupart des réfugiés.",
+       "minus": "Moins de places en France, voisins débordés.",
+       "budget": -0.1,
+       "axes": {
+        "soc": 1,
+        "eu": -1
+       },
+       "ind": {
+        "cohesion": -1,
+        "souverainete": 1
+       },
+       "budget_note": "Contribution française à l'aide européenne : le déficit augmente un peu.",
+       "fx": [
+        {
          "obj": "euro_flux",
-         "x": 22,
-         "y": 63.9,
+         "x": 63,
+         "y": 4,
          "anim": "flow",
          "to": {
-          "x": 2.4,
-          "y": 94.3
+          "x": 78,
+          "y": 25
          }
         },
         {
          "obj": "drapeau_ue",
-         "x": 3.1,
-         "y": 93.6,
+         "x": 81,
+         "y": 24,
          "anim": "appear"
         }
-       ],
-       "budget_note": "Argent versé par l'Union européenne : le déficit baisse une fois."
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Accueillir en misant sur le travail plutôt que les allocations",
+       "label_expert": "Accès immédiat à l'emploi et allocation plafonnée dans le temps",
+       "plus": "Les réfugiés travaillent et paient des cotisations.",
+       "minus": "Des familles sans emploi vite à court d'argent.",
+       "budget": 0.05,
+       "axes": {
+        "eco": 1,
+        "soc": 1
+       },
+       "ind": {
+        "emploi": 1,
+        "cohesion": -1
+       },
+       "budget_note": "Cotisations des réfugiés au travail et aides plus courtes : le déficit baisse un peu.",
+       "fx": [
+        {
+         "obj": "usine",
+         "x": 76,
+         "y": 26,
+         "anim": "pulse"
+        },
+        {
+         "obj": "personnage",
+         "x": 78,
+         "y": 24,
+         "anim": "move",
+         "to": {
+          "x": 74.5,
+          "y": 27.5
+         }
+        }
+       ]
       },
       {
        "id": "e",
-       "label": "Réduire les impôts de ceux qui investissent dans la reconstruction",
-       "label_expert": "Créer une défiscalisation pour l'investissement productif à Mayotte",
-       "plus": "Les entreprises reviennent vite.",
-       "minus": "Avantage fiscal, effets mal contrôlés.",
-       "budget": -0.1,
+       "label": "Payer l'aide avec les revenus des avoirs russes gelés",
+       "label_expert": "Affecter les revenus des avoirs russes immobilisés à l'aide",
+       "plus": "L'agresseur paie, pas le contribuable.",
+       "minus": "Base juridique fragile, risques financiers.",
+       "budget": 0.1,
        "axes": {
-        "eco": 2
+        "eu": -1,
+        "soc": 1
        },
        "ind": {
-        "emploi": 2,
-        "cohesion": -1
+        "souverainete": 1,
+        "cohesion": 1
        },
        "fx": [
         {
-         "obj": "chantier_grue",
-         "x": 2.7,
-         "y": 93.9,
-         "anim": "grow",
-         "stay": true
-        },
-        {
-         "obj": "maison",
-         "x": 2.9,
-         "y": 95.6,
-         "anim": "grow",
-         "count": 3
-        },
-        {
          "obj": "euro_flux",
-         "x": 18.2,
-         "y": 80.3,
+         "x": 63,
+         "y": 4,
          "anim": "flow",
          "to": {
-          "x": 2.4,
-          "y": 94.3
+          "x": 78,
+          "y": 25
          }
+        },
+        {
+         "obj": "drapeau_ue",
+         "x": 81,
+         "y": 24,
+         "anim": "appear"
         }
        ],
-       "budget_note": "Impôts en moins (estimation du jeu) : le déficit augmente."
+       "budget_note": "Une part de l'aide est financée sans impôt : le déficit baisse un peu."
       }
      ]
     },
@@ -19243,10 +19256,10 @@ const GAME = {
   {
    "day": 25,
    "season": "hiver",
-   "title": "Logement, sécurité et défense",
+   "title": "Logement, défense et fiscalité & budget",
    "mood": "tendu",
    "weather": "vent",
-   "intro": "Au programme : « Une ville de l'Ouest les pieds dans l'eau », « La Guyane bloquée par un grand mouvement social » et « Gaza : envoyer des soldats, de l'aide ou de l'argent ».",
+   "intro": "Au programme : « Une ville de l'Ouest les pieds dans l'eau », « Deux immeubles s'effondrent au cœur de la ville » et « Gaza : envoyer des soldats, de l'aide ou de l'argent ».",
    "offer": [
     "interets_emprunt_deductibles",
     "recrutement_justice",
@@ -19514,233 +19527,220 @@ const GAME = {
      ]
     },
     {
-     "id": "v27_guyane",
+     "id": "v27_rue_aubagne",
      "kind": "majeur",
-     "region": "outre_mer",
-     "sector": "securite",
-     "title": "La Guyane bloquée par un grand mouvement social",
-     "simple": "Barrages sur les routes, écoles et commerces fermés : la Guyane se soulève contre l'insécurité et le manque d'hôpitaux et d'écoles. Les collectifs demandent des milliards à l'État.",
-     "expert": "Mouvement social porté par des collectifs citoyens : blocage du territoire pendant plus d'un mois, revendications sur la sécurité, la santé, l'éducation et le foncier ; accord avec un plan d'urgence d'environ un milliard d'euros.",
-     "context": "La Guyane a une population jeune qui augmente vite. Le chômage, l'insécurité et l'orpaillage illégal y sont élevés. Les équipements publics y sont moins nombreux qu'en métropole.",
+     "region": "paca",
+     "sector": "logement",
+     "title": "Deux immeubles s'effondrent au cœur de la ville",
+     "simple": "Deux vieux immeubles insalubres s'écroulent dans un quartier populaire de Marseille. Huit habitants meurent. Des milliers de personnes sont ensuite évacuées d'immeubles jugés dangereux.",
+     "expert": "Effondrement d'immeubles relevant de l'habitat indigne : défaillance des procédures de péril, copropriétés dégradées, marchands de sommeil, évacuations massives et procès pour homicides involontaires.",
+     "context": "En France, des centaines de milliers de logements sont jugés indignes. Les mairies peuvent ordonner des travaux ou interdire l'accès. Certains propriétaires louent cher des logements dangereux.",
      "real": {
-      "date": "Mars à avril 2017",
-      "place": "Guyane (Cayenne, Kourou, Saint-Laurent-du-Maroni)",
-      "fact": "Un mouvement social a bloqué la Guyane pendant plus d'un mois. Il s'est terminé par l'accord de Guyane, avec un plan d'urgence d'un peu plus d'un milliard d'euros et la prise en compte de demandes supplémentaires.",
-      "figures": "Plan d'urgence d'environ 1,08 Md€ ; 2,1 Md€ de mesures supplémentaires demandées par les collectifs.",
+      "date": "5 novembre 2018",
+      "place": "Rue d'Aubagne, quartier de Noailles, Marseille",
+      "fact": "Deux immeubles se sont effondrés rue d'Aubagne, faisant huit morts. Dans les mois suivants, des milliers d'habitants ont été évacués d'immeubles menacés.",
+      "figures": "8 morts ; plus de 3 000 personnes évacuées dans les mois suivants.",
       "sources": [
        {
-        "label": "Maire-info : Guyane, fin du conflit après plus d'un mois de blocage",
-        "url": "https://maire-info.com/guyane-fin-du-conflit-apres-plus-dun-mois-de-blocage-article2-20683"
+        "label": "Wikipédia (en) : effondrement d'immeubles à Marseille",
+        "url": "https://en.wikipedia.org/wiki/2018_Marseille_building_collapse"
        },
        {
-        "label": "Banque des Territoires : ce que le gouvernement propose à la Guyane",
-        "url": "https://www.banquedesterritoires.fr/plan-durgence-accords-thematiques-plan-de-convergence-ce-que-le-gouvernement-propose-la-guyane"
+        "label": "Maire-info : le procès du logement indigne s'ouvre à Marseille",
+        "url": "https://www.maire-info.com/logement/effondrements-de-la-rue-daubagne-le-proces-du-logement-indigne-souvre-%EF%BF%BD-marseille-article-29093"
        }
       ]
      },
      "camera": {
-      "region": "outre_mer",
-      "x": 11,
-      "y": 86.2,
-      "zoom": 2.6
+      "region": "paca",
+      "x": 70.6,
+      "y": 78,
+      "zoom": 2.4
      },
      "fx": [
       {
-       "obj": "manifestants",
-       "x": 11,
-       "y": 86.2,
-       "anim": "appear"
-      },
-      {
-       "obj": "voiture",
-       "x": 9,
-       "y": 87.4,
-       "anim": "close",
-       "count": 2,
-       "delay": 0.3
-      },
-      {
-       "obj": "ecole",
-       "x": 13.7,
-       "y": 85.7,
-       "anim": "close",
-       "delay": 0.6
+       "obj": "immeuble",
+       "x": 69.6,
+       "y": 76.8,
+       "anim": "shake"
       },
       {
        "obj": "etiquette",
-       "x": 11,
-       "y": 83,
+       "x": 69.6,
+       "y": 72.6,
        "anim": "appear",
-       "label": "Territoire bloqué",
-       "delay": 1
+       "label": "Immeubles évacués",
+       "delay": 0.6
       },
       {
-       "obj": "manifestants",
-       "x": 14.2,
-       "y": 87.6,
+       "obj": "ambulance",
+       "x": 66.4,
+       "y": 77.6,
+       "anim": "move",
+       "to": {
+        "x": 67.4,
+        "y": 78.4
+       },
+       "delay": 0.9
+      },
+      {
+       "obj": "foule",
+       "x": 73.8,
+       "y": 76.2,
        "anim": "appear",
        "delay": 1.3
-      },
-      {
-       "obj": "voiture",
-       "x": 7,
-       "y": 88.5,
-       "anim": "appear",
-       "delay": 1.6
       }
      ],
      "choices": [
       {
        "id": "a",
-       "label": "Signer un grand plan d'urgence",
-       "label_expert": "Accord prévoyant un plan d'urgence d'environ un milliard d'euros",
-       "plus": "Hôpitaux, écoles et police renforcés.",
-       "minus": "Une facture lourde pour l'État.",
-       "budget": -0.3,
+       "label": "Lancer un grand plan de rénovation des quartiers anciens",
+       "label_expert": "Opération de requalification financée par l'État et la ville",
+       "plus": "Des logements sûrs pour des milliers de familles.",
+       "minus": "Des centaines de millions sur des années.",
+       "budget": -0.2,
        "axes": {
         "eco": -1
        },
        "ind": {
-        "cohesion": 2,
+        "cohesion": 1,
         "services": 1
        },
-       "budget_note": "Investissements et postes en Guyane : le déficit augmente (estimation du jeu).",
+       "budget_note": "Subventions de rénovation : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "hopital",
-         "x": 11,
-         "y": 85.8,
+         "obj": "chantier_grue",
+         "x": 73.5,
+         "y": 80.7,
          "anim": "grow"
         },
         {
-         "obj": "ecole",
-         "x": 13.2,
-         "y": 86.9,
+         "obj": "immeuble",
+         "x": 72.6,
+         "y": 83.2,
          "anim": "grow"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Envoyer des renforts de police et de gendarmerie",
-       "label_expert": "Renforts d'escadrons et lutte contre l'orpaillage illégal",
-       "plus": "L'insécurité recule rapidement.",
-       "minus": "Les autres demandes restent sans réponse.",
-       "budget": -0.05,
+       "label": "Sanctionner durement les marchands de sommeil",
+       "label_expert": "Confiscation des biens et interdiction d'acheter pour les marchands de sommeil",
+       "plus": "Les propriétaires voyous sont arrêtés.",
+       "minus": "Des contrôles lourds, peu de résultats rapides.",
+       "budget": 0.02,
        "axes": {
         "soc": 2
        },
        "ind": {
-        "cohesion": -1
+        "cohesion": 1
        },
-       "budget_note": "Renforts des forces de l'ordre : le déficit augmente (estimation du jeu).",
+       "budget_note": "Biens confisqués et amendes : recette, le déficit baisse un peu (estimation du jeu).",
        "fx": [
         {
-         "obj": "voiture_police",
-         "x": 10.7,
-         "y": 86,
-         "anim": "move",
-         "count": 2,
-         "to": {
-          "x": 12.4,
-          "y": 86.5
-         }
+         "obj": "commissariat",
+         "x": 71.4,
+         "y": 79,
+         "anim": "grow"
         },
         {
-         "obj": "commissariat",
-         "x": 12.3,
-         "y": 87.4,
+         "obj": "voiture_police",
+         "x": 72.5,
+         "y": 82,
          "anim": "appear"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Refuser de céder sous la pression des barrages",
-       "label_expert": "Exiger la levée des blocages avant toute négociation",
-       "plus": "Aucune promesse qu'on ne pourra pas tenir.",
-       "minus": "Le blocage dure, l'économie s'effondre.",
+       "label": "Obliger un diagnostic de solidité avant chaque location",
+       "label_expert": "Permis de louer et diagnostic structurel obligatoire",
+       "plus": "Les logements dangereux sont repérés.",
+       "minus": "Les loyers montent, les bailleurs protestent.",
        "budget": 0,
        "axes": {
         "soc": 1,
-        "eco": 1
+        "eco": -1
        },
        "ind": {
-        "cohesion": -2,
-        "emploi": -1
+        "pouvoir_achat": -1,
+        "services": 1
        },
        "fx": [
         {
-         "obj": "manifestants",
-         "x": 11,
-         "y": 86.2,
-         "anim": "shake"
+         "obj": "immeuble",
+         "x": 72,
+         "y": 81,
+         "anim": "pulse"
         },
         {
-         "obj": "voiture",
-         "x": 8.9,
-         "y": 87.4,
-         "anim": "close"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Donner plus d'autonomie à la collectivité de Guyane",
-       "label_expert": "Évolution statutaire avec compétences et fiscalité propres",
-       "plus": "Des décisions prises sur place.",
-       "minus": "Moins de solidarité nationale à terme.",
-       "budget": 0.05,
-       "axes": {
-        "soc": -1,
-        "eco": 1
-       },
-       "ind": {
-        "cohesion": 1
-       },
-       "budget_note": "Transfert de compétences avec recettes locales : le déficit de l'État baisse un peu (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "mairie",
-         "x": 11,
-         "y": 86.2,
-         "anim": "grow"
-        },
-        {
-         "obj": "parlement",
-         "x": 11.9,
-         "y": 84.5,
+         "obj": "maison",
+         "x": 70,
+         "y": 79.4,
          "anim": "appear"
         }
        ]
       },
       {
-       "id": "e",
-       "label": "Conditionner l'aide à une meilleure gestion locale",
-       "label_expert": "Contrat de redressement des finances locales en échange des aides",
-       "plus": "L'argent public est mieux suivi.",
-       "minus": "Les élus locaux dénoncent une tutelle.",
-       "budget": 0.05,
+       "id": "d",
+       "label": "Reloger les familles évacuées à l'hôtel aux frais de l'État",
+       "label_expert": "Hébergement d'urgence financé par l'État pour les évacués",
+       "plus": "Personne ne reste à la rue.",
+       "minus": "Coûteux et sans solution durable.",
+       "budget": 0,
+       "once": -0.05,
        "axes": {
-        "eco": 1,
-        "soc": 1
+        "eco": -1
        },
        "ind": {
-        "cohesion": -1
+        "cohesion": 1
        },
-       "budget_note": "Aides réduites et mieux ciblées : le déficit baisse un peu (estimation du jeu).",
+       "budget_note": "Nuits d'hôtel payées par l'État : le déficit augmente une fois (estimation du jeu).",
        "fx": [
         {
-         "obj": "mairie",
-         "x": 11,
-         "y": 86.2,
-         "anim": "pulse"
+         "obj": "immeuble",
+         "x": 67.8,
+         "y": 79.4,
+         "anim": "appear"
         },
         {
+         "obj": "bus",
+         "x": 72.2,
+         "y": 80.9,
+         "anim": "move",
+         "to": {
+          "x": 65.8,
+          "y": 79.6
+         }
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Taxer davantage les logements vides et dégradés",
+       "label_expert": "Majoration de la taxe sur les logements vacants et insalubres",
+       "plus": "Les propriétaires sont poussés à rénover.",
+       "minus": "De petits propriétaires sont pénalisés.",
+       "budget": 0.03,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "services": 1
+       },
+       "budget_note": "Recette de la taxe majorée : le déficit baisse un peu (estimation du jeu).",
+       "fx": [
+        {
          "obj": "pieces",
-         "x": 11.4,
-         "y": 86.6,
+         "x": 72,
+         "y": 81,
          "anim": "rise"
+        },
+        {
+         "obj": "immeuble",
+         "x": 72,
+         "y": 81,
+         "anim": "pulse"
         }
        ]
       }
@@ -20762,7 +20762,7 @@ const GAME = {
   {
    "day": 27,
    "season": "hiver",
-   "title": "Énergie, fiscalité & budget et emploi & salaires",
+   "title": "Énergie, fiscalité & budget et santé",
    "mood": "tendu",
    "weather": "pluie",
    "intro": "Au programme : « Une catastrophe nucléaire au Japon relance le débat », « Plus de boulangerie, un distributeur de baguettes » et « L'épargne du Livret A pour le nucléaire ».",
@@ -21537,85 +21537,79 @@ const GAME = {
      }
     },
     {
-     "id": "v44_budget_sans_vote",
+     "id": "v27_chikungunya",
      "kind": "majeur",
-     "region": "ile_de_france",
-     "sector": "fiscalite",
-     "title": "Le budget sera-t-il adopté sans vote ?",
-     "simple": "Les députés n'arrivent pas à voter le budget de l'année. Le gouvernement peut le faire adopter sans vote, mais il risque alors d'être renversé.",
-     "expert": "Engagement de la responsabilité du gouvernement sur le projet de loi de finances (article 49.3), avec risque de motion de censure ; alternative : accord de non-censure ou loi spéciale reconduisant le budget précédent.",
-     "context": "Sans budget voté avant la fin de l'année, l'État ne peut plus lever certains impôts ni engager de nouvelles dépenses. Chaque camp défend des priorités opposées : économies, impôts, services publics.",
+     "region": "outre_mer",
+     "sector": "sante",
+     "title": "Le chikungunya revient en force sur l'île de La Réunion",
+     "simple": "Sur l'île de La Réunion, un moustique transmet une maladie qui donne de fortes douleurs. Des dizaines de milliers d'habitants sont touchés. Un vaccin existe, mais pose question pour les plus âgés. Que faire ?",
+     "expert": "Épidémie de chikungunya transmise par Aedes albopictus : lutte antivectorielle, campagne de vaccination ciblée (Ixchiq) puis suspension de la recommandation chez les 65 ans et plus après des effets indésirables graves.",
+     "context": "Le moustique tigre s'installe aussi en métropole. Supprimer les eaux stagnantes est la méthode la plus efficace. Les insecticides tuent aussi d'autres insectes.",
      "real": {
-      "date": "9 au 19 décembre 2026",
-      "place": "Assemblée nationale, Paris",
-      "fact": "Députés et sénateurs ne se sont pas mis d'accord en commission mixte paritaire. Le budget est revenu à l'Assemblée, où le Premier ministre devrait de nouveau engager la responsabilité du gouvernement (49.3).",
-      "figures": "Le délai de 70 jours pour voter le budget expire quelques jours plus tard ; l'adoption définitive est visée dans la foulée, si le gouvernement n'est pas renversé. Une motion de censure doit réunir la majorité absolue des députés.",
+      "date": "Janvier à mai 2025",
+      "place": "La Réunion",
+      "fact": "La Réunion a connu une forte épidémie de chikungunya, la première de cette ampleur depuis vingt ans. Une campagne de vaccination a été lancée, puis la recommandation a été suspendue pour les plus de 65 ans.",
+      "figures": "Plus de 44 000 cas confirmés au printemps.",
       "sources": [
        {
-        "label": "Public Sénat : pas d'accord entre députés et sénateurs, un nouveau 49.3 se profile",
-        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+        "label": "Santé publique France : chikungunya à La Réunion, une épidémie en cours",
+        "url": "https://www.santepubliquefrance.fr/index.php/en/les-actualites/chikungunya-reunion-ongoing-outbreak-requires-everyones-vigilance"
        },
        {
-        "label": "Legifiscal : budgets 2027, la dernière ligne s'éclaircit",
-        "url": "https://www.legifiscal.fr/actualites-fiscales/4767-budgets-2027-derniere-ligne-eclaircit.html"
-       },
-       {
-        "label": "TRT Français : budget, le gouvernement prêt à risquer la censure",
-        "url": "https://www.trtfrancais.com/article/c2ff51629877"
-       },
-       {
-        "label": "Public Sénat : le Premier ministre appelle à donner un budget à la France",
-        "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-du-2-decembre-2026-e50"
+        "label": "ANSM : campagne vaccinale contre le chikungunya (Ixchiq)",
+        "url": "https://ansm.sante.fr/actualites/lansm-accompagne-la-campagne-vaccinale-contre-le-chikungunya-vaccin-ixchiq"
        }
       ]
      },
      "camera": {
-      "region": "ile_de_france",
-      "x": 50,
-      "y": 22,
-      "zoom": 2.2
+      "region": "outre_mer",
+      "x": 19.6,
+      "y": 86.5,
+      "zoom": 2.6
      },
      "fx": [
       {
-       "obj": "parlement",
-       "x": 50,
-       "y": 21.5,
-       "anim": "appear",
-       "delay": 0
+       "obj": "hopital",
+       "x": 20.5,
+       "y": 85.6,
+       "anim": "pulse"
       },
       {
        "obj": "foule",
-       "x": 48,
-       "y": 24,
+       "x": 19.1,
+       "y": 87.1,
        "anim": "appear",
-       "delay": 0.4
+       "delay": 0.3
       },
       {
-       "obj": "etiquette",
-       "x": 50,
-       "y": 18,
-       "anim": "appear",
-       "delay": 0.7,
-       "label": "Budget en suspens"
+       "obj": "ambulance",
+       "x": 17.1,
+       "y": 85.9,
+       "anim": "move",
+       "to": {
+        "x": 19.8,
+        "y": 86.4
+       },
+       "delay": 0.6
       },
       {
-       "obj": "personnage",
-       "x": 44.8,
-       "y": 21.2,
+       "obj": "soignants",
+       "x": 14.4,
+       "y": 86.3,
        "anim": "appear",
        "delay": 1.2
       },
       {
        "obj": "foule",
-       "x": 51.6,
-       "y": 25.6,
+       "x": 22.5,
+       "y": 88.3,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "personnage",
-       "x": 41.6,
-       "y": 23,
+       "obj": "ambulance",
+       "x": 16.2,
+       "y": 87.8,
        "anim": "appear",
        "delay": 1.8
       }
@@ -21623,79 +21617,169 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Faire adopter le budget sans vote",
-       "label_expert": "Engagement de responsabilité (49.3)",
-       "plus": "Le budget est adopté à temps.",
-       "minus": "Risque de censure et de crise politique.",
-       "budget": 0.3,
-       "budget_note": "Petite recette : le déficit baisse un peu.",
+       "label": "Démoustiquer massivement avec l'armée",
+       "label_expert": "Lutte antivectorielle par épandage d'insecticides avec appui militaire",
+       "plus": "Les moustiques reculent vite.",
+       "minus": "Les insecticides nuisent à la nature.",
+       "budget": 0,
+       "once": -0.05,
        "axes": {
-        "eco": 0
+        "soc": 1,
+        "env": 1
        },
        "ind": {
-        "services": 1,
-        "cohesion": -1
+        "services": 1
        },
+       "budget_note": "Opérations militaires et produits : le déficit augmente une fois (estimation du jeu).",
        "fx": [
         {
-         "obj": "etiquette",
-         "x": 49,
-         "y": 23,
-         "anim": "appear",
-         "delay": 0,
-         "label": "49.3"
+         "obj": "camion",
+         "x": 18.9,
+         "y": 87.2,
+         "anim": "move",
+         "to": {
+          "x": 20.1,
+          "y": 86
+         }
+        },
+        {
+         "obj": "foule",
+         "x": 20.4,
+         "y": 85.7,
+         "anim": "fade"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Négocier un accord avec les oppositions",
-       "label_expert": "Accord de non-censure par concessions",
-       "plus": "Un budget soutenu par une large majorité.",
-       "minus": "Des mesures diluées, chacun cède quelque chose.",
-       "budget": -0.3,
-       "budget_note": "Dépense : le déficit augmente.",
+       "label": "Mobiliser les habitants pour vider les eaux stagnantes",
+       "label_expert": "Campagne de suppression des gîtes larvaires avec les habitants",
+       "plus": "Une méthode durable et peu chère.",
+       "minus": "Lente, elle dépend de chacun.",
+       "budget": 0,
        "axes": {
-        "eco": -1
+        "env": -1
        },
        "ind": {
         "cohesion": 1
        },
        "fx": [
         {
-         "obj": "bulle",
-         "x": 51,
-         "y": 22,
-         "anim": "appear",
-         "delay": 0,
-         "label": "Accord"
+         "obj": "foule",
+         "x": 19.3,
+         "y": 86.9,
+         "anim": "pulse"
+        },
+        {
+         "obj": "maison",
+         "x": 22,
+         "y": 87.2,
+         "anim": "appear"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Reconduire le budget de l'an dernier",
-       "label_expert": "Loi spéciale reconduisant les crédits",
-       "plus": "Pas de crise, les services continuent.",
-       "minus": "Aucune réforme nouvelle, les problèmes restent.",
-       "budget": 0,
-       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
+       "label": "Vacciner en priorité les personnes fragiles",
+       "label_expert": "Campagne de vaccination ciblée et suivi des effets indésirables",
+       "plus": "Les plus exposés sont protégés vite.",
+       "minus": "Des effets indésirables chez les plus âgés.",
+       "budget": -0.05,
        "axes": {
-        "eco": 0
+        "eco": -1
        },
-       "ind": {},
+       "ind": {
+        "services": 1
+       },
+       "budget_note": "Crédits de recherche : le déficit augmente (estimation du jeu).",
        "fx": [
         {
-         "obj": "etiquette",
-         "x": 52,
-         "y": 20,
-         "anim": "appear",
-         "delay": 0,
-         "label": "Reconduit"
+         "obj": "hopital",
+         "x": 20.5,
+         "y": 86.2,
+         "anim": "grow"
+        },
+        {
+         "obj": "cabinet_medical",
+         "x": 18,
+         "y": 87,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "label": "Taxer les séjours touristiques pour financer la lutte",
+       "label_expert": "Taxe de séjour additionnelle affectée à la lutte antivectorielle",
+       "plus": "Les visiteurs participent à l'effort.",
+       "minus": "Le tourisme, déjà touché, recule encore.",
+       "budget": 0.01,
+       "axes": {
+        "eco": -1
+       },
+       "ind": {
+        "emploi": -1
+       },
+       "budget_note": "Recette de la taxe de séjour : le déficit baisse un peu (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "pieces",
+         "x": 19.6,
+         "y": 86.5,
+         "anim": "rise"
+        },
+        {
+         "obj": "avion",
+         "x": 18.6,
+         "y": 85.8,
+         "anim": "appear"
+        }
+       ]
+      },
+      {
+       "id": "e",
+       "label": "Reporter les soins non urgents pour soulager l'hôpital",
+       "label_expert": "Déprogrammation des soins non urgents et redéploiement hospitalier",
+       "plus": "Pas de coût en plus, les urgences tiennent.",
+       "minus": "Les autres malades attendent leurs soins.",
+       "budget": 0.02,
+       "axes": {
+        "eco": 1
+       },
+       "ind": {
+        "services": -1
+       },
+       "budget_note": "Moins d'activité programmée remboursée : le déficit baisse un peu (estimation du jeu).",
+       "fx": [
+        {
+         "obj": "hopital",
+         "x": 20.3,
+         "y": 86.3,
+         "anim": "pulse"
+        },
+        {
+         "obj": "ambulance",
+         "x": 17.6,
+         "y": 86.8,
+         "anim": "appear"
         }
        ]
       }
-     ]
+     ],
+     "more": {
+      "q": "Le chikungunya est-il une maladie grave ?",
+      "text": "C'est un virus transmis par la piqûre du moustique tigre. La plupart du temps, il donne de la fièvre, des boutons et de fortes douleurs dans les articulations, puis guérit. Mais les douleurs peuvent durer des mois, voire des années, surtout chez les personnes âgées.\nÀ La Réunion, l'épidémie de 2025 a compté plus de 53 000 cas confirmés en laboratoire au début du mois de juin. Santé publique France a recensé 554 personnes hospitalisées plus de 24 heures, dont 138 cas sévères, surtout des nourrissons et des personnes âgées déjà malades.",
+      "sources": [
+       {
+        "label": "Santé publique France : cas hospitalisés et décès à La Réunion (décembre 2025)",
+        "url": "https://www.santepubliquefrance.fr/regions-et-territoires/ocean-indien/bulletin-regional/cas-hospitalises-et-deces-lies-au-chikungunya-a-la-reunion-bulletin-du-10-decembre-2025"
+       },
+       {
+        "label": "Santé publique France : bulletin arboviroses La Réunion (juin 2025)",
+        "url": "https://www.santepubliquefrance.fr/content/download/728540/4697206?version=4"
+       }
+      ]
+     }
     },
     {
      "id": "n27_ruptures",
@@ -33289,10 +33373,10 @@ const GAME = {
   {
    "day": 46,
    "season": "printemps",
-   "title": "Transports, santé et agriculture",
+   "title": "Transports, fiscalité & budget et agriculture",
    "mood": "tendu",
    "weather": "soleil",
-   "intro": "Au programme : « La justice arrête une autoroute à moitié construite », « Le chikungunya revient en force sur l'île de La Réunion » et « Une loi agricole rouvre la porte à un pesticide interdit ».",
+   "intro": "Au programme : « La justice arrête une autoroute à moitié construite », « Le budget sera-t-il adopté sans vote » et « Une loi agricole rouvre la porte à un pesticide interdit ».",
    "offer": [
     "privatiser_france_travail",
     "reduction_impot_familles",
@@ -33541,79 +33625,85 @@ const GAME = {
      ]
     },
     {
-     "id": "v27_chikungunya",
+     "id": "v44_budget_sans_vote",
      "kind": "majeur",
-     "region": "outre_mer",
-     "sector": "sante",
-     "title": "Le chikungunya revient en force sur l'île de La Réunion",
-     "simple": "Sur l'île de La Réunion, un moustique transmet une maladie qui donne de fortes douleurs. Des dizaines de milliers d'habitants sont touchés. Un vaccin existe, mais pose question pour les plus âgés. Que faire ?",
-     "expert": "Épidémie de chikungunya transmise par Aedes albopictus : lutte antivectorielle, campagne de vaccination ciblée (Ixchiq) puis suspension de la recommandation chez les 65 ans et plus après des effets indésirables graves.",
-     "context": "Le moustique tigre s'installe aussi en métropole. Supprimer les eaux stagnantes est la méthode la plus efficace. Les insecticides tuent aussi d'autres insectes.",
+     "region": "ile_de_france",
+     "sector": "fiscalite",
+     "title": "Le budget sera-t-il adopté sans vote ?",
+     "simple": "Les députés n'arrivent pas à voter le budget de l'année. Le gouvernement peut le faire adopter sans vote, mais il risque alors d'être renversé.",
+     "expert": "Engagement de la responsabilité du gouvernement sur le projet de loi de finances (article 49.3), avec risque de motion de censure ; alternative : accord de non-censure ou loi spéciale reconduisant le budget précédent.",
+     "context": "Sans budget voté avant la fin de l'année, l'État ne peut plus lever certains impôts ni engager de nouvelles dépenses. Chaque camp défend des priorités opposées : économies, impôts, services publics.",
      "real": {
-      "date": "Janvier à mai 2025",
-      "place": "La Réunion",
-      "fact": "La Réunion a connu une forte épidémie de chikungunya, la première de cette ampleur depuis vingt ans. Une campagne de vaccination a été lancée, puis la recommandation a été suspendue pour les plus de 65 ans.",
-      "figures": "Plus de 44 000 cas confirmés au printemps.",
+      "date": "9 au 19 décembre 2026",
+      "place": "Assemblée nationale, Paris",
+      "fact": "Députés et sénateurs ne se sont pas mis d'accord en commission mixte paritaire. Le budget est revenu à l'Assemblée, où le Premier ministre devrait de nouveau engager la responsabilité du gouvernement (49.3).",
+      "figures": "Le délai de 70 jours pour voter le budget expire quelques jours plus tard ; l'adoption définitive est visée dans la foulée, si le gouvernement n'est pas renversé. Une motion de censure doit réunir la majorité absolue des députés.",
       "sources": [
        {
-        "label": "Santé publique France : chikungunya à La Réunion, une épidémie en cours",
-        "url": "https://www.santepubliquefrance.fr/index.php/en/les-actualites/chikungunya-reunion-ongoing-outbreak-requires-everyones-vigilance"
+        "label": "Public Sénat : pas d'accord entre députés et sénateurs, un nouveau 49.3 se profile",
+        "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
        },
        {
-        "label": "ANSM : campagne vaccinale contre le chikungunya (Ixchiq)",
-        "url": "https://ansm.sante.fr/actualites/lansm-accompagne-la-campagne-vaccinale-contre-le-chikungunya-vaccin-ixchiq"
+        "label": "Legifiscal : budgets 2027, la dernière ligne s'éclaircit",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4767-budgets-2027-derniere-ligne-eclaircit.html"
+       },
+       {
+        "label": "TRT Français : budget, le gouvernement prêt à risquer la censure",
+        "url": "https://www.trtfrancais.com/article/c2ff51629877"
+       },
+       {
+        "label": "Public Sénat : le Premier ministre appelle à donner un budget à la France",
+        "url": "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-du-2-decembre-2026-e50"
        }
       ]
      },
      "camera": {
-      "region": "outre_mer",
-      "x": 19.6,
-      "y": 86.5,
-      "zoom": 2.6
+      "region": "ile_de_france",
+      "x": 50,
+      "y": 22,
+      "zoom": 2.2
      },
      "fx": [
       {
-       "obj": "hopital",
-       "x": 20.5,
-       "y": 85.6,
-       "anim": "pulse"
+       "obj": "parlement",
+       "x": 50,
+       "y": 21.5,
+       "anim": "appear",
+       "delay": 0
       },
       {
        "obj": "foule",
-       "x": 19.1,
-       "y": 87.1,
+       "x": 48,
+       "y": 24,
        "anim": "appear",
-       "delay": 0.3
+       "delay": 0.4
       },
       {
-       "obj": "ambulance",
-       "x": 17.1,
-       "y": 85.9,
-       "anim": "move",
-       "to": {
-        "x": 19.8,
-        "y": 86.4
-       },
-       "delay": 0.6
+       "obj": "etiquette",
+       "x": 50,
+       "y": 18,
+       "anim": "appear",
+       "delay": 0.7,
+       "label": "Budget en suspens"
       },
       {
-       "obj": "soignants",
-       "x": 14.4,
-       "y": 86.3,
+       "obj": "personnage",
+       "x": 44.8,
+       "y": 21.2,
        "anim": "appear",
        "delay": 1.2
       },
       {
        "obj": "foule",
-       "x": 22.5,
-       "y": 88.3,
+       "x": 51.6,
+       "y": 25.6,
        "anim": "appear",
        "delay": 1.5
       },
       {
-       "obj": "ambulance",
-       "x": 16.2,
-       "y": 87.8,
+       "obj": "personnage",
+       "x": 41.6,
+       "y": 23,
        "anim": "appear",
        "delay": 1.8
       }
@@ -33621,169 +33711,79 @@ const GAME = {
      "choices": [
       {
        "id": "a",
-       "label": "Démoustiquer massivement avec l'armée",
-       "label_expert": "Lutte antivectorielle par épandage d'insecticides avec appui militaire",
-       "plus": "Les moustiques reculent vite.",
-       "minus": "Les insecticides nuisent à la nature.",
-       "budget": 0,
-       "once": -0.05,
+       "label": "Faire adopter le budget sans vote",
+       "label_expert": "Engagement de responsabilité (49.3)",
+       "plus": "Le budget est adopté à temps.",
+       "minus": "Risque de censure et de crise politique.",
+       "budget": 0.3,
+       "budget_note": "Petite recette : le déficit baisse un peu.",
        "axes": {
-        "soc": 1,
-        "env": 1
+        "eco": 0
        },
        "ind": {
-        "services": 1
+        "services": 1,
+        "cohesion": -1
        },
-       "budget_note": "Opérations militaires et produits : le déficit augmente une fois (estimation du jeu).",
        "fx": [
         {
-         "obj": "camion",
-         "x": 18.9,
-         "y": 87.2,
-         "anim": "move",
-         "to": {
-          "x": 20.1,
-          "y": 86
-         }
-        },
-        {
-         "obj": "foule",
-         "x": 20.4,
-         "y": 85.7,
-         "anim": "fade"
+         "obj": "etiquette",
+         "x": 49,
+         "y": 23,
+         "anim": "appear",
+         "delay": 0,
+         "label": "49.3"
         }
        ]
       },
       {
        "id": "b",
-       "label": "Mobiliser les habitants pour vider les eaux stagnantes",
-       "label_expert": "Campagne de suppression des gîtes larvaires avec les habitants",
-       "plus": "Une méthode durable et peu chère.",
-       "minus": "Lente, elle dépend de chacun.",
-       "budget": 0,
+       "label": "Négocier un accord avec les oppositions",
+       "label_expert": "Accord de non-censure par concessions",
+       "plus": "Un budget soutenu par une large majorité.",
+       "minus": "Des mesures diluées, chacun cède quelque chose.",
+       "budget": -0.3,
+       "budget_note": "Dépense : le déficit augmente.",
        "axes": {
-        "env": -1
+        "eco": -1
        },
        "ind": {
         "cohesion": 1
        },
        "fx": [
         {
-         "obj": "foule",
-         "x": 19.3,
-         "y": 86.9,
-         "anim": "pulse"
-        },
-        {
-         "obj": "maison",
-         "x": 22,
-         "y": 87.2,
-         "anim": "appear"
+         "obj": "bulle",
+         "x": 51,
+         "y": 22,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Accord"
         }
        ]
       },
       {
        "id": "c",
-       "label": "Vacciner en priorité les personnes fragiles",
-       "label_expert": "Campagne de vaccination ciblée et suivi des effets indésirables",
-       "plus": "Les plus exposés sont protégés vite.",
-       "minus": "Des effets indésirables chez les plus âgés.",
-       "budget": -0.05,
+       "label": "Reconduire le budget de l'an dernier",
+       "label_expert": "Loi spéciale reconduisant les crédits",
+       "plus": "Pas de crise, les services continuent.",
+       "minus": "Aucune réforme nouvelle, les problèmes restent.",
+       "budget": 0,
+       "budget_note": "Pas d'effet notable sur le déficit (ni hausse ni baisse).",
        "axes": {
-        "eco": -1
+        "eco": 0
        },
-       "ind": {
-        "services": 1
-       },
-       "budget_note": "Crédits de recherche : le déficit augmente (estimation du jeu).",
+       "ind": {},
        "fx": [
         {
-         "obj": "hopital",
-         "x": 20.5,
-         "y": 86.2,
-         "anim": "grow"
-        },
-        {
-         "obj": "cabinet_medical",
-         "x": 18,
-         "y": 87,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "d",
-       "label": "Taxer les séjours touristiques pour financer la lutte",
-       "label_expert": "Taxe de séjour additionnelle affectée à la lutte antivectorielle",
-       "plus": "Les visiteurs participent à l'effort.",
-       "minus": "Le tourisme, déjà touché, recule encore.",
-       "budget": 0.01,
-       "axes": {
-        "eco": -1
-       },
-       "ind": {
-        "emploi": -1
-       },
-       "budget_note": "Recette de la taxe de séjour : le déficit baisse un peu (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "pieces",
-         "x": 19.6,
-         "y": 86.5,
-         "anim": "rise"
-        },
-        {
-         "obj": "avion",
-         "x": 18.6,
-         "y": 85.8,
-         "anim": "appear"
-        }
-       ]
-      },
-      {
-       "id": "e",
-       "label": "Reporter les soins non urgents pour soulager l'hôpital",
-       "label_expert": "Déprogrammation des soins non urgents et redéploiement hospitalier",
-       "plus": "Pas de coût en plus, les urgences tiennent.",
-       "minus": "Les autres malades attendent leurs soins.",
-       "budget": 0.02,
-       "axes": {
-        "eco": 1
-       },
-       "ind": {
-        "services": -1
-       },
-       "budget_note": "Moins d'activité programmée remboursée : le déficit baisse un peu (estimation du jeu).",
-       "fx": [
-        {
-         "obj": "hopital",
-         "x": 20.3,
-         "y": 86.3,
-         "anim": "pulse"
-        },
-        {
-         "obj": "ambulance",
-         "x": 17.6,
-         "y": 86.8,
-         "anim": "appear"
+         "obj": "etiquette",
+         "x": 52,
+         "y": 20,
+         "anim": "appear",
+         "delay": 0,
+         "label": "Reconduit"
         }
        ]
       }
-     ],
-     "more": {
-      "q": "Le chikungunya est-il une maladie grave ?",
-      "text": "C'est un virus transmis par la piqûre du moustique tigre. La plupart du temps, il donne de la fièvre, des boutons et de fortes douleurs dans les articulations, puis guérit. Mais les douleurs peuvent durer des mois, voire des années, surtout chez les personnes âgées.\nÀ La Réunion, l'épidémie de 2025 a compté plus de 53 000 cas confirmés en laboratoire au début du mois de juin. Santé publique France a recensé 554 personnes hospitalisées plus de 24 heures, dont 138 cas sévères, surtout des nourrissons et des personnes âgées déjà malades.",
-      "sources": [
-       {
-        "label": "Santé publique France : cas hospitalisés et décès à La Réunion (décembre 2025)",
-        "url": "https://www.santepubliquefrance.fr/regions-et-territoires/ocean-indien/bulletin-regional/cas-hospitalises-et-deces-lies-au-chikungunya-a-la-reunion-bulletin-du-10-decembre-2025"
-       },
-       {
-        "label": "Santé publique France : bulletin arboviroses La Réunion (juin 2025)",
-        "url": "https://www.santepubliquefrance.fr/content/download/728540/4697206?version=4"
-       }
-      ]
-     }
+     ]
     },
     {
      "id": "v28_loi_pesticide",

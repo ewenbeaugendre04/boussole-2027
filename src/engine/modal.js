@@ -7,7 +7,7 @@ function openCard(html, opts){
   opts = opts || {};
   /* navigation dans les menus : la carte précédente est gardée (avec ses actions) pour un retour en arrière */
   var prev = cardWrap.firstChild, MENU = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan|Planning)/;
-  if(prev && layer.classList.contains('on') && MENU.test(prev.getAttribute('aria-label') || '') && opts.back !== false){ CARD_STACK.push({ el:prev, onClose:onClose }); cardWrap.removeChild(prev); }
+  if(prev && layer.classList.contains('on') && MENU.test(prev.getAttribute('aria-label') || '') && opts.back !== false){ cardScrollSave(prev); CARD_STACK.push({ el:prev, onClose:onClose }); cardWrap.removeChild(prev); }
   else if(CARD_PEND && opts.back !== false){ CARD_STACK = CARD_PEND.stack.concat([{ el:CARD_PEND.el, onClose:null }]); CARD_PEND = null; }
   else { if(!layer.classList.contains('on')) lastFocus = document.activeElement; CARD_STACK = []; }
   placeOverlays();
@@ -33,17 +33,20 @@ function revealIn(card, el){
   if(d) bd.scrollBy({ top:d, behavior:reduceMotion ? 'auto' : 'smooth' });
 }
 var CARD_STACK = [];
+/* retour en arrière : on retrouve la carte précédente au même endroit du défilement */
+function cardScrollSave(el){ el._scr = [el].concat(Array.prototype.slice.call(el.querySelectorAll('*'))).filter(function(x){ return x.scrollTop > 0; }).map(function(x){ return [x, x.scrollTop]; }); }
+function cardScrollBack(el){ var put = function(){ (el._scr || []).forEach(function(p){ p[0].scrollTop = p[1]; }); }; put(); requestAnimationFrame(put); setTimeout(put, 60); setTimeout(put, 350); }
 function cardBack(){
   var top = CARD_STACK.pop(); if(!top){ closeCard(); return; }
   var cur = cardWrap.firstChild; if(cur) cardWrap.removeChild(cur);
-  top.el.classList.remove('leave', 'flipin'); top.el.classList.add('risein'); cardWrap.appendChild(top.el); onClose = top.onClose;
+  top.el.classList.remove('leave', 'flipin'); top.el.classList.add('risein'); cardWrap.appendChild(top.el); onClose = top.onClose; cardScrollBack(top.el);
   try{ (top.el.querySelector('.xbtn') || top.el).focus({ preventScroll:true }); }catch(e){}
 }
 var CARD_PEND = null, MENU_RX = /^(Réglages|Mon orientation|Candidats|Fiche candidat|Guide|Budget|Propositions de la semaine|Bilan|Planning)/;
 function closeCard(instant){
   var c0 = cardWrap.firstChild;
   /* fermeture immédiate suivie d'une ouverture (passage d'un menu à un autre) : on garde la carte pour le retour */
-  if(instant && c0 && MENU_RX.test(c0.getAttribute('aria-label') || '')){ CARD_PEND = { el:c0, onClose:onClose, stack:CARD_STACK.slice() }; setTimeout(function(){ CARD_PEND = null; }, 0); }
+  if(instant && c0 && MENU_RX.test(c0.getAttribute('aria-label') || '')){ cardScrollSave(c0); CARD_PEND = { el:c0, onClose:onClose, stack:CARD_STACK.slice() }; setTimeout(function(){ CARD_PEND = null; }, 0); }
   CARD_STACK = [];
   var card = cardWrap.firstChild;
   var done = function(){ layer.classList.remove('on'); layer.setAttribute('aria-hidden', 'true'); cardWrap.innerHTML = ''; var cb = onClose; onClose = null; if(cb) cb(); try{ if(lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll:true }); }catch(e){} };
