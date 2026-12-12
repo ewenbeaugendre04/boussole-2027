@@ -13,25 +13,27 @@ function candVal(c, sector, k){
   if(sector && CAND.secteur_axe[sector] === k && c.secteurs[sector]) return c.secteurs[sector].v;
   return c.axes[k] ? c.axes[k].v : null;
 }
-/* Distance moyenne sur les axes où le joueur a une position. null si rien de comparable. */
+/* Écart entre vos choix et un candidat (0 = identique, 4 = opposé). Même calcul pour tous (12/12/2026) :
+   - chaque secteur compte autant que les autres, quel que soit le nombre de situations jouées dedans ;
+   - dans un secteur, chaque décision compte autant (moyenne de vos choix, chacun ramené entre -2 et +2) ;
+   - un secteur où vous n'avez fait qu'un choix pèse moins qu'un secteur bien renseigné (poids n / (n + 2)) : un seul choix ne bouleverse plus tout ;
+   - les mesures que le candidat défend aussi rapprochent d'au plus 20 %, et de moins en moins vite. */
 function candDist(c, ax, sector){
-  var s = 0, n = 0;
-  /* vue d'ensemble : on compare aussi secteur par secteur (plus de points de comparaison, candidats mieux départagés) */
-  if(!sector && ax && ax.__per){ Object.keys(ax.__per).forEach(function(sec){ var k = CAND.secteur_axe[sec], p = c.secteurs[sec], a = k && ax.__per[sec].ax[k];
-    if(p && a && a.n){ s += Math.abs(a.s / a.n - p.v); n++; } }); }
-  AXK.forEach(function(k){
-    var a = ax[k]; if(!a || !a.n) return;
-    if(sector && CAND.secteur_axe[sector] === k && !c.secteurs[sector]) return;
-    var v = candVal(c, sector, k); if(v == null) return;
-    s += Math.abs(a.s / a.n - v); n++;
-  });
-  if(!n) return null;
-  /* mesures en commun : vos réformes lancées et vos réponses que le candidat défend aussi (matrice) ; elles rapprochent jusqu'à 30 % */
+  var s = 0, w = 0, n = 0;
+  var term = function(a, v){ if(!a || !a.n || v == null) return; var q = a.n / (a.n + 2); s += q * Math.abs(a.s / a.n - v); w += q; n++; };
+  if(!sector && ax && ax.__per){
+    Object.keys(ax.__per).forEach(function(sec){ var k = CAND.secteur_axe[sec]; if(!k) return; term(ax.__per[sec].ax[k], candVal(c, sec, k)); });
+  } else {
+    AXK.forEach(function(k){ var a = ax[k]; if(!a || !a.n) return; if(sector && CAND.secteur_axe[sector] === k && !c.secteurs[sector]) return; term(a, candVal(c, sector, k)); });
+  }
+  if(!w) return null;
   var m = myMeasures(), k = 0, ok = 0;
   m.forEach(function(key){ var l = CAND.matrice[key]; if(!l) return; k++; if(l.indexOf(c.id) >= 0) ok++; });
-  var d = s / n; if(k) d = d * (1 - .3 * ok / k);
+  var d = s / w; if(k) d = d * (1 - .2 * ok / (k + 2));
   return { d:d, n:n, ok:ok, k:k };
 }
+/* proximité affichée sur 10 (10 = mêmes positions que vous) */
+function candNote10(d){ return (Math.round((10 - d * 2.5) * 10) / 10).toString().replace('.', ','); }
 function myMeasures(){
   var out = [];
   Object.keys(S.applied || {}).forEach(function(id){ if(typeof progStatus !== 'function' || progStatus(id) !== 'abandon') out.push('prog:' + id); });
@@ -49,11 +51,11 @@ function candProches(ax, sector, max){
   var lim = l[max - 1].d + .05;
   return l.filter(function(r, i){ return i < max || r.d <= lim; });
 }
-function candProxText(d){ return d < .5 ? 'très proche' : d < 1 ? 'proche' : d < 1.6 ? 'assez éloigné' : 'éloigné'; }
+function candProxText(d){ var n = 10 - d * 2.5; return n >= 8.5 ? 'très proche' : n >= 7 ? 'proche' : n >= 5 ? 'assez éloigné' : 'éloigné'; }
 function candListHtml(list){
   if(!list.length) return '<p class="muted">Pas encore assez de choix, ou pas de position connue des candidats ici.</p>';
   return '<ul class="cd-list">' + list.map(function(r){
-    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · écart ' + (Math.round(r.d * 10) / 10).toString().replace('.', ',') + ' sur 4 · ' + r.n + ' point' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + (r.k ? ' · ' + r.ok + ' mesure' + (r.ok > 1 ? 's' : '') + ' en commun sur ' + r.k : '') + '</small></button></li>';
+    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · <b class="cd-n10">' + candNote10(r.d) + ' / 10</b> · ' + r.n + ' point' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + (r.k ? ' · ' + r.ok + ' mesure' + (r.ok > 1 ? 's' : '') + ' en commun sur ' + r.k : '') + '</small></button></li>';
   }).join('') + '</ul>';
 }
 function candBindRows(card){
@@ -73,8 +75,9 @@ function openCandSecteur(sector){
 function openCandGlobal(){
   var o = orientation();
   var html = '<h2 class="ctitle" style="margin-top:2px">Candidats proches de vos choix</h2>' +
-    '<p class="muted" style="margin:0 0 8px">Sur l\'ensemble des axes, d\'après toutes vos décisions.</p>' +
-    candListHtml(candProches(Object.assign({ __per:o.per }, o.glob), null, 5)) + '<p class="cd-note">Calcul identique pour tous : écart moyen sur les axes où vous avez fait des choix (positions au demi-point près), rapproché jusqu\'à 30 % par les mesures que vous avez choisies et que le candidat défend aussi, sans tenir compte des sondages ni de la notoriété. Les égalités sont toutes affichées, par ordre alphabétique.</p>' + candNote() +
+    '<p class="muted" style="margin:0 0 8px">Tous les candidats comparables, du plus proche au plus éloigné, note sur 10 (10 = mêmes positions que vous).</p>' + ((o.count.choices + o.count.progs) < 10 ? '<p class="cd-note"><b>Classement provisoire</b> : moins de 10 décisions, il bougera encore beaucoup.</p>' : '') +
+    (function(){ var L = candProches(Object.assign({ __per:o.per }, o.glob), null, 99), ids = L.map(function(r){ return r.c.id; }), rest = CAND.liste.filter(function(c){ return ids.indexOf(c.id) < 0; }).map(function(c){ return c.nom; }).sort(function(a, b){ return a.localeCompare(b, 'fr'); });
+      return candListHtml(L) + (L.length && rest.length ? '<p class="cd-note">Pas encore comparables (trop peu de positions connues sur les secteurs où vous avez joué) : ' + esc(rest.join(', ')) + '.</p>' : ''); })() + '<p class="cd-note">Calcul identique pour tous : chaque secteur compte autant, chaque décision compte autant dans son secteur, et un secteur où vous n\'avez fait qu\'un choix pèse moins (un seul choix ne bouleverse pas tout). Les mesures que vous avez choisies et que le candidat défend aussi rapprochent d\'au plus 20 %. Ni sondages ni notoriété. Les égalités sont toutes affichées, par ordre alphabétique.</p>' + candNote() +
     '<button class="btn wide pressable" data-cand-all>Voir toutes les fiches candidats</button>';
   candBindRows(openCard(html, { label:'Candidats proches' }));
 }
@@ -96,7 +99,7 @@ function openCandFiche(id){
     '<div class="meta">' + esc(c.parti) + ' · ' + (c.statut === 'declare' ? 'candidature déclarée' : c.statut === 'retire' ? 'a renoncé à se présenter' : 'candidature pressentie') + '</div>' +
     '<p class="cd-orig">Contenu tiré du ' + esc(CAND.origine[c.programme_origine] || '') + '.' +
     (c.sondage ? ' Baromètre du 18/11/2026 : ' + esc(c.sondage[0] === c.sondage[1] ? c.sondage[0] + ' %' : c.sondage[0] + ' à ' + c.sondage[1] + ' %') + '.' : '') + '</p>' +
-    '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
+    (function(){ var r = OR.per && Object.keys(OR.per).length ? candDist(c, Object.assign({ __per:OR.per }, OR.glob), null) : null; return r ? '<p class="cd-score">Proximité avec vos choix : <b>' + candNote10(r.d) + ' / 10</b> <small>(' + r.n + ' secteur' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + ')</small></p>' : ''; })() + '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
     '<div class="sec-h">Sur les axes du jeu</div><p class="cd-leg"><i class="knob"></i> ' + esc(c.nom) + ' <i class="knob me"></i> Vous (vos choix)</p>' + AXK.map(function(k){ return candTrack(axName(k), AXES[k] || {}, c.axes[k], myLean(OR.glob[k])); }).join('') +
     (sects.length ? '<div class="sec-h">Par secteur</div>' + sects.map(function(s){ var k = CAND.secteur_axe[s.id]; return candTrack(s.label + ' · ' + axName(k), AXES[k] || {}, c.secteurs[s.id], myLean(OR.per[s.id] && OR.per[s.id].ax[k])); }).join('') : '') +
     '<div class="sec-h">Sources</div><p class="cd-src">' + esc(src.dossier) + (c.sondage ? '<br>' + esc(src.ifop) : '') + '</p>' + candNote() +

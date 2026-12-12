@@ -173,3 +173,4 @@ body.cinema .avion-vol{opacity:0!important}
 .choice[aria-expanded="true"]::before,.choice.picked::before{border-color:#fff;background:radial-gradient(circle,#fff 0 4px,#1FA58F 5px)!important}
 .choice[aria-expanded="true"] .confirm,.choice.picked .confirm{background:#fff!important;color:#0F6C5D!important;border-color:#fff!important;box-shadow:0 3px 0 #0F6C5D!important}
 .is-night .choice[aria-expanded="true"],[data-theme="dark"] .choice[aria-expanded="true"]{background:#1A8A78!important}
+.cd-score{margin:6px 0 10px;font-size:15px}.cd-score b,.cd-n10{color:var(--teal,#1a8a7a)}
