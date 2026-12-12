@@ -27,13 +27,27 @@ function candDist(c, ax, sector){
     AXK.forEach(function(k){ var a = ax[k]; if(!a || !a.n) return; if(sector && CAND.secteur_axe[sector] === k && !c.secteurs[sector]) return; term(a, candVal(c, sector, k)); });
   }
   if(!w) return null;
-  var m = myMeasures(), k = 0, ok = 0;
-  m.forEach(function(key){ var l = CAND.matrice[key]; if(!l) return; k++; if(l.indexOf(c.id) >= 0) ok++; });
-  var d = s / w; if(k) d = d * (1 - .2 * ok / (k + 2));
+  /* accord sur les mesures DÉJÀ PRÉSENTÉES au joueur (situations jouées, propositions déjà offertes) que le candidat défend :
+     même réponse ou proposition adoptée = accord ; autre réponse = désaccord ; proposition offerte mais non adoptée = demi-désaccord
+     (on ne peut pas tout adopter). Rapproche ou éloigne d'au plus 20 %, d'autant moins qu'il y a peu de mesures. */
+  var mm = candMesures(c), k = mm.k, ok = mm.ok;
+  var d = s / w; if(k) d = clamp(d * (1 - .4 * (mm.score - .5) * k / (k + 2)), 0, 4);
   return { d:d, n:n, ok:ok, k:k };
 }
-/* proximité affichée sur 10 (10 = mêmes positions que vous) */
-function candNote10(d){ return (Math.round((10 - d * 2.5) * 10) / 10).toString().replace('.', ','); }
+/* proximité affichée sur 5 (5 = mêmes positions que vous) */
+function candNote10(d){ return (Math.round((5 - d * 1.25) * 10) / 10).toString().replace('.', ','); }   /* note sur 5 */
+function candMesures(c){
+  var off = {}; arr(G.days).slice(0, (S.dayIdx || 0) + 1).forEach(function(d){ arr(d.offer).forEach(function(id){ off[id] = 1; }); });
+  var k = 0, ok = 0, pts = 0;
+  Object.keys(CAND.matrice).forEach(function(key){
+    if(CAND.matrice[key].indexOf(c.id) < 0) return;
+    if(key.indexOf('prog:') === 0){ var id = key.slice(5), on = S.applied && S.applied[id] && (typeof progStatus !== 'function' || progStatus(id) !== 'abandon');
+      if(on){ k++; ok++; pts += 1; } else if(off[id]){ k++; pts += .25; } return; }
+    var ev = key.split('.')[0], ch = key.split('.')[1], mine = S.decided && S.decided[ev];
+    if(!mine) return; k++; if(String(mine).split('+').indexOf(ch) >= 0){ ok++; pts += 1; }
+  });
+  return { k:k, ok:ok, score:k ? pts / k : .5 };
+}
 function myMeasures(){
   var out = [];
   Object.keys(S.applied || {}).forEach(function(id){ if(typeof progStatus !== 'function' || progStatus(id) !== 'abandon') out.push('prog:' + id); });
@@ -51,11 +65,11 @@ function candProches(ax, sector, max){
   var lim = l[max - 1].d + .05;
   return l.filter(function(r, i){ return i < max || r.d <= lim; });
 }
-function candProxText(d){ var n = 10 - d * 2.5; return n >= 8.5 ? 'très proche' : n >= 7 ? 'proche' : n >= 5 ? 'assez éloigné' : 'éloigné'; }
+function candProxText(d){ var n = 5 - d * 1.25; return n >= 4.25 ? 'très proche' : n >= 3.5 ? 'proche' : n >= 2.5 ? 'assez éloigné' : 'éloigné'; }
 function candListHtml(list){
   if(!list.length) return '<p class="muted">Pas encore assez de choix, ou pas de position connue des candidats ici.</p>';
   return '<ul class="cd-list">' + list.map(function(r){
-    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · <b class="cd-n10">' + candNote10(r.d) + ' / 10</b> · ' + r.n + ' point' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + (r.k ? ' · ' + r.ok + ' mesure' + (r.ok > 1 ? 's' : '') + ' en commun sur ' + r.k : '') + '</small></button></li>';
+    return '<li><button class="cd-row pressable" data-cand="' + esc(r.c.id) + '"><b>' + esc(r.c.nom) + '</b><small>' + esc(candProxText(r.d)) + ' · <b class="cd-n10">' + candNote10(r.d) + ' / 5</b> · ' + r.n + ' point' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + (r.k ? ' · ' + r.ok + ' mesure' + (r.ok > 1 ? 's' : '') + ' en commun sur ' + r.k + ' déjà présentée' + (r.k > 1 ? 's' : '') : '') + '</small></button></li>';
   }).join('') + '</ul>';
 }
 function candBindRows(card){
@@ -75,9 +89,9 @@ function openCandSecteur(sector){
 function openCandGlobal(){
   var o = orientation();
   var html = '<h2 class="ctitle" style="margin-top:2px">Candidats proches de vos choix</h2>' +
-    '<p class="muted" style="margin:0 0 8px">Tous les candidats comparables, du plus proche au plus éloigné, note sur 10 (10 = mêmes positions que vous).</p>' + ((o.count.choices + o.count.progs) < 10 ? '<p class="cd-note"><b>Classement provisoire</b> : moins de 10 décisions, il bougera encore beaucoup.</p>' : '') +
+    '<p class="muted" style="margin:0 0 8px">Tous les candidats comparables, du plus proche au plus éloigné, note sur 5 (5 = mêmes positions que vous).</p>' + ((o.count.choices + o.count.progs) < 10 ? '<p class="cd-note"><b>Classement provisoire</b> : moins de 10 décisions, il bougera encore beaucoup.</p>' : '') +
     (function(){ var L = candProches(Object.assign({ __per:o.per }, o.glob), null, 99), ids = L.map(function(r){ return r.c.id; }), rest = CAND.liste.filter(function(c){ return ids.indexOf(c.id) < 0; }).map(function(c){ return c.nom; }).sort(function(a, b){ return a.localeCompare(b, 'fr'); });
-      return candListHtml(L) + (L.length && rest.length ? '<p class="cd-note">Pas encore comparables (trop peu de positions connues sur les secteurs où vous avez joué) : ' + esc(rest.join(', ')) + '.</p>' : ''); })() + '<p class="cd-note">Calcul identique pour tous : chaque secteur compte autant, chaque décision compte autant dans son secteur, et un secteur où vous n\'avez fait qu\'un choix pèse moins (un seul choix ne bouleverse pas tout). Les mesures que vous avez choisies et que le candidat défend aussi rapprochent d\'au plus 20 %. Ni sondages ni notoriété. Les égalités sont toutes affichées, par ordre alphabétique.</p>' + candNote() +
+      return candListHtml(L) + (L.length && rest.length ? '<p class="cd-note">Pas encore comparables (trop peu de positions connues sur les secteurs où vous avez joué) : ' + esc(rest.join(', ')) + '.</p>' : ''); })() + '<p class="cd-note">Calcul identique pour tous : chaque secteur compte autant, chaque décision compte autant dans son secteur, et un secteur où vous n\'avez fait qu\'un choix pèse moins (un seul choix ne bouleverse pas tout). Seules comptent les situations déjà jouées et les propositions déjà présentées : celles que le candidat défend et que vous avez choisies rapprochent, les autres éloignent, d\'au plus 20 %. Ni sondages ni notoriété. Les égalités sont toutes affichées, par ordre alphabétique.</p>' + candNote() +
     '<button class="btn wide pressable" data-cand-all>Voir toutes les fiches candidats</button>';
   candBindRows(openCard(html, { label:'Candidats proches' }));
 }
@@ -99,7 +113,7 @@ function openCandFiche(id){
     '<div class="meta">' + esc(c.parti) + ' · ' + (c.statut === 'declare' ? 'candidature déclarée' : c.statut === 'retire' ? 'a renoncé à se présenter' : 'candidature pressentie') + '</div>' +
     '<p class="cd-orig">Contenu tiré du ' + esc(CAND.origine[c.programme_origine] || '') + '.' +
     (c.sondage ? ' Baromètre du 18/11/2026 : ' + esc(c.sondage[0] === c.sondage[1] ? c.sondage[0] + ' %' : c.sondage[0] + ' à ' + c.sondage[1] + ' %') + '.' : '') + '</p>' +
-    (function(){ var r = OR.per && Object.keys(OR.per).length ? candDist(c, Object.assign({ __per:OR.per }, OR.glob), null) : null; return r ? '<p class="cd-score">Proximité avec vos choix : <b>' + candNote10(r.d) + ' / 10</b> <small>(' + r.n + ' secteur' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + ')</small></p>' : ''; })() + '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
+    (function(){ var r = OR.per && Object.keys(OR.per).length ? candDist(c, Object.assign({ __per:OR.per }, OR.glob), null) : null; return r ? '<p class="cd-score">Proximité avec vos choix : <b>' + candNote10(r.d) + ' / 5</b> <small>(' + r.n + ' secteur' + (r.n > 1 ? 's' : '') + ' comparé' + (r.n > 1 ? 's' : '') + ')</small></p>' : ''; })() + '<div class="sec-h">Idées clés</div><ul class="cd-idees">' + c.idees.map(function(i){ return '<li>' + esc(i.texte) + ' <small>(' + esc(i.secteur_dossier) + ')</small></li>'; }).join('') + '</ul>' +
     '<div class="sec-h">Sur les axes du jeu</div><p class="cd-leg"><i class="knob"></i> ' + esc(c.nom) + ' <i class="knob me"></i> Vous (vos choix)</p>' + AXK.map(function(k){ return candTrack(axName(k), AXES[k] || {}, c.axes[k], myLean(OR.glob[k])); }).join('') +
     (sects.length ? '<div class="sec-h">Par secteur</div>' + sects.map(function(s){ var k = CAND.secteur_axe[s.id]; return candTrack(s.label + ' · ' + axName(k), AXES[k] || {}, c.secteurs[s.id], myLean(OR.per[s.id] && OR.per[s.id].ax[k])); }).join('') : '') +
     '<div class="sec-h">Sources</div><p class="cd-src">' + esc(src.dossier) + (c.sondage ? '<br>' + esc(src.ifop) : '') + '</p>' + candNote() +
