@@ -335,8 +335,17 @@ var OBJ = {
   puits_petrole:{ cat:'energie', w:12, h:12, d:'' },
   terminal_gnl:{ cat:'energie', w:12, h:12, d:'' },
   peniche:{ cat:'transports', w:12, h:12, d:'' },
-  crypto:{ cat:'symboles', w:10, h:14, d:
-    sh(4) + C_(0, -6, 4.6, '#7B62C9', SK) + C_(0, -6, 3.2, 'none', ' stroke="#C9B8FF" stroke-width=".7"') + P_('M-1,-8V-4M1,-8V-4', 'none', ' stroke="#C9B8FF" stroke-width=".7"') },
+  /* pièce de cryptomonnaie (symbole ₿) debout, avec une petite pile devant : lisible tout de suite */
+  crypto:{ cat:'symboles', w:12, h:13, d:
+    sh(4.2) + '<g transform="translate(0,-5.6)">' + '<ellipse cx=".55" cy="0" rx="3.9" ry="4.1" fill="#B86A10"/>' + C_(0, 0, 3.9, '#F7A928', ' stroke="#9A5A0C" stroke-width=".35"') + C_(0, 0, 3.05, 'none', ' stroke="#FFD27A" stroke-width=".35"') +
+    P_('M-1.1,-2.1V2.1M-.3,-2.6V-2.1M.5,-2.6V-2.1M-.3,2.1V2.6M.5,2.1V2.6M-1.6,-2.1H.7Q1.9,-2.1 1.9,-1.05Q1.9,0 .7,0H-1.1M-1.1,0H.95Q2.2,0 2.2,1.05Q2.2,2.1 .95,2.1H-1.6', 'none', ' stroke="#fff" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round"') + '</g>' +
+    coinL(2.8, -.5, 1.9) + coinL(2.8, -1.3, 1.9) },
+  /* l'épargne en actions : un écran de cours qui monte */
+  bourse:{ cat:'symboles', w:12, h:12, d:
+    sh(4.5) + '<g transform="translate(0,-5.2)"><rect x="-4.4" y="-3.4" width="8.8" height="6.4" rx=".9" fill="#2B3A4F" stroke="#16202E" stroke-width=".35"/>' +
+    P_('M-3.4,1.8L-1.6,.4L-.2,1L1.4,-1.2L3.3,-2.4', 'none', ' stroke="#4CD39B" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"') +
+    P_('M2.2,-2.5H3.4V-1.3', 'none', ' stroke="#4CD39B" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round"') +
+    '<rect x="-.5" y="3" width="1" height="1.3" fill="#16202E"/><rect x="-2" y="4.1" width="4" height=".6" rx=".3" fill="#16202E"/></g>' },
   notation:{ cat:'symboles', w:10, h:15, d:
     sh(4) + P_('M-2,-4L-3,2L-1,1L0,3L1,-4Z', '#C8403C') + C_(0, -8, 4.4, '#D9473F', SK) + C_(0, -8, 1.4, '#F7C66B') }
 };

@@ -5798,7 +5798,7 @@ const GAME = {
        "anim": "rise"
       },
       {
-       "obj": "immeuble",
+       "obj": "bourse",
        "x": 58.6,
        "y": 48.3,
        "anim": "grow",
@@ -11306,7 +11306,7 @@ const GAME = {
      },
      "fx": [
       {
-       "obj": "antenne",
+       "obj": "bourse",
        "x": 52,
        "y": 45,
        "anim": "appear"
@@ -12091,7 +12091,7 @@ const GAME = {
        "anim": "pulse"
       },
       {
-       "obj": "pieces",
+       "obj": "crypto",
        "x": 58.6,
        "y": 48.3,
        "anim": "rise",
@@ -12167,7 +12167,7 @@ const GAME = {
        },
        "fx": [
         {
-         "obj": "pieces",
+         "obj": "crypto",
          "x": 52,
          "y": 43.5,
          "anim": "rise"
