@@ -377,3 +377,4 @@
 - 12/12/2026 : traîneau du père Noël : un passage toutes les 25 min (avant 15), trajet tiré au hasard à chaque passage parmi 10 (frontières, Belgique, Allemagne, Suisse, Italie, Espagne, Manche, Méditerranée).
 - 12/12/2026 : 15 gros objets collés écartés (canicule, achats publics, CSE, refus d'obtempérer, Manche, réarmement, Mercosur…) et au plus 2 objets identiques (gilets jaunes, groupes de niveau, Fukushima, voitures de fonction) : scripts/historique/scenes_ecart_12dec2026.js.
 - 12/12/2026 : outre-mer plus tôt (Chido semaine 5, Guyane 10, chikungunya 27 ; échangés avec Ukraine, rue d'Aubagne, budget sans vote) ; retour en arrière dans les menus : la carte précédente revient au même endroit du défilement (cardScrollSave/cardScrollBack, modal.js).
+- 12/12/2026 : le bilan d'une décision s'ouvre carte dézoomée (camHome) : plus de dessins géants derrière la fiche ; 3 passants déplacés hors montagne (Sambuy, Alstom, Xynthia).

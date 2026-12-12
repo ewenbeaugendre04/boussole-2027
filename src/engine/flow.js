@@ -100,7 +100,8 @@ function afterDecision(ev, ch, from){
   renderQuests();
   var money = Math.abs(num(ch.budget)) + Math.abs(num(ch.once));
   coins(from, money ? Math.ceil(Math.min(8, 2 + money)) : 0);
-  setTimeout(function(){ showResult(ev, ch); }, Math.min(1500, Math.max(700, t * 1000 * .55)));
+  /* le bilan s'ouvre carte dézoomée : plus aucun dessin géant derrière la fiche (retour d'Ewen, 12/12/2026) */
+  setTimeout(function(){ showResult(ev, ch); if(typeof camHome === 'function') camHome(900); }, Math.min(1500, Math.max(700, t * 1000 * .55)) + 900);
 }
 /* phrases d'explication concrètes, tirées des écarts d'indicateurs et des recettes induites (neutre : on décrit, on ne juge pas) */
 function whyHtml(imp){

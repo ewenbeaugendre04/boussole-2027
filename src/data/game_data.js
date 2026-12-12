@@ -5371,7 +5371,7 @@ const GAME = {
       },
       {
        "obj": "personnage",
-       "x": 77,
+       "x": 75,
        "y": 59.8,
        "anim": "appear",
        "delay": 1.9
@@ -12309,7 +12309,7 @@ const GAME = {
       },
       {
        "obj": "personnage",
-       "x": 80.4,
+       "x": 78.4,
        "y": 39.4,
        "anim": "appear",
        "delay": 1.4
@@ -12549,7 +12549,7 @@ const GAME = {
       },
       {
        "obj": "personnage",
-       "x": 28.7,
+       "x": 26.7,
        "y": 49.7,
        "anim": "appear",
        "delay": 2.1
