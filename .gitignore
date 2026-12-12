@@ -5,4 +5,5 @@ node_modules/
 .DS_Store
 !assets/icons/*.png
 !assets/sprites/mascotte*.png
-ios/Boussole2027.swiftpm/web/
+# l'appli iPhone doit s'ouvrir directement dans Xcode après un clone : son dossier web et son icône sont suivis
+!ios/Boussole2027.swiftpm/**/*.png
