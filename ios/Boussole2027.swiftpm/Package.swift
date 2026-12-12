@@ -16,9 +16,9 @@ let package = Package(
             bundleVersion: "1",
             appIcon: .asset("AppIcon"),
             accentColor: .presetColor(.teal),
-            appCategory: .simulationGames,
             supportedDeviceFamilies: [.pad, .phone],
-            supportedInterfaceOrientations: [.portrait]
+            supportedInterfaceOrientations: [.portrait],
+            appCategory: .simulationGames
         )
     ],
     targets: [
